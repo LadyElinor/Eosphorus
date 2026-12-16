@@ -42,9 +42,8 @@ theorem bounds {xs ys : List Status} (h : Extends xs ys) (goal : Status)
   | @cons x y xs ys ok _ ih =>
     simp only [tally]
     rcases ok with rfl | rfl
-    · simp only [if_pos rfl, if_neg fixed]
-      split <;> omega
-    · split_ifs <;> omega
+    · cases goal <;> cases y <;> simp_all <;> omega
+    · omega
 
 /-- Compare two reports of equal size. The extra unresolved cases can
 exceed the entire apparent reduction in misses. -/
