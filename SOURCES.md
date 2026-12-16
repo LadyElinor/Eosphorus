@@ -128,3 +128,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.
 
 [CARE-002](integration/notes/CARE-002.md) compares the upstream approval rule with a narrower [audit of an earlier choice](formal/SELECTION.md). The [destination exercise](cases/choice.md) uses invented confirmations and objections.
+
+[CARE-003](integration/notes/CARE-003.md) traces Answerable Care’s separate grounds for action and hearing tests. The [night access clause](cases/warning.md) is invented. Eosphorus adds an explicit duration to the test of a useful reply.

@@ -15,7 +15,7 @@ python3 integration/progress.py --repo GeometricReasoner --limit 2
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CARE-003.** [CARE-002](integration/notes/CARE-002.md) examined payment choices and dated support. Continue at Answerable Care positions 9 and 10. Test when a warning warrants intervention or attribution. Use the three variants in the checkpoint. Positions 11 and 29 were read as dependencies.
+**Next · CARE-004.** [CARE-003](integration/notes/CARE-003.md) examined warning, protection, fault and the last useful reply. Read Answerable Care positions 12–15. Test how a correction reaches people who declined contact and what evidence distinguishes delivery from practical access. Check the archived counterexamples against the current rules.
 
 **Resume instruction for a new session**
 

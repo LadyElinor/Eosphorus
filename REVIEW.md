@@ -64,3 +64,7 @@ This is a proposal for evaluation. No result of such a trial is claimed here.
 Compare the [two accounts](cases/credit.md). Are these reports of the same credit or separate installments? Which desk saw each report, and when? Which objection remains even after the amount agrees? Who can act before the earlier deadline while the dispute is open?
 
 [Check the choice](cases/choice.md) against the dated file. Were all eligible alternatives considered? Which exact confirmations were available then? Which instructions remain eligible now? Ask separately who could authorize execution and who could verify receipt.
+
+## While the facts are disputed
+
+In [Mara’s case](cases/warning.md), remove every reference to the clerk. What can riders still be told? What evidence would justify spending the reserve? Restore the clerk’s name and ask the same questions about the chair’s knowledge and discretion. Count back from the last feasible finish. Who can still change the decision when the answer arrives?

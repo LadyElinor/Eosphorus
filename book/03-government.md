@@ -40,7 +40,9 @@ Work backward from the opportunity at risk. Reserve time for notice, comprehensi
 
 When credible danger makes delay costly, state the threatened harm, the evidence that this intervention can reduce it, the cost of acting wrongly and the cost of waiting. Choose a proportionate, reversible measure where feasible. Give it a short term, an independent reviewer, a release condition and a fallback for those dependent on the service. A claim of urgency cannot issue its own commission.
 
-**Test.** Would we accept these limits if the official were mistaken about us? Which contrary fact would end the measure today?
+Give a warning, a protective measure and a finding of fault separate reasons. Explain why the proposed measure would help under these conditions. For a finding against a person, identify the duty, what the person could know and do, the alleged breach and the answer to it. Where a warning can still help, assign someone to give it while the other questions remain open.
+
+**Test.** Can a reasoned answer [still change the outcome](../cases/warning.md) by the time the remedy takes effect? Would we accept these limits if the official were mistaken about us? Which contrary fact would end the measure today?
 
 ## Article VII · A decision can end before the work does
 

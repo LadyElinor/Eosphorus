@@ -38,4 +38,6 @@ An endless inquiry can cost Mara her ride. Give the review to somebody outside t
 
 The treasurer may have reason to preserve the depot long before anyone has reason to discipline the clerk.
 
+In [The answer on the twenty-fifth](../../cases/warning.md), change only the evidence about what the clerk received. Which finding changes? Now change only the time needed to preserve the lease. Which office must move sooner?
+
 [Next · How much of the world have we examined?](08-coverage.md)
