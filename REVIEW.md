@@ -1,0 +1,36 @@
+# A review while there is still time
+
+*For a reading group, an investigator or an office considering a proposal.*
+
+Choose one decision and a date. Put the case into words that a person living with it could correct. Use invented or appropriately anonymized details in a public review. Let someone decline the exercise without explanation.
+
+## One page to complete
+
+| Item | Enter the smallest adequate answer |
+| --- | --- |
+| Decision | Who proposes to do precisely what, to whom, under which revision? |
+| Opportunity | What could someone lose? At what time would a favorable answer cease to protect it? |
+| Origin | Who wrote the rule, selected the evidence and decided which objections counted? |
+| Dated claim | Name the actor, action, object and time. Give the original record and passage, its kind and its limits. |
+| Contrary account | State the strongest objection in terms its author could recognize. What could resolve it? |
+| Dependence | Remove the dominant source and its copies. Which conclusions remain? |
+| Value | What commitment makes the facts matter here? What serious competing good might we sacrifice? |
+| Authority | Who can decide, who can execute, and who can suspend the act? Check scope, term and revocation. |
+| Alternatives | Include delay, refusal, a less intrusive offer and an interim measure. Test them against the same constraints. |
+| Resources | Who supplies the time and money? Which other promise relies on that same capacity? |
+| Review | Name someone independent enough to hear the objection and powerful enough to intervene. Give a deadline and a fallback. |
+| Result | Separate an announcement, delivery, practical access and a person's volunteered assessment. Which remain unknown? |
+| Remainder | Identify a continuing loss, an owner, the next action, the due time and evidence for closing or reopening it. |
+
+Record the disposition of each material objection separately. A person can be heard and still disagree. Retain dissent without demanding an endorsement. A later correction should say which sentence changed, why, who relied on it and which decisions need another look.
+
+## A proposed independent test
+
+1. Have a curator outside the authoring group choose unfamiliar public cases, including a decision that worked, one with mistaken identity, one with a duplicated source and one with a serious unresolved objection. Freeze the records as of the decision date. Keep later events separate.
+2. Give two groups equal time and the same records. One uses its usual process. The other can also use this sheet. Alternate assignments across cases. Remove group labels before review.
+3. Have independent reviewers score each claim as supported, overstated, contradicted or unresolved, with the controlling passage. Score missed objections, harmful misidentifications, warranted abstentions, time spent and proposed remedies separately. Preserve differences between reviewers.
+4. Reveal the later record. Did an objection reach somebody able to act in time? Did the proposed protection exist? Which important loss survived? Distinguish a better account of a past case from evidence that using this method changes actual outcomes.
+
+**A reason to revise the method.** If the extra procedure consumes the last useful hour or extracts personal information that changes no defensible decision, shorten or remove the offending step. If the familiar process performs better, keep it as the reference.
+
+This is a proposal for evaluation. No result of such a trial is claimed here.

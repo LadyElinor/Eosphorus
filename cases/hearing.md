@@ -2,7 +2,7 @@
 
 *A fictional exercise in public administration. Run `python3 inquiry.py` from the repository root.*
 
-An appeal reaches the town office on Thursday. The resident can attend either an early hearing or a late one, but only one of the two fits their day. The clerk has no idea which. The booking list closes at 10 a.m. The decision to reserve a place must be made by then. The hearings themselves take place later.
+An appeal reaches the town office on Thursday. There are two sittings, early and late. Only one fits the resident's day. The clerk has no idea which. The booking list closes at 10 a.m. The decision to reserve a place must be made by then. The hearings themselves take place later.
 
 The usual form asks why the resident cannot attend the first sitting. A new clerk crosses out *why*. Then she wonders whether she even needs to ask *which*.
 

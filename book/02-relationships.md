@@ -1,0 +1,55 @@
+# II · What may we say of one another?
+
+The same small sentence can do three different jobs.
+
+> Her daughter covers Thursdays.
+
+It may be a report about last week. It may be a prediction about the next. In a budget meeting it may quietly become the reason to eliminate a paid shift.
+
+The daughter has yet to speak.
+
+## Three senses of a warranted relationship
+
+**Between a record and a claim.** What permits us to say that a particular thing happened? A signed timesheet could support a statement about recorded hours. Its author may have filled it in tenderly, carelessly or under pressure. We need a further source to say which. A payroll export and the original sheet can be two accurate copies of one error.
+
+**Between people.** What may one person reasonably ask, expect or claim from another? Perhaps the daughter promised this week to her father. Perhaps the promise was made to him alone. The office is a third party. An account of an obligation must name who owes what to whom, its grounds, its terms, what release is possible and whose account of it is missing.
+
+**Between an office and a person subject to it.** What entitles an office to rely on that promise, disclose it, cancel a service or direct a shift? An office may have an obligation to supply care that nobody in the family has an obligation to supply for it. A public duty can survive the disappearance of a convenient means of fulfilling it.
+
+Each question has a different way of going wrong. We can falsely describe a gift, take advantage of a real gift, or exercise a power that nobody entrusted to us. An excellent historian can make either of the latter two mistakes.
+
+## A grammar for investigation
+
+Write one dated sentence per relationship. Give the verb room to matter. A person **sent** a proposal. A clerk **registered** it. A committee **considered** it. A director **authorized** a revision. A provider **delivered** a service. A resident **reported** what it changed. Any one of those sentences could be true while its neighbor remained unproved.
+
+For a consequential claim, leave the following beside it.
+
+| Question | What to keep |
+| --- | --- |
+| Which assertion is at issue? | Subject, verb, object, time, identity basis and the version of any disputed terms. Distinguish a person, an office and an organization. |
+| How did it become knowable? | Earliest located record, author, date of event and date of recording, precise passage, later copies and the path between them. |
+| What kind of support is it? | A person's account, an allegation, a stipulated admission, an observation, an order and an inference have different reach. Preserve qualifiers and the exact point contested. |
+| What could undo it? | Strongest contrary account, alternative explanation, missing material, a finding that would change the judgment and a named reviewer. |
+| What depends on it? | Decisions, audiences and remaining opportunities for correction. Identify who bears the cost while the inquiry stays open. |
+
+### Try withdrawing the strongest source
+
+Imagine three reports of one meeting. Two repeat a secretary's calendar. The third is a visitor log. Withdraw the calendar and both reports derived from it. The log may place someone in the building. The meeting, its participants, the words exchanged and their effect remain separate questions. A calendar can survive as evidence of intention even if the meeting was canceled.
+
+Now change the question. Suppose an official canceled a benefit after seeing the calendar. Evidence of what the official relied on could be strong while the calendar's story was false. Keep two accounts side by side. **What happened? What did a decision maker have grounds to believe at the time?** A later discovery can correct the first account without retroactively supplying the second.
+
+### When reliance changes what is observed
+
+If we remove the public shift, the daughter may cover it because her father cannot safely be left alone. The new timesheet confirms that she worked. It remains silent about what she would have chosen if the shift had remained. The decision has helped produce the evidence now offered in its defense.
+
+Ask what would distinguish free renewal from necessity. Restore a reliable alternative, make refusal safe, let the daughter speak privately if she wishes and observe whether the arrangement is renewed. Even then the reasons for her choice belong to her.
+
+## A disagreement to preserve
+
+A ban on unpaid contributions might protect a family from exploitation. It might also prevent two willing people from caring for one another on terms they cherish. Calling all such work a gift is equally dangerous.
+
+Our provisional rule is to keep an enforceable public commitment funded independently of hoped-for generosity. Accept a voluntary contribution within the terms actually offered. Make the fallback concrete and record who must restore it. If no fallback exists, acknowledge the dependency and the constrained choice. Do not use the word *voluntary* to settle a budget dispute.
+
+A harder question remains. What do we owe someone whose needs can be met only by another person's freely given presence? We can provide time, wages, transport and relief. We can make a request. What would justify claiming the presence itself?
+
+[Next · The terms of public power](03-government.md)

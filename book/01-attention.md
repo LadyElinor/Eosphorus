@@ -2,7 +2,7 @@
 
 *Eosphorus · The Great Work*
 
-The lift has stopped. The librarian is writing to the Thursday readers to ask which of them can manage the stairs.
+The lift is out of order. The librarian is writing to the Thursday readers to ask which of them can manage the stairs.
 
 There is another question she could ask first. Is the room downstairs free?
 
@@ -47,3 +47,5 @@ The librarian may become more considerate and still have no key. A key without p
 There is a place here for cultivation, another for institutions and a third for what people give one another freely. It matters that we learn to tell them apart. The librarian's work can end at the door. The conversation belongs to the readers.
 
 *Reading note.* This is a new telling of the borrowed-room problem in *The Commonplace* and a restatement of the seven principles in *First Principles*. The scene is fictional. For a dissenting reader, the most useful starting point may be to name the first sentence above that asks more than you can grant.
+
+[Next · What may we say of one another?](02-relationships.md)

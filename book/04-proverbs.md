@@ -1,0 +1,87 @@
+# IV · Proverbs for the council table
+
+*A first gathering of sixteen new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
+
+Read one aloud. Let the person who bears the cost answer first if they wish to speak. Give another reader the task of finding where the saying would mislead. A proverb earns its place here by improving the next question.
+
+## Attention
+
+**1. The silence of the room tells us little about the stairs.**
+
+Who would have joined us if we had made a different arrangement? What other explanations for absence remain?
+
+**2. Before you ask about a stranger’s knees, try the other door.**
+
+What can we change in the surroundings without requesting a personal history? When would failing to ask deprive somebody of a choice?
+
+**3. A mirror gives a faithful account of where it was hung.**
+
+What could our instrument never register? Who placed it there, and could it have changed what we observed?
+
+**4. A person can outlive the truest sentence ever written about them.**
+
+When did we last give this person a chance to correct the description that still governs them?
+
+## Evidence
+
+**5. A second envelope can carry the same mistake.**
+
+Where do these accounts first become independent? If one witness were withdrawn, which claims would still stand?
+
+**6. Two names on a calendar can be strangers at the end of the day.**
+
+What establishes attendance, what establishes agreement and what establishes reliance?
+
+**7. A sentence travels faster after it loses its conditions.**
+
+Which qualification disappeared between the testimony, the summary and the order? Would restoring it change the decision?
+
+**8. A correction has as far to travel as the mistake.**
+
+Which audience still relies on the old claim? How can we reach it without spreading a private injury again?
+
+## Government
+
+**9. The minutes begin after someone has chosen the agenda.**
+
+Who could put a different account of the problem before the decision maker? Who chose the terms on which an objection would count?
+
+**10. The cleanest ledger may have sent the work home.**
+
+Whose evening made the saving possible? Could that person decline the arrangement without somebody losing care?
+
+**11. An appeal can arrive on time and still come too late.**
+
+What is the last moment at which someone with power can preserve the opportunity? Who has that person's attention now?
+
+**12. A chair can change hands in less time than a promise takes to keep.**
+
+Who accepted the unfinished work? Which permissions have expired? Who remains responsible if the new office refuses?
+
+## Relationship and repair
+
+**13. Yesterday’s kindness is a poor signature on tomorrow’s contract.**
+
+What was freely offered, to whom, and for how long? What real alternative remains when the offer ends?
+
+**14. A receipt gives little warmth while the coat is still at the cleaner’s.**
+
+Where is the thing that was promised? Did it arrive in usable condition while it could still help?
+
+**15. A fair draw leaves the empty hands in the room.**
+
+After the last available place was assigned, whose responsibility was it to return to the people without one?
+
+**16. A key to the hall gives no claim on anyone’s company.**
+
+Which good can we make possible only by leaving somebody free to withhold it?
+
+## Put two sayings in opposition
+
+Take **8** and **4**. Years ago an organization falsely accused a young member. Some readers still rely on the accusation. A public correction today could introduce it to thousands of people who had never heard it.
+
+Try three remedies. Correct the original entry where it stands. Contact those who made decisions on it. Issue a general account of the institutional failure with identifying detail removed. Ask the person affected about exposure, without making them run the correction effort. Record which harms each remedy might leave behind.
+
+Which would you choose if the archive were still indexed under the person's name? Which if the original had been circulated only to four employers? Keep the reason your answer changed.
+
+[Follow a real record · A vote in private](../cases/ballot.md)
