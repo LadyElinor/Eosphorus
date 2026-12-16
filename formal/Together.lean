@@ -31,7 +31,7 @@ theorem latest_bound (gs : List Gap) (g : Gap) (mem : g ∈ gs) :
       exact Nat.le_max_left _ _
     · exact Nat.le_trans (ih rest) (Nat.le_max_right _ _)
 
-private theorem latest_fits (gs : List Gap) (g : Gap) (d : Nat)
+theorem latest_fits (gs : List Gap) (g : Gap) (d : Nat)
     (ok : fits [g] g.start d = true)
     (bound : ∀ a ∈ gs, a.start + d ≤ g.start + g.minutes)
     (mem : g ∈ gs) : fits [g] (latest gs) d = true := by
@@ -97,7 +97,20 @@ theorem individual_summaries_fail :
     simp [fits] at h
     omega
 
+/-- A two-hour relief shift begins 30 minutes before the hour-long
+session. Both journeys must fit inside relief. Times are relative to relief. -/
+theorem journey_limit (travel : Nat) :
+    (∃ start : Nat, 30 ≤ start ∧ travel ≤ start ∧
+      start + 45 ≤ 90 ∧ start + 45 + travel ≤ 120) ↔ travel ≤ 37 := by
+  constructor
+  · rintro ⟨start, _, out, _, home⟩
+    omega
+  · intro short
+    exact ⟨37, by omega⟩
+
 end Eosphorus.Together
+#print axioms Eosphorus.Together.latest_fits
+#print axioms Eosphorus.Together.journey_limit
 #print axioms Eosphorus.Together.shared_implies_pairs
 #print axioms Eosphorus.Together.latest_bound
 #print axioms Eosphorus.Together.one_interval_suffices
