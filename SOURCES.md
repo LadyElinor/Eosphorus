@@ -150,3 +150,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CW-006](integration/notes/CW-006.md) examines the Commonwealth’s P1.1 execution rule and two test suites. The ten delayed-order variations, the lease instruction in Book III and the [proposed dispatch check](formal/DISPATCH.md) are Eosphorus additions.
 
 [CW-007](integration/notes/CW-007.md) reproduces the Commonwealth’s D1 comparison. The fixed roster audit, paired refusal variations, [timing bounds](formal/HORIZON.md) and Mara’s question about the reporting cutoff are Eosphorus additions.
+
+[CW-008](integration/notes/CW-008.md) compares the Commonwealth’s N1 and C1c schedules separately. The matched transitions, recalculated late slots, fictional discussion with Mara and [general argument](formal/DELAY.md) are Eosphorus additions.

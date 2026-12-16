@@ -10,23 +10,27 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo GeometricReasoner --limit 2
+python3 integration/progress.py --repo GeometricReasoner --batch 60 --prefer guarded --prefer identity --prefer attribution --prefer context
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CW-008.** [CW-007](integration/notes/CW-007.md) tested what each clock leaves undecided. Read Unfinished Commonwealth positions 61, 129, 130 and 267. Reproduce the neighbor timing comparison. When fewer jobs miss their deadlines but total lateness stays the same, who gained time, who waited longer and what judgment would justify that distribution?
+**Next · GR-001.** [CW-008](integration/notes/CW-008.md) traced who gained and lost time. Run the GeometricReasoner batch above. Begin at positions 1–4, 39, 42, 45, 89–91, 98, 101 and 104. Can a system group mentions correctly while attributing them to the wrong person? Check missing names and abstentions with equal weight per person. Return to Commonwealth authority and integrity at CW-009, beginning at 31–34, 41, 54–56, 109–110 and 125–127.
+
+## Accelerated review
+
+Alternate source families when a shared question crosses projects. Keep a return locator for unfinished work. Separate full reads, automated comparisons and partial checks. A passing replay or a matching digest alone earns no reading credit. Report progress by source and by finding. File counts measure coverage only. The remaining number of checkpoints depends on source difficulty, new discoveries and the separate conversation review.
 
 **Resume instruction for a new session**
 
-> Read ROADMAP.md, the latest review note for this inquiry and the open issues it names. Run the progress report. Pick one unresolved question. Fetch only the listed files at their exact revision and any necessary supporting passages. Check the strongest objection. Record what changed, what remains open and the exact next locator. Run the tests and commit the checkpoint even if no book text changes.
+> Read ROADMAP.md, the latest review note for this inquiry and the open issues it names. Run the progress report. Choose the related questions in the next batch and fetch the pinned sources. Check the strongest objection. Record what changed, what remains open and the exact next locator. Run the tests and commit the checkpoint even if no book text changes.
 
 ## Work in five passes
 
 | Pass | Work | Evidence required to move on |
 | --- | --- | --- |
 | 1 · Locate | Check the inventories against repository lists, sites, manuscripts, research notes and accessible conversations. Record branch and version gaps. | A dated scope and a named next search for every gap. |
-| 2 · Recover | Read small batches in parallel subject areas. Follow claims back through drafts, objections, tests, corrections and primary records. | One record per material proposition, with the origin and strongest contrary evidence. |
+| 2 · Recover | Group related claims, examples, tests and source versions. Follow claims back through drafts, objections, tests, corrections and primary records. | One record per material proposition, with the origin and strongest contrary evidence. |
 | 3 · Challenge | Seek a counterexample, remove the leading source family, change a decisive assumption and compare an alternative. | A reasoned decision to retain, revise, add, defer, reject or withdraw. |
 | 4 · Integrate | Place each surviving contribution where it changes an argument. Amend an earlier chapter when it already asks the right question. | A traceable passage, test or proof, a recorded limit and passing checks. |
 | 5 · Revisit | Freeze an edition. Compare new revisions with the reviewed ones and reopen claims whose evidence changed. | A coverage statement, open disagreements, correction history and a new starting point. |
@@ -72,7 +76,7 @@ Give each proposition a stable ID, such as `CARE-001`. Record it once and link l
 
 ## Leave a usable checkpoint
 
-1. Choose a small range from the report. Four files is a starting suggestion. A single difficult page or theorem may occupy a session. Read the exact listed revision. Preserve time for a checkpoint.
+1. Aim for 50–100 paths per checkpoint across related questions. Use `--batch` with a repository and repeat `--prefer` for path fragments. It lists matching open paths first and fills remaining places in inventory order. The list is a starting point. Follow dependencies and defer unrelated material. Review the exact revision, group repeated evidence once, and reserve new proofs for consequential general claims. A difficult source can justify a smaller batch.
 2. Write a short note under `integration/notes/` using [the template](integration/TEMPLATE.md). For a partial file leave the path open and give the next section in the note. Link the active note near the top of this roadmap so the next reader can find it.
 3. Add a tab-separated row to [reviews.tsv](integration/reviews.tsv) for each completed contiguous range with the same disposition. Positions are **one-based and inclusive** in that repository's recorded path list. Use the full revision and a relative path such as `notes/CARE-001.md`. Leave gaps open. Split rows when needed.
 4. Use `read` only after whole-file inspection, `excluded` for a justified scope decision and `blocked` for inaccessible material. A blocked note names a recovery action. Replace its row when resolved and preserve the explanation in Git. Reading a file never approves its claims.

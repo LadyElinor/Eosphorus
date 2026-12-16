@@ -90,6 +90,8 @@ Our work includes learning where our own inquiry should end.
 
 [The shift that ended before the second arrival](cases/clocks.md) follows the same jobs under two clocks. [The proofs](formal/HORIZON.md) bound what an unfinished count can establish.
 
+[Who waited the second hour?](cases/delay.md) follows a warning through two schedules. [The proof](formal/DELAY.md) identifies when fewer misses imply a longer delay elsewhere.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -110,7 +112,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **123 named results and 315 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **127 named results and 324 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -124,6 +126,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Method choice | [Means and dispatch](formal/Method.lean) | [Boundaries](formal/MethodCases.lean) |
 | Before dispatch | [Evidence and stays](formal/Dispatch.lean) | [Release conditions](formal/DispatchCases.lean) |
 | Reporting cutoff | [Timing bounds](formal/Horizon.lean) | [Boundary cases](formal/HorizonCases.lean) |
+| Distribution of delay | [Matched obligations](formal/Delay.lean) | [Costs and boundaries](formal/DelayCases.lean) |
 
 ## How to disagree with us
 

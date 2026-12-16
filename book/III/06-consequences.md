@@ -45,6 +45,12 @@ Compare the two arrangements with the same fund and the same available cars. Cou
 
 On paper the county might spend eighteen dollars either way. To a woman standing outside at midnight with two dollars in her hand, the difference is the whole journey home.
 
+## Who waited longer?
+
+The board reports that fewer people waited past the promised hour. Ask for the journeys behind the count. Did a long wait fall on the same household again? Did an hour of delay cost one passenger a connection and another passenger a shift?
+
+In [the neighbor’s warning](../../cases/delay.md), fewer jobs finish late and the total lateness stays exactly the same. On a fixed list of obligations, that combination tells us someone gained time and someone else lost it. It leaves the council with a question only the passengers can help answer. What became impossible during the extra wait?
+
 [Next · The symmetry of accountability](07-accountability.md)
 
 [Further reading · The other forty](../../cases/credit.md) asks what the county should do when the two desks holding a receipt and the person awaiting the money disagree.

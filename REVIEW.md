@@ -108,3 +108,7 @@ In [the delayed order](cases/dispatch.md), swap only the stay and dispatch comma
 ## Which deadlines were visible?
 
 In [the two clocks](cases/clocks.md), keep the scheduled jobs fixed. Count late completions, unfinished work already overdue and jobs whose deadlines still lie ahead. Replace a wait with a refused observation. Who receives service, and what did the worker actually learn? What independent record could reveal a clock that stopped too early?
+
+## Who waited the second hour?
+
+In [the warning comparison](cases/delay.md), trace every change behind the net reduction of two late jobs. When would the second late slot cost more than the first? Who can revise the urgency judgment before the reservation closes? If a second worker could help, whose other work would that displace?

@@ -38,17 +38,39 @@ def load():
     return sources, marked
 
 
+def batch(sources, marked, repo, limit, terms):
+    """Prefer matching paths, filling remaining places in inventory order."""
+    paths = sources[repo]['paths']
+    terms = tuple(t.casefold() for t in terms)
+    pool = [(i, path) for i, (path, status) in enumerate(zip(paths, marked[repo]), 1)
+            if status == 'open']
+    return sorted(pool, key=lambda pair: not any(
+        t in pair[1].casefold() for t in terms))[:limit]
+
+
 def main():
     sources, marked = load()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repo', choices=sources)
     parser.add_argument('--limit', type=int, default=4)
+    parser.add_argument('--batch', type=int, help='Select this many open paths across gaps in one repository')
+    parser.add_argument('--prefer', action='append', default=[], help='Prefer paths containing this text')
     args = parser.parse_args()
+    if args.batch is not None and (not args.repo or args.batch < 1):
+        parser.error('--batch requires --repo and a positive size')
+    if args.prefer and args.batch is None:
+        parser.error('--prefer requires --batch')
     if args.limit < 1:
         parser.error('Choose at least one file')
     counts = [s for marks in marked.values() for s in marks]
     print(len(sources), 'source snapshots,', len(counts), 'paths')
     print(' | '.join(f'{s} {counts.count(s)}' for s in ('read', 'excluded', 'blocked', 'open')))
+    if args.batch is not None:
+        picks = batch(sources, marked, args.repo, args.batch, args.prefer)
+        print('Candidates', args.repo, sources[args.repo]['revision'], len(picks))
+        for index, path in picks:
+            print(index, path)
+        return
     for name in ([args.repo] if args.repo else sources):
         marks = marked[name]
         if 'open' not in marks:

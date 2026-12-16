@@ -30,3 +30,12 @@ class Checkpoint(unittest.TestCase):
                 log.write_text(header + bad)
                 with self.assertRaises(ValueError):
                     progress.load()
+
+    def test_batch_prefers_related_paths_and_skips_decided_ranges(self):
+        sources = {'trial': {'paths': ['intro', 'case', 'CASE2', 'off', 'x', 'end']}}
+        marks = {'trial': ['open', 'read', 'open', 'excluded', 'blocked', 'open']}
+        self.assertEqual(progress.batch(sources, marks, 'trial', 2, ['case', 'end']),
+                         [(3, 'CASE2'), (6, 'end')])
+        self.assertEqual(progress.batch(sources, marks, 'trial', 5, ['case']),
+                         [(3, 'CASE2'), (1, 'intro'), (6, 'end')])
+        self.assertEqual(progress.batch(sources, marks, 'trial', 1, []), [(1, 'intro')])
