@@ -62,4 +62,12 @@ example : options unpaid twoAmounts 5 = [whole.item] ∧
 example : options unpaid ⟨[whole,a],[question]⟩ 5 = [] ∧
     options owing ⟨[whole,a],[question]⟩ 5 = [] := by decide
 
+-- Renewal can preserve the comparison. Losing one option cannot, even
+-- when the selected destination still qualifies.
+def briefB : Confirmation := {b with expires := 5}
+def earlier : Choice := {decision with cited := [a,briefB]}
+example : stands owing ⟨[a,briefB,copyB],[]⟩ earlier 6 = true := by decide
+example : stands owing ⟨[a,briefB],[]⟩ earlier 6 = false ∧
+    options owing ⟨[a,briefB],[]⟩ 6 = [a.item] := by decide
+
 end Eosphorus.SelectionCases

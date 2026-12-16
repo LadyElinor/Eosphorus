@@ -62,3 +62,5 @@ This is a proposal for evaluation. No result of such a trial is claimed here.
 ## When a payment is disputed
 
 Compare the [two accounts](cases/credit.md). Are these reports of the same credit or separate installments? Which desk saw each report, and when? Which objection remains even after the amount agrees? Who can act before the earlier deadline while the dispute is open?
+
+[Check the choice](cases/choice.md) against the dated file. Were all eligible alternatives considered? Which exact confirmations were available then? Which instructions remain eligible now? Ask separately who could authorize execution and who could verify receipt.

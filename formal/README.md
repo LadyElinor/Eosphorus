@@ -85,3 +85,5 @@ Propose a case where the right to act attaches to an office and persists across 
 For a stronger challenge, find a result that remains true and a defensible interpretation under which following it still harms someone. That would locate a missing premise rather than a proof error.
 
 [Disputed credit](CARE.md) extends the Book II handoff with an independent reviewer and dated, competing reports.
+
+[Payment selection](SELECTION.md) tests which instructions were eligible when the office chose and which still qualify.

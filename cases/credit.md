@@ -36,3 +36,5 @@ Try a different variation. Both desks share the same **mistaken** receipt and no
 > The second clerk can tell us where the first receipt went. Who can tell us where the other forty went?
 
 [Proofs and boundaries](../formal/CARE.md) · [Source review](../integration/notes/CARE-001.md)
+
+[Next · The destination left off the form](choice.md)
