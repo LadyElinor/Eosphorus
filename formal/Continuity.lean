@@ -20,6 +20,8 @@ structure Duty where
   since : Nat
   service : Nat
   backup : Nat
+  needs : List Nat
+  callsStopped : Bool
   deriving DecidableEq
 
 def task (d : Duty) (officer : Nat) : Act :=
@@ -44,9 +46,19 @@ structure Staffing where
   last : Nat
   lostAt : Option Nat
 
+/-- Access required at dispatch, for example a depot key. Separate from
+the commitment of staff through completion. Each line names its own act. -/
+structure Access where
+  act : Act
+  key : Nat
+  recorded : Nat
+  first : Nat
+  last : Nat
+
 structure Resources where
   grant : Option Grant
   staff : Option Staffing
+  access : List Access
 
 structure Offer where
   successor : Nat
@@ -85,12 +97,18 @@ def staffed (d : Duty) (who now : Nat) (r : Resources) : Bool :=
   | some s => decide (s.act = task d who ∧ s.confirmed ≤ now ∧
       now + d.service ≤ s.last) && intact s.lostAt (now + d.service)
 
+/-- All listed prerequisites have to meet at the same dispatch time. -/
+def capacity (d : Duty) (who now : Nat) (r : Resources) : Bool :=
+  staffed d who now r && d.needs.all fun k =>
+    r.access.any fun w => decide (w.act = task d who ∧ w.key = k ∧
+      w.recorded ≤ now ∧ w.first ≤ now ∧ now ≤ w.last)
+
 def timely (d : Duty) (now : Nat) : Bool :=
-  decide (d.since ≤ now ∧ 0 < d.service ∧ now + d.service ≤ d.work.due)
+  decide (d.since ≤ now ∧ 0 < d.service ∧ 0 < d.backup ∧ now + d.service ≤ d.work.due)
 
 /-- Starting now, with the entire service still to do. -/
 def viable (d : Duty) (who now : Nat) (r : Resources) : Bool :=
-  authorized d who now r && staffed d who now r && timely d now
+  authorized d who now r && capacity d who now r && timely d now
 
 def qualifies (d : Duty) (o : Offer) (now : Nat) : Bool :=
   accepted d o now && viable d o.successor now o.resources
@@ -105,13 +123,13 @@ def transfer (d : Duty) (o : Offer) (now : Nat) : Duty :=
 theorem four_conditions (d : Duty) (o : Offer) (now : Nat) :
     qualifies d o now = true ↔
       accepted d o now = true ∧ authorized d o.successor now o.resources = true ∧
-      staffed d o.successor now o.resources = true ∧ timely d now = true := by
+      capacity d o.successor now o.resources = true ∧ timely d now = true := by
   simp [qualifies, viable, and_assoc]
 
 theorem sender_retains (d : Duty) (o : Offer) (now : Nat)
     (missing : ¬ (accepted d o now = true ∧
       authorized d o.successor now o.resources = true ∧
-      staffed d o.successor now o.resources = true ∧ timely d now = true)) :
+      capacity d o.successor now o.resources = true ∧ timely d now = true)) :
     transfer d o now = d := by
   have rejected := mt (four_conditions d o now).mp missing
   simp [transfer, rejected]
@@ -155,7 +173,7 @@ theorem no_late_transfer (d : Duty) (o : Offer) (now : Nat)
   intro ok
   have time := ok.2.2.2
   simp only [timely, decide_eq_true_eq] at time
-  exact (Nat.not_le_of_lt late) time.2.2
+  exact (Nat.not_le_of_lt late) time.2.2.2
 
 /-- A list of attempts can change who answers, never the underlying promise. -/
 def attempts (d : Duty) : List (Offer × Nat) → Duty
@@ -303,7 +321,7 @@ theorem lost_capacity_blocks (d : Duty) (o : Offer) (now t : Nat) (s : Staffing)
     (evidence : o.resources.staff = some s) (lost : s.lostAt = some t)
     (byFinish : t ≤ now + d.service) : transfer d o now = d := by
   apply sender_retains
-  simp [staffed, evidence, intact, lost, Nat.not_lt_of_ge byFinish]
+  simp [capacity, staffed, evidence, intact, lost, Nat.not_lt_of_ge byFinish]
 
 /-- A subsequent failure cannot silently send the job back. It takes a new
 qualifying transfer to move the duty off the accepting office. -/
@@ -318,3 +336,69 @@ end Eosphorus.Continuity
 
 #print axioms Eosphorus.Continuity.lost_capacity_blocks
 #print axioms Eosphorus.Continuity.failed_reassignment_keeps_successor
+
+namespace Eosphorus.Continuity
+open Eosphorus.Office
+
+/-- Projecting the concrete witnesses matters. Each desk having a time of
+its own would be weaker than coverage at the chosen common time. -/
+theorem shared_dispatch (d : Duty) (o : Offer) (now : Nat)
+    (ok : qualifies d o now = true) :
+    ∀ k ∈ d.needs, ∃ w ∈ o.resources.access, w.act = task d o.successor ∧
+      w.key = k ∧ w.recorded ≤ now ∧ w.first ≤ now ∧ now ≤ w.last := by
+  have cap := ((four_conditions d o now).mp ok).2.2.1
+  simp [capacity] at cap
+  exact cap.2
+
+/-- A channel restriction affects contact. It is not withdrawal of service. -/
+def stopCalls (d : Duty) : Duty := { d with callsStopped := true }
+
+structure PhoneConsent where
+  act : Act
+  first : Nat
+  last : Nat
+
+/-- An ordinary follow-up call needs its own supplied, scoped consent.
+This checks just that condition. It is not general permission to contact. -/
+def withinPhoneConsent (d : Duty) (now : Nat) (p : Option PhoneConsent) : Bool :=
+  match p with
+  | none => false
+  | some c => !d.callsStopped && decide (d.since ≤ now ∧ c.act = task d d.work.owner ∧
+      c.first ≤ now ∧ now ≤ c.last)
+
+theorem stop_commutes (d : Duty) (o : Offer) (now : Nat) :
+    transfer (stopCalls d) o now = stopCalls (transfer d o now) := by
+  have same : qualifies (stopCalls d) o now = qualifies d o now := rfl
+  unfold transfer
+  rw [same]
+  split <;> rfl
+
+theorem refusal_keeps_review (d : Duty) (now : Nat) (r : Resources) (e : Option Receipt) :
+    followUp (stopCalls d) now r e = followUp d now r e := by rfl
+
+theorem chain_preserves_limits (d : Duty) (xs : List (Offer × Nat)) :
+    (attempts d xs).needs = d.needs ∧
+    (attempts d xs).callsStopped = d.callsStopped := by
+  induction xs generalizing d with
+  | nil => exact ⟨rfl, rfl⟩
+  | cons pair xs ih =>
+    obtain ⟨o, t⟩ := pair
+    obtain ⟨keys, calls⟩ := ih (transfer d o t)
+    simp only [attempts, keys, calls]
+    unfold transfer
+    split <;> exact ⟨rfl, rfl⟩
+
+theorem no_calls_after_handoffs (d : Duty) (xs : List (Offer × Nat)) (now : Nat)
+    (p : Option PhoneConsent) :
+    withinPhoneConsent (attempts (stopCalls d) xs) now p = false := by
+  have stopped := (chain_preserves_limits (stopCalls d) xs).2
+  rw [show (stopCalls d).callsStopped = true from rfl] at stopped
+  cases p <;> simp [withinPhoneConsent, stopped]
+
+end Eosphorus.Continuity
+
+#print axioms Eosphorus.Continuity.shared_dispatch
+#print axioms Eosphorus.Continuity.stop_commutes
+#print axioms Eosphorus.Continuity.refusal_keeps_review
+#print axioms Eosphorus.Continuity.chain_preserves_limits
+#print axioms Eosphorus.Continuity.no_calls_after_handoffs

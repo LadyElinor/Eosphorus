@@ -7,12 +7,13 @@ namespace Eosphorus.Ride
 open Eosphorus.Office Eosphorus.Continuity
 
 -- Office 1 is local. Office 2 is regional. The two lists are nonempty.
-def initial : Duty := ⟨⟨1, 10, [41], [73]⟩, 7, 3, 0, 0, 2, 4⟩
+def initial : Duty := ⟨⟨1, 10, [41], [73]⟩, 7, 3, 0, 0, 2, 4, [11], false⟩
 def trip : Act := task initial 2
 def yes : Acceptance := ⟨trip, 1, 0, 4⟩
 def permit : Mandate := ⟨trip, 5, 10, none⟩
 def team : Staffing := ⟨trip, 5, 10, none⟩
-def ready : Resources := ⟨some ⟨permit, 5⟩, some team⟩
+def key : Access := ⟨trip, 11, 4, 5, 20⟩
+def ready : Resources := ⟨some ⟨permit, 5⟩, some team, [key]⟩
 def offer : Offer := ⟨2, some yes, ready⟩
 def acceptedDuty : Duty := transfer initial offer 5
 def withdrawn (t : Nat) : Resources :=
@@ -52,14 +53,18 @@ example : transfer initial { offer with resources := { ready with
     grant := some ⟨permit, 6⟩ } } 5 = initial := by decide
 example : transfer initial { offer with resources := { ready with staff := none } }
     5 = initial := by decide
-example : transfer initial { offer with resources := { ready with staff := some { team with act := { trip with revision := 2 } } } } 5 = initial := by decide
-example : transfer initial { offer with resources := { ready with staff := some { team with confirmed := 6 } } } 5 = initial := by decide
+def wrongShift : Staffing := { team with act := { trip with revision := 2 } }
+example : transfer initial { offer with resources := { ready with staff := some wrongShift } }
+    5 = initial := by decide
+def futureShift : Staffing := { team with confirmed := 6 }
+example : transfer initial { offer with resources := { ready with staff := some futureShift } }
+    5 = initial := by decide
 example : transfer initial { offer with resources := withdrawn 5 } 5 = initial := by decide
 example : transfer initial { offer with resources := withdrawn 7 } 5 = initial := by decide
 
 -- Extend the commissioned hours to isolate the deadline test.
 def extra : Offer := { offer with resources :=
-  ⟨some ⟨{ permit with last := 20 }, 5⟩, some { team with last := 20 }⟩ }
+  ⟨some ⟨{ permit with last := 20 }, 5⟩, some { team with last := 20 }, [key]⟩ }
 example : qualifies initial offer 8 = true := by decide
 example : transfer initial extra 9 = initial := by decide
 example : transfer initial extra 11 = initial := by decide
@@ -68,7 +73,7 @@ example : qualifies { initial with service := 0 } offer 5 = false := by decide
 -- A second office accepts the same work back. The first acceptance is stale.
 def back : Offer :=
   let a := task initial 1
-  ⟨1, some ⟨a, 2, 1, 6⟩, ⟨some ⟨⟨a, 6, 10, none⟩, 6⟩, some ⟨a, 6, 10, none⟩⟩⟩
+  ⟨1, some ⟨a, 2, 1, 6⟩, ⟨some ⟨⟨a, 6, 10, none⟩, 6⟩, some ⟨a, 6, 10, none⟩, [{ key with act := a }]⟩⟩
 def returned : Duty := transfer acceptedDuty back 6
 example : returned.work = initial.work ∧ returned.serial = 2 ∧
     transfer returned offer 7 = returned := by decide
@@ -92,5 +97,40 @@ example : delivery acceptedDuty 12 (some { lateReceipt with matter := 8 }) = .un
   decide
 example : delivery acceptedDuty 12 (some { lateReceipt with recorded := 9 }) = .unknown := by
   decide
+
+end Eosphorus.Ride
+
+namespace Eosphorus.Ride
+open Eosphorus.Continuity
+
+def withAccess (rows : List Access) : Offer :=
+  { offer with resources := { ready with access := rows } }
+
+example : transfer initial (withAccess []) 5 = initial := by decide
+example : transfer initial (withAccess [{ key with recorded := 6 }]) 5 = initial := by decide
+example : transfer initial (withAccess [{ key with key := 12 }]) 5 = initial := by decide
+example : transfer initial (withAccess [{ key with act := task initial 1 }]) 5 = initial := by
+  decide
+example : transfer initial (withAccess [{ key with first := 6 }]) 5 = initial := by decide
+example : transfer initial (withAccess [{ key with last := 4 }]) 5 = initial := by decide
+example : qualifies initial (withAccess [{ key with last := 5 }]) 5 = true := by decide
+
+-- A key at 5 and a second key at 6. Having both on the list is insufficient.
+def twoKeys : Duty := { initial with needs := [11, 12] }
+def otherKey : Access := { key with key := 12, first := 6 }
+example : qualifies twoKeys (withAccess [{ key with last := 5 }, otherKey]) 5 = false ∧
+    qualifies twoKeys (withAccess [{ key with last := 5 }, otherKey]) 6 = false ∧
+    qualifies twoKeys (withAccess [key, otherKey]) 6 = true := by decide
+
+def regionPhone : PhoneConsent := ⟨trip, 5, 10⟩
+def quiet : Duty := transfer (stopCalls initial) offer 5
+example : withinPhoneConsent acceptedDuty 6 (some regionPhone) = true ∧
+    withinPhoneConsent quiet 6 (some regionPhone) = false ∧
+    quiet.work = acceptedDuty.work ∧
+    followUp quiet 6 (withdrawn 6) none = .reviewBackup := by decide
+example : withinPhoneConsent acceptedDuty 6 none = false := by decide
+example : withinPhoneConsent returned 7 (some regionPhone) = false := by decide
+example : withinPhoneConsent acceptedDuty 11 (some regionPhone) = false := by decide
+example : qualifies { initial with backup := 0 } offer 5 = false := by decide
 
 end Eosphorus.Ride
