@@ -88,6 +88,8 @@ Our work includes learning where our own inquiry should end.
 
 [The order arrives after the signature](cases/dispatch.md) tests a warning before dispatch. [The proposed rule](formal/DISPATCH.md) keeps renewed approval separate from lifting a stay.
 
+[The shift that ended before the second arrival](cases/clocks.md) follows the same jobs under two clocks. [The proofs](formal/HORIZON.md) bound what an unfinished count can establish.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -108,7 +110,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **118 named results and 305 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **123 named results and 315 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -121,6 +123,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Timely review | [One reviewer](formal/Urgency.lean) | [Two rooms](formal/UrgencyCases.lean) |
 | Method choice | [Means and dispatch](formal/Method.lean) | [Boundaries](formal/MethodCases.lean) |
 | Before dispatch | [Evidence and stays](formal/Dispatch.lean) | [Release conditions](formal/DispatchCases.lean) |
+| Reporting cutoff | [Timing bounds](formal/Horizon.lean) | [Boundary cases](formal/HorizonCases.lean) |
 
 ## How to disagree with us
 

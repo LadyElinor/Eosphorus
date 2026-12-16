@@ -104,3 +104,7 @@ In [the third place at the table](cases/denominator.md), change the order to sch
 ## Who gets the last turn?
 
 In [the delayed order](cases/dispatch.md), swap only the stay and dispatch commands. Then let the reviewer arrive one slot later. Which office can still prevent release? If the order confirms the approved method, how much delay would renewed review impose? Who can challenge a clerk’s decision to treat a warning as routine?
+
+## Which deadlines were visible?
+
+In [the two clocks](cases/clocks.md), keep the scheduled jobs fixed. Count late completions, unfinished work already overdue and jobs whose deadlines still lie ahead. Replace a wait with a refused observation. Who receives service, and what did the worker actually learn? What independent record could reveal a clock that stopped too early?

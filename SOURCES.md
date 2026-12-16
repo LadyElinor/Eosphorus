@@ -148,3 +148,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CW-005](integration/notes/CW-005.md) reproduces the Commonwealth’s eight P1.1 traces. The dialogue, three objection variants and Lean results are Eosphorus additions. The proposed charter supplies a standard for comparison. Its institutional safeguards remain untested here.
 
 [CW-006](integration/notes/CW-006.md) examines the Commonwealth’s P1.1 execution rule and two test suites. The ten delayed-order variations, the lease instruction in Book III and the [proposed dispatch check](formal/DISPATCH.md) are Eosphorus additions.
+
+[CW-007](integration/notes/CW-007.md) reproduces the Commonwealth’s D1 comparison. The fixed roster audit, paired refusal variations, [timing bounds](formal/HORIZON.md) and Mara’s question about the reporting cutoff are Eosphorus additions.

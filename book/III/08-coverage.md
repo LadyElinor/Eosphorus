@@ -38,6 +38,14 @@ A file that disappears from a later export belongs on the list for investigation
 
 For each search record the question, keeper, version, coverage dates, channels, language, terms, exclusions, access limits and date of inquiry. Leave enough for a second person to repeat the work. Keep sensitive material in its proper custody.
 
+## When did the count end?
+
+The county reports fewer missed connections. Mara asks whether the last bus ran. If the clerk closed the register at five, the evening passengers could have escaped both columns. Nobody counted them among those who made the connection. Nobody counted them among those who missed it.
+
+Begin with the promised journeys. Which travelers arrived in time? Which had already lost the connection, even if they later got home? Which journeys still lay ahead when the clerk closed the book? Keep a separate place for journeys whose outcome the office should know but cannot establish.
+
+Try [the same eight decisions under two clocks](../../cases/clocks.md). One clock advances whenever the office acts. The other can stand still through a whole review. Before crediting the office for a fall in missed deadlines, find out who controls the clock.
+
 ## Turn the instrument round
 
 This exercise grew out of a difficulty in the [Relay Atlas itself](../../SOURCES.md#book-iii). A country could have no matching location label in one index and still have a correspondence study elsewhere in the same collection. Counting labels and searching the underlying records answer different questions.

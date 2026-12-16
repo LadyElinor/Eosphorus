@@ -107,3 +107,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Method choice](METHOD.md) characterizes when two averages coincide and bounds the earliest dispatch under a two-slot response rule.
 
 [Before dispatch](DISPATCH.md) tests whether a delayed authorization or a lifted stay can revive an outdated clearance after new evidence arrives.
+
+[Timing at the reporting cutoff](HORIZON.md) distinguishes timely, missed and undecided obligations and bounds what a later observation could change.
