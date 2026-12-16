@@ -4,7 +4,7 @@
 
 An office may owe a response after it has lost the means or authority to perform the service. This model asks who must follow up, what the available evidence says about delivery, and when to examine the backup. These questions have different answers.
 
-Run `bash formal/check.sh` at the repository root with the pinned Lean 4.19.0 toolchain. The script builds all three modules in order in a temporary directory, treats warnings as errors and checks the axiom reports for `sorryAx`. The 21 new named results below are in `Eosphorus.Continuity`. The 50 `example` declarations in `Eosphorus.Ride` include both computations and a proof covering every start time.
+Run `bash formal/check.sh` at the repository root with the pinned Lean 4.19.0 toolchain. The script builds the modules in order in a temporary directory, treats warnings as errors and checks the axiom reports for `sorryAx`. The 21 new named results below are in `Eosphorus.Continuity`. The 50 `example` declarations in `Eosphorus.Ride` include both computations and a proof covering every start time.
 
 ## One open promise
 
@@ -69,3 +69,5 @@ In the worked ride the regional office qualifies at 5. At 6 it loses the van. At
 The [source note](../SOURCES.md#book-ii) distinguishes this proposal from the earlier Commonwealth example. No equivalence between implementations is assumed.
 
 [What if two receiving records disagree?](CARE.md) The payment case keeps a dispute open across a transfer.
+
+[Succession](SUCCESSION.md) adds a separate review date, approval bound to the current tenure, and a response to verified disappearance. The register can retain the last owner while the current coordination role is uncovered.

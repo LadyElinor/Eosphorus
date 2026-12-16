@@ -34,7 +34,9 @@ The sending office keeps responsibility for following up until four conditions h
 
 The fourth condition can fail while the other three hold. Suppose instead that the van remains available and the grant and staffing run through 20. Starting at 8 still works and starting at 9 still fails. The deadline belongs to the rider's opportunity.
 
-Keep the objections, losses and due time with the duty. A later failure of capacity calls for a new response from the current owner. The previous office cannot wake up to discover that the case silently returned during the night. If an office disappears, a designated duty office should locate a lawful substitute and tell the rider. Our proofs assume a continuing named office. They do not yet supply that institutional rescue.
+Keep the objections, losses and due time with the duty. A later failure of capacity calls for a new response from the current owner. The previous office cannot wake up to discover that the case silently returned during the night. If the office itself disappears, check who accepted the duty to find a substitute. A coordinator may have authority to locate a driver while lacking authority to dispatch one. If nobody has accepted that duty, report the gap immediately. Give the rider a way to find out what happened within the limits on contact.
+
+In [When the desk goes dark](../../cases/restart.md), a restart restores the history. An accepted handoff changes whose approval can be used. Even when an earlier office takes the work back, it needs a fresh observation and a new approval for this assignment.
 
 ## Two keys
 

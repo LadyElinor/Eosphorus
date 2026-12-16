@@ -80,3 +80,7 @@ Give [both clerks](cases/reservation.md) valid approvals. Reverse their order. R
 ## When the same rule applies to everyone
 
 In [Ruth’s hearing](cases/refusal.md), hold the award rule fixed. Change the assessment first, then the delivery schedule. Can the auditor tell the two failures apart? Now reduce service for everyone. Which claim about retaliation weakens, and which claim about unmet need survives?
+
+## After a restart
+
+In [the ride exercise](cases/restart.md), compare a refused handoff, an accepted handoff and a return to the first office. Which evidence belongs to this assignment? What remains due at six? Remove the receiving office while leaving its paperwork intact. Can anyone still act in time, and who is authorized only to find help?

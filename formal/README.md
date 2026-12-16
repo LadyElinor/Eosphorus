@@ -95,3 +95,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Reservation](RESERVATION.md) tests one shared hold against simultaneous claims to the same remainder. The suite includes two executable mutation probes.
 
 [Refusal and service](REFUSAL.md) asks when a common award rule preserves what a household was owed on either answer.
+
+[Succession](SUCCESSION.md) examines a restart, retirement of an old approval and the limited role of an accepted coordinator.
