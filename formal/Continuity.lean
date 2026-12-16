@@ -222,3 +222,99 @@ end Eosphorus.Continuity
 #print axioms Eosphorus.Continuity.no_late_transfer
 #print axioms Eosphorus.Continuity.chain_preserves_work
 #print axioms Eosphorus.Continuity.no_replay
+
+namespace Eosphorus.Continuity
+
+/-- A supplied record of actual arrival, scoped to the service. Record time
+and event time are distinct. This single-receipt example assumes authenticity. -/
+structure Receipt where
+  matter : Nat
+  revision : Nat
+  arrived : Nat
+  recorded : Nat
+
+inductive Delivery where
+  | unknown | onTime | late
+  deriving DecidableEq, Repr
+
+def delivery (d : Duty) (now : Nat) (evidence : Option Receipt) : Delivery :=
+  match evidence with
+  | none => .unknown
+  | some r =>
+    if r.matter = d.matter ∧ r.revision = d.revision ∧
+        r.arrived ≤ r.recorded ∧ r.recorded ≤ now then
+      if r.arrived ≤ d.work.due then .onTime else .late
+    else .unknown
+
+inductive FollowUp where
+  | invalid | monitor | reviewBackup | primaryOnly | escalate | checkLoss
+  deriving DecidableEq, Repr
+
+/-- Review the backup at its last possible start even if the main plan looks
+viable. An early loss of readiness calls for an immediate check. Reviewing
+a plan never dispatches anyone or confers authority. -/
+def followUp (d : Duty) (now : Nat) (r : Resources) (record : Option Receipt) :
+    FollowUp :=
+  if now < d.since ∨ d.backup = 0 then .invalid
+  else if delivery d now record ≠ .unknown then .checkLoss
+  else if now + d.backup = d.work.due then .reviewBackup
+  else if now + d.backup < d.work.due then
+    if viable d d.work.owner now r then .monitor else .reviewBackup
+  else if viable d d.work.owner now r then .primaryOnly else .escalate
+
+theorem last_backup_check (d : Duty) (now : Nat) (r : Resources) (record : Option Receipt)
+    (current : d.since ≤ now) (positive : 0 < d.backup)
+    (openRide : delivery d now record = .unknown)
+    (last : now + d.backup = d.work.due) :
+    followUp d now r record = .reviewBackup := by
+  simp [followUp, Nat.not_lt_of_ge current, Nat.ne_of_gt positive, openRide, last]
+
+theorem lost_backup_escalates (d : Duty) (now : Nat) (r : Resources) (record : Option Receipt)
+    (current : d.since ≤ now) (positive : 0 < d.backup)
+    (openRide : delivery d now record = .unknown)
+    (missed : d.work.due < now + d.backup)
+    (failed : viable d d.work.owner now r = false) :
+    followUp d now r record = .escalate := by
+  simp [followUp, Nat.not_lt_of_ge current, Nat.ne_of_gt positive, openRide,
+    Nat.ne_of_gt missed, Nat.not_lt_of_ge (Nat.le_of_lt missed), failed]
+
+theorem future_receipt_is_unknown (d : Duty) (now : Nat) (rec : Receipt)
+    (future : now < rec.recorded) :
+    delivery d now (some rec) = .unknown := by
+  simp [delivery, Nat.not_le_of_lt future]
+
+theorem transfer_cannot_change_delivery (d : Duty) (o : Offer)
+    (handoff now : Nat) (record : Option Receipt) :
+    delivery (transfer d o handoff) now record = delivery d now record := by
+  unfold transfer
+  split <;> rfl
+
+end Eosphorus.Continuity
+
+#print axioms Eosphorus.Continuity.last_backup_check
+#print axioms Eosphorus.Continuity.lost_backup_escalates
+#print axioms Eosphorus.Continuity.future_receipt_is_unknown
+#print axioms Eosphorus.Continuity.transfer_cannot_change_delivery
+
+namespace Eosphorus.Continuity
+
+/-- Loss exactly at the planned finish is already too early. -/
+theorem lost_capacity_blocks (d : Duty) (o : Offer) (now t : Nat) (s : Staffing)
+    (evidence : o.resources.staff = some s) (lost : s.lostAt = some t)
+    (byFinish : t ≤ now + d.service) : transfer d o now = d := by
+  apply sender_retains
+  simp [staffed, evidence, intact, lost, Nat.not_lt_of_ge byFinish]
+
+/-- A subsequent failure cannot silently send the job back. It takes a new
+qualifying transfer to move the duty off the accepting office. -/
+theorem failed_reassignment_keeps_successor (d : Duty) (o other : Offer)
+    (now later : Nat) (ok : qualifies d o now = true)
+    (rejected : qualifies (transfer d o now) other later = false) :
+    (transfer (transfer d o now) other later).work.owner = o.successor := by
+  rw [transfer, if_neg (by simp [rejected])]
+  simp [transfer, ok, Office.pass]
+
+end Eosphorus.Continuity
+
+#print axioms Eosphorus.Continuity.lost_capacity_blocks
+#print axioms Eosphorus.Continuity.failed_reassignment_keeps_successor
