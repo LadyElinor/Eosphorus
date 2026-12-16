@@ -30,6 +30,8 @@ Entrust power to a named office for a stated purpose, act, revision, resource li
 
 For every promised benefit, trace money to its recipient and work back to its provider. Count waiting, travel, interpretation, unpaid care and the services displaced elsewhere. Ask which duties draw on the same clerk or hour. Give those who supply the work a practical means of refusing any voluntary contribution.
 
+Report time saved and work added by party over comparable periods. Keep missing accounts visible, including people who withdrew. Where a promise depends on a particular hour, check whether the person was free then and who took over the work.
+
 **Test.** Remove the most generous person from the plan. Which promise fails first? Which official has to tell the public?
 
 ## Article V · The last useful hour

@@ -97,3 +97,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Refusal and service](REFUSAL.md) asks when a common award rule preserves what a household was owed on either answer.
 
 [Succession](SUCCESSION.md) examines a restart, retirement of an old approval and the limited role of an accepted coordinator.
+
+[Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.

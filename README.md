@@ -78,6 +78,8 @@ Our work includes learning where our own inquiry should end.
 
 [When the desk goes dark](cases/restart.md) follows an accepted handoff across a restart. [The succession model](formal/SUCCESSION.md) tests what a coordinator can do if the receiving office disappears.
 
+[The class starts at half past one](cases/afternoon.md) asks what the busiest caregiver can actually do with a free afternoon. [The proofs](formal/RESPITE.md) distinguish flexible plans from fixed appointments.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -98,7 +100,15 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 92 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean) and the [credit](formal/Care.lean), [selection](formal/Selection.lean) and [warrant](formal/Warrants.lean) extensions plus [correction](formal/Correction.lean), [reservation](formal/Reservation.lean), [refusal](formal/Refusal.lean) and [succession](formal/Succession.lean). Lean also checks 50 [ride](formal/Ride.lean), 37 [depot](formal/Depot.lean), 24 [credit](formal/CareCases.lean), 30 [selection](formal/SelectionCases.lean), 24 [warrant](formal/WarrantCases.lean), 25 [correction](formal/CorrectionCases.lean), 19 [reservation](formal/ReservationCases.lean), 12 [refusal](formal/RefusalCases.lean) and 25 [succession](formal/SuccessionCases.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **98 named results and 262 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+
+| Area | Proofs | Worked examples |
+| --- | --- | --- |
+| Foundations and power | [Book I](formal/Eosphorus.lean), [Book III](formal/Power.lean) | [Depot](formal/Depot.lean) |
+| Continuing duties | [Book II](formal/Continuity.lean), [Succession](formal/Succession.lean) | [Ride](formal/Ride.lean), [Handoff](formal/SuccessionCases.lean) |
+| Payment | [Credit](formal/Care.lean), [Selection](formal/Selection.lean), [Reservation](formal/Reservation.lean) | [Credit](formal/CareCases.lean), [Choice](formal/SelectionCases.lean), [Holds](formal/ReservationCases.lean) |
+| Public judgments | [Warrants](formal/Warrants.lean), [Correction](formal/Correction.lean) | [Warning](formal/WarrantCases.lean), [Review](formal/CorrectionCases.lean) |
+| Freedom and care | [Refusal](formal/Refusal.lean), [Respite](formal/Respite.lean) | [Offers](formal/RefusalCases.lean), [Time](formal/RespiteCases.lean) |
 
 ## How to disagree with us
 

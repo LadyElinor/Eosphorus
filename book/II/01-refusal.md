@@ -36,6 +36,8 @@ Imagine a four-hour visit from noon to four. Ruth is required to help from one u
 
 Now arrange exactly the same ninety minutes of work at the beginning of the visit. The amount of free time is unchanged. A new possibility has appeared. A third arrangement leaves Ruth on call for the full visit. Even if the bell happens to stay silent, she cannot count on getting to the class.
 
+Now fix [the class at half past one](../../cases/afternoon.md). Put the same ninety minutes of work at the end of the visit. Ruth still has 150 uninterrupted minutes, from noon until half past two. She has to leave before the class ends. The town can ask which hours she wants protected without asking what she intends to do with them.
+
 These are invented schedules adapted from the [Commonwealth's afternoon exercise](../../SOURCES.md#book-ii). In an actual review, distinguish time promised, time relieved of responsibility, the longest usable stretch and the work assumed by another person. The caregiver may choose to describe what that time meant. The office can account for its use of public money without requiring her to explain what she did with the freedom.
 
 ### The right to begin

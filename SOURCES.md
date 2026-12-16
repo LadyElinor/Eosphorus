@@ -138,3 +138,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CARE-006](integration/notes/CARE-006.md) compares each of Answerable Care’s 43 primary proof obligations with its source claim. [The second Thursday](cases/refusal.md) extends P19, P20 and C01 with an invented hearing and a separate model of service after refusal.
 
 [CW-001](integration/notes/CW-001.md) records the Commonwealth ride and workshop test runs. [When the desk goes dark](cases/restart.md) adds a fictional disappearance. A coordinator’s limited commission is an Eosphorus proposal.
+
+[CW-002](integration/notes/CW-002.md) reproduces the Commonwealth outcomes packet and tests six interruption histories. The fixed class, possible labor figures for a missing household and [mathematical bounds](formal/RESPITE.md) are Eosphorus additions.

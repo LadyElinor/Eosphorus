@@ -15,7 +15,7 @@ python3 integration/progress.py --repo GeometricReasoner --limit 2
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CW-002.** [CW-001](integration/notes/CW-001.md) compared the ride snapshot, workshop restart and succession model. Read Unfinished Commonwealth positions 5, 71, 193 and 270. Reproduce the outcomes exercise, change the interruption pattern and test whether a changed interpretation can alter the caregiver’s account or usable time. Record each noncontiguous range separately.
+**Next · CW-003.** [CW-002](integration/notes/CW-002.md) examined usable time, labor and repair. Follow the Thursday reading group through Unfinished Commonwealth positions 106, 156, 203–204 and 283. Test whether individual access adds up to a shared meeting when time, travel, willingness and replacement care are considered together. Positions 6 onward outside those ranges remain open.
 
 **Resume instruction for a new session**
 
