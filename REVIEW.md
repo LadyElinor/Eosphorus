@@ -76,3 +76,7 @@ Try [the two visits](cases/correction.md) with and without an inbox request. Whi
 ## When two desks can pay
 
 Give [both clerks](cases/reservation.md) valid approvals. Reverse their order. Restart one desk from an empty register. Which guarantee survives? If the service goes silent, what would distinguish a lost acknowledgment from a lost request? Who protects the tenant while the office finds out?
+
+## When the same rule applies to everyone
+
+In [Ruth’s hearing](cases/refusal.md), hold the award rule fixed. Change the assessment first, then the delivery schedule. Can the auditor tell the two failures apart? Now reduce service for everyone. Which claim about retaliation weakens, and which claim about unmet need survives?

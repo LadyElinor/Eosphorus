@@ -14,6 +14,8 @@ Did the alternative exist that day? Could she afford it? Would her father still 
 
 We propose a modest protection. When an office seeks a voluntary contribution from someone who depends on its service, keep the service already owed available on either answer. Tell the person how to decline privately. Check afterward whether the service actually remained available. A promise of equal treatment written on the form settles very little.
 
+In [The second Thursday](../../cases/refusal.md), the town can produce a correct voucher for every recorded assessment. Ruth wants to know who changed the assessment and who shortened the visit. Keep both records. If a shortage cut every visit in half, the evidence for singling her out weakens. The missing care still calls for an answer.
+
 **An objection.** Ruth might want to answer the bell. Anyone who has loved a person in the last years of their life knows how odd it can sound to describe every hour together as a cost.
 
 That objection matters. Suppose the town insists Ruth leave the house for four hours so the program can certify a successful break. It has found another way to take the afternoon out of her hands. A better question is who had to come when the bell rang. Once someone else is responsible and able to respond, Ruth might still choose to go upstairs.

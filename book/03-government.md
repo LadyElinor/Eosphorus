@@ -10,6 +10,8 @@ Begin the study of government wherever someone has effective power over another 
 
 Every affected person has standing to question the description of the problem, the evidence admitted and the remedy proposed. Basic care cannot be priced in gratitude, publicity, agreement or an account of private suffering. A representative must be answerable to the person represented where possible. Provide independent challenge when the representative has interests of their own.
 
+When an office seeks a voluntary contribution, preserve the help already owed on either answer. Let an independent reviewer examine how need was assessed, what the office offered and what the person could actually use. A uniform rule can inherit a penalty hidden in the assessment.
+
 **Test.** Can the person who cannot attend still change the question on the agenda? Who has authority to reopen it?
 
 ## Article II · The authors of the terms

@@ -74,6 +74,8 @@ Our work includes learning where our own inquiry should end.
 
 [The second signature](cases/reservation.md) asks what two payment desks must share. [The reservation proof](formal/RESERVATION.md) tests why separate registers can accept the same remainder twice.
 
+[The second Thursday](cases/refusal.md) follows a refusal through assessment, award and delivery. [The proof](formal/REFUSAL.md) shows what equal offers can conceal.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -94,7 +96,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 82 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean) and the [credit](formal/Care.lean), [selection](formal/Selection.lean) and [warrant](formal/Warrants.lean) extensions plus [correction](formal/Correction.lean) and [reservation](formal/Reservation.lean). Lean also checks 50 [ride](formal/Ride.lean), 37 [depot](formal/Depot.lean), 24 [credit](formal/CareCases.lean), 30 [selection](formal/SelectionCases.lean), 24 [warrant](formal/WarrantCases.lean), 25 [correction](formal/CorrectionCases.lean) and 19 [reservation](formal/ReservationCases.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 86 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean) and the [credit](formal/Care.lean), [selection](formal/Selection.lean) and [warrant](formal/Warrants.lean) extensions plus [correction](formal/Correction.lean), [reservation](formal/Reservation.lean) and [refusal](formal/Refusal.lean). Lean also checks 50 [ride](formal/Ride.lean), 37 [depot](formal/Depot.lean), 24 [credit](formal/CareCases.lean), 30 [selection](formal/SelectionCases.lean), 24 [warrant](formal/WarrantCases.lean), 25 [correction](formal/CorrectionCases.lean), 19 [reservation](formal/ReservationCases.lean) and 12 [refusal](formal/RefusalCases.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 ## How to disagree with us
 

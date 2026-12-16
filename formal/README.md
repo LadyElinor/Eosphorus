@@ -93,3 +93,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Correction and access](CORRECTION.md) checks permission to contact, evidence of timely access and the status of each decision that used an old version.
 
 [Reservation](RESERVATION.md) tests one shared hold against simultaneous claims to the same remainder. The suite includes two executable mutation probes.
+
+[Refusal and service](REFUSAL.md) asks when a common award rule preserves what a household was owed on either answer.

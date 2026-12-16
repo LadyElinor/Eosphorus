@@ -70,6 +70,8 @@ If the journey really does require a further exchange, say what cannot safely be
 
 When the rider [returns for a timetable](../../cases/correction.md), ask what she has chosen today. Which earlier limits still stand? What must the office do even if she never returns?
 
+A promise to give an update may outlast permission to make a particular call. Record who owes the update, which channels remain available and when to review the gap if none does.
+
 ## After the arrival
 
 Ask what the ride was meant to make possible. If it was a visit, a later journey might still help. If it was a final chance to say goodbye, there may be no comparable journey to offer. A rider can ask for an explanation or a change in the service without telling us which of these it was.

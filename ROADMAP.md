@@ -15,7 +15,7 @@ python3 integration/progress.py --repo GeometricReasoner --limit 2
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CARE-006.** [CARE-005](integration/notes/CARE-005.md) tested the opportunity comparison and the limits of payment approval. Read Answerable Care positions 23–28, beginning with the source guide and anchors. Check each source obligation against its cited principle, reading and proof. Separate proposed norms, proverbs and proven implications. Position 29 is complete.
+**Next · CW-001.** [CARE-006](integration/notes/CARE-006.md) completed the 29 Answerable Care paths at the inventoried revision. Continue at Unfinished Commonwealth positions 1–4. Trace authority, fresh evidence and open work across restart. Test a successor who becomes unavailable.
 
 **Resume instruction for a new session**
 
@@ -39,7 +39,7 @@ These are proposed lines of investigation. Each can end with an explicit finding
 
 | Priority and sources | Question to settle | First useful deliverable |
 | --- | --- | --- |
-| 1 · Answerable Care and Unfinished Commonwealth | What survives a disputed receipt, failed transfer, restart or disappearing office? | A joint timeline of authority, acceptance, appeal, delivery and outstanding loss. Test the three payment variants above. |
+| 1 · Answerable Care and Unfinished Commonwealth | What survives a disputed receipt, failed transfer, restart or disappearing office? | A joint timeline of authority, acceptance, appeal, delivery and outstanding loss. Compare [disputed credit](cases/credit.md), [an omitted destination](cases/choice.md) and [competing approvals](cases/reservation.md). |
 | 2 · GeometricReasoner and Relay Atlas | Can every mention be grouped correctly while the wrong person is named? Which conclusions survive a source withdrawal? | A Book I identity case with equal weight per person. Hold back unfamiliar records and test abstention, mistaken attribution and reopening. |
 | 3 · Babalon, Adiona and Wisdom in the Information Age | Under a limited inspection budget, can an agent find a claim and its qualification? What permits execution or recovery? | Compare with simple retrieval at equal cost. Try a revoked permission after restart. Separate evidence, value, decision, execution and subsequent review. |
 | 4 · The Commonplace, First Principles and the writings on attention | What can we know of another person? What grounds a duty? Which goods depend on freedom to decline? | Pair one scene with its strongest philosophical objection and a practical consequence. Preserve rival accounts of obligation, desire and what we receive from others. |
