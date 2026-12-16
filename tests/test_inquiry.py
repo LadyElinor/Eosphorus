@@ -29,6 +29,11 @@ class Accounts(TestCase):
             other = replace(BACKUP, **{name: "different"})
             self.assertIs(assess(other, RECORDS).status, Status.UNKNOWN)
 
+    def test_missing_identities_do_not_match(self):
+        for name in ("subject", "verb", "object", "occasion"):
+            with self.assertRaises(ValueError):
+                replace(BACKUP, **{name: "  "})
+
     def test_inconsistent_input(self):
         with self.assertRaises(ValueError):
             assess(BACKUP, RECORDS + RECORDS[:1])
@@ -60,6 +65,19 @@ class Hearing(TestCase):
         with self.assertRaises(ValueError):
             self.run_case(budget=True)
 
+    def test_unknown_is_not_permission(self):
+        for value in ("unknown", 1, None, "false"):
+            with self.assertRaises(ValueError):
+                options((History("a", frozenset({"ok"})),), ("b",), lambda *_: value)
+            with self.assertRaises(ValueError):
+                self.run_case(silence=value)
+
+    def test_asking_can_consume_the_last_hour(self):
+        # A delayed true answer no longer buys an available booking.
+        self.assertEqual(self.run_case(ask=True, silence=False, decision_at=11),
+                         {"early": (), "late": ()})
+        self.assertEqual(self.run_case(decision_at=10), {QUIET: (BOTH,)})
+
     def test_reject_vacuous_inputs(self):
         for rows in ((), (History("a", frozenset()),), (History("x", {"ok"}),) * 2):
             with self.assertRaises(ValueError):
@@ -82,3 +100,23 @@ class Hearing(TestCase):
                             if all(table[h.name, q, p[i]] for h in rows
                                    for i, q in enumerate(replies) if q in h.replies)}
                 self.assertEqual(actual, expected)
+
+
+class SharedCapacity(TestCase):
+    def test_the_same_two_slots(self):
+        # Index a booking by resident then time. Each bit is one exclusive hold.
+        residents = times = (0, 1)
+        cells = tuple(product(residents, times))
+        books = []
+        for bits in product((False, True), repeat=4):
+            book = dict(zip(cells, bits))
+            if all(sum(book[p, t] for p in residents) <= 1 for t in times):
+                books.append(book)
+        self.assertEqual(len(books), 9)
+        schedules = ((0, 1), (1, 0))
+        for p in residents:
+            self.assertTrue(any(all(b[p, w[p]] for w in schedules) for b in books))
+        for w in schedules:
+            self.assertTrue(any(all(b[p, w[p]] for p in residents) for b in books))
+        self.assertFalse(any(all(b[p, w[p]] for p in residents for w in schedules)
+                             for b in books))

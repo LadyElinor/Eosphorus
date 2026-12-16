@@ -244,3 +244,44 @@ end Eosphorus.Relations
 #print axioms Eosphorus.Relations.objection_blocks_clearance
 #print axioms Eosphorus.Relations.evidence_does_not_transfer
 #print axioms Eosphorus.Relations.clear_record_does_not_decide_authority
+
+namespace Eosphorus.Shared
+
+/-- Two residents, two times, two possible schedules. The residents need
+opposite times. Changing the schedule exchanges which resident needs which. -/
+def need (world resident : Bool) : Bool :=
+  if resident then !world else world
+
+/-- Holds are exclusive, advance reservations. -/
+abbrev Holds := Bool → Bool → Prop
+
+def Exclusive (book : Holds) : Prop :=
+  ∀ time, ¬ (book false time ∧ book true time)
+
+def Serves (book : Holds) (world : Bool) : Prop :=
+  ∀ resident, book resident (need world resident)
+
+theorem each_resident_alone (resident : Bool) :
+    ∃ book : Holds, Exclusive book ∧ ∀ world, book resident (need world resident) := by
+  refine ⟨fun p _ => p = resident, ?_, fun _ => rfl⟩
+  intro _ both
+  have impossible : false = true := both.1.trans both.2.symm
+  cases impossible
+
+theorem each_schedule_separately (world : Bool) :
+    ∃ book : Holds, Exclusive book ∧ Serves book world := by
+  refine ⟨fun p t => t = need world p, ?_, fun _ => rfl⟩
+  intro t both
+  have impossible : need world false = need world true := both.1.symm.trans both.2
+  cases world <;> cases impossible
+
+theorem no_single_advance_book :
+    ¬ ∃ book : Holds, Exclusive book ∧ ∀ world, Serves book world := by
+  rintro ⟨book, exclusive, covers⟩
+  exact exclusive false ⟨covers false false, covers true true⟩
+
+end Eosphorus.Shared
+
+#print axioms Eosphorus.Shared.each_resident_alone
+#print axioms Eosphorus.Shared.each_schedule_separately
+#print axioms Eosphorus.Shared.no_single_advance_book

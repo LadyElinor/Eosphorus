@@ -9,12 +9,20 @@ from enum import Enum
 from typing import Callable
 
 
+def named(value: object) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
 @dataclass(frozen=True)
 class Claim:
     subject: str
     verb: str
     object: str
     occasion: str
+
+    def __post_init__(self):
+        if not all(map(named, (self.subject, self.verb, self.object, self.occasion))):
+            raise ValueError("A claim needs a subject, verb, object and occasion.")
 
 
 @dataclass(frozen=True)
@@ -49,10 +57,13 @@ class Finding:
 def assess(claim: Claim, reports: tuple[Report, ...],
            withdrawn: frozenset[str] = frozenset()) -> Finding:
     """Count supplied origins once per side. Withdrawal includes all derivatives."""
+    if not isinstance(claim, Claim):
+        raise ValueError("Expected a scoped claim.")
     seen = set()
     yes, no = set(), set()
     for r in reports:
-        if (not r.key.strip() or not r.origin.strip() or r.key in seen
+        if (not isinstance(r, Report) or not isinstance(r.claim, Claim)
+                or not named(r.key) or not named(r.origin) or r.key in seen
                 or type(r.supports) is not bool):
             raise ValueError("Each report needs a unique ID, an origin and a polarity.")
         seen.add(r.key)
@@ -76,16 +87,24 @@ def options(histories: tuple[History, ...], acts: tuple[str, ...],
     The acts are offers to evaluate. The person remains free to decline them.
     """
     names = {h.name for h in histories}
-    if not histories or len(names) != len(histories) or any(not n.strip() for n in names):
+    if not histories or len(names) != len(histories) or not all(map(named, names)):
         raise ValueError("Supply distinct, named histories.")
-    if any(not h.replies or any(not q.strip() for q in h.replies) for h in histories):
+    if any(not isinstance(h.replies, (set, frozenset)) or not h.replies
+           or not all(map(named, h.replies)) for h in histories):
         raise ValueError("Every history needs at least one possible response.")
-    if not acts or len(set(acts)) != len(acts) or any(not a.strip() for a in acts):
+    if not acts or len(set(acts)) != len(acts) or not all(map(named, acts)):
         raise ValueError("Supply distinct actions to evaluate.")
     result = {}
     for q in sorted(set().union(*(h.replies for h in histories))):
         compatible = [h.name for h in histories if q in h.replies]
-        result[q] = tuple(a for a in acts if all(works(h, q, a) for h in compatible))
+        allowed = []
+        for a in acts:
+            checks = [works(h, q, a) for h in compatible]
+            if any(type(check) is not bool for check in checks):
+                raise ValueError("Every feasibility cell must be explicitly true or false.")
+            if all(checks):
+                allowed.append(a)
+        result[q] = tuple(allowed)
     return result
 
 
@@ -111,12 +130,15 @@ def hearing(*, ask: bool, silence: bool, reports: tuple[Report, ...],
     For this exercise the first clerk can staff either slot. Holding both
     requires a second clerk with unopposed support in the records provided.
     """
+    if any(type(flag) is not bool for flag in (ask, silence, add_absent)):
+        raise ValueError("Expected Boolean scenario switches.")
     for value in (budget, decision_at, authority_until):
         if type(value) is not int or value < 0:
             raise ValueError("Expected nonnegative integer resources and times.")
     available = assess(BACKUP, reports).status is Status.SUPPORT
     histories = []
-    for slot in ("early", "late", "neither") if add_absent else ("early", "late"):
+    slots_to_check = ("early", "late", "neither") if add_absent else ("early", "late")
+    for slot in slots_to_check:
         responses = {slot} if ask else set()
         if silence or not ask:
             responses.add(QUIET)

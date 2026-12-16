@@ -1,0 +1,85 @@
+# What follows from the premises?
+
+The source is [Eosphorus.lean](Eosphorus.lean). It imports Lean's standard library. From the repository root with the pinned Lean 4.19.0 toolchain available, run the following command.
+
+```sh
+lean -DwarningAsError=true formal/Eosphorus.lean
+```
+
+The file prints the axiom dependencies of each result. The two general existence arguments use classical choice. Some equality proofs use propositional extensionality and quotient soundness. The finite Python search constructs its answers by enumeration.
+
+## The problem of the same record
+
+Let **H** be a set of possible histories, **r(h)** the public record of a history and **y(h)** the fact we want to know. If two histories share a record and differ on that fact, a reader restricted to the record receives the same input twice. Its single answer cannot be right in both histories.
+
+Action poses a different problem. Let **W(h,a)** mean that act **a** meets the defended requirements in history **h**. We can act using the record alone exactly when each record admits an act that works in every history that produces it. We need not work out which history occurred to find such an act.
+
+| Lean declaration | What it establishes |
+| --- | --- |
+| `no_decoder` | A pair of indistinguishable histories with different target values rules out a perfectly accurate deterministic reader. Probabilistic estimates remain possible. |
+| `act_from_record_iff` | A total plan exists exactly when there is a common act for each record. |
+| `Room.privacy_with_access` | With the ground-floor room available, one venue works for both access requirements even though an empty record cannot identify the requirement. |
+| `Room.lost_room` | With that room unavailable, neither listed venue works for both histories. Other buildings lie outside the example. |
+
+## What does another question buy?
+
+For one prior record let **Q(h)** be the possible replies in history **h**. Let **A(h,q)** be the acts that remain feasible and permissible after asking and receiving **q**. Asking can cost time or expose someone. Evaluate these acts after accounting for that cost.
+
+A plan assigns one act to each reply. A guarantee exists precisely when every reachable reply has a common act for all histories that could have produced it.
+
+$$
+\exists f\;\forall h\;\forall q\in Q(h),\ f(q)\in A(h,q)
+\quad\Longleftrightarrow\quad
+\forall q\;\exists a\;\forall h,\ q\in Q(h)\Rightarrow a\in A(h,q).
+$$
+
+**Proof.** Read a proposed plan at each reply to get a witness for the right side. Conversely, choose one common act for each reply. Those choices give a plan. The difficult part of applying this result is defending the histories and the permitted acts entered into the table.
+
+| Lean declaration | What it establishes |
+| --- | --- |
+| `inquiry_iff` | The equivalence above, allowing several possible replies per history. |
+| `silence_bound` | If silence can arise in every history and the acts available after silence were already available before asking, any guaranteed plan yields a common act before asking. Take its response to silence. |
+| `fewer_histories` | Holding feasibility fixed, a witness for a larger set works on a subset. The reverse can fail when a newly heard person supplies a missing possibility. |
+
+**Scope.** For civic use require a nonempty set of histories, at least one candidate act, and a possible response in every history. The Lean equivalences quantify over all records or replies including unreachable ones, where a total function still needs some value. The premises of the equivalences allow empty types. The [Python exercise](../inquiry.py) rejects empty inputs, checks reachable replies only and returns all common offers. With a nonempty action set, an unreachable reply can be assigned any act. Python's feasibility table is a separate finite illustration. There is no machine-checked proof of correspondence between the programs.
+
+The test says nothing by itself about whether asking is permissible, how likely silence is or which risk to take if no guarantee exists. Failure of a guarantee need not justify refusing service.
+
+## From a report to public power
+
+A claim fixes subject, verb, object and occasion. The ledger is a relation between that claim, an origin and a side. A clear claim has at least one supporting origin and no opposing origin in this ledger. This deliberately simple rule does not check the truth of any witness. Neither repeated spelling nor a new document ID establishes an independent source.
+
+| Lean declaration in `Relations` | What it establishes |
+| --- | --- |
+| `repeat_changes_nothing` | Entering an already recorded triple leaves the ledger unchanged. A second publication could still matter for exposure or repair. |
+| `one_origin_is_insufficient` | If all support traces to one origin, there cannot be two distinct supporting origins. Distinct origins can still be dependent. |
+| `objection_blocks_clearance` | An opposing entry defeats clearance under this rule. It need not disprove the claim. Deciding the objection lies outside the model. |
+| `evidence_does_not_transfer` | For any two distinct claims there is a ledger that clears the first and fails to clear the second. A substantive inference rule would need additional justification. |
+| `clear_record_does_not_decide_authority` | Hold a clear file fixed. A current and a revoked mandate give opposite results for the same act at the same instant. |
+
+An act in the office model names an officer, matter and revision. Assume the matter and revision uniquely identify the proposed action. Dates are inclusive and revocation takes effect at its recorded instant. An unresolved work item keeps its due date, objections and losses. Acceptance is supplied as a Boolean. These fields cannot authenticate a signature, assess competence or confer legitimacy.
+
+| Lean declaration in `Office` | What it establishes |
+| --- | --- |
+| `refusal_keeps_owner` | A refused handoff leaves the entire work item unchanged. |
+| `continuity` | Passing work leaves the deadline, objections and losses intact whether or not it is accepted. |
+| `successor_needs_authority` | A mandate specific to the old officer cannot authorize a different successor by transfer of work alone. The successor could hold a separate valid grant. |
+| `revoked_blocks` | A mandate fails from the instant of its recorded revocation. |
+
+## The order of the promises
+
+The [two-resident case](../cases/hearing.md#the-promise-made-twice) exposes a change in quantifiers. Each resident needs one slot. The two possible schedules exchange which resident needs the early one. Let **B** range over exclusive advance reservation books, **p** over residents and **h** over schedules. Write **S(B,p,h)** when the book protects that resident's required slot.
+
+| Declaration in `Shared` | Claim | Result |
+| --- | --- | --- |
+| `each_resident_alone` | For each p there exists B such that for every h, S(B,p,h). | True |
+| `each_schedule_separately` | For each h there exists B such that for every p, S(B,p,h). | True |
+| `no_single_advance_book` | There exists B such that for every h and p, S(B,p,h). | False |
+
+The first two witnesses may depend on a person or a schedule. The third would need one book fixed before the schedule is known. An open sitting or reserve capacity would change the action space. This counterexample says nothing against those alternatives.
+
+## Ways to challenge the formalization
+
+Propose a case where the right to act attaches to an office and persists across a change of holder. Model that commission separately and say how a successor proves incumbency. Or show that asking a question creates a new entitlement even if the respondent declines. In the latter case, check exactly which hypothesis of `silence_bound` has changed.
+
+For a stronger challenge, find a result that remains true and a defensible interpretation under which following it still harms someone. That would locate a missing premise rather than a proof error.
