@@ -1,12 +1,12 @@
 # What follows from the premises?
 
-The source is [Eosphorus.lean](Eosphorus.lean). It imports Lean's standard library. From the repository root with the pinned Lean 4.19.0 toolchain available, run the following command.
+[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. Both use Lean's standard library. From the repository root with Lean 4.19.0, run the complete suite.
 
 ```sh
-lean -DwarningAsError=true formal/Eosphorus.lean
+bash formal/check.sh
 ```
 
-The file prints the axiom dependencies of each result. The two general existence arguments use classical choice. Some equality proofs use propositional extensionality and quotient soundness. The finite Python search constructs its answers by enumeration.
+For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each proof module prints the axiom dependencies of its named results. The two general existence arguments use classical choice. Some equality proofs use propositional extensionality and quotient soundness. The finite Python search constructs its answers by enumeration.
 
 ## The problem of the same record
 
@@ -57,7 +57,7 @@ A claim fixes subject, verb, object and occasion. The ledger is a relation betwe
 | `evidence_does_not_transfer` | For any two distinct claims there is a ledger that clears the first and fails to clear the second. A substantive inference rule would need additional justification. |
 | `clear_record_does_not_decide_authority` | Hold a clear file fixed. A current and a revoked mandate give opposite results for the same act at the same instant. |
 
-An act in the office model names an officer, matter and revision. Assume the matter and revision uniquely identify the proposed action. Dates are inclusive and revocation takes effect at its recorded instant. An unresolved work item keeps its due date, objections and losses. Acceptance is supplied as a Boolean. These fields cannot authenticate a signature, assess competence or confer legitimacy.
+An act in the office model names an officer, matter and revision. Assume the matter and revision uniquely identify the proposed action. Dates are inclusive and revocation takes effect at its recorded instant. An unresolved work item keeps its due date, objections and losses. Here acceptance is supplied as a Boolean. [Book II](CONTINUITY.md) checks the assignment, authority, resources and remaining time before using this update. These fields cannot authenticate a signature, assess competence or confer legitimacy.
 
 | Lean declaration in `Office` | What it establishes |
 | --- | --- |

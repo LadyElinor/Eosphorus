@@ -48,6 +48,8 @@ An authorized office may reach a decision after a fair hearing while disagreemen
 
 **Test.** A transfer arrives after the tenant loses the room. Mark the amount received. Who is responsible for assessing the loss of the room?
 
+[Book II follows an open duty through two offices](II/02-ride.md) and tests what happens if the successor loses the means to act.
+
 ## Article VIII · Correction and succession
 
 Correct the specific claim before the audiences and systems that relied on it. Keep the original available to a properly authorized reviewer without repeating avoidable exposure. Test whether downstream decisions changed. Preserve the means for successors to inspect the record, contest inherited assumptions and refuse a harmful precedent. Protect future interests through a representative whose own mandate and conflicts can be challenged.
