@@ -89,3 +89,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Payment selection](SELECTION.md) tests which instructions were eligible when the office chose and which still qualify.
 
 [Warning, protection and fault](WARRANTS.md) checks the scope of a proposal and the time left to act after an objection.
+
+[Correction and access](CORRECTION.md) checks permission to contact, evidence of timely access and the status of each decision that used an old version.

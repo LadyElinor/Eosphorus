@@ -68,3 +68,7 @@ Compare the [two accounts](cases/credit.md). Are these reports of the same credi
 ## While the facts are disputed
 
 In [Mara’s case](cases/warning.md), remove every reference to the clerk. What can riders still be told? What evidence would justify spending the reserve? Restore the clerk’s name and ask the same questions about the chair’s knowledge and discretion. Count back from the last feasible finish. Who can still change the decision when the answer arrives?
+
+## When a correction is owed
+
+Try [the two visits](cases/correction.md) with and without an inbox request. Which contacts can the office justify? Which decisions must it reopen in either case? Ask whether measuring reach would expose the very people the correction should protect. Check for undelivered notices before interpreting an empty review queue.

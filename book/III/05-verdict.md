@@ -60,4 +60,6 @@ When the clerk goes back to the stop, he finds that somebody has written a quest
 
 *How are you going to ask the people who no longer come here?*
 
+[The rider who stopped coming](../../cases/correction.md) takes up the question. Try counting the decisions awaiting review before the treasurer receives the correction. An empty queue can mean the correction never reached the desk.
+
 [Next · Who bears the consequences?](06-consequences.md)

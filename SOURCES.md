@@ -130,3 +130,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CARE-002](integration/notes/CARE-002.md) compares the upstream approval rule with a narrower [audit of an earlier choice](formal/SELECTION.md). The [destination exercise](cases/choice.md) uses invented confirmations and objections.
 
 [CARE-003](integration/notes/CARE-003.md) traces Answerable Care’s separate grounds for action and hearing tests. The [night access clause](cases/warning.md) is invented. Eosphorus adds an explicit duration to the test of a useful reply.
+
+[CARE-004](integration/notes/CARE-004.md) compares Answerable Care’s choice, publication and practice rules with the county’s [fictional inbox](cases/correction.md). It also records how eight archived payment counterexamples relate to the pinned source.

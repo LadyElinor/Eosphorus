@@ -56,6 +56,8 @@ An authorized office may reach a decision after a fair hearing while disagreemen
 
 Correct the specific claim before the audiences and systems that relied on it. Keep the original available to a properly authorized reviewer without repeating avoidable exposure. Test whether downstream decisions changed. Preserve the means for successors to inspect the record, contest inherited assumptions and refuse a harmful precedent. Protect future interests through a representative whose own mandate and conflicts can be challenged.
 
+Respect limits on contact while correcting a public error. Give the correction comparable visibility without exposing the people affected. Distinguish publication, acknowledged receipt, a practical chance to use the correction and reconsideration of each dependent decision. Preserve access to owed help when someone declines to acknowledge a notice. Where reach remains unknown, name the gap and the office responsible for reviewing it.
+
 **Test.** A mistaken identity is fixed in one database. Which copies, scores, denials and audiences still carry the earlier name?
 
 ## The constitutional difficulty
