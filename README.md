@@ -62,6 +62,10 @@ Our work includes learning where our own inquiry should end.
 | IX · [The commonwealth examines itself](book/III/09-inquiry.md) | What would we decide before opening the next envelope? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
+## Cases across the books
+
+[The other forty](cases/credit.md) follows one disputed credit across two offices. A balance is settled while a destination objection remains open. [The formal account](formal/CARE.md) tests when new evidence should reopen the finding.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -82,7 +86,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 51 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean). Lean also checks 50 [ride](formal/Ride.lean) and 37 [depot](formal/Depot.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 60 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean) and the [credit extension](formal/Care.lean). Lean also checks 50 [ride](formal/Ride.lean), 37 [depot](formal/Depot.lean) and 24 [credit](formal/CareCases.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 ## How to disagree with us
 

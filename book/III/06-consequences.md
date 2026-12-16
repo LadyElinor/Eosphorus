@@ -46,3 +46,5 @@ Compare the two arrangements with the same fund and the same available cars. Cou
 On paper the county might spend eighteen dollars either way. To a woman standing outside at midnight with two dollars in her hand, the difference is the whole journey home.
 
 [Next · The symmetry of accountability](07-accountability.md)
+
+[Further reading · The other forty](../../cases/credit.md) asks what the county should do when the two desks holding a receipt and the person awaiting the money disagree.

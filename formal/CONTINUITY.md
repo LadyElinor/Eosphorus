@@ -67,3 +67,5 @@ In the worked ride the regional office qualifies at 5. At 6 it loses the van. At
 - **Responsibility.** Transfers preserve what was already recorded. Adding losses, dissolving offices, protecting an appeal after a deadline, or distributing responsibility among several parties requires further rules. A name can remain on a file indefinitely while nothing is done.
 
 The [source note](../SOURCES.md#book-ii) distinguishes this proposal from the earlier Commonwealth example. No equivalence between implementations is assumed.
+
+[What if two receiving records disagree?](CARE.md) The payment case keeps a dispute open across a transfer.

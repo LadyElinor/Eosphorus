@@ -83,3 +83,5 @@ The first two witnesses may depend on a person or a schedule. The third would ne
 Propose a case where the right to act attaches to an office and persists across a change of holder. Model that commission separately and say how a successor proves incumbency. Or show that asking a question creates a new entitlement even if the respondent declines. In the latter case, check exactly which hypothesis of `silence_bound` has changed.
 
 For a stronger challenge, find a result that remains true and a defensible interpretation under which following it still harms someone. That would locate a missing premise rather than a proof error.
+
+[Disputed credit](CARE.md) extends the Book II handoff with an independent reviewer and dated, competing reports.

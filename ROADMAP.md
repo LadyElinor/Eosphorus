@@ -15,7 +15,7 @@ python3 integration/progress.py --repo GeometricReasoner --limit 2
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**First inquiry.** Can a service be recorded as delivered while the recipient contests the amount, an objection remains unheard and the responsible office changes? Read the [pressure audit](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/audit/Care_Under_Pressure.md), the duty rule, its pressure cases and the project comparison listed by the first command. Compare [Book II's handoff](formal/CONTINUITY.md) and [Book III's review](formal/POWER.md). Try a timely disputed payment, a late correct payment and two desks sharing the same mistaken receipt. Record where the current types cannot express a dispute. Deliver a failing example or a reason the existing protection suffices before proposing another theorem.
+**Next · CARE-002.** [CARE-001](integration/notes/CARE-001.md) examined disputed credit through a handoff. Resume Answerable Care at paths 5–8. Can an omitted eligible destination or evidence filed later distort authorization? Use the three tests in the checkpoint. Position 11 was already read as a dependency.
 
 **Resume instruction for a new session**
 

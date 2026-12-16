@@ -58,3 +58,7 @@ Try [the three envelopes](book/III/09-inquiry.md). Freeze each answer before adm
 **A reason to revise the method.** If the extra procedure consumes the last useful hour or extracts personal information that changes no defensible decision, shorten or remove the offending step. If the familiar process performs better, keep it as the reference.
 
 This is a proposal for evaluation. No result of such a trial is claimed here.
+
+## When a payment is disputed
+
+Compare the [two accounts](cases/credit.md). Are these reports of the same credit or separate installments? Which desk saw each report, and when? Which objection remains even after the amount agrees? Who can act before the earlier deadline while the dispute is open?

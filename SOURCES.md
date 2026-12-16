@@ -122,3 +122,7 @@ Mara, the route requirements, parts played by individual offices, receipt times,
 Chapter VIII borrows an observation about the Atlas's own coverage. In the version consulted, a location-label count for Libya was zero in the selected core index while a separate correspondence study concerned Libya. This concerns two different selections of records. The [ticket exercise](book/III/08-coverage.md) lets a reader reproduce the logical difficulty without the underlying collection. No prevalence or absence of events is inferred from the Atlas labels.
 
 [Power.lean](formal/Power.lean) builds on the earlier mandate, capacity and ledger definitions. [Depot.lean](formal/Depot.lean) supplies examples, including an office that receives a correction and reviews only one of two dependent decisions. The [proof guide](formal/POWER.md) identifies what is supplied to each theorem. None authenticates a historical record or justifies attributing intent.
+
+## Disputed credit
+
+[CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.
