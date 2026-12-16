@@ -32,6 +32,8 @@ For every promised benefit, trace money to its recipient and work back to its pr
 
 Report time saved and work added by party over comparable periods. Keep missing accounts visible, including people who withdrew. Where a promise depends on a particular hour, check whether the person was free then and who took over the work.
 
+Where the promised good requires people to meet, show one arrangement they can use together. Check the outward and return journeys, the terms of any relief and the choice of each participant. A temporary meeting place can serve one group while an earlier duty to restore access remains open.
+
 **Test.** Remove the most generous person from the plan. Which promise fails first? Which official has to tell the public?
 
 ## Article V · The last useful hour

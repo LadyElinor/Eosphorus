@@ -140,3 +140,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CW-001](integration/notes/CW-001.md) records the Commonwealth ride and workshop test runs. [When the desk goes dark](cases/restart.md) adds a fictional disappearance. A coordinator’s limited commission is an Eosphorus proposal.
 
 [CW-002](integration/notes/CW-002.md) reproduces the Commonwealth outcomes packet and tests six interruption histories. The fixed class, possible labor figures for a missing household and [mathematical bounds](formal/RESPITE.md) are Eosphorus additions.
+
+[CW-003](integration/notes/CW-003.md) compares the Commonwealth’s fictional Thursday plans. [What the courier could bring](cases/thursday.md) adds an invented third reader and a return journey inside a care shift. The calculations describe opportunities under stated assumptions.

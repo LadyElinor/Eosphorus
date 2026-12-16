@@ -50,6 +50,8 @@ Give a small group a way to put a question on the public agenda. Consider a comm
 
 Try a limited service on a few agreed evenings. Ask who heard about it in time, who could get home, who worked the extra shift and which other journey lost a driver. Include people who stopped asking months ago. A poor turnout on one evening could have many explanations. An empty service running for years would require an account to everyone else whose bus could have run instead.
 
+Suppose each neighbor can attend some class. Can they attend the same one? In [the Thursday reading group](../../cases/thursday.md), changing the hour helps one reader and finding relief helps another. The town could try each change on its own and give up on both before it ever tried them together.
+
 The class might never begin. The neighbors might decide to meet in somebody's kitchen. The important change is that an idea which began among them could receive public consideration on terms they had a hand in shaping.
 
 [Next · Who owes the ride?](02-ride.md)

@@ -99,3 +99,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Succession](SUCCESSION.md) examines a restart, retirement of an old approval and the limited role of an accepted coordinator.
 
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
+
+[Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.

@@ -88,3 +88,7 @@ In [the ride exercise](cases/restart.md), compare a refused handoff, an accepted
 ## When the office saves time
 
 Move [Ruth’s uninterrupted time](cases/afternoon.md) without changing its length. Can she still make the class? Ask who supplied cover, which work went uncounted and what bound on missing hours would change the conclusion. Give the office a more favorable interpretation while keeping the caregiver’s testimony fixed. Which findings should change?
+
+## When the point is to meet
+
+In [the reading group](cases/thursday.md), keep the room fixed. Move the booking and add paid relief separately, then together. Who gains a choice and who supplies the time? Shorten the return window. Let the proposed helper decline. Which obligations remain even if the readers choose to meet somewhere else?

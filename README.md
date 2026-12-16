@@ -80,6 +80,8 @@ Our work includes learning where our own inquiry should end.
 
 [The class starts at half past one](cases/afternoon.md) asks what the busiest caregiver can actually do with a free afternoon. [The proofs](formal/RESPITE.md) distinguish flexible plans from fixed appointments.
 
+[What the courier could bring](cases/thursday.md) follows two readers who already have the book. [The shared time proofs](formal/TOGETHER.md) ask when meetings between pairs can extend to the whole group.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -100,7 +102,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **98 named results and 262 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **105 named results and 277 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -109,6 +111,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Payment | [Credit](formal/Care.lean), [Selection](formal/Selection.lean), [Reservation](formal/Reservation.lean) | [Credit](formal/CareCases.lean), [Choice](formal/SelectionCases.lean), [Holds](formal/ReservationCases.lean) |
 | Public judgments | [Warrants](formal/Warrants.lean), [Correction](formal/Correction.lean) | [Warning](formal/WarrantCases.lean), [Review](formal/CorrectionCases.lean) |
 | Freedom and care | [Refusal](formal/Refusal.lean), [Respite](formal/Respite.lean) | [Offers](formal/RefusalCases.lean), [Time](formal/RespiteCases.lean) |
+| Association | [Shared time](formal/Together.lean) | [Thursday](formal/TogetherCases.lean) |
 
 ## How to disagree with us
 
