@@ -112,8 +112,11 @@ theorem effective_veto (d : Duty) (now : Nat) (routes : List Route)
       ∀ r ∈ routes, usable d now r = true → uses r office = true := by
   constructor
   · intro h
-    obtain ⟨control, needed⟩ := Bool.and_eq_true.mp h
-    refine ⟨control, (Bool.and_eq_true.mp needed).1, ?_⟩
+    simp only [veto, Bool.and_eq_true] at h
+    obtain ⟨control, needed⟩ := h
+    have both := needed
+    simp only [indispensable, Bool.and_eq_true] at both
+    refine ⟨control, both.1, ?_⟩
     intro r listed good
     cases dep : uses r office with
     | true => rfl
@@ -138,3 +141,154 @@ end Eosphorus.Power
 #print axioms Eosphorus.Power.usable_iff
 #print axioms Eosphorus.Power.alternative_defeats_necessity
 #print axioms Eosphorus.Power.effective_veto
+
+namespace Eosphorus.Power
+open Eosphorus.Relations
+
+/-- The extra coordinate is the custodian, not another observation. -/
+abbrev Archive := Nat → Ledger
+
+def origins (a : Archive) : Ledger := fun c i side => ∃ k, a k c i side
+
+def duplicate (a : Archive) (source target : Nat) : Archive :=
+  fun k c i side => a k c i side ∨ (k = target ∧ a source c i side)
+
+def lose (a : Archive) (k : Nat) : Archive :=
+  fun j c i side => j ≠ k ∧ a j c i side
+
+/-- For an item held in one place, a faithful copy changes its survival
+after a loss while keeping the entire ledger of origins and sides equal. -/
+theorem custody_not_corroboration (a : Archive) (src dst : Nat) (different : dst ≠ src)
+    (c : Claim) (i : Nat) (side : Bool) (held : a src c i side)
+    (alone : ∀ k, a k c i side → k = src) :
+    origins (duplicate a src dst) = origins a ∧
+    ¬ origins (lose a src) c i side ∧
+    origins (lose (duplicate a src dst) src) c i side := by
+  refine ⟨?_, ?_, ⟨dst, different, Or.inr ⟨rfl, held⟩⟩⟩
+  · funext q j b
+    apply propext
+    constructor
+    · rintro ⟨k, old | ⟨_, copied⟩⟩
+      · exact ⟨k, old⟩
+      · exact ⟨src, copied⟩
+    · rintro ⟨k, h⟩
+      exact ⟨k, Or.inl h⟩
+  · rintro ⟨k, ne, h⟩
+    exact ne (alone k h)
+
+/-- The index shows exact hits in its declared domain. Outside the domain
+a missing hit can describe either world. -/
+def index (covered world : Nat → Bool) (x : Nat) : Bool :=
+  covered x && world x
+
+theorem incomplete_coverage (covered world : Nat → Bool) (x : Nat)
+    (gap : covered x = false) :
+    ∃ a b, index covered a = index covered world ∧
+      index covered b = index covered world ∧ a x = true ∧ b x = false := by
+  have unchanged (v : Bool) :
+      index covered (fun y => if y = x then v else world y) = index covered world := by
+    funext y
+    by_cases same : y = x
+    · simp [index, same, gap]
+    · simp [index, same]
+  exact ⟨_, _, unchanged true, unchanged false, if_pos rfl, if_pos rfl⟩
+
+theorem covered_cell (covered world : Nat → Bool) (x : Nat)
+    (included : covered x = true) : index covered world x = world x := by
+  simp [index, included]
+
+/-- The claim includes the occasion of the reported event. Arrival is a
+different clock. A revision identifies a version of the same proposition. -/
+structure Notice where
+  claim : Claim
+  revision : Nat
+  recipient : Nat
+  arrived : Nat
+  deriving DecidableEq
+
+def asOf (mail : List Notice) (office day : Nat) : List Notice :=
+  mail.filter fun n => decide (n.recipient = office ∧ n.arrived ≤ day)
+
+/-- Partial histories are reconstructed by receipt, even when a later
+correction concerns an event before the decision. -/
+theorem correction_preserves_history (mail updates : List Notice) (office day : Nat)
+    (later : ∀ n ∈ updates, n.recipient = office → day < n.arrived) :
+    asOf (mail ++ updates) office day = asOf mail office day := by
+  induction updates with
+  | nil => simp
+  | cons n ns ih =>
+    have skip : ¬ (n.recipient = office ∧ n.arrived ≤ day) := by
+      rintro ⟨dest, le⟩
+      exact (Nat.not_lt_of_ge le) (later n (by simp) dest)
+    have rest := ih (fun m hm => later m (List.mem_cons_of_mem n hm))
+    simp [asOf, List.filter_append, skip] at rest ⊢
+    exact rest
+
+/-- Record reliance on a specific version. A review reopens a particular
+decision, even when another decision used the same source at the same desk. -/
+structure Decision where
+  id : Nat
+  office : Nat
+  day : Nat
+  basis : Notice
+  deriving DecidableEq
+
+structure Review where
+  decision : Decision
+  correction : Notice
+  day : Nat
+  deriving DecidableEq
+
+structure Register where
+  mail : List Notice
+  decisions : List Decision
+  reviews : List Review
+
+def relies (book : Register) (d : Decision) : Bool :=
+  decide (d ∈ book.decisions ∧ d.basis ∈ asOf book.mail d.office d.day)
+
+def delivered (book : Register) (d : Decision) (fix : Notice) (now : Nat) : Bool :=
+  decide (fix ∈ asOf book.mail d.office now ∧ fix.claim = d.basis.claim ∧
+    d.basis.revision < fix.revision ∧ d.day < fix.arrived)
+
+def reconsidered (book : Register) (d : Decision) (fix : Notice) (now : Nat) : Bool :=
+  book.reviews.any fun r => decide (r.decision = d ∧ r.correction = fix ∧
+    fix.arrived ≤ r.day ∧ r.day ≤ now)
+
+/-- This flags just the gap after delivery. Undelivered corrections need
+their own inquiry. Lack of a review entry is not evidence of intent. -/
+def pending (book : Register) (d : Decision) (fix : Notice) (now : Nat) : Bool :=
+  relies book d && delivered book d fix now && !(reconsidered book d fix now)
+
+/-- Appending a genuine later correction makes a previously unreviewed
+dependency visible. Delivery alone cannot discharge this review. -/
+theorem downstream_repair (book : Register) (d : Decision) (fix : Notice) (now : Nat)
+    (used : relies book d = true)
+    (recipient : fix.recipient = d.office) (same : fix.claim = d.basis.claim)
+    (newer : d.basis.revision < fix.revision) (afterDecision : d.day < fix.arrived)
+    (received : fix.arrived ≤ now) (openReview : reconsidered book d fix now = false) :
+    let updated := { book with mail := book.mail ++ [fix] }
+    delivered updated d fix now = true ∧ pending updated d fix now = true := by
+  let updated := { book with mail := book.mail ++ [fix] }
+  have frozen : asOf updated.mail d.office d.day = asOf book.mail d.office d.day := by
+    apply correction_preserves_history
+    intro n h _
+    have eq : n = fix := List.mem_singleton.mp h
+    exact eq.symm ▸ afterDecision
+  have old : relies updated d = true := by
+    simp only [relies, decide_eq_true_eq] at used ⊢
+    exact ⟨used.1, by rw [frozen]; exact used.2⟩
+  have reached : delivered updated d fix now = true := by
+    simp [delivered, updated, asOf, recipient, received, same, newer, afterDecision]
+  have still : reconsidered updated d fix now = false := openReview
+  refine ⟨reached, ?_⟩
+  change pending updated d fix now = true
+  simp [pending, old, reached, still]
+
+end Eosphorus.Power
+
+#print axioms Eosphorus.Power.custody_not_corroboration
+#print axioms Eosphorus.Power.incomplete_coverage
+#print axioms Eosphorus.Power.covered_cell
+#print axioms Eosphorus.Power.correction_preserves_history
+#print axioms Eosphorus.Power.downstream_repair
