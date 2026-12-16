@@ -14,7 +14,7 @@ example : SameGroups original swapped := by
 
 example (m : Bool × Bool) : original m ≠ swapped m := by
   obtain ⟨x, y⟩ := m
-  cases x <;> decide
+  cases x <;> cases y <;> decide
 
 example : ¬ SameGroups original merged := by
   intro h
