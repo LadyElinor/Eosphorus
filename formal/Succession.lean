@@ -47,7 +47,7 @@ structure Approval where
 
 /-- A single proposed service, with a separately supplied live mandate.
 This tests evidence for starting now. It never records completion. -/
-def readyNow (s : Register) (now : Nat) (resources : Resources)
+def serviceEvidence (s : Register) (now : Nat) (resources : Resources)
     (obs : Observation) (a : Approval) : Bool :=
   decide (obs.act = task s.duty s.duty.work.owner ∧ obs.tenure = s.duty.serial ∧
     s.duty.since ≤ obs.seen ∧ obs.seen ≤ a.issued ∧ a.issued ≤ now ∧
@@ -55,7 +55,7 @@ def readyNow (s : Register) (now : Nat) (resources : Resources)
   viable s.duty s.duty.work.owner now resources
 
 theorem exact_tenure (s : Register) (now : Nat) (r : Resources)
-    (o : Observation) (a : Approval) (ok : readyNow s now r o a = true) :
+    (o : Observation) (a : Approval) (ok : serviceEvidence s now r o a = true) :
     a.basis = o ∧ a.basis.tenure = s.duty.serial ∧ s.duty.since ≤ o.seen := by
   simp only [readyNow, Bool.and_eq_true, decide_eq_true_eq] at ok
   obtain ⟨_, generation, fresh, _, _, _, same⟩ := ok.1
@@ -64,7 +64,7 @@ theorem exact_tenure (s : Register) (now : Nat) (r : Resources)
 theorem retirement (s : Register) (o : Offer) (t now : Nat) (r : Resources)
     (obs : Observation) (a : Approval) (old : a.basis.tenure = s.duty.serial)
     (ok : qualifies s.duty o t = true) :
-    readyNow (step s (o,t)) now r obs a ≠ true := by
+    serviceEvidence (step s (o,t)) now r obs a ≠ true := by
   intro acceptedNow
   have h := (exact_tenure _ _ _ _ _ acceptedNow).2.1
   simp [step, transfer, ok, old] at h
@@ -93,9 +93,21 @@ def route (s : Register) (now : Nat) (absent : Option Observation) (cover : Opti
     | none => .uncovered
     | some c =>
       if c.office ≠ s.duty.work.owner ∧ c.forAct = act ∧ c.tenure = s.duty.serial ∧
-        c.designated ≤ c.accepted ∧ c.accepted ≤ now ∧ now < c.expiresBefore
+        c.designated ≤ c.accepted ∧ absent.any (fun o => decide (c.designated ≤ o.seen)) = true ∧ c.accepted ≤ now ∧ now < c.expiresBefore
       then .coordinate c.office else .uncovered
   else .ordinary s.duty.work.owner
+
+/-- A current absence blocks reliance on otherwise good service papers.
+A coordinator can seek another offer, never dispatch under the absent owner's approval. -/
+def readyNow (s : Register) (now : Nat) (resources : Resources)
+    (obs : Observation) (a : Approval) (absence : Option Observation) (cover : Option Cover) : Bool :=
+  decide (route s now absence cover = .ordinary s.duty.work.owner) &&
+    serviceEvidence s now resources obs a
+
+theorem coordination_is_not_dispatch (s : Register) (now : Nat) (r : Resources)
+    (o : Observation) (a : Approval) (absence : Option Observation) (cover : Option Cover)
+    (office : Nat) (assigned : route s now absence cover = .coordinate office) :
+    readyNow s now r o a absence cover = false := by simp [readyNow, assigned]
 
 theorem disappearance_without_cover (s : Register) (now id : Nat) (current : s.duty.since ≤ now) :
     route s now (some ⟨task s.duty s.duty.work.owner,s.duty.serial,id,now⟩) none =
@@ -107,3 +119,4 @@ end Eosphorus.Succession
 #print axioms Eosphorus.Succession.exact_tenure
 #print axioms Eosphorus.Succession.retirement
 #print axioms Eosphorus.Succession.disappearance_without_cover
+#print axioms Eosphorus.Succession.coordination_is_not_dispatch
