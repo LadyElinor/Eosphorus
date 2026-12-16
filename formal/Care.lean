@@ -46,7 +46,7 @@ theorem conflict (xs : List Report) (r s : Report) (hr : r ∈ xs) (hs : s ∈ x
   cases xs with
   | nil => simp at hr
   | cons x tail =>
-    unfold raw
+    rw [raw]
     split
     · rename_i agree
       have same (z : Report) (hz : z ∈ x :: tail) : z.credit = x.credit := by
@@ -108,8 +108,12 @@ def single (amount : Nat) : Option Nat → Balance
 theorem no_dispute_projection (amount : Nat) (net : Option Nat) :
     single amount net ≠ .disputed := by
   cases net with
-  | none => decide
-  | some n => simp [single, balance]; split <;> simp <;> split <;> simp
+  | none => simp [single]
+  | some n =>
+    simp only [single, balance]
+    split
+    · simp
+    · split <;> simp
 
 structure Case where
   duty : Duty
@@ -148,8 +152,9 @@ theorem separate_after (c : Case) (o : Offer) (t : Nat)
     · exact fun h => ok (Or.inl h)
     · exact sep
 
-def chain (c : Case) (xs : List (Offer × Nat)) : Case :=
-  xs.foldl (fun state p => handoff state p.1 p.2) c
+def chain (c : Case) : List (Offer × Nat) → Case
+  | [] => c
+  | p :: xs => chain (handoff c p.1 p.2) xs
 
 /-- Hold evidence and observation time fixed. Transfer alone changes neither
 the assessment nor the list of objections awaiting a reader. -/
@@ -163,12 +168,15 @@ theorem chain_preserves (c : Case) (xs : List (Offer × Nat)) (now : Nat) :
   | nil => simp [chain]
   | cons p xs ih =>
     have step := ih (handoff c p.1 p.2)
-    simp only [chain, List.foldl_cons] at step ⊢
-    unfold handoff at step ⊢
-    split
-    · exact step
-    · simp only [transfer] at step ⊢
-      split <;> exact step
+    rw [chain]
+    by_cases h : p.1.successor = c.reviewer ∨ c.reviewDue < p.2
+    · simp only [handoff, if_pos h] at step ⊢
+      exact step
+    · by_cases ok : qualifies c.duty p.1 p.2 = true
+      · simp only [handoff, if_neg h, transfer, if_pos ok] at step ⊢
+        exact step
+      · simp only [handoff, if_neg h, transfer, if_neg ok] at step ⊢
+        exact step
 
 structure Plan where
   payer : Nat
@@ -192,6 +200,10 @@ def plan (c : Case) (now : Nat) : Plan :=
     !work.losses.isEmpty || timely != some true
   ⟨work.owner, b, timely, reader, work.objections.map (fun id => (id, c.reviewer)),
    c.reviewDue, pending && decide (min c.reviewDue work.due ≤ now)⟩
+
+/-- Query the current case only from its latest handoff onward. -/
+def reviewAt (c : Case) (now : Nat) : Option Plan :=
+  if now < c.duty.since then none else some (plan c now)
 
 theorem every_objection (c : Case) (now id : Nat) (h : id ∈ c.duty.work.objections) :
     (id, c.reviewer) ∈ (plan c now).objections := by
