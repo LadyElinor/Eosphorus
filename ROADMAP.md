@@ -1,0 +1,96 @@
+# A roadmap for integrating Eosphorus
+
+*Working plan · 16 December 2026 · [Books I–III at the starting revision](https://github.com/LadyElinor/Eosphorus/tree/b1618053765793cc122c39b61c8ef6a45937183f)*
+
+A reader should be able to pick up the inquiry after a long interruption, find out why a sentence is there, and discover what might make us withdraw it. We will judge progress by the questions settled, corrected or responsibly left open. A project may contribute a single counterexample worth more than a chapter.
+
+## Start the next session here
+
+Run from the repository root with Python 3.11 or later.
+
+```sh
+python3 integration/progress.py
+python3 integration/progress.py --repo GeometricReasoner --limit 2
+```
+
+The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
+
+**First inquiry.** Can a service be recorded as delivered while the recipient contests the amount, an objection remains unheard and the responsible office changes? Read the [pressure audit](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/audit/Care_Under_Pressure.md), the duty rule, its pressure cases and the project comparison listed by the first command. Compare [Book II's handoff](formal/CONTINUITY.md) and [Book III's review](formal/POWER.md). Try a timely disputed payment, a late correct payment and two desks sharing the same mistaken receipt. Record where the current types cannot express a dispute. Deliver a failing example or a reason the existing protection suffices before proposing another theorem.
+
+**Resume instruction for a new session**
+
+> Read ROADMAP.md, the latest review note for this inquiry and the open issues it names. Run the progress report. Pick one unresolved question. Fetch only the listed files at their exact revision and any necessary supporting passages. Check the strongest objection. Record what changed, what remains open and the exact next locator. Run the tests and commit the checkpoint even if no book text changes.
+
+## Work in five passes
+
+| Pass | Work | Evidence required to move on |
+| --- | --- | --- |
+| 1 · Locate | Check the inventories against repository lists, sites, manuscripts, research notes and accessible conversations. Record branch and version gaps. | A dated scope and a named next search for every gap. |
+| 2 · Recover | Read small batches in parallel subject areas. Follow claims back through drafts, objections, tests, corrections and primary records. | One record per material proposition, with the origin and strongest contrary evidence. |
+| 3 · Challenge | Seek a counterexample, remove the leading source family, change a decisive assumption and compare an alternative. | A reasoned decision to retain, revise, add, defer, reject or withdraw. |
+| 4 · Integrate | Place each surviving contribution where it changes an argument. Amend an earlier chapter when it already asks the right question. | A traceable passage, test or proof, a recorded limit and passing checks. |
+| 5 · Revisit | Freeze an edition. Compare new revisions with the reviewed ones and reopen claims whose evidence changed. | A coverage statement, open disagreements, correction history and a new starting point. |
+
+Run these passes for one question at a time. An urgent correction to an existing claim should move ahead of new writing. No pass requires the entire collection in memory.
+
+## The order of inquiry
+
+These are proposed lines of investigation. Each can end with an explicit finding that the current book needs no change.
+
+| Priority and sources | Question to settle | First useful deliverable |
+| --- | --- | --- |
+| 1 · Answerable Care and Unfinished Commonwealth | What survives a disputed receipt, failed transfer, restart or disappearing office? | A joint timeline of authority, acceptance, appeal, delivery and outstanding loss. Test the three payment variants above. |
+| 2 · GeometricReasoner and Relay Atlas | Can every mention be grouped correctly while the wrong person is named? Which conclusions survive a source withdrawal? | A Book I identity case with equal weight per person. Hold back unfamiliar records and test abstention, mistaken attribution and reopening. |
+| 3 · Babalon, Adiona and Wisdom in the Information Age | Under a limited inspection budget, can an agent find a claim and its qualification? What permits execution or recovery? | Compare with simple retrieval at equal cost. Try a revoked permission after restart. Separate evidence, value, decision, execution and subsequent review. |
+| 4 · The Commonplace, First Principles and the writings on attention | What can we know of another person? What grounds a duty? Which goods depend on freedom to decline? | Pair one scene with its strongest philosophical objection and a practical consequence. Preserve rival accounts of obligation, desire and what we receive from others. |
+| 5 · Governance studies, Relay Atlas and the Commonwealth | Where did a real opportunity close? Who set the terms, controlled publication or bore the cost? | A dated comparison of a failed safeguard and a working one. Match duties, evidence, resources and time. Keep unestablished intent open. |
+| 6 · Remaining public sources, including EthicsCouncil, TrustedRuntime, meaning-assay and Curvy | Which projects change the argument? Which only resemble it? | Read each project's stated scope and counterexamples. Transfer a method only with its conditions. Preserve a reason for excluding unrelated applications. |
+
+The reporting tool defaults to repository order. Switch with `--repo` to follow a dependency. At each pass also take one source outside the familiar group. Read its overview and identify where the most serious objection or failed experiment would be recorded. Do not exclude a whole repository by title. Treat linked work in other accounts as new candidates when discovered.
+
+## Recovering conversations and other versions
+
+Keep an access-controlled register outside the public checkout. Start with the [private review template](integration/TEMPLATE.md). Use one row per thread or document version. For long discussions mark the exact message interval reviewed, the last settled question and the next message to inspect. Separate the user's proposal, the assistant's inference, actual tool output, later objection and last correction. A summary may locate a passage. Verify the original before relying on it.
+
+Search by question as well as project name. Begin with **seven first principles**, **the Thursday reading group**, **Care Under Pressure**, **the last credit**, **who wrote the terms**, **identity disambiguation** and **the right to refuse**. Search again for correction, withdrawal, counterexample, disagreement and abandoned alternatives. Inspect the turns on either side of a hit and any attached edition. Compare a conversation's proposed change with the eventual diff and tests. An instruction to implement something leaves implementation open until checked.
+
+For each source record its date range, exact version, retrieval scope, omissions and next search. For a site, distinguish the published view, source and underlying register. For Git, inspect active branches, unmerged proposals, issues, release notes, earlier fixes, deleted cases and relevant history separately. Inspect large files by stable line or page ranges. Check linked objects, submodules and external datasets before declaring them covered. Default-branch paths alone cannot exhaust these sources.
+
+Leave private names, conversation identifiers, raw transcripts, sensitive examples and restricted source locations outside GitHub. Give public claims independent support where available. Otherwise use an openly labeled invented case, an attributed interpretation suitable for release, or a private unresolved note. A new fictional case can demonstrate a logical possibility. It cannot establish what happened to a person.
+
+## Decide what earns a place
+
+| Kind | Required warrant | Destination |
+| --- | --- | --- |
+| Historical assertion | Verify the underlying passage, actor, action, date, status, later disposition and credible alternative. Trace copies to their common origin. | A cited case and [source note](SOURCES.md). |
+| Empirical or computational result | Record revision, inputs, comparator, denominator, failures and exact reproduction command. Preserve negative results. | An executable example with scope and regression test. |
+| Mathematical implication | State the hypotheses and conclusion. Test an empty case, a boundary and a counterexample with a premise removed. Check the Lean proof and axiom report. | A formal module, guide and ordinary-language interpretation. |
+| Philosophical claim or constitutional proposal | Identify the commitment doing the work, a rival account, the affected person, cost, authority and means of challenge. | Argument, dissent, proposed article or open question. |
+| Scene or proverb | Show the judgment it changes and the situation in which it would mislead. Check provenance and permissions. | A reading or exercise, with attribution where appropriate. |
+
+Give each proposition a stable ID, such as `CARE-001`. Record it once and link later uses. Two repositories repeating the same manuscript count as one source family. Keep incompatible accounts side by side until a discriminator is found. When a claim changes, retain its old wording and reason for revision, then follow its ID through the books, examples, tests and proofs. Check whether a corrected conclusion reached each place that depended on it.
+
+## Leave a usable checkpoint
+
+1. Choose a small range from the report. Four files is a starting suggestion. A single difficult page or theorem may occupy a session. Read the exact listed revision. Preserve time for a checkpoint.
+2. Write a short note under `integration/notes/` using [the template](integration/TEMPLATE.md). For a partial file leave the path open and give the next section in the note. Link the active note near the top of this roadmap so the next reader can find it.
+3. Add a tab-separated row to [reviews.tsv](integration/reviews.tsv) for each completed contiguous range with the same disposition. Positions are **one-based and inclusive** in that repository's recorded path list. Use the full revision and a relative path such as `notes/CARE-001.md`. Leave gaps open. Split rows when needed.
+4. Use `read` only after whole-file inspection, `excluded` for a justified scope decision and `blocked` for inaccessible material. A blocked note names a recovery action. Replace its row when resolved and preserve the explanation in Git. Reading a file never approves its claims.
+5. Run the checks below. Record commands, observed results, what was skipped and why. Commit the note, ranges and warranted changes together. If interrupted before a durable write, restart at the last committed checkpoint.
+
+```sh
+python3 integration/progress.py
+python3 -m unittest discover -s tests -v
+python3 inquiry.py
+bash formal/check.sh
+```
+
+The report validates ranges, revisions, overlapping entries and note locations. Human review must judge the notes. When refreshing a repository, preserve the old inventory and ledger together at a named Git revision. Compare by file content and dependencies, account for renames and removals, and remap reviewed paths explicitly before replacing the current rows. Never silently reuse a position from another version.
+
+## When is an edition complete?
+
+Report the denominator for each collection separately. Show paths read, exclusions with reasons, blocked paths and open paths. Separately count accessible threads and versions reviewed, partial ranges, missing histories, propositions by disposition and decisions reopened. An unknown total stays unknown. Even zero open paths cannot certify a complete conversation archive.
+
+Before calling an edition reviewed, account for every in-scope item at the stated cutoff, resolve or disclose every blocker, trace each adopted claim to evidence and a destination, and make known contradictions visible. Reserve “fully reviewed” for a bounded collection with no missing or blocked in-scope material. A later source can reopen any conclusion.
+
+Finally, give an unfamiliar case to readers who did not write the method. Compare the [review sheet](REVIEW.md) with ordinary practice under the same time limit. Record whether anyone found a consequential mistake soon enough to correct it, what the inquiry cost and who was still unheard. Let that result decide which procedures and prospective books deserve to grow.

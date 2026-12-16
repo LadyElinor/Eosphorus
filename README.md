@@ -9,6 +9,8 @@ The trouble begins when the town has to put a name against each hour before it k
 
 [Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Book III · The Anatomy of Power](book/III/README.md) · [Examine the proofs](formal/README.md)
 
+[Integration roadmap](ROADMAP.md) · [Review record template](integration/TEMPLATE.md)
+
 ## Preamble
 
 We begin with the fact that there is something it is like to be here. I know this of my own life from within. Much of yours reaches me through what you choose to share, what we do together and what I am able to notice. I can be wrong about you. I can also be given power to make my mistake consequential for you.
