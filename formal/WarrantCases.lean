@@ -37,4 +37,8 @@ example : opportunity hold 8 24 6 30 reply = false := by decide
 example : opportunity revised 9 24 6 30 reply = false := by decide
 example : passes hold ready (grant hold) 25 = true ∧ opportunity hold 9 25 6 30 reply = false := by decide
 
+example : passes notice {file notice with danger := false} (grant notice) 20 = false := by decide
+example : opportunity hold 9 24 0 24 reply = true := by decide
+example : opportunity hold 9 0 0 0 {reply with arrived := 0, answered := 0} = false := by decide
+
 end Eosphorus.WarrantCases

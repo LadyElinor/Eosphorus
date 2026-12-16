@@ -42,7 +42,8 @@ theorem exact_scope (p : Proposal) (f : File) (g : Grant) (now : Nat)
     (h : passes p f g now = true) :
     f.subject = p ∧ g.move = p.move ∧ InForce g.mandate p.act now := by
   simp only [passes, Bool.and_eq_true, decide_eq_true_eq, live_iff] at h
-  exact ⟨h.1.1.1.1.1.1.1, h.1.1.1.1.1.1.2, h.1.1.1.1.2⟩
+  obtain ⟨⟨⟨⟨⟨⟨subject, move⟩, valid⟩, _⟩, _⟩, _⟩, _⟩ := h
+  exact ⟨subject, move, valid⟩
 
 theorem different_revision (p : Proposal) (f : File) (g : Grant) (now : Nat)
     (different : g.mandate.act.revision ≠ p.act.revision) :
