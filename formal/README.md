@@ -103,3 +103,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.
 
 [Two appeals](URGENCY.md) gives necessary and sufficient conditions for one reviewer to finish two ready cases before their respective cutoffs.
+
+[Method choice](METHOD.md) characterizes when two averages coincide and bounds the earliest dispatch under a two-slot response rule.

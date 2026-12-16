@@ -144,3 +144,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CW-003](integration/notes/CW-003.md) compares the Commonwealth’s fictional Thursday plans. [What the courier could bring](cases/thursday.md) adds an invented third reader and a return journey inside a care shift. The calculations describe opportunities under stated assumptions.
 
 [CW-004](integration/notes/CW-004.md) compares the English and Chinese principles, civic vision and decision worksheet. The [two appeals](cases/holds.md) and their [timing test](formal/URGENCY.md) are fictional and mathematical additions respectively.
+
+[CW-005](integration/notes/CW-005.md) reproduces the Commonwealth’s eight P1.1 traces. The dialogue, three objection variants and Lean results are Eosphorus additions. The proposed charter supplies a standard for comparison. Its institutional safeguards remain untested here.

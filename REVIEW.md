@@ -96,3 +96,7 @@ In [the reading group](cases/thursday.md), keep the room fixed. Move the booking
 ## Who can preserve the alternative?
 
 In [the two branches](cases/holds.md), cut the extension to three minutes. Then restore it and let another group rely on the release time. Which change defeats the schedule? Which calls the keeper’s authority into question? What could Nora still challenge if she declines the room?
+
+## Was the question answered?
+
+In [the third place at the table](cases/denominator.md), change the order to scheduled yield. Then change only the invalid reading. Who can contest the order, amend the method or prevent dispatch? What would show the objection changed a decision before the deadline?

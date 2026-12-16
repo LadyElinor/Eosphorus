@@ -18,6 +18,8 @@ When an office seeks a voluntary contribution, preserve the help already owed on
 
 Publish the eligibility rule, exclusions, comparison group, decision threshold and origin of each important revision. Identify who chose the reviewers, who pays them, who can remove them and who serves after a recusal. Keep a protected route for sensitive evidence and a public account of the reasoning.
 
+When two methods answer different questions, ask for a case in which [their answers part company](../cases/denominator.md). Have the office say which answer the order calls for and why. Let the person affected challenge the choice of question itself. A reply that gives the number of the objection still owes an answer to its substance.
+
 **Test.** Rerun the decision under the strongest defensible alternative framing. Name the people who appear, disappear or change position.
 
 ## Article III · Commissions
