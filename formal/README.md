@@ -113,3 +113,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Distribution of delay](DELAY.md) shows why equal total lateness with fewer misses forces a tradeoff across matched jobs.
 
 [Checked names](NAMES.md) gives sufficient conditions for transferring a verified identity and constructs an alternative assignment when a whole group goes unchecked.
+
+[What a record can establish](INTAKE.md) characterizes answerable questions, exhibits a lost objection at every finite intake limit and connects a delivered hold to the dispatch proofs.

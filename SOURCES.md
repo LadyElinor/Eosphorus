@@ -154,3 +154,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CW-008](integration/notes/CW-008.md) compares the Commonwealth’s N1 and C1c schedules separately. The matched transitions, recalculated late slots, fictional discussion with Mara and [general argument](formal/DELAY.md) are Eosphorus additions.
 
 [GR-001](integration/notes/GR-001.md) reproduces GeometricReasoner’s cross-document grouping comparisons against editorial identifiers. Its separate naming scorer and wrong-name test prompted the [Stone correspondence](cases/names.md), six permutations and [proofs about checked names](formal/NAMES.md). The fictional case supplies no estimate of historical naming accuracy.
+
+[CW-009](integration/notes/CW-009.md) draws on the Commonwealth’s separate authority, commitment, integrity and remediation studies. [The two Thursdays](book/III/10-intake.md), the matched comparison across all correction budgets and [the record criterion](formal/INTAKE.md) are Eosphorus additions. Bea’s slip is fictional. The simulation raises an error to its caller and supplies no such durable receipt.

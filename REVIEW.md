@@ -116,3 +116,7 @@ In [the warning comparison](cases/delay.md), trace every change behind the net r
 ## Whose Thursday was it?
 
 In [the Stone correspondence](cases/names.md), verify one sender and then allow a shared account. Which conclusions survive? If the office withholds a name, who keeps the ride available? Trace one correction beyond the original file to the person who relied on it.
+
+## The objection that never reached the book
+
+Read [the two Thursdays](book/III/10-intake.md). Ask the office to demonstrate, with the review queue full, what evidence an attempted correction leaves with the sender, the reviewer and the dispatcher. Which instruction can still be stopped? Who bears the cost of stopping it? Who checks the outcome if the car has already gone?
