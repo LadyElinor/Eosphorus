@@ -101,3 +101,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
 
 [Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.
+
+[Two appeals](URGENCY.md) gives necessary and sufficient conditions for one reviewer to finish two ready cases before their respective cutoffs.

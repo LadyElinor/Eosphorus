@@ -92,3 +92,7 @@ Move [Ruth’s uninterrupted time](cases/afternoon.md) without changing its leng
 ## When the point is to meet
 
 In [the reading group](cases/thursday.md), keep the room fixed. Move the booking and add paid relief separately, then together. Who gains a choice and who supplies the time? Shorten the return window. Let the proposed helper decline. Which obligations remain even if the readers choose to meet somewhere else?
+
+## Who can preserve the alternative?
+
+In [the two branches](cases/holds.md), cut the extension to three minutes. Then restore it and let another group rely on the release time. Which change defeats the schedule? Which calls the keeper’s authority into question? What could Nora still challenge if she declines the room?

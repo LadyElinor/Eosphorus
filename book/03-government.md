@@ -40,6 +40,8 @@ Where the promised good requires people to meet, show one arrangement they can u
 
 Work backward from the opportunity at risk. Reserve time for notice, comprehension, objection, an answer from someone able to change the decision and delivery of the alternative. A late hearing may still establish responsibility and support repair. Keep a separate account of the opportunity it could no longer protect.
 
+Before promising a hearing to each person, put [both requests on the same clock](../cases/holds.md). Count the reviewer once. Give a credible warning the urgency the office gave its launch. Who can keep the alternative open during review, whose time does that take and who else might lose it? If the answer depends on borrowing another person’s place, bring that person into the account.
+
 **Test.** A registrar may extend enrollment until 11:30. Registration closes at noon. A review meeting at 11:45 is early by one clock and late by the other. Who could have preserved a place at 11:20?
 
 ## Article VI · Protection under disagreement
