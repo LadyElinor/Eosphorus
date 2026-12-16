@@ -112,3 +112,7 @@ In [the two clocks](cases/clocks.md), keep the scheduled jobs fixed. Count late 
 ## Who waited the second hour?
 
 In [the warning comparison](cases/delay.md), trace every change behind the net reduction of two late jobs. When would the second late slot cost more than the first? Who can revise the urgency judgment before the reservation closes? If a second worker could help, whose other work would that displace?
+
+## Whose Thursday was it?
+
+In [the Stone correspondence](cases/names.md), verify one sender and then allow a shared account. Which conclusions survive? If the office withholds a name, who keeps the ride available? Trace one correction beyond the original file to the person who relied on it.

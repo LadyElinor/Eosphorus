@@ -32,6 +32,12 @@ For a consequential claim, leave the following beside it.
 | What could undo it? | Strongest contrary account, alternative explanation, missing material, a finding that would change the judgment and a named reviewer. |
 | What depends on it? | Decisions, audiences and remaining opportunities for correction. Identify who bears the cost while the inquiry stays open. |
 
+### Who put the name on the file?
+
+Imagine that every reply has been matched to the right letter. Now move the names down one row and put the last name at the top. The correspondence still fits together beautifully. We have given each person somebody else’s promises.
+
+In [Whose Thursday was it?](../cases/names.md), ask what joins the writer to the words. If two accounts rely on the same directory to supply a name, test what remains when the directory is withdrawn. Keep track of people who appear only once. A person need never write a second letter to be owed an answer.
+
 ### Try withdrawing the strongest source
 
 Imagine three reports of one meeting. Two repeat a secretary's calendar. The third is a visitor log. Withdraw the calendar and both reports derived from it. The log may place someone in the building. The meeting, its participants, the words exchanged and their effect remain separate questions. A calendar can survive as evidence of intention even if the meeting was canceled.

@@ -152,3 +152,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CW-007](integration/notes/CW-007.md) reproduces the Commonwealth’s D1 comparison. The fixed roster audit, paired refusal variations, [timing bounds](formal/HORIZON.md) and Mara’s question about the reporting cutoff are Eosphorus additions.
 
 [CW-008](integration/notes/CW-008.md) compares the Commonwealth’s N1 and C1c schedules separately. The matched transitions, recalculated late slots, fictional discussion with Mara and [general argument](formal/DELAY.md) are Eosphorus additions.
+
+[GR-001](integration/notes/GR-001.md) reproduces GeometricReasoner’s cross-document grouping comparisons against editorial identifiers. Its separate naming scorer and wrong-name test prompted the [Stone correspondence](cases/names.md), six permutations and [proofs about checked names](formal/NAMES.md). The fictional case supplies no estimate of historical naming accuracy.

@@ -10,12 +10,13 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo GeometricReasoner --batch 60 --prefer guarded --prefer identity --prefer attribution --prefer context
+python3 integration/progress.py --repo unfinished-commonwealth --batch 60 --prefer authority --prefer integrity --prefer commitment --prefer review
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · GR-001.** [CW-008](integration/notes/CW-008.md) traced who gained and lost time. Run the GeometricReasoner batch above. Begin at positions 1–4, 39, 42, 45, 89–91, 98, 101 and 104. Can a system group mentions correctly while attributing them to the wrong person? Check missing names and abstentions with equal weight per person. Return to Commonwealth authority and integrity at CW-009, beginning at 31–34, 41, 54–56, 109–110 and 125–127.
+**Next · CW-009.** [GR-001](integration/notes/GR-001.md) separates grouping from naming. Return to [CW-008](integration/notes/CW-008.md) and Commonwealth authority and integrity at 31–34, 41, 54–56, 109–110 and 125–127. If a record identifies the wrong person, what prevents a validly logged decision from continuing under the wrong authority? Check correction, replay and outstanding obligations. Then resume GR-002 at 41, 46, 50–51, 96, 100 and 164 to test whether shared naming evidence defeats apparent independence.
+
 
 ## Accelerated review
 

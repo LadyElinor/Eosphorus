@@ -111,3 +111,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Timing at the reporting cutoff](HORIZON.md) distinguishes timely, missed and undecided obligations and bounds what a later observation could change.
 
 [Distribution of delay](DELAY.md) shows why equal total lateness with fewer misses forces a tradeoff across matched jobs.
+
+[Checked names](NAMES.md) gives sufficient conditions for transferring a verified identity and constructs an alternative assignment when a whole group goes unchecked.
