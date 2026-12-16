@@ -22,7 +22,7 @@ Eosphorus is a synthesis. Repeating a result here adds no independent witness to
 
 **The Commonplace · The Practice of Attention**, “The borrowed room,” the coat at the cleaner's and the closing discussion of Nora and Arthur. These supply literary tests of privacy, delivery and freely given goods. The [source inventory](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/sources/README.md) documents an earlier anthology and the relationship between *What Judgment Asks of Us*, *The Person at the Tap* and *The Covenant of Answerable Care*. The inventory and the later manuscript have different pagination.
 
-The [public index](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/sources/proverbs.tsv) gives readings of 120 sayings. The sixteen in this book are newly worded. These correspondences trace the ideas behind them. The earlier inventory supplies interpretations.
+The [public index](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/sources/proverbs.tsv) gives readings of 120 sayings. The sixteen in Book I are newly worded. These correspondences trace the ideas behind them. The earlier inventory supplies interpretations.
 
 | Earlier reading | Where it reappears | What remains open |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ In the [Thursday comparison](https://github.com/LadyElinor/unfinished-commonweal
 
 ### Answerable Care
 
-The [judgment rules](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/AnswerableCare/Judgment.lean#L116-L184) distinguish factual agreement, normative judgment and review with practical effect. The [handoff rules](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/AnswerableCare/Duty.lean#L152-L161) retain work when a transfer fails. The [voting example](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/AnswerableCare/Cases.lean#L61) separates evidence of a guide from evidence of privacy. The [audit](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/audit/Care_Under_Pressure.md) records counterexamples to earlier rules, including a challenge that could expire before examination. Our smaller model takes acceptance as given and does not reproduce the full review procedure.
+The [judgment rules](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/AnswerableCare/Judgment.lean#L116-L184) distinguish factual agreement, normative judgment and review with practical effect. The [handoff rules](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/AnswerableCare/Duty.lean#L152-L161) retain work when a transfer fails. The [voting example](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/AnswerableCare/Cases.lean#L61) separates evidence of a guide from evidence of privacy. The [audit](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4db12ebb48817fe58a17912d97be64e27d/audit/Care_Under_Pressure.md) records counterexamples to earlier rules, including a challenge that could expire before examination. Our Book I model takes acceptance as given and does not reproduce the full review procedure.
 
 ### Babalon
 
@@ -62,8 +62,41 @@ In the [last-credit trial](https://github.com/LadyElinor/BAB4L0N/blob/70aa0c4cf2
 
 The [prime-circle model](https://github.com/LadyElinor/Curvy/blob/213a7406d61bbf7e7caa22ab3bf8928842b76cf2/Curvy.lean#L27-L88) formalizes an Euler product for real part greater than one and shows that below every positive cutoff infinitely many distinct first frequencies of independent circles fail to be positive zero heights in the open critical strip. This is a methodological example. One exact agreement can coexist with a decisive failure on another prediction. No proposition about government is deduced from number theory.
 
-## What Eosphorus adds
+## What Book I adds
 
-This edition joins a philosophical argument for reciprocal justification, a distinction among three kinds of relationship, eight proposed articles, sixteen sayings, a historical inquiry, a finite scheduling experiment and a set of formal statements. Its central challenge is the change from a separate promise to each resident to a common plan for everyone. No claim of priority is made for the mathematics.
+Book I joins a philosophical argument for reciprocal justification, a distinction among three kinds of relationship, eight proposed articles, sixteen sayings, a historical inquiry, a finite scheduling experiment and a set of formal statements. Its central challenge is the change from a separate promise to each resident to a common plan for everyone. No claim of priority is made for the mathematics.
 
 The local proofs and tests can be rerun. They establish properties of the stated models. The [proposed independent review](REVIEW.md) would ask a different question about actual use. Whether these methods improve public decisions remains unanswered.
+
+## Book II
+
+[The Conditions of Freedom](book/II/README.md) draws on two related works. The Commonwealth itself draws on *The Commonplace*. Agreement between them is evidence of a shared line of thought. It cannot independently confirm an empirical claim.
+
+### From The Unfinished Commonwealth
+
+Links in this section point to the same revision used for Book I. The distinction between the proposed constitution, individual experiments and implemented proofs matters.
+
+| Source | Use and limit |
+| --- | --- |
+| [What the Commonwealth is for](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/WHAT_THE_COMMONWEALTH_IS_FOR.md#L1-L31) and [guiding principles II–XIII](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md#L27-L77) | The four questions about security, standing, time and association, the bell and a public means of beginning work together. We propose these as tests of a political commitment. Their sufficiency remains open. |
+| [The afternoon exercise](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/OUTCOMES_V1.md#L1-L13) | The two interruptions, 150 minutes available and longest stretch of 60. Ruth, the letters, the consolidated shift and the drawing class are fictional variations. |
+| [Continuity of responsibility](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md#L147-L149), [the ride](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/DECISION_AUTHORITY_AND_REVIEW.md#L185-L189) and [the Python review](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/examples/continuity_review.py#L17-L60) | Source of the four conditions, two desks, deadline and unequal lead times. The prose calls for checking at 6. The Python function can return monitor at 6 while the primary remains viable. Our [rule](formal/CONTINUITY.md) makes the check explicit whenever delivery remains unknown at the last backup start. The successor search if an office disappears remains outside our model. |
+| [Timing experiment](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/NEIGHBOR_TIMING_RESULTS.md#L5-L21) and [finite Lean comparison](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/Commonwealth/Neighbor.lean#L57-L58) | At 3/4 reliability, peer misses and total lateness are (4, 4) and (2, 4). The reported primary completion totals come from the experiment. Chapter III adds two ways to value the second slot. It leaves actual costs open. |
+| [Institutional habits](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/ROADMAP.md#L9-L12) | The proposal to study successors after recognition ends. The clerks are fictional. No result of this proposed trial is claimed. |
+| [Aquifer and future review](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md#L103-L115) and [independent evidence and findings](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/docs/MACHINE_INTELLIGENCE_COMMONWEALTH.md#L121-L141) | The mill, temporary stay, custody of evidence and independence of publication are constitutional proposals. Chapter IV separates six powers for examination. It offers no finding about any existing government. |
+
+### From The Commonplace · The Practice of Attention
+
+Page references follow the 232-page working manuscript consulted on 16 December 2026. These are literary cases and practices of attention. They suggest distinctions to test. The arguments here can be examined without the manuscript.
+
+| Reading | What changed here |
+| --- | --- |
+| “Who keeps the work,” p. 100 | A tenant can end calls while the refund remains due. In [the ride](book/II/02-ride.md) we vary phone consent alone. A stop survives repeated handoffs. The service and its review remain. |
+| “A generous employer” and “The second room,” pp. 205–206 | Compare what a worker would receive if the wages had already been paid. Preserve the date and substance of a challenge while protecting the person from unnecessary publication. |
+| “The pencil mark,” “Who has the van?” and “The fourth copy,” pp. 207–209 | Look for the same person returning under several entries, separate local knowledge from control of equipment, and try an appeal outside the contested chain of command. |
+| “Seven movements of attention,” p. 222, and the closing readings, pp. 224–229 | [The council exercise](book/II/05-council.md) follows the movement from awareness to communion. Its ending asks how much of another person's good we can know or arrange for them. |
+| “A good morning at each desk,” p. 226 | A repair worker and a key are each available at different hours. This led to the common dispatch test, its two-key counterexample and a question about who covers the queue while a clerk puts things right. |
+
+### What is new in this formalization?
+
+[Continuity.lean](formal/Continuity.lean) imports [Book I](formal/Eosphorus.lean). It connects the four transfer conditions to an actual change of owner, distinguishes successive tenures, proves preservation over finite chains, separates event time from recording time and tests the boundary of a fallback. The two Commonplace cases motivated further proofs about simultaneous access and the scope of a refusal. [Ride.lean](formal/Ride.lean) supplies explicit witnesses and counterexamples. These proofs concern the stated rules. Whether a real office should adopt them and whether it could honor them require separate arguments.

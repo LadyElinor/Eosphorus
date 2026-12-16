@@ -24,6 +24,16 @@ Choose one decision and a date. Put the case into words that a person living wit
 
 Record the disposition of each material objection separately. A person can be heard and still disagree. Retain dissent without demanding an endorsement. A later correction should say which sentence changed, why, who relied on it and which decisions need another look.
 
+## When the work changes hands
+
+Use the [ride](book/II/02-ride.md) to rehearse these questions. Leave private reasons out of the record whenever the answer does not depend on them.
+
+- **Refusal.** What did the person decline? What is still owed? Which channel, if any, remains open? Who may hear the account and who may publish it?
+- **Handoff.** Name the outgoing and incoming offices, precise task, fresh acceptance and grant. At what hour are all the means of starting available together? Who stays responsible if one is missing?
+- **Last useful hour.** Work backward from the original deadline for each route. Include the time to decide. Who will check the earlier cutoff even if the first plan still looks good?
+- **Time returned.** How much uninterrupted time was released? Who covered the work? Did the same person have to come back several times? Can a person who never came back still challenge the result?
+- **Correction.** Which independent person can retrieve the original dated objection and change the outcome? How will the office check whether the correction reached the places that relied on the error?
+
 ## A proposed independent test
 
 1. Have a curator outside the authoring group choose unfamiliar public cases, including a decision that worked, one with mistaken identity, one with a duplicated source and one with a serious unresolved objection. Freeze the records as of the decision date. Keep later events separate.

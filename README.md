@@ -1,13 +1,13 @@
 # Eosphorus
 
-**The Great Work · Book I**  
+**The Great Work · Books I and II**  
 *What may we ask of one another?*
 
 A town has two appointments and two people who need them. One needs the early hour, the other the late one. The town has enough time to serve both. It can also, with perfect sincerity, make two promises it cannot keep.
 
 The trouble begins when the town has to put a name against each hour before it knows who can come when.
 
-[Read the argument](cases/hearing.md#the-promise-made-twice) · [Begin with the book](book/01-attention.md) · [Examine the proofs](formal/README.md)
+[Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Examine the proofs](formal/README.md)
 
 ## Preamble
 
@@ -34,6 +34,19 @@ Our work includes learning where our own inquiry should end.
 | [Formal arguments](formal/README.md) | What follows from the assumptions? Which assumptions could a reader overturn? |
 | [Sources and limits](SOURCES.md) | Which prior results carry over, what is new here and what remains open? |
 
+## The second book
+
+[**The Conditions of Freedom**](book/II/README.md) opens with Ruth in her coat. A relief worker has come to give her an afternoon off. When the bell rings upstairs, they both answer it.
+
+| Reading | The question it takes up |
+| --- | --- |
+| I · [What a refusal costs](book/II/01-refusal.md) | Who could answer the bell if Ruth went out? Who could start an evening class? |
+| II · [Who owes the ride?](book/II/02-ride.md) | When can responsibility move? What happens when the rider asks the office to stop calling? |
+| III · [Who bears the wait?](book/II/03-waiting.md) | How can halving missed deadlines double the wait for the people still late? |
+| IV · [What we leave within reach](book/II/04-inheritance.md) | Who controls the record of a challenge? Which decisions will our successors still be able to change? |
+| V · [Questions at the council table](book/II/05-council.md) | What would we do at the last possible start? Whose ending did we write? |
+| [Continuity of responsibility](formal/CONTINUITY.md) | What survives a chain of transfers? Why can every desk agree to help and no hour work? |
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -51,10 +64,10 @@ The fictional hearing uses Python 3.11 or later and its standard library. The pr
 ```sh
 python3 inquiry.py
 python3 -m unittest discover -s tests -v
-lean -DwarningAsError=true formal/Eosphorus.lean
+bash formal/check.sh
 ```
 
-The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [Lean file](formal/Eosphorus.lean) contains 19 results, including counterexamples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite includes 19 [Book I results](formal/Eosphorus.lean), 21 [Book II results](formal/Continuity.lean) and 50 [ride examples](formal/Ride.lean). The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 ## How to disagree with us
 
@@ -62,4 +75,4 @@ Start with one sentence. Name the source, counterexample, omitted person or riva
 
 The [review sheet](REVIEW.md) is for readers working alone or in company. Our first unresolved challenge is to give an independent reader an unfamiliar decision and ask whether our method helps someone get a consequential mistake corrected before the last useful hour.
 
-*First working edition · 16 December 2026*
+*Working edition · 16 December 2026*

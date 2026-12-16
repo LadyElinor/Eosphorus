@@ -1,0 +1,44 @@
+# Book II · The Conditions of Freedom
+
+*Eosphorus · The Great Work*
+
+## The hour she meant to keep
+
+On the first Thursday that the town sent someone to take her place, Ruth put her coat on and sat down in it.
+
+She had meant to go out. She had put a little money in the pocket for the bus. The woman who had come to sit with her father was very kind. At the door she had asked Ruth to leave her phone on, just in case. Then the bell rang upstairs and they both went to answer it.
+
+At the end of the month a letter came from the town. Would Ruth take a few minutes to tell them how she had spent the afternoon they had given her?
+
+Give the letter to two readers. Ask one to answer it for Ruth. Ask the other to answer for the town. After a minute, ask them to exchange letters and cross out everything they had to invent.
+
+Ruth and her town are fictional. We will come back to her coat.
+
+## A difficulty left over from Book I
+
+In [the first book](../../README.md#the-first-book) we asked what warrants a belief, a claim on another person and an exercise of public power. Suppose an honest office can give a good account of all three. It sent a qualified person on time, under a legitimate commission, to carry out a public duty. What ground have we for saying that Ruth had an afternoon of her own?
+
+We will try four questions. They describe things worth protecting. They supply neither a complete account of freedom nor a procedure for ranking lives.
+
+| Condition | Ask the person | Ask the institution |
+| --- | --- | --- |
+| Security | What would you stand to lose by saying no? | Which necessities would remain within reach, and who would supply them? |
+| Standing | What can you still change about this decision? | Who can hear an objection, retrieve the evidence and act before the opportunity closes? |
+| Time of one's own | When could you put down the phone? | How long a stretch was genuinely released, and whose time made it possible? |
+| Association | What could you begin with others, and could you leave? | Who can initiate a project, obtain help and challenge the terms without a wealthy sponsor? |
+
+A person can have any three of these and miss the fourth. Someone with a secure income, a hearing and free evenings may still be forbidden to organize. Someone free to organize may spend every waking hour at work. A person with ample leisure and company may live entirely at the pleasure of a guardian whose decisions no one will examine. A worker with a right of appeal may lose her home while the appeal is heard.
+
+These examples make a case for asking the questions separately. They leave open what else belongs on the list. A person who cannot use any of the town's routes may have the most to teach us about the fifth question.
+
+## Readings
+
+1. [What a refusal costs](01-refusal.md) begins with the bell and ends with the right to propose something together.
+2. [Who owes the ride?](02-ride.md) follows one promise through two offices with different starting deadlines. The [Lean model](../../formal/CONTINUITY.md) makes the proposed rule precise.
+3. [Who bears the wait?](03-waiting.md) asks how an impressive improvement can concentrate harm, and what habits a measure teaches.
+4. [What we leave within reach](04-inheritance.md) follows the power to keep evidence, publish findings and leave a future generation able to change course.
+5. [Questions at the council table](05-council.md) offers a short sitting for a reading group and returns to Ruth.
+
+For a group reading, keep an empty space on the page for the question nobody in the room thought to ask.
+
+[Sources and limits](../../SOURCES.md#book-ii) · [Return to Eosphorus](../../README.md)
