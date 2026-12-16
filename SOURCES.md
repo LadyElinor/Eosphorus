@@ -146,3 +146,5 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 [CW-004](integration/notes/CW-004.md) compares the English and Chinese principles, civic vision and decision worksheet. The [two appeals](cases/holds.md) and their [timing test](formal/URGENCY.md) are fictional and mathematical additions respectively.
 
 [CW-005](integration/notes/CW-005.md) reproduces the Commonwealth’s eight P1.1 traces. The dialogue, three objection variants and Lean results are Eosphorus additions. The proposed charter supplies a standard for comparison. Its institutional safeguards remain untested here.
+
+[CW-006](integration/notes/CW-006.md) examines the Commonwealth’s P1.1 execution rule and two test suites. The ten delayed-order variations, the lease instruction in Book III and the [proposed dispatch check](formal/DISPATCH.md) are Eosphorus additions.

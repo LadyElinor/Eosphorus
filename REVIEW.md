@@ -100,3 +100,7 @@ In [the two branches](cases/holds.md), cut the extension to three minutes. Then 
 ## Was the question answered?
 
 In [the third place at the table](cases/denominator.md), change the order to scheduled yield. Then change only the invalid reading. Who can contest the order, amend the method or prevent dispatch? What would show the objection changed a decision before the deadline?
+
+## Who gets the last turn?
+
+In [the delayed order](cases/dispatch.md), swap only the stay and dispatch commands. Then let the reviewer arrive one slot later. Which office can still prevent release? If the order confirms the approved method, how much delay would renewed review impose? Who can challenge a clerk’s decision to treat a warning as routine?

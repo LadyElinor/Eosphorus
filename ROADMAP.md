@@ -15,7 +15,7 @@ python3 integration/progress.py --repo GeometricReasoner --limit 2
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CW-006.** [CW-005](integration/notes/CW-005.md) tested whether a recorded objection changes a wrong method. Read Unfinished Commonwealth positions 84, 275 and 277. Test a material correction or new observation after approval and before dispatch. Which actions invalidate the grant, which require a separate stay, and who can still act before the budget expires?
+**Next · CW-007.** [CW-006](integration/notes/CW-006.md) tested a warning after approval. Read Unfinished Commonwealth positions 101, 153, 154 and 282. Compare the two study clocks and the scheduler tests. When an office spends a turn learning the order, whose work advances, whose deadline passes and which conclusions survive a change of clock?
 
 **Resume instruction for a new session**
 

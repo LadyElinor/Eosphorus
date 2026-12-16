@@ -62,4 +62,12 @@ When the clerk goes back to the stop, he finds that somebody has written a quest
 
 [The rider who stopped coming](../../cases/correction.md) takes up the question. Try counting the decisions awaiting review before the treasurer receives the correction. An empty queue can mean the correction never reached the desk.
 
+## Between signature and dispatch
+
+Suppose the county has signed an instruction to surrender the depot lease. The treasurer receives the correction while the instruction is still waiting to go out. Mara asks the clerk to telephone the person who sends it.
+
+That call tests a power the distribution list cannot show. Can anyone still stop the instruction? Which change in the evidence requires another look, who decides whether this is such a change and whose word reaches the sending desk first?
+
+Try [giving the last turn](../../cases/dispatch.md) first to the reviewer and then to the sender. Keep the evidence, the signature and the time available the same. If the result changes, ask who sets the order of work. Put that office on the map of power.
+
 [Next · Who bears the consequences?](06-consequences.md)

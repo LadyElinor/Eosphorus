@@ -105,3 +105,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Two appeals](URGENCY.md) gives necessary and sufficient conditions for one reviewer to finish two ready cases before their respective cutoffs.
 
 [Method choice](METHOD.md) characterizes when two averages coincide and bounds the earliest dispatch under a two-slot response rule.
+
+[Before dispatch](DISPATCH.md) tests whether a delayed authorization or a lifted stay can revive an outdated clearance after new evidence arrives.
