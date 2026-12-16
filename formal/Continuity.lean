@@ -1,7 +1,7 @@
 import Eosphorus
 
 /-!
-Book II. Who owes the next call? We study an open task. The office answerable
+Book II. Who owes the ride? We study an open task. The office answerable
 for follow-up may lack power to perform it. Evidence is supplied by the caller.
 All times use one clock. Finish by the deadline, strictly before revocation.
 -/
@@ -350,6 +350,24 @@ theorem shared_dispatch (d : Duty) (o : Offer) (now : Nat)
   simp [capacity] at cap
   exact cap.2
 
+/-- One necessary key is gone before another can be obtained. Even with
+unlimited staff and a later deadline, no dispatch time works for this offer. -/
+theorem disjoint_windows (d : Duty) (o : Offer) (early late cut : Nat)
+    (needEarly : early ∈ d.needs) (needLate : late ∈ d.needs)
+    (ends : ∀ w ∈ o.resources.access, w.act = task d o.successor →
+      w.key = early → w.last ≤ cut)
+    (starts : ∀ w ∈ o.resources.access, w.act = task d o.successor →
+      w.key = late → cut < w.first) :
+    ∀ now, transfer d o now = d := by
+  intro now
+  have impossible : ¬ qualifies d o now = true := by
+    intro ok
+    obtain ⟨u, hu, au, ku, _, _, hi⟩ := shared_dispatch d o now ok early needEarly
+    obtain ⟨v, hv, av, kv, _, lo, _⟩ := shared_dispatch d o now ok late needLate
+    exact (Nat.not_lt_of_ge (Nat.le_trans hi (ends u hu au ku)))
+      (Nat.lt_of_lt_of_le (starts v hv av kv) lo)
+  simp [transfer, impossible]
+
 /-- A channel restriction affects contact. It is not withdrawal of service. -/
 def stopCalls (d : Duty) : Duty := { d with callsStopped := true }
 
@@ -398,6 +416,7 @@ theorem no_calls_after_handoffs (d : Duty) (xs : List (Offer × Nat)) (now : Nat
 end Eosphorus.Continuity
 
 #print axioms Eosphorus.Continuity.shared_dispatch
+#print axioms Eosphorus.Continuity.disjoint_windows
 #print axioms Eosphorus.Continuity.stop_commutes
 #print axioms Eosphorus.Continuity.refusal_keeps_review
 #print axioms Eosphorus.Continuity.chain_preserves_limits

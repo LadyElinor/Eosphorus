@@ -28,6 +28,7 @@ example : (Office.pass initial.work 2 true).owner = 2 ∧
     transfer initial { offer with resources := { ready with grant := none } } 5 = initial := by
   decide
 
+example : transfer initial offer 4 = initial := by decide
 example : acceptedDuty = { initial with
     work := { initial.work with owner := 2 }, serial := 1, since := 5 } := by decide
 example : transfer initial { offer with assent := none } 5 = initial := by decide
@@ -121,6 +122,21 @@ def otherKey : Access := { key with key := 12, first := 6 }
 example : qualifies twoKeys (withAccess [{ key with last := 5 }, otherKey]) 5 = false ∧
     qualifies twoKeys (withAccess [{ key with last := 5 }, otherKey]) 6 = false ∧
     qualifies twoKeys (withAccess [key, otherKey]) 6 = true := by decide
+
+-- All possible ticks, including ones outside the two tested above.
+example : ∀ t, transfer twoKeys (withAccess [{ key with last := 5 }, otherKey]) t =
+    twoKeys := by
+  apply disjoint_windows _ _ 11 12 5 (by decide) (by decide)
+  · intro w hw _ hk
+    simp only [withAccess, List.mem_cons, List.not_mem_nil, or_false] at hw
+    rcases hw with rfl | rfl
+    · exact Nat.le_refl _
+    · simp [otherKey, key] at hk
+  · intro w hw _ hk
+    simp only [withAccess, List.mem_cons, List.not_mem_nil, or_false] at hw
+    rcases hw with rfl | rfl
+    · simp [otherKey, key] at hk
+    · decide
 
 def regionPhone : PhoneConsent := ⟨trip, 5, 10⟩
 def quiet : Duty := transfer (stopCalls initial) offer 5
