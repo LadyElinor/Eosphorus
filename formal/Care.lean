@@ -123,6 +123,7 @@ structure Case where
   reviewDue : Nat
   reports : List Report
   ruling : Option Ruling
+  deriving DecidableEq
 
 def award (c : Case) : Award :=
   ⟨c.duty.matter, c.duty.revision, c.person, c.amount⟩
