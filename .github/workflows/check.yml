@@ -21,3 +21,12 @@ jobs:
           lean --version
           lean -DwarningAsError=true formal/Eosphorus.lean | tee "$RUNNER_TEMP/axioms"
           ! grep -w sorryAx "$RUNNER_TEMP/axioms"
+  examples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - run: python3 inquiry.py

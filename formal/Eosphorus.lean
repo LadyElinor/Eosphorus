@@ -169,3 +169,78 @@ end Eosphorus
 #print axioms Eosphorus.Office.continuity
 #print axioms Eosphorus.Office.successor_needs_authority
 #print axioms Eosphorus.Office.revoked_blocks
+
+namespace Eosphorus.Relations
+
+/-- Identifiers are supplied, never inferred from spelling. The verb is part
+of the claim. The formalism cannot tell whether a witness was accurate. -/
+structure Claim where
+  subject : Nat
+  verb : Nat
+  object : Nat
+  occasion : Nat
+  deriving DecidableEq
+
+/-- A ledger records which origin affirms or contests an exact claim.
+Different publications may have the same origin. -/
+abbrev Ledger := Claim → Nat → Bool → Prop
+
+def Clear (l : Ledger) (c : Claim) : Prop :=
+  (∃ root, l c root true) ∧ ¬ ∃ root, l c root false
+
+def TwoOrigins (l : Ledger) (c : Claim) : Prop :=
+  ∃ i j, l c i true ∧ l c j true ∧ i ≠ j
+
+def add (l : Ledger) (target : Claim) (origin : Nat) (side : Bool) : Ledger :=
+  fun c i b => l c i b ∨ (c = target ∧ i = origin ∧ b = side)
+
+theorem repeat_changes_nothing (l : Ledger) (c : Claim) (i : Nat)
+    (side : Bool) (already : l c i side) : add l c i side = l := by
+  funext d j b
+  apply propext
+  constructor
+  · rintro (old | ⟨rfl, rfl, rfl⟩)
+    · exact old
+    · exact already
+  · exact Or.inl
+
+theorem one_origin_is_insufficient (l : Ledger) (c : Claim) (root : Nat)
+    (common : ∀ i, l c i true → i = root) : ¬ TwoOrigins l c := by
+  rintro ⟨i, j, hi, hj, ne⟩
+  exact ne ((common i hi).trans (common j hj).symm)
+
+theorem objection_blocks_clearance (l : Ledger) (c : Claim) (i : Nat) :
+    ¬ Clear (add l c i false) c := by
+  intro cleared
+  exact cleared.2 ⟨i, Or.inr ⟨rfl, rfl, rfl⟩⟩
+
+/-- A concrete countermodel to silently replacing a verb, person or date. -/
+theorem evidence_does_not_transfer (a b : Claim) (different : a ≠ b) :
+    ∃ l : Ledger, Clear l a ∧ ¬ Clear l b := by
+  refine ⟨fun c i side => c = a ∧ i = 0 ∧ side = true, ?_, ?_⟩
+  · constructor
+    · exact ⟨0, rfl, rfl, rfl⟩
+    · rintro ⟨_, _, _, impossible⟩
+      cases impossible
+  · rintro ⟨⟨_, eq, _, _⟩, _⟩
+    exact different eq.symm
+
+/-- An identical file is compatible with opposite decisions about a mandate.
+This is a separation of inputs. It does not settle who should issue a grant. -/
+theorem clear_record_does_not_decide_authority
+    (l : Ledger) (c : Claim) (a : Office.Act) (now : Nat) (clear : Clear l c) :
+    ∃ live blocked : Office.Mandate, Clear l c ∧ Office.InForce live a now ∧
+       ¬ Office.InForce blocked a now := by
+  refine ⟨⟨a, now, now, none⟩, ⟨a, now, now, some now⟩, clear, ?_, ?_⟩
+  · refine ⟨rfl, Nat.le_refl _, Nat.le_refl _, ?_⟩
+    intro t impossible
+    cases impossible
+  · exact Office.revoked_blocks _ _ _ now rfl (Nat.le_refl _)
+
+end Eosphorus.Relations
+
+#print axioms Eosphorus.Relations.repeat_changes_nothing
+#print axioms Eosphorus.Relations.one_origin_is_insufficient
+#print axioms Eosphorus.Relations.objection_blocks_clearance
+#print axioms Eosphorus.Relations.evidence_does_not_transfer
+#print axioms Eosphorus.Relations.clear_record_does_not_decide_authority
