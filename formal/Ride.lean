@@ -52,10 +52,8 @@ example : transfer initial { offer with resources := { ready with
     grant := some ⟨permit, 6⟩ } } 5 = initial := by decide
 example : transfer initial { offer with resources := { ready with staff := none } }
     5 = initial := by decide
-example : transfer initial { offer with resources := { ready with staff :=
-    some { team with act := { trip with revision := 2 } } } } 5 = initial := by decide
-example : transfer initial { offer with resources := { ready with staff :=
-    some { team with confirmed := 6 } } } 5 = initial := by decide
+example : transfer initial { offer with resources := { ready with staff := some { team with act := { trip with revision := 2 } } } } 5 = initial := by decide
+example : transfer initial { offer with resources := { ready with staff := some { team with confirmed := 6 } } } 5 = initial := by decide
 example : transfer initial { offer with resources := withdrawn 5 } 5 = initial := by decide
 example : transfer initial { offer with resources := withdrawn 7 } 5 = initial := by decide
 
@@ -70,7 +68,7 @@ example : qualifies { initial with service := 0 } offer 5 = false := by decide
 -- A second office accepts the same work back. The first acceptance is stale.
 def back : Offer :=
   let a := task initial 1
-  ⟨1, some ⟨a, 2, 1, 6⟩, ⟨some ⟨⟨a, 6, 10, none⟩, 6⟩, some ⟨⟨a, 6, 10, none⟩⟩⟩⟩
+  ⟨1, some ⟨a, 2, 1, 6⟩, ⟨some ⟨⟨a, 6, 10, none⟩, 6⟩, some ⟨a, 6, 10, none⟩⟩⟩
 def returned : Duty := transfer acceptedDuty back 6
 example : returned.work = initial.work ∧ returned.serial = 2 ∧
     transfer returned offer 7 = returned := by decide
