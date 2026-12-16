@@ -21,5 +21,6 @@ cd AcccountableCare
 unset LEAN_PATH
 python3 --version
 lean --version
+export PYTHONNOUSERSITE=1
 export PYTHONPATH="$work/GeometricReasoner:$work/unfinished-commonwealth:$work/BAB4L0N"
 python3 bridges/check_opportunity.py
