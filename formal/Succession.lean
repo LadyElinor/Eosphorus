@@ -57,7 +57,7 @@ def serviceEvidence (s : Register) (now : Nat) (resources : Resources)
 theorem exact_tenure (s : Register) (now : Nat) (r : Resources)
     (o : Observation) (a : Approval) (ok : serviceEvidence s now r o a = true) :
     a.basis = o ∧ a.basis.tenure = s.duty.serial ∧ s.duty.since ≤ o.seen := by
-  simp only [readyNow, Bool.and_eq_true, decide_eq_true_eq] at ok
+  simp only [serviceEvidence, Bool.and_eq_true, decide_eq_true_eq] at ok
   obtain ⟨_, generation, fresh, _, _, _, same⟩ := ok.1
   exact ⟨same, (congrArg Observation.tenure same).trans generation, fresh⟩
 
