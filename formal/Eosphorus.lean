@@ -1,0 +1,171 @@
+import Std
+
+/-!
+Eosphorus, Book I. These results are implications within the definitions below.
+The model takes the histories, feasible acts and warrants as inputs. It has
+no oracle for the truth of a report, moral worth or legitimate government.
+-/
+set_option autoImplicit false
+namespace Eosphorus
+
+section Inquiry
+
+variable {H R Y A Q : Type}
+
+/-- A record may fail to distinguish histories with different private meanings. -/
+theorem no_decoder (record : H → R) (meaning : H → Y) (x y : H)
+    (same : record x = record y) (different : meaning x ≠ meaning y) :
+    ¬ ∃ read : R → Y, ∀ h, read (record h) = meaning h := by
+  rintro ⟨read, correct⟩
+  apply different
+  exact (correct x).symm.trans ((congrArg read same).trans (correct y))
+
+/-- A rule may vary with the public record. It cannot distinguish two worlds
+within a single record. This gives an exact test for a feasible response. -/
+theorem act_from_record_iff (record : H → R) (works : H → A → Prop) :
+    (∃ plan : R → A, ∀ h, works h (plan (record h))) ↔
+    (∀ r, ∃ a, ∀ h, record h = r → works h a) := by
+  constructor
+  · rintro ⟨plan, good⟩ r
+    refine ⟨plan r, ?_⟩
+    intro h eq
+    rw [← eq]
+    exact good h
+  · intro common
+    exact ⟨fun r => Classical.choose (common r),
+      fun h => Classical.choose_spec (common (record h)) h rfl⟩
+
+/-- H contains the possibilities compatible with one prior record.
+A history may produce several replies. After may include costs of asking. -/
+def Covers (reply : H → Q → Prop) (after : H → Q → A → Prop)
+    (plan : Q → A) : Prop :=
+  ∀ h q, reply h q → after h q (plan q)
+
+theorem inquiry_iff (reply : H → Q → Prop) (after : H → Q → A → Prop) :
+    (∃ plan, Covers reply after plan) ↔
+    (∀ q, ∃ a, ∀ h, reply h q → after h q a) := by
+  constructor
+  · rintro ⟨plan, good⟩ q
+    exact ⟨plan q, fun h => good h q⟩
+  · intro common
+    exact ⟨fun q => Classical.choose (common q),
+      fun h q => Classical.choose_spec (common q) h⟩
+
+/-- Even a costly or delayed refusal is covered, provided it adds no options.
+If the office creates a new option, this hypothesis deserves fresh scrutiny. -/
+theorem silence_bound (before : H → A → Prop) (reply : H → Q → Prop)
+    (after : H → Q → A → Prop) (silent : Q)
+    (possible : ∀ h, reply h silent)
+    (noNew : ∀ h a, after h silent a → before h a)
+    (guarantee : ∃ plan, Covers reply after plan) :
+    ∃ a, ∀ h, before h a := by
+  obtain ⟨plan, good⟩ := guarantee
+  exact ⟨plan silent, fun h => noNew h _ (good h silent (possible h))⟩
+
+/-- Adding a previously omitted history can destroy a common choice.
+Deleting a history cannot destroy an existing witness, with options fixed. -/
+theorem fewer_histories (works : H → A → Prop) (small large : H → Prop)
+    (included : ∀ h, small h → large h)
+    (witness : ∃ a, ∀ h, large h → works h a) :
+    ∃ a, ∀ h, small h → works h a := by
+  obtain ⟨a, ok⟩ := witness
+  exact ⟨a, fun h hs => ok h (included h hs)⟩
+
+end Inquiry
+
+namespace Room
+
+inductive Access where
+  | stairs | stepFree
+  deriving DecidableEq
+
+inductive Venue where
+  | upstairs | downstairs
+  deriving DecidableEq
+
+/-- The stairs user can reach either room. The other reader needs a level route. -/
+def fits (free : Bool) (h : Access) (v : Venue) : Prop :=
+  match v with
+  | .upstairs => h = .stairs
+  | .downstairs => free = true
+
+theorem privacy_with_access :
+    (¬ ∃ read : Unit → Access, ∀ h : Access, read () = h) ∧
+    (∃ v, ∀ h, fits true h v) := by
+  constructor
+  · exact no_decoder (fun _ : Access => ()) (fun h => h)
+      .stairs .stepFree rfl (by decide)
+  · exact ⟨.downstairs, fun _ => rfl⟩
+
+theorem lost_room : ¬ ∃ v, ∀ h, fits false h v := by
+  rintro ⟨v, good⟩
+  have h := good .stepFree
+  cases v <;> simp [fits] at h
+
+end Room
+
+namespace Office
+
+structure Act where
+  officer : Nat
+  matter : Nat
+  revision : Nat
+  deriving DecidableEq
+
+structure Mandate where
+  act : Act
+  start : Nat
+  last : Nat
+  revokedAt : Option Nat
+
+def InForce (m : Mandate) (a : Act) (now : Nat) : Prop :=
+  m.act = a ∧ m.start ≤ now ∧ now ≤ m.last ∧
+    ∀ t, m.revokedAt = some t → now < t
+
+/-- The owner is responsible for obtaining a response. The office may
+still need a separate mandate to perform the act under consideration. -/
+structure Work where
+  owner : Nat
+  due : Nat
+  objections : List Nat
+  losses : List Nat
+  deriving DecidableEq
+
+def pass (w : Work) (next : Nat) (accepted : Bool) : Work :=
+  if accepted then { w with owner := next } else w
+
+theorem refusal_keeps_owner (w : Work) (next : Nat) :
+    pass w next false = w := by rfl
+
+theorem continuity (w : Work) (next : Nat) (accepted : Bool) :
+    (pass w next accepted).due = w.due ∧
+    (pass w next accepted).objections = w.objections ∧
+    (pass w next accepted).losses = w.losses := by
+  cases accepted <;> exact ⟨rfl, rfl, rfl⟩
+
+theorem successor_needs_authority (m : Mandate) (w : Work) (a : Act)
+    (next now : Nat) (old : m.act.officer = w.owner) (different : next ≠ w.owner)
+    (takes : a.officer = (pass w next true).owner) : ¬ InForce m a now := by
+  intro valid
+  have eq : a.officer = next := takes
+  exact different (eq.symm.trans ((congrArg Act.officer valid.1).symm.trans old))
+
+theorem revoked_blocks (m : Mandate) (a : Act) (now t : Nat)
+    (revoked : m.revokedAt = some t) (past : t ≤ now) : ¬ InForce m a now := by
+  intro valid
+  exact (Nat.not_lt_of_ge past) (valid.2.2.2 t revoked)
+
+end Office
+end Eosphorus
+
+#print axioms Eosphorus.no_decoder
+#print axioms Eosphorus.act_from_record_iff
+#print axioms Eosphorus.inquiry_iff
+#print axioms Eosphorus.silence_bound
+#print axioms Eosphorus.fewer_histories
+#print axioms Eosphorus.Room.privacy_with_access
+#print axioms Eosphorus.Room.lost_room
+#print axioms Eosphorus.Office.refusal_keeps_owner
+#print axioms Eosphorus.Office.continuity
+#print axioms Eosphorus.Office.successor_needs_authority
+#print axioms Eosphorus.Office.revoked_blocks
