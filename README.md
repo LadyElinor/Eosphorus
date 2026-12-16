@@ -1,13 +1,13 @@
 # Eosphorus
 
-**The Great Work · Books I and II**  
+**The Great Work · Books I, II and III**  
 *What may we ask of one another?*
 
 A town has two appointments and two people who need them. One needs the early hour, the other the late one. The town has enough time to serve both. It can also, with perfect sincerity, make two promises it cannot keep.
 
 The trouble begins when the town has to put a name against each hour before it knows who can come when.
 
-[Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Examine the proofs](formal/README.md)
+[Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Book III · The Anatomy of Power](book/III/README.md) · [Examine the proofs](formal/README.md)
 
 ## Preamble
 
@@ -47,6 +47,19 @@ Our work includes learning where our own inquiry should end.
 | V · [Questions at the council table](book/II/05-council.md) | What would we do at the last possible start? Whose ending did we write? |
 | [Continuity of responsibility](formal/CONTINUITY.md) | What survives a chain of transfers? Why can every desk agree to help and no hour work? |
 
+## The third book
+
+[**The Anatomy of Power**](book/III/README.md) begins with two dates. A council votes on day 35. The depot lease expires on day 30. Mara, who needs the last bus home, asks the clerk when the decision will really be made.
+
+| Readings | Questions to carry into the hearing |
+| --- | --- |
+| I · [The first opportunity to help](book/III/01-opportunity.md) and II · [Who could have stopped it?](book/III/02-veto.md) | Which office could act first? Could anybody get around a refusal in time? |
+| III · [The inheritance of error](book/III/03-inheritance.md) and IV · [Who keeps the record?](book/III/04-custody.md) | How many observations support three judgments? What can a second copy save? |
+| V · [Who edits the verdict?](book/III/05-verdict.md) and VI · [Who bears the consequences?](book/III/06-consequences.md) | What did the public hear? Who can afford to wait for reimbursement? |
+| VII · [The symmetry of accountability](book/III/07-accountability.md) and VIII · [How much of the world have we examined?](book/III/08-coverage.md) | Whose explanation ended the inquiry? Who could never appear in the register? |
+| IX · [The commonwealth examines itself](book/III/09-inquiry.md) | What would we decide before opening the next envelope? |
+| [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -67,7 +80,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite includes 19 [Book I results](formal/Eosphorus.lean), 21 [Book II results](formal/Continuity.lean) and 50 [ride examples](formal/Ride.lean). The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 51 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean). Lean also checks 50 [ride](formal/Ride.lean) and 37 [depot](formal/Depot.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 ## How to disagree with us
 

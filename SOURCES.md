@@ -100,3 +100,25 @@ Page references follow the 232-page working manuscript consulted on 16 December 
 ### What is new in this formalization?
 
 [Continuity.lean](formal/Continuity.lean) imports [Book I](formal/Eosphorus.lean). It connects the four transfer conditions to an actual change of owner, distinguishes successive tenures, proves preservation over finite chains, separates event time from recording time and tests the boundary of a fallback. The two Commonplace cases motivated further proofs about simultaneous access and the scope of a refusal. [Ride.lean](formal/Ride.lean) supplies explicit witnesses and counterexamples. These proofs concern the stated rules. Whether a real office should adopt them and whether it could honor them require separate arguments.
+
+## Book III
+
+[The Anatomy of Power](book/III/README.md) draws on the Relay Atlas working collection, version 106, consulted on 16 December 2026. The relevant readings are “First opportunity to help,” “Who decides, and what remains owed?” (especially the sections on shared sources, archives and publication), and the coverage discussion in “Global power in the record.” They suggested questions and supplied leads. Readers can check the historical passages below against the public records without access to the working collection.
+
+### Three readings from public records
+
+| Reading and source | What it supports | Limit |
+| --- | --- | --- |
+| [I · Opportunity](book/III/01-opportunity.md) · Mexico, Comisión Nacional de los Derechos Humanos, [Recomendación 11/2026](https://www.cndh.org.mx/sites/default/files/documentos/2026-03/REC_2026_011.pdf#page=21), 27 February 2026, p. 21, ¶¶67–68, in Spanish | Receipt at the institute on 20 September 2024, comparison and storage in March 2025, report dated 19 March, and the Commission's assessment of delay. | The earlier receipt date alone cannot assign individual blame or establish what an earlier comparison would have revealed. |
+| [IV · Custody](book/III/04-custody.md) · NSW State Archives Collection, [NRS-21257, patient records](https://researchdata.edu.au/nrs-21257-patient-south-wales/2728398), description of day and evening books, 1973–79 | The Royal Commission's copies replace missing books in the collection. The catalogue is the source for this archival practice. | No inference about the accuracy of a particular entry, why a book went missing or any individual clinical outcome. |
+| [V · Publication](book/III/05-verdict.md) · Ford Presidential Library, Richard B. Cheney Files, box 8, [working copy](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0005/1561498.pdf#page=2), Roderick Hills memorandum of 4 June 1975, PDF p. 2 and preface §A, PDF p. 4. Compare the commission's [published preface §A, printed p. ix](https://www.aarclibrary.org/publib/church/rockcomm/pdf/RockComm_Preface.pdf#page=1) and [Chapter 18, printed p. 240](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/exhibits/intelligence/rockcomm_chap18_files.pdf#page=1). | A numbered list including a charge about dossiers appears in the working opening. The published opening speaks generally. The published chapter examines the subject. | Different versions establish a textual change. They leave authorship of individual marks, motives and the effect on readers unresolved. The three pages belong to one report's history. |
+
+### Inheritance and invention
+
+The fictional bus problem inherits the lost connection, common passenger count, six-day lead time, lease expiry on day 30 and vote on day 35 from the Atlas exercise. See also the Commonwealth's [study of inherited assumptions](https://github.com/LadyElinor/unfinished-commonwealth/blob/6ad7d3ffd2e051bb9d1112daf3d54887ec91e958/docs/INHERITED_ASSUMPTIONS.md). The projects share material. Agreement between them supplies no independent evidence of actual ridership.
+
+Mara, the route requirements, parts played by individual offices, receipt times, disputed notice, taxi fares and hearing are fictional. The office powers, proposed article on accountability and comparison of hearings are proposals. No trial with readers is reported.
+
+Chapter VIII borrows an observation about the Atlas's own coverage. In the version consulted, a location-label count for Libya was zero in the selected core index while a separate correspondence study concerned Libya. This concerns two different selections of records. The [ticket exercise](book/III/08-coverage.md) lets a reader reproduce the logical difficulty without the underlying collection. No prevalence or absence of events is inferred from the Atlas labels.
+
+[Power.lean](formal/Power.lean) builds on the earlier mandate, capacity and ledger definitions. [Depot.lean](formal/Depot.lean) supplies examples, including an office that receives a correction and reviews only one of two dependent decisions. The [proof guide](formal/POWER.md) identifies what is supplied to each theorem. None authenticates a historical record or justifies attributing intent.

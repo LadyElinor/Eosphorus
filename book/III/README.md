@@ -1,0 +1,52 @@
+# Book III · The Anatomy of Power
+
+*Eosphorus · The Great Work*
+
+## The woman who asked for a date
+
+On her way to the night shift Mara stopped at the council offices to ask when they would decide about the last bus.
+
+“The thirty-fifth day,” said the clerk. He gave her a copy of the agenda.
+
+She folded it into the pocket of her work shirt. She had already arranged to trade shifts with a friend. She wanted to tell the council about the short bus ride she used to take to the depot to catch the long one home.
+
+At the door she turned back.
+
+“What day do they give up the depot?”
+
+The clerk knew where to look. He found the lease and ran a finger down to the end of the page.
+
+“The thirtieth.”
+
+## What would an answer have to explain?
+
+In [Book I](../../README.md#the-first-book) we asked what warrants a belief and what entitles one person to act for another. In [Book II](../II/README.md) we followed an obligation from one office to the next. We gave it an owner and a deadline. We have yet to discover how a whole council can stand ready to hear a woman after the most useful decision has passed out of its hands.
+
+Mara's county is fictional. Its calendar comes from a [Relay Atlas exercise](../../SOURCES.md#book-iii). A temporary extension takes six days. Day 24 is the last possible start. The vote on day 35 can settle the future of the service. The county needs a separate decision to keep this particular depot available in the meantime.
+
+Read the chapters as variations on one problem. We change the available routes, the words on the notice and the way a passenger gets home. We identify the variations as we go. Three short readings from public records let us try the questions outside the county.
+
+Keep four questions separate even when the answers concern the same person.
+
+| Question | What would help us answer it? |
+| --- | --- |
+| What relationship can we document? | A dated act, its object and a record with a known origin. |
+| What difference did it make? | A mechanism, an alternative explanation and a comparison that could distinguish them. |
+| What did someone owe? | A defended duty, what the person could know and do in time, and the competing demands on them. |
+| What can still be put right? | A practical remedy, authority to provide it, the cost to others and evidence of what reached the person. |
+
+A clerk may have the best account of how the trouble arose, very little power to put it right and a strong duty to get the question before somebody who can.
+
+## Readings
+
+1. [The first opportunity to help](01-opportunity.md) · When did the office have a useful choice?
+2. [Who could have stopped it?](02-veto.md) · Which substitute would actually work?
+3. [The inheritance of error](03-inheritance.md) · How many observations are behind a consensus?
+4. [Who keeps the record?](04-custody.md) · What good is a second copy?
+5. [Who edits the verdict?](05-verdict.md) · How far did a qualification travel?
+6. [Who bears the consequences?](06-consequences.md) · Who can afford a refund?
+7. [The symmetry of accountability](07-accountability.md) · Where did the inquiry stop?
+8. [How much of the world have we examined?](08-coverage.md) · When is an empty count informative?
+9. [The commonwealth examines itself](09-inquiry.md) · Can an investigation survive a change of mind?
+
+[The Lean arguments and their limits](../../formal/POWER.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)

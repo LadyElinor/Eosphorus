@@ -1,0 +1,41 @@
+# VII · The symmetry of accountability
+
+[The Anatomy of Power](README.md)
+
+“Who put that sentence on the bus stop?”
+
+When the clerk says he did, the chair asks who gave him the wording. When the chair says she signed it on the advice of the planning office, the questioning ends.
+
+Why was the second answer so much more satisfactory than the first?
+
+## Where the inquiry stops
+
+Suppose the county removes the clerk from public duties pending review. He loses his evening allowance. The chair continues in office. The county pays for an adviser to help her answer questions. Mara must trade another shift if she wants to correct the minutes in person.
+
+Three people now bear different costs of establishing what happened. The difference deserves an account. It may be defensible. The clerk might have continuing access to the only copy of an important file. The adviser may be required to protect the interests of the county. Mara may prefer to speak for herself.
+
+Before accepting those explanations, ask what arrangements are available to each person. Could the file be protected without a loss of pay? Does the adviser also act for the chair personally? Can Mara submit a correction without losing a shift? Which of these arrangements have been offered, which accepted, which paid for and which are still out of reach?
+
+> Follow an instruction up the stairs as carefully as you followed it down.
+
+## A proposed article on accountability
+
+When reliance on instructions or advice matters to an official finding, trace who framed the question, supplied the facts, chose the adviser, received any qualifications, had power to depart from the advice and acted on it. Apply this inquiry at each level where the answer could change the finding. Give each person an opportunity to correct the account. State why the inquiry ends where it does.
+
+A subordinate can reasonably rely on an instruction. A chair can reasonably rely on advice. The office that requested the advice may have withheld the one timetable that would have changed it. Alternatively, the adviser may have received both timetables and warned the chair in writing. What record would distinguish the two?
+
+Symmetry here concerns the questions we are willing to ask. Responsibility varies with duty, knowledge, discretion, means and conduct. Being a supervisor supplies a reason to examine the supervision entrusted to that office. It takes more to establish a failure.
+
+## Try to disprove a favorite explanation
+
+One member suspects the clerk lost his allowance because he objected to the wording. Ask when the rota was drawn up. An earlier, unchanged rota showing the same reduction would weaken that explanation. A dated instruction linking the reduction to his objection would strengthen it. Either way we can still examine the cost to the clerk and whether he was heard.
+
+A second member sees a pattern of unequal treatment across the county. Before counting, choose comparable decisions. Match the authority to act, conduct, evidence, risk, hearing rules and period. Include a case in which somebody influential faced consequences and another in which a junior employee received effective protection. Record the cases that could not be matched and why. A collection chosen for striking failures gives us very little idea of their frequency.
+
+## The price of asking another question
+
+An endless inquiry can cost Mara her ride. Give the review to somebody outside the chain that approved the notice. Ask for a decision on protecting the lease by day 24, with an earlier start if the review itself needs time. Keep the inquiry into individual responsibility on its own calendar. Give its subjects a date for the next decision and a means to challenge interim burdens.
+
+The treasurer may have reason to preserve the depot long before anyone has reason to discipline the clerk.
+
+[Next · How much of the world have we examined?](08-coverage.md)
