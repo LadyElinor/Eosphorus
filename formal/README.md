@@ -1,12 +1,12 @@
 # What follows from the premises?
 
-[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage and the reach of a correction. All three books use Lean's standard library. From the repository root with Lean 4.19.0, run the complete suite.
+[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage and the reach of a correction. All three books use Lean's standard library. From the repository root with Lean 4.19.0 and Python 3.11 or later, run the complete suite.
 
 ```sh
 bash formal/check.sh
 ```
 
-For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each proof module prints the axiom dependencies of its named results. The two general existence arguments use classical choice. Some equality proofs use propositional extensionality and quotient soundness. The finite Python search constructs its answers by enumeration.
+For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each proof module prints the axiom dependencies of its named results. The general existence arguments and some later proofs, including the reservation results, use classical choice. Some equality proofs use propositional extensionality and quotient soundness. The finite Python search constructs its answers by enumeration.
 
 ## The problem of the same record
 
@@ -91,3 +91,5 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [Warning, protection and fault](WARRANTS.md) checks the scope of a proposal and the time left to act after an objection.
 
 [Correction and access](CORRECTION.md) checks permission to contact, evidence of timely access and the status of each decision that used an old version.
+
+[Reservation](RESERVATION.md) tests one shared hold against simultaneous claims to the same remainder. The suite includes two executable mutation probes.

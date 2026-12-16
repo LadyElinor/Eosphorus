@@ -15,7 +15,7 @@ python3 integration/progress.py --repo GeometricReasoner --limit 2
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CARE-005.** [CARE-004](integration/notes/CARE-004.md) examined correction, contact and usable access. Continue at Answerable Care positions 16–19. Compare the opportunity bridge with its Python check, inspect the mutation tests and follow a worked payment under pressure. Identify exactly which conclusions survive the translation between models.
+**Next · CARE-006.** [CARE-005](integration/notes/CARE-005.md) tested the opportunity comparison and the limits of payment approval. Read Answerable Care positions 23–28, beginning with the source guide and anchors. Check each source obligation against its cited principle, reading and proof. Separate proposed norms, proverbs and proven implications. Position 29 is complete.
 
 **Resume instruction for a new session**
 

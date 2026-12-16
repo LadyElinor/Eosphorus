@@ -44,4 +44,4 @@ A useful next step is to ask the receiving office for its dated register and com
 
 [Book III](../book/III/02-veto.md) asks whether one route can bypass a gatekeeper. Here the existence of a second route creates work for the decision maker. If we asked only whether a way through exists, we could stop at the first one. To explain a choice between them, we have to keep looking.
 
-The person is still owed forty at the end of this exercise. Nobody has sent it.
+The person is still owed forty at the end of this exercise. Nobody has sent it. [The second signature](reservation.md) follows the forty through competing approvals.

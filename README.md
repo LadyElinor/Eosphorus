@@ -72,6 +72,8 @@ Our work includes learning where our own inquiry should end.
 
 [The rider who stopped coming](cases/correction.md) asks how to correct a public error while respecting a refusal of calls. [The correction tests](formal/CORRECTION.md) distinguish permission, timely access and review.
 
+[The second signature](cases/reservation.md) asks what two payment desks must share. [The reservation proof](formal/RESERVATION.md) tests why separate registers can accept the same remainder twice.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -84,7 +86,7 @@ This small result leaves several questions unsettled. Asking may still help. The
 
 ## At the workbench
 
-The fictional hearing uses Python 3.11 or later and its standard library. The proofs use Lean 4.19.0 and its standard library. Each can be run separately from this directory.
+The fictional hearing uses Python 3.11 or later and its standard library. The proofs use Lean 4.19.0 and its standard library. The full proof check also uses Python for two mutation tests.
 
 ```sh
 python3 inquiry.py
@@ -92,7 +94,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 78 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean) and the [credit](formal/Care.lean), [selection](formal/Selection.lean) and [warrant](formal/Warrants.lean) extensions plus the [correction audit](formal/Correction.lean). Lean also checks 50 [ride](formal/Ride.lean), 37 [depot](formal/Depot.lean), 24 [credit](formal/CareCases.lean), 30 [selection](formal/SelectionCases.lean), 24 [warrant](formal/WarrantCases.lean) and 25 [correction](formal/CorrectionCases.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [tests](tests/test_inquiry.py) check source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The proof suite has 82 named results across [Book I](formal/Eosphorus.lean), [Book II](formal/Continuity.lean) and [Book III](formal/Power.lean), including a counterexample in [Depot.lean](formal/Depot.lean) and the [credit](formal/Care.lean), [selection](formal/Selection.lean) and [warrant](formal/Warrants.lean) extensions plus [correction](formal/Correction.lean) and [reservation](formal/Reservation.lean). Lean also checks 50 [ride](formal/Ride.lean), 37 [depot](formal/Depot.lean), 24 [credit](formal/CareCases.lean), 30 [selection](formal/SelectionCases.lean), 24 [warrant](formal/WarrantCases.lean), 25 [correction](formal/CorrectionCases.lean) and 19 [reservation](formal/ReservationCases.lean) examples. The [checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 ## How to disagree with us
 

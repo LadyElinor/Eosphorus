@@ -48,6 +48,8 @@ Give a warning, a protective measure and a finding of fault separate reasons. Ex
 
 An authorized office may reach a decision after a fair hearing while disagreement remains. Preserve the strongest objection in words its author could recognize, record the answer and specify what new evidence would reopen the matter. For every serious residual loss, name a responsible office, a next action, a due time and the evidence needed for closure. Keep the current owner until a capable successor accepts the work. Escalate overdue work without erasing its history.
 
+When several offices can act on one promise, give them a common way to see what has already been committed. Keep separate evidence of permission, reservation, execution and receipt. If the outcome is unknown, assign someone to trace the first attempt before repeating it and someone to protect the person who cannot wait.
+
 **Test.** A transfer arrives after the tenant loses the room. Mark the amount received. Who is responsible for assessing the loss of the room?
 
 [Book II follows an open duty through two offices](II/02-ride.md) and tests what happens if the successor loses the means to act.

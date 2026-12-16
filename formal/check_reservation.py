@@ -11,7 +11,7 @@ if not proofs or not examples or fixtures.count("import Reservation\n") != 1:
 source = ("import SelectionCases\n" + rules + "\nend Eosphorus.Reservation\n"
           + fixtures.split("import SelectionCases\n", 1)[1])
 checks = [
-    ("one hold", "held.isNone && eligible k r", "eligible k r",
+    ("one hold", "held.isNone && eligible k r", "(held.isNone || held.isSome) && eligible k r",
      "(batch key none [first,second]).length = 1"),
     ("approval scope", "g.choice = r.choice ∧", "",
      "accept key none {first with approval := second.approval} = none"),
@@ -24,5 +24,5 @@ with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "Probe.lean"
             path.write_text(body + f"\nexample : decide ({probe}) = {expected} := by decide\n"
                             + "end Eosphorus.ReservationCases\n")
-            subprocess.run(["lean", str(path)], check=True)
+            subprocess.run(["lean", "-DwarningAsError=true", str(path)], check=True)
         print(f"Detected changed outcome for {label}")
