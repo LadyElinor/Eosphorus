@@ -41,4 +41,4 @@ These examples make a case for asking the questions separately. They leave open 
 
 For a group reading, keep an empty space on the page for the question nobody in the room thought to ask.
 
-[Sources and limits](../../SOURCES.md#book-ii) · [Return to Eosphorus](../../README.md)
+[Sources and limits](../../SOURCES.md#book-ii) · [Continue to Book III](../III/README.md) · [Return to Eosphorus](../../README.md)

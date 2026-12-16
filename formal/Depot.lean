@@ -47,6 +47,11 @@ example : veto lease 24 routes 2 true = true := by decide
 example : veto lease 25 routes 2 true = false := by decide
 example : veto lease 20 [] 2 true = false := by decide
 
+-- Two absences can jointly block all routes even if neither alone is decisive.
+example : possible lease 20 (without routes 1) = true ∧
+    possible lease 20 (without routes 3) = true ∧
+    possible lease 20 (without (without routes 1) 3) = false := by decide
+
 -- Add a third route. Opening one day too late, relying on the wrong grant
 -- or still needing the treasurer each fails to supply a timely bypass.
 def outside : Route := ⟨4, [], 20, 6, fun _ => file 4 24 30⟩

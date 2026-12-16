@@ -1,6 +1,6 @@
 # What follows from the premises?
 
-[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. Both use Lean's standard library. From the repository root with Lean 4.19.0, run the complete suite.
+[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage and the reach of a correction. All three books use Lean's standard library. From the repository root with Lean 4.19.0, run the complete suite.
 
 ```sh
 bash formal/check.sh

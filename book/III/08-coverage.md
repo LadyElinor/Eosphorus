@@ -1,0 +1,47 @@
+# VIII · How much of the world have we examined?
+
+[The Anatomy of Power](README.md)
+
+The clerk is asked how many passengers complained after the feeder changed.
+
+“None,” he says, and turns the register around so Mara can see for herself.
+
+She recognizes the form. You have to enter the number printed on your ticket.
+
+## What the empty column means
+
+Suppose the register is perfectly kept. Everyone with a ticket who filed a complaint appears once. What does it tell us about complaints from people who could no longer board?
+
+Imagine two counties. In the first, nobody without a ticket complained. In the second, several workers without tickets wrote letters to the transport board. The clerk's ticket register looks exactly the same in both. An answer based on that register alone will be wrong in one county if it claims to settle whether those letters exist.
+
+Change the question to a particular ticket covered by the register. Under the assumption of complete and accurate entry for those tickets, the absence of a complaint is now informative. Many useful inquiries have a small, knowable boundary.
+
+The [coverage proof](../../formal/POWER.md#copies-and-coverage) constructs both possible histories for any one uncovered entry. Finding a gap elsewhere in the register would tell us very little about this particular ticket.
+
+> A zero belongs to the question that was counted.
+
+## Leave a record of the search
+
+Let the next clerk distinguish the following entries. More than one can apply to different parts of the same inquiry.
+
+| Entry | A reason to write it | What might change the answer? |
+| --- | --- | --- |
+| Unexamined | Nobody has looked through the board's correspondence. | An assigned search with a due date. |
+| Partly searched | The clerk checked email for June. Letters, calls and other months remain outside the search. | Other channels, dates, names or languages. |
+| No match in the stated scope | A reproducible search of the specified material returned no matching entry. | A different query, a corrected index or a challenge to completeness. |
+| Unavailable | The custodian confirms the file exists but access is restricted. | An authorized extract or an independent review of the restriction. |
+| Destruction documented | A disposal record identifies the relevant files and date. | A surviving copy or a dispute over what the disposal record covers. |
+| Contrary evidence | An entry conflicts with an account under consideration. | Evidence about identity, time, authenticity or the meaning of the entry. |
+| Claim refuted within stated bounds | A verified letter to the board defeats the claim that no one ever wrote to it about the change. | A challenge to the letter, its destination or its subject. |
+
+A file that disappears from a later export belongs on the list for investigation. Calling that disappearance a retraction would put words in somebody's mouth. Look for a dated withdrawal, the proposition it addresses and the reason given.
+
+For each search record the question, keeper, version, coverage dates, channels, language, terms, exclusions, access limits and date of inquiry. Leave enough for a second person to repeat the work. Keep sensitive material in its proper custody.
+
+## Turn the instrument round
+
+This exercise grew out of a difficulty in the [Relay Atlas itself](../../SOURCES.md#book-iii). A country could have no matching location label in one index and still have a correspondence study elsewhere in the same collection. Counting labels and searching the underlying records answer different questions.
+
+Run the test on this book. We have given Mara a name, a job, a voice and a place to stand. We have given the other passengers a few sentences. If the council adopts our preferred arrangement, which of them might have the best reason to challenge us?
+
+[Next · The commonwealth examines itself](09-inquiry.md)

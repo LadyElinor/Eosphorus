@@ -1,0 +1,63 @@
+# V · Who edits the verdict?
+
+[The Anatomy of Power](README.md)
+
+Mara finds the notice on her way to the night shift. She reads it twice.
+
+> Few people need the last bus.
+
+“I wonder who they asked.”
+
+In this variation on our fictional county's story we can put the question to the clerk. He takes down the file and finds the answer in the first paragraph of the report submitted to the transport board.
+
+> Few people ride the last bus under the present timetable.
+
+Mara reads this once. “Well, I could have told them that.”
+
+## The life of a sentence
+
+The clerk lays out the other papers in order.
+
+A board member has written “Few need it” in the margin of a draft. Another member has objected that the count was taken after the connecting service changed. The minutes record a vote to publish a short account. The chair has signed the proof of the notice Mara read.
+
+What can we say about the vote?
+
+We know a member proposed the shorter wording. We know the chair approved a notice that carried its sense. The minutes leave open whether the board ever saw the disputed sentence. We could ask for the copy attached to the motion. For the moment, the clerk has good grounds to ask for a correction and very little ground to say how each member voted on those words.
+
+Consider the objection too. Put it in an appendix and send the appendix only to members. The clerk can now show that the board preserved the dissent. What chance had Mara of learning that somebody in the room had asked her question?
+
+> A footnote left at the printer's cannot qualify the news.
+
+## Write it in the space available
+
+The chair has a serious objection. The county has one small panel at each stop. A notice that reproduces the whole dispute will be hard to read in poor light. People need room for the date of the meeting and a way to object. Every extra line costs them something.
+
+Give two readers twenty words each to correct the claim. Leave the meeting details in place. Here is one attempt.
+
+> Few ride under this timetable. We counted after the connection changed. We don't know how many need the bus.
+
+What remains uncertain even after the correction? The county might restore the connection and find very few takers. The case for spending money on it still needs to be made.
+
+## Read two openings and turn the page
+
+Consider a real editorial question. A [4 June 1975 memorandum and working copy](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0005/1561498.pdf#page=2) survive in the Ford Presidential Library. Turn to [PDF page 4](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0005/1561498.pdf#page=4). The Rockefeller Commission's working preface includes a numbered list of allegations. One concerns dossiers on American citizens.
+
+Read [section A of the published preface](https://www.aarclibrary.org/publib/church/rockcomm/pdf/RockComm_Preface.pdf#page=1). It gives a general account of the charges. The numbered list is absent from that opening. Stop here and write the strongest sentence those two pages permit.
+
+Now turn to [Chapter 18, printed page 240](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/exhibits/intelligence/rockcomm_chap18_files.pdf#page=1). The published report devotes a chapter to indices and files on American citizens. A reader of the opening encounters a different emphasis. A claim that the subject disappeared from the report would fail this simple check. The folder in which a marked copy survives tells us little by itself about who wrote a mark, whose proposal prevailed or why.
+
+## Who has the old copy?
+
+Now suppose the board agrees to the correction. The clerk replaces the notice and updates the website. The treasurer has already received the old wording in a printed brief. A council member has quoted it in a letter to residents.
+
+Give the clerk a slip of paper for each audience. On each write down where the sentence went, who can reach that audience again and what would tell us that the correction arrived. Give the clerk's correction a date, day 22. Let the treasurer's office acknowledge receipt on day 23. Ask next whether anyone reconsidered the recommendation in the brief.
+
+In the [worked example](../../formal/POWER.md#correction-and-review), that office relied on the original estimate twice. It reexamines the brief on day 24. The scheduling decision made on day 21 still awaits its own review. Even two decisions on one desk can be different destinations for a correction.
+
+The county treasurer can authorize an interim extension of the depot lease. Work must begin by day 24 to finish by day 30. Getting a corrected paper into the council packet for the vote on day 35 could still matter for the future of the service. Who will take it to the treasurer while there is a choice about the lease?
+
+When the clerk goes back to the stop, he finds that somebody has written a question below the new notice.
+
+*How are you going to ask the people who no longer come here?*
+
+[Next · Who bears the consequences?](06-consequences.md)

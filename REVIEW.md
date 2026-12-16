@@ -34,6 +34,20 @@ Use the [ride](book/II/02-ride.md) to rehearse these questions. Leave private re
 - **Time returned.** How much uninterrupted time was released? Who covered the work? Did the same person have to come back several times? Can a person who never came back still challenge the result?
 - **Correction.** Which independent person can retrieve the original dated objection and change the outcome? How will the office check whether the correction reached the places that relied on the error?
 
+## When several desks share a decision
+
+Try [the three envelopes](book/III/09-inquiry.md). Freeze each answer before admitting later material. Keep a separate line for a documented act, its possible effect, the duty at stake and the repair still available.
+
+| Check | Question that can change the finding |
+| --- | --- |
+| Opportunity | For each useful act, when did this office first have notice, authority and means together? What evidence could move that date earlier? |
+| Control | Which timely routes work? Remove the alleged gatekeeper through the last start. Which route survives? Could the person actually withhold what the route required? |
+| Dependence | Could the earlier rule have produced the measurement used to defend it? Compare a place or period where the rule differed. |
+| Custody and publication | Who kept a faithful copy? Who made an independent observation? Compare the submitted passage, proposed edit, approved text and version received. |
+| Accountability | Whose reliance on instructions was accepted? Trace the author, the facts supplied, the chance to challenge and the burdens borne during review. Include a comparable case that worked differently. |
+| Coverage | What was searched, when, in which language and under which identifiers? What was unavailable or outside the index? |
+| Repair | List each decision that relied on the disputed version. For each, record delivery of the correction, reconsideration, change of outcome and any loss still outstanding. |
+
 ## A proposed independent test
 
 1. Have a curator outside the authoring group choose unfamiliar public cases, including a decision that worked, one with mistaken identity, one with a duplicated source and one with a serious unresolved objection. Freeze the records as of the decision date. Keep later events separate.

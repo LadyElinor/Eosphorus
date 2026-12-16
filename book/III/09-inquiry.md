@@ -1,0 +1,55 @@
+# IX · The commonwealth examines itself
+
+[The Anatomy of Power](README.md)
+
+## A hearing in three envelopes
+
+Give the chair a clock and the clerk a sheet divided into four columns. Head them **What happened**, **What changed because of it**, **What was owed** and **What can still be done**. Appoint a reader who may interrupt whenever the council moves from one column to the next without giving a reason.
+
+Use the following fictional papers. Fold the page or let a second reader prepare the envelopes. Keep each answer before opening the next. Nobody needs to disclose a personal experience.
+
+### First envelope · Day 20
+
+The feeder now arrives ten minutes after the last bus. The driver records few boardings. Three recommendations cite the same count. The clerk can bring a funded six-day extension to the treasurer today. The transport board can do so tomorrow. The lease expires on day 30. The council votes on day 35.
+
+Give the hearing five minutes. Name the person who can preserve the option and the last start you would accept. Who has discretion to refuse? Which part of the answer depends on the completeness of the list of routes? Write a reason for extending the lease and the strongest reason for letting it expire. Record what each course would cost somebody else.
+
+Choose one further fact to seek. Tell the clerk what you will do if the answer fails to come in time.
+
+### Second envelope · Day 23
+
+The treasurer has received a correction. The count concerned passengers who boarded after the timetable changed. The public notice had described how many needed the bus. A worker points out that the complaint register requires a ticket number.
+
+An outside commissioner offers to take the application tomorrow. A copy of the commission is enclosed. The county treasurer must release the money.
+
+Revisit the four columns. Which statement should the town correct today? Which decisions relied on it? Does the commissioner give the county a way around the treasurer? Read the grant again with that last sentence removed and independent funds expressly supplied. Keep the two answers separate.
+
+Someone objects that the changed feeder now meets the early hospital shift. The shift workers have no representative in the room. Give a reader the task of making their strongest case. Say what the reader had to invent.
+
+### Third envelope · Day 25
+
+For this round suppose nobody started the extension. Yesterday the treasurer reconsidered the corrected brief. The separate decision about the work schedule still rests on the old estimate. The town offers to reimburse eighteen dollars of a twenty-dollar taxi fare. Mara has two dollars.
+
+A council member calls the case closed because the county accepted the correction. Another proposes dismissing the clerk.
+
+Find the evidence for either recommendation. What can an independent reviewer still change today? Name the office that can arrange a journey tonight, the person who must agree to supply it and the means of payment. Where the papers do not supply an answer, leave a question with an owner and a time to return. Do the same for the people whose earlier connection might be displaced.
+
+## How would we know if this hearing helped?
+
+Try the exercise again with a fresh group. Give one group the four columns and another the same time and papers with an ordinary blank minute sheet. Preserve their decisions before each disclosure. Ask an independent reader, unaware of which group used which method, to check whether they found the shared dependency, protected an option in time, avoided an unsupported accusation and left a workable plan for the next shift. Count the time spent and any unnecessary personal information requested.
+
+If the extra work consumes the last useful hour, shorten it. If both groups do equally well, ask what the columns added. The exercise is proposed here. We have no results from a trial with readers.
+
+## A line for the minutes
+
+At the end of the evening the clerk read aloud what he had written.
+
+“Mrs. Vale attended and spoke in favor of restoring the connection.”
+
+“I did,” said Mara. “Would you put down what I asked you first?”
+
+He thought back to the afternoon she came in with her work shirt on, and wrote that she had asked when the decision would be made.
+
+“And the other date,” she said.
+
+[Return to Book III](README.md) · [Check the arguments](../../formal/POWER.md) · [Review a decision](../../REVIEW.md)
