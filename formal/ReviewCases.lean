@@ -1,4 +1,4 @@
-import Eosphorus.Review
+import Review
 
 open Eosphorus.Review
 
