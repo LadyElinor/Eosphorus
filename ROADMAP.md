@@ -1,6 +1,6 @@
 # A roadmap for integrating Eosphorus
 
-*Working plan · 16 December 2026 · [Books I–III at the starting revision](https://github.com/LadyElinor/Eosphorus/tree/b1618053765793cc122c39b61c8ef6a45937183f)*
+*Working plan · 17 December 2026 · [Books I–III at the starting revision](https://github.com/LadyElinor/Eosphorus/tree/b1618053765793cc122c39b61c8ef6a45937183f)*
 
 A reader should be able to pick up the inquiry after a long interruption, find out why a sentence is there, and discover what might make us withdraw it. We will judge progress by the questions settled, corrected or responsibly left open. A project may contribute a single counterexample worth more than a chapter.
 
@@ -10,12 +10,13 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo EthicsCouncil --batch 64
+python3 integration/progress.py --repo Curvy --batch 64
+python3 integration/progress.py --repo RH-Compression --batch 64
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · EC-003.** [The engine checkpoint](integration/notes/EC-002.md) finds that `independent_signals` counts primary-family buckets, not demonstrated independent reasons; all sixteen replayed prompts reported 6–11 signals with no overlap warning, and cross-case expected-harm scores were not ordered by plausible severity. Finish [EthicsCouncil](https://github.com/LadyElinor/EthicsCouncil/tree/b496bc79fd6778afcefcf97dea26b32a8ce11fe0) at positions 129–136, exactly `run_regression_harness.py` through `weight_update_log_schema.json`. Inspect the benchmark ledger, expected results, harness and all three test files. Check what is truly asserted about overlap, expectations and report semantics; retain failures; and decide whether any field names or claims in Eosphorus need further narrowing. This is the source's final eight-path range at the pinned revision, not a claim about other branches, linked versions or private material.
+**Next · CU-RH-001.** [The completed EthicsCouncil checkpoint](integration/notes/EC-003.md) finds that its standalone harness can print a mismatch and still exit zero; its ordinary tests do not load the committed expected-output file; and its five-case ledger test asserts six Booleans rather than the ledger's full descriptions. Review one related fifty-path batch about computational and formal warrants: all six paths in [Curvy at `213a740`](https://github.com/LadyElinor/Curvy/tree/213a7406d61bbf7e7caa22ab3bf8928842b76cf2), positions 1–6, and all forty-four paths in [RH-Compression at `5fd17da`](https://github.com/LadyElinor/RH-Compression/tree/5fd17dab5b7ed0639b9a2239e7b0a8bf329fec89), positions 1–44. Start with both READMEs and manifests, then inspect certificates, benchmark inputs, negative controls, build receipts and Lean before/after pairs. Reproduce feasible checks at the pins. Ask when a computed contrast, build success or receipt warrants a mathematical claim, and preserve counterexamples where a green check proves only a narrower property. Keep the two repository denominators and dispositions separate.
 
 ## Accelerated review
 

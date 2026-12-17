@@ -108,6 +108,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Council scores and action](COUNCIL.md) keeps an aggregate finding separate from checked case evidence, detector lineage, unanswered objections and current authority. Equal scores do not transfer readiness for action, and different grouping keys need not denote different source families.
 
+[Regression gates](REGRESSION.md) keep successful process completion separate from clean comparisons. A zero exit code can coexist with a reported mismatch; the proposed narrow gate requires both supplied conditions and does not validate the baseline.
+
 [Review agreement and coverage](REVIEW.md) shows that matching labels can share an error and that a strong occurrence total can leave a person represented once entirely uncovered.
 
 [Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, and simulation repetition from field observation.

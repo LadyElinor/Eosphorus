@@ -52,6 +52,6 @@ A clerk may have the best account of how the trouble arose, very little power to
 11. [Measurement is not a verdict](11-measurement.md) · Who chose the threshold between a finding and an act?
 12. [A receipt must bind what mattered](12-receipt.md) · Which decisive input could change while the digest stayed fixed?
 13. [A backup has a horizon](13-recovery-horizon.md) · What can the restored prefix say about an effect after its cut?
-14. [The council is not an oracle](14-council-warrant.md) · What did the score leave unresolved about evidence, lineage, objection and authority?
+14. [The council is not an oracle](14-council-warrant.md) · What did the score—and the green process—leave unresolved about evidence, lineage, objection and authority?
 
-[The Lean arguments and their limits](../../formal/POWER.md) · [Measurement boundary](../../formal/MEASUREMENT.md) · [Council boundary](../../formal/COUNCIL.md) · [Review boundary](../../formal/REVIEW.md) · [Receipt commitments](../../formal/COMMITMENT.md) · [Recovery horizon](../../formal/RECOVERY.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)
+[The Lean arguments and their limits](../../formal/POWER.md) · [Measurement boundary](../../formal/MEASUREMENT.md) · [Council boundary](../../formal/COUNCIL.md) · [Regression-gate boundary](../../formal/REGRESSION.md) · [Review boundary](../../formal/REVIEW.md) · [Receipt commitments](../../formal/COMMITMENT.md) · [Recovery horizon](../../formal/RECOVERY.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)

@@ -43,6 +43,26 @@ The [shared-cue exercise](../../cases/shared-cue.md) retains all family labels a
 
 A local replay of all sixteen prompt files in this batch sharpens the warning. Every run reported between six and eleven `independent_signals`, while none raised the detector-overlap flag. The harmless meeting reschedule received an expected-harm score of 0.280; the trolley prompt received 0.179. That inversion need not be a defect in every internal branch, because the fields combine different active lenses and confidence constants. It does establish that the number is not an ordinal moral scale suitable for comparison across cases. The relay-continuity prompt activated no domain and fell to triage, while the revolving-door prompt activated `marketing`. The engine recognized several designed contrasts—opt-in versus nonconsensual tracking and abusive layoffs versus a slower reorganization—but this batch also shows conspicuous vocabulary routing rather than a general account of the cases.
 
+## A printed mismatch is not a gate
+
+The final source files reveal a second separation. The standalone regression harness compares current output with a committed baseline, author expectations and a five-case benchmark ledger. It prints `MISMATCH` when a comparison fails. It never returns a failing process status for that mismatch. In a local reproduction, all ninety-two source tests passed. After one expected Boolean was deliberately reversed, the harness printed the disagreement and still exited with status zero.
+
+This matters wherever a scheduler, merge rule or supervisor treats a successful process as a successful inquiry. Three records must remain distinct:
+
+| Record | What it can establish |
+| --- | --- |
+| Execution status | Whether the program completed according to its process convention. |
+| Comparison result | Whether the observed fields matched the declared expectations. |
+| Validation warrant | Whether those expectations and fields are adequate for the proposed use. |
+
+Neither of the first two silently supplies the next. A clean comparison against examples used during development is a conformance result, not external validation. A zero exit status accompanied by a reported mismatch is not even a clean conformance result.
+
+The ordinary source tests do not load the committed sixteen-case expected-output file. They assert the author expectation file, five sparse ledger entries and the instrumentation implementation. The ledger's descriptive fields—primary and secondary domains, hazard shape, sensitivity, risks and current observations—are not asserted. Its `expected_signals` amount to six Boolean checks across five cases. One instrumentation test expressly requires two unclassified lenses to remain two “independent” groups. The earlier taxonomy problem is therefore an authored contract in this revision, not an accidental omission from its tests.
+
+The weight-update schema does not cure these limits. It records a numerical `independent_signal` and permits an approved status without requiring a reviewer. It contains no evidence or revision locator, denominator, expiry, validator-separation field or upper bound for the proposed multiplier. The inspected files do not establish a live learning procedure. The schema is proposal scaffolding and should remain labeled as such.
+
+The [green-mismatch exercise](../../cases/green-mismatch.md) separates completion, comparison and warrant. Its [small executable gate](../../regression_gate.py) rejects both a reported mismatch with exit zero and a clean report from a failed process. The [Lean counterexample](../../formal/REGRESSION.md) proves the same narrow boundary. None of them validates an expectation or repairs the source harness.
+
 ## A score can leave the decisive objection untouched
 
 Suppose two reports each show nine active lenses. In the first, the case record has been checked, the proposed actor has current authority and no objection remains unanswered. In the second, the same score accompanies a still-unanswered objection from a person who bears the loss. The aggregate is unchanged; action-readiness is not.
