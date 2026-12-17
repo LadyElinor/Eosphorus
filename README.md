@@ -68,6 +68,7 @@ Our work includes learning where our own inquiry should end.
 | IX · [The commonwealth examines itself](book/III/09-inquiry.md) | What would we decide before opening the next envelope? |
 | X · [The objection that never reached the book](book/III/10-intake.md) | Would the register look any different if someone had tried to object? |
 | XI · [Measurement is not a verdict](book/III/11-measurement.md) | Who chose the threshold between an observed value and a consequential judgment? |
+| XII · [A receipt must bind what mattered](book/III/12-receipt.md) | Which decisive input could change while the receipt stayed the same? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
 ## Cases across the books
@@ -106,6 +107,8 @@ Our work includes learning where our own inquiry should end.
 
 [The dial and the placard](cases/verdict-gap.md) holds a measurement fixed while the assessment changes. [The formal boundary](formal/MEASUREMENT.md) keeps an observation from silently inheriting a verdict or warrant.
 
+[The receipt for the missing log](cases/missing-log.md) separates a named artifact, an adequate commitment and evidence from the population named in a conclusion. [The formal boundary](formal/COMMITMENT.md) shows why a shallow receipt and any number of simulation rows cannot silently supply those missing premises.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -126,7 +129,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy, report boundaries and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables and exercise five structural report counterexamples. The [formal suite](formal/README.md) contains **161 named results and 375 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises and receipt commitments. Thirty tests compare a finite search with direct enumeration across 2,304 small inquiry tables, exercise five structural report counterexamples and check seven commitment boundaries. The [formal suite](formal/README.md) contains **168 named results and 383 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -146,6 +149,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
+| Receipt commitments | [Decisive settings and reviewability](formal/Commitment.lean) | [Shallow digests and synthetic ledgers](formal/CommitmentCases.lean) |
 
 ## How to disagree with us
 
@@ -153,4 +157,4 @@ Start with one sentence. Name the source, counterexample, omitted person or riva
 
 The [review sheet](REVIEW.md) is for readers working alone or in company. Our first unresolved challenge is to give an independent reader an unfamiliar decision and ask whether our method helps someone get a consequential mistake corrected before the last useful hour.
 
-*Working edition · 16 December 2026*
+*Working edition · 17 December 2026*

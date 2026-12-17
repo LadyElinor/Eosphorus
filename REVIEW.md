@@ -105,6 +105,10 @@ Try [the two that came from the wrong page](cases/question-fit.md). Give the sam
 
 Try [the dial and the placard](cases/verdict-gap.md). Keep every finding fixed and change only the assessment. Who selected the threshold, comparison class and consequence? Now remove the warrant while preserving the measurement. Which statement remains publishable, which act must stop, and who owes a decision before the last useful hour? Treat a passed schema check as evidence of shape, not evidence that the behavior, source or interpretation is sound.
 
+## When the receipt cannot replay the claim
+
+Try [the receipt for the missing log](cases/missing-log.md). Change one nested threshold while holding the recorded digest fixed. Which comparison is no longer warranted? Resolve the named log but remove the generator, then restore the generator while keeping every retained row synthetic. Record shape, commitment, resolution and population fit on separate lines. A missing artifact is not thereby false; a simulation is not thereby useless. Name the narrower statement each retained artifact can still support, the owner and due time for recovery, and every decision that must reopen if the missing material appears.
+
 ## When the office saves time
 
 Move [Ruth’s uninterrupted time](cases/afternoon.md) without changing its length. Can she still make the class? Ask who supplied cover, which work went uncounted and what bound on missing hours would change the conclusion. Give the office a more favorable interpretation while keeping the caregiver’s testimony fixed. Which findings should change?

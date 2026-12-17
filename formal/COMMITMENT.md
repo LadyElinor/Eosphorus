@@ -1,0 +1,23 @@
+# What must a receipt remember?
+
+`Commitment.lean` models two settings that can change a run: a threshold and a budget. A shallow receipt keeps only an outer tag. A complete receipt keeps both settings. “Adequate” means that equal receipts force equality of the relevant configurations.
+
+| Result | What follows |
+| --- | --- |
+| `shallow_collision` | Two different configurations can receive the same shallow receipt. |
+| `shallow_not_adequate` | The shallow receipt cannot recover the configuration relevant to this model. |
+| `complete_is_adequate` | Recording both modeled settings is sufficient for this finite equality question. |
+| `adequate_recovers_configuration` | Any adequate commitment transfers receipt equality back to configuration equality. |
+| `locator_presence_does_not_imply_reviewable` | A named evidence location can be unavailable even when its label is present. |
+| `reviewable_requires_resolution` | Reviewability includes actual resolution of the reference. |
+| `simulations_alone_do_not_warrant_field` | No number of simulation rows supplies a field row. |
+
+The theorem does not require every receipt to disclose every setting. It requires the commitment to distinguish whatever settings matter to the claim being made. A cryptographic digest can serve that role only when its input contains those settings and a reviewer can obtain the committed material.
+
+The model does not authenticate a source, prove that a complete configuration is truthful, establish the collision resistance of a hash function, or show that a simulation is useless. Simulation can expose code paths and counterexamples. It cannot, without another argument, establish performance in a population or environment it did not observe.
+
+Run with the rest of the suite:
+
+```sh
+bash formal/check.sh
+```

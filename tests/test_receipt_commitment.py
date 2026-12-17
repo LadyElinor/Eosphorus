@@ -1,0 +1,49 @@
+import unittest
+
+from receipt_commitment import (
+    EvidenceReference,
+    recursive_config_digest,
+    reviewable,
+    shallow_config_digest,
+    warrants_field_claim,
+)
+
+
+class ReceiptCommitmentTests(unittest.TestCase):
+    def test_shallow_digest_omits_decisive_nested_setting(self):
+        first = {"analysis": {"threshold": 0.4}, "output": {"formats": ["json"]}}
+        second = {"analysis": {"threshold": 0.9}, "output": {"formats": ["json"]}}
+        self.assertEqual(shallow_config_digest(first), shallow_config_digest(second))
+
+    def test_recursive_digest_changes_with_nested_setting(self):
+        first = {"analysis": {"threshold": 0.4}, "output": {"formats": ["json"]}}
+        second = {"analysis": {"threshold": 0.9}, "output": {"formats": ["json"]}}
+        self.assertNotEqual(recursive_config_digest(first), recursive_config_digest(second))
+
+    def test_recursive_digest_ignores_mapping_insertion_order(self):
+        first = {"analysis": {"threshold": 0.4, "budget": 10}}
+        second = {"analysis": {"budget": 10, "threshold": 0.4}}
+        self.assertEqual(recursive_config_digest(first), recursive_config_digest(second))
+
+    def test_named_but_missing_log_is_not_reviewable(self):
+        reference = EvidenceReference("logs/run-1.json", False, True, "simulation")
+        self.assertFalse(reviewable(reference))
+
+    def test_available_but_irrelevant_item_is_not_reviewable(self):
+        reference = EvidenceReference("logs/run-2.json", True, False, "field")
+        self.assertFalse(reviewable(reference))
+
+    def test_simulation_repetition_does_not_create_field_evidence(self):
+        references = [
+            EvidenceReference(f"sim/{index}", True, True, "simulation")
+            for index in range(1200)
+        ]
+        self.assertFalse(warrants_field_claim(references))
+
+    def test_resolved_relevant_field_reference_can_meet_structural_gate(self):
+        references = [EvidenceReference("field/1", True, True, "field")]
+        self.assertTrue(warrants_field_claim(references))
+
+
+if __name__ == "__main__":
+    unittest.main()

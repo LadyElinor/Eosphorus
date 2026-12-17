@@ -1,0 +1,92 @@
+namespace Eosphorus.Commitment
+
+/-- Two settings that may change the meaning of a run. -/
+structure Configuration where
+  threshold : Nat
+  budget : Nat
+deriving DecidableEq, Repr
+
+/-- A deliberately weak receipt records only an outer tag.  A complete receipt
+records both settings in this finite model. -/
+inductive Receipt where
+  | shallow (outerTag : Nat)
+  | complete (threshold budget : Nat)
+deriving DecidableEq, Repr
+
+def shallowCommit (_ : Configuration) : Receipt := .shallow 1
+
+def completeCommit (config : Configuration) : Receipt :=
+  .complete config.threshold config.budget
+
+/-- A commitment is adequate for these settings when equal receipts force the
+underlying configurations to be equal. -/
+def Adequate (commit : Configuration → Receipt) : Prop :=
+  ∀ first second, commit first = commit second → first = second
+
+theorem shallow_collision :
+    ∃ first second : Configuration,
+      first ≠ second ∧ shallowCommit first = shallowCommit second := by
+  exact ⟨⟨1, 10⟩, ⟨2, 10⟩, by decide, rfl⟩
+
+theorem shallow_not_adequate : ¬ Adequate shallowCommit := by
+  intro adequate
+  have different : (⟨1, 10⟩ : Configuration) ≠ ⟨2, 10⟩ := by decide
+  exact different (adequate _ _ rfl)
+
+theorem complete_is_adequate : Adequate completeCommit := by
+  intro first second same
+  cases first with
+  | mk firstThreshold firstBudget =>
+    cases second with
+    | mk secondThreshold secondBudget =>
+      simp [completeCommit] at same
+      exact same
+
+theorem adequate_recovers_configuration {commit : Configuration → Receipt}
+    (adequate : Adequate commit) {first second : Configuration}
+    (same : commit first = commit second) : first = second :=
+  adequate first second same
+
+/-- A locator can be present without making the referenced item available or
+relevant to the proposition under review. -/
+structure EvidenceReference where
+  locator : Nat
+  resolvable : Bool
+  relevant : Bool
+deriving DecidableEq, Repr
+
+def Reviewable (reference : EvidenceReference) : Prop :=
+  reference.resolvable = true ∧ reference.relevant = true
+
+theorem locator_presence_does_not_imply_reviewable :
+    ∃ reference : EvidenceReference,
+      reference.locator = 7 ∧ ¬ Reviewable reference := by
+  exact ⟨⟨7, false, true⟩, rfl, by decide⟩
+
+theorem reviewable_requires_resolution {reference : EvidenceReference}
+    (reviewable : Reviewable reference) : reference.resolvable = true :=
+  reviewable.1
+
+/-- Repetition inside a simulation does not turn a batch into a field
+observation.  Simulations can still test code and logical consequences. -/
+structure EvidenceBatch where
+  simulationRows : Nat
+  fieldRows : Nat
+deriving DecidableEq, Repr
+
+def WarrantsFieldClaim (batch : EvidenceBatch) : Prop :=
+  batch.fieldRows > 0
+
+theorem simulations_alone_do_not_warrant_field (rows : Nat) :
+    ¬ WarrantsFieldClaim ⟨rows, 0⟩ := by
+  simp [WarrantsFieldClaim]
+
+#print axioms shallow_collision
+#print axioms shallow_not_adequate
+#print axioms complete_is_adequate
+#print axioms adequate_recovers_configuration
+#print axioms locator_presence_does_not_imply_reviewable
+#print axioms reviewable_requires_resolution
+#print axioms simulations_alone_do_not_warrant_field
+
+end Eosphorus.Commitment

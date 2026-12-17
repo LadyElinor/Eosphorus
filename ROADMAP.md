@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo SOPHRON-CER --batch 64 --prefer Reasoning --prefer schema --prefer raw
+python3 integration/progress.py --repo unfinished-commonwealth --batch 64 --prefer docs --prefer tests --prefer lean
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · SOPH-002.** [Measurement and assessment](integration/notes/SOPH-001.md) · [Question fit](integration/notes/BA-002.md) · [Inventory audit](integration/notes/MAP-001.md). Finish the 58 open paths in the inventoried SOPHRON-CER descendant `1daf28f9dbc9abecc532a80bd411fa21e827443d`, beginning with positions 1–2, 4–6, 14–36, 42–44, 46–52, 57, 67–70, 73–78, 80–81, 86–87, 89–90 and 97–99. Read raw campaigns with their schemas and checker outputs; preserve gate, advisory and skipped dispositions. The linked ancestor `cee2249709eb77f591cb0738b16c8b8c606d88dd` is separately complete at 42/42 and must not be recounted in the original inventory.
+**Next · CW-007.** [Receipt commitments](integration/notes/SOPH-002.md) · [Measurement and assessment](integration/notes/SOPH-001.md) · [Question fit](integration/notes/BA-002.md). Return to the pinned Unfinished Commonwealth revision `d8dd2df34473b8ea82deda175aa82c27d708c990`. Inspect the 64 candidates printed by the command above: documentation positions 107, 111–123, 131–136, 141–143, 149, 152, 155, 157–162; formal positions 207–210, 212 and 214; test data 240–246, 248 and 250; tests 252, 255–259, 264–266, 268–274, 276, 281 and 284–285; then `ROADMAP.md` at 13 and `commonwealth/report.py` at 91. Compare the production-readiness claims with the preserved baselines, authority boundaries, UID isolation, backup/recovery and procedure replay. The inventoried SOPHRON descendant is complete at 99/99 and its linked ancestor at 42/42; do not reopen either merely because a later source repeats their vocabulary.
 
 ## Accelerated review
 
