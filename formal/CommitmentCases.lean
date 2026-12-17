@@ -32,10 +32,16 @@ example : ArtifactClosed [1, 2, 3] [packagedTest] := by
   simp [packagedTest] at required
   subst edge
   simp
-example : DeclaredRecordClosed [1] [irrelevantReason] := by decide
-example : ¬ SemanticallyAdequate [1] [irrelevantReason] := by decide
-example : SemanticallyAdequate [1] [fittedReason] := by decide
-example : ¬ InventoryExact [1] [1, 2] := by decide
-example : InventoryExact [1, 2] [2, 1] := by decide
+example : DeclaredRecordClosed [1] [irrelevantReason] := by
+  simp [DeclaredRecordClosed, irrelevantReason]
+example : ¬ SemanticallyAdequate [1] [irrelevantReason] := by
+  simp [SemanticallyAdequate, irrelevantReason]
+example : SemanticallyAdequate [1] [fittedReason] := by
+  simp [SemanticallyAdequate, fittedReason]
+example : ¬ InventoryExact [1] [1, 2] := by
+  simp [InventoryExact]
+example : InventoryExact [1, 2] [2, 1] := by
+  intro item
+  simp [or_comm]
 
 end Eosphorus.CommitmentCases

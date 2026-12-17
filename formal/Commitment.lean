@@ -148,7 +148,9 @@ theorem structural_closure_does_not_imply_semantic_adequacy :
     ∃ inventory receipts,
       DeclaredRecordClosed inventory receipts ∧
       ¬ SemanticallyAdequate inventory receipts := by
-  exact ⟨[1], [⟨1, true, false⟩], by decide, by decide⟩
+  refine ⟨[1], [⟨1, true, false⟩], ?_, ?_⟩
+  · simp [DeclaredRecordClosed]
+  · simp [SemanticallyAdequate]
 
 /-- A record can cover its entire declared inventory while that declaration
 omits an item in a separately supplied account of the actual world. -/
@@ -156,7 +158,9 @@ theorem declared_closure_does_not_imply_inventory_exactness :
     ∃ declared actual receipts,
       DeclaredRecordClosed declared receipts ∧
       ¬ InventoryExact declared actual := by
-  exact ⟨[1], [1, 2], [⟨1, true, true⟩], by decide, by decide⟩
+  refine ⟨[1], [1, 2], [⟨1, true, true⟩], ?_, ?_⟩
+  · simp [DeclaredRecordClosed]
+  · simp [InventoryExact]
 
 theorem semantic_adequacy_implies_declared_closure
     {inventory : List Nat} {receipts : List DecisionReceipt}
