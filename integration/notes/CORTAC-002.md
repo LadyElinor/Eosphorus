@@ -165,6 +165,22 @@ workspace, so `formal/check.sh` stopped at `lean: command not found`; no local
 proof result is claimed. The branch-hosted Lean job must supply that check
 before `main` moves.
 
+The first hosted candidate exposed an elaboration error in the legacy Lean
+example: `decide` did not synthesize a decision procedure after the contract
+predicates were unfolded. [Run 195](https://github.com/LadyElinor/Eosphorus/actions/runs/50164863918)
+therefore failed the formal job while its examples job passed. The proof was
+made explicit with `simp`; no proposition or contract field changed.
+
+Branch [run 196](https://github.com/LadyElinor/Eosphorus/actions/runs/50165222049)
+then checked out exact corrected commit
+`00cc164de43fd0f6b593e6971b1f3f8a5989f045` and passed both jobs. The examples
+job ran all 99 tests and the direct examples. The formal job installed Lean
+4.19.0, compiled the full suite with warnings as errors, printed the axiom
+dependencies of all seven new results and found no `sorryAx`. GitHub's
+comparison against the recorded starting revision showed two commits, no
+divergence and exactly the fourteen intended paths. This later note-only commit
+must pass the same two jobs before `main` moves.
+
 ## Next exact checkpoint
 
 **CORTAC-003 · final fifty-seven paths.** At the same fixed CORTAC revision,
