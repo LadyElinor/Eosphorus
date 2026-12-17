@@ -91,7 +91,7 @@ theorem recovery_point_gap (s : Store) :
     ¬ ∃ read : Store → Bool, ∀ h : PossibleHistory,
       read (recoveryPoint h) = effectAfterCut h := by
   exact Eosphorus.no_decoder recoveryPoint effectAfterCut
-    ⟨s, false⟩ ⟨s, true⟩ rfl (by decide)
+    ⟨s, false⟩ ⟨s, true⟩ rfl (by simp [effectAfterCut])
 
 /-- Retiring the old generation answers the authority question without
 pretending to answer the historical question after the cut. -/
