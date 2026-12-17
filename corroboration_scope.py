@@ -5,8 +5,10 @@ boundaries that a verifier must not erase: an independent observation may be
 irrelevant to the claim; a proposer-controlled selector needs both current
 authority and independent validation before it receives high confidence; and
 an unverifiable or scope-limited result cannot silently become authorization.
-It also refuses to turn missing lineage into positive independence or a
-missing confidence bound into satisfaction of a quantitative threshold.
+It also refuses to turn missing lineage into positive independence, a missing
+confidence bound into satisfaction of a quantitative threshold, payload
+integrity into a receipt for an unbound proposition, or a bare confirmation
+into approval for an unbound act.
 """
 
 from dataclasses import dataclass
@@ -64,6 +66,52 @@ def warrants_independence(assessment: LineageAssessment) -> bool:
     return (
         assessment.external_independence_witness
         and assessment.no_detected_overlap
+    )
+
+
+@dataclass(frozen=True)
+class ReceiptBinding:
+    """Fields needed before an intact payload can warrant a transfer.
+
+    ``payload_bound`` may come from a hash or signature check. The other
+    fields are separate premises: the receipt must identify the proposition it
+    answers and the run, case or decision context in which the answer belongs.
+    This model does not perform any cryptographic or provenance check itself.
+    """
+
+    payload_bound: bool
+    proposition_bound: bool
+    context_bound: bool
+
+
+def warrants_receipt_transfer(binding: ReceiptBinding) -> bool:
+    """Require integrity, proposition fit and context binding together."""
+
+    return (
+        binding.payload_bound
+        and binding.proposition_bound
+        and binding.context_bound
+    )
+
+
+@dataclass(frozen=True)
+class ApprovalBinding:
+    """A confirmation and the three relations needed to fit it to an act."""
+
+    confirmed: bool
+    gate_bound: bool
+    action_bound: bool
+    target_bound: bool
+
+
+def warrants_action_approval(binding: ApprovalBinding) -> bool:
+    """A confirmed Boolean alone does not identify what was approved."""
+
+    return (
+        binding.confirmed
+        and binding.gate_bound
+        and binding.action_bound
+        and binding.target_bound
     )
 
 
@@ -131,4 +179,6 @@ if __name__ == "__main__":
     assert not quantitative_threshold_warrant(
         validated=True, lower_bound=None, threshold=0.8
     )
+    assert not warrants_receipt_transfer(ReceiptBinding(True, True, False))
+    assert not warrants_action_approval(ApprovalBinding(True, False, False, False))
     print("corroboration-scope checks passed")

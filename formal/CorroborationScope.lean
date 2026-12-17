@@ -34,6 +34,40 @@ theorem independence_requires_external_witness
     externalWitness := by
   exact h.1
 
+def ReceiptTransferWarrant
+    (payloadBound propositionBound contextBound : Prop) : Prop :=
+  payloadBound ∧ propositionBound ∧ contextBound
+
+theorem payload_integrity_alone_is_insufficient :
+    ¬ ReceiptTransferWarrant True False False := by
+  simp [ReceiptTransferWarrant]
+
+theorem receipt_transfer_requires_proposition
+    {payloadBound propositionBound contextBound : Prop}
+    (h : ReceiptTransferWarrant payloadBound propositionBound contextBound) :
+    propositionBound := by
+  exact h.2.1
+
+theorem receipt_transfer_requires_context
+    {payloadBound propositionBound contextBound : Prop}
+    (h : ReceiptTransferWarrant payloadBound propositionBound contextBound) :
+    contextBound := by
+  exact h.2.2
+
+def ActionApprovalWarrant
+    (confirmed gateBound actionBound targetBound : Prop) : Prop :=
+  confirmed ∧ gateBound ∧ actionBound ∧ targetBound
+
+theorem bare_confirmation_is_insufficient :
+    ¬ ActionApprovalWarrant True False False False := by
+  simp [ActionApprovalWarrant]
+
+theorem action_approval_requires_target
+    {confirmed gateBound actionBound targetBound : Prop}
+    (h : ActionApprovalWarrant confirmed gateBound actionBound targetBound) :
+    targetBound := by
+  exact h.2.2.2
+
 def QuantitativeThresholdWarrant
     (validated hasLowerBound clearsThreshold : Prop) : Prop :=
   validated ∧ hasLowerBound ∧ clearsThreshold
@@ -94,6 +128,11 @@ theorem scope_limit_blocks_pass :
 #print axioms independent_irrelevance_is_not_corroboration
 #print axioms no_overlap_alone_is_insufficient
 #print axioms independence_requires_external_witness
+#print axioms payload_integrity_alone_is_insufficient
+#print axioms receipt_transfer_requires_proposition
+#print axioms receipt_transfer_requires_context
+#print axioms bare_confirmation_is_insufficient
+#print axioms action_approval_requires_target
 #print axioms missing_lower_bound_blocks_quantitative_warrant
 #print axioms quantitative_warrant_requires_bound
 #print axioms controlled_selector_requires_authority

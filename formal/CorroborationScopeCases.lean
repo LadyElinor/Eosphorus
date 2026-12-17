@@ -14,6 +14,18 @@ example : ¬ IndependenceWarrant False True := by
 example : IndependenceWarrant True True := by
   simp [IndependenceWarrant]
 
+example : ¬ ReceiptTransferWarrant True False False := by
+  exact payload_integrity_alone_is_insufficient
+
+example : ReceiptTransferWarrant True True True := by
+  simp [ReceiptTransferWarrant]
+
+example : ¬ ActionApprovalWarrant True True True False := by
+  simp [ActionApprovalWarrant]
+
+example : ActionApprovalWarrant True True True True := by
+  simp [ActionApprovalWarrant]
+
 example : ¬ QuantitativeThresholdWarrant True False True := by
   exact missing_lower_bound_blocks_quantitative_warrant True True
 

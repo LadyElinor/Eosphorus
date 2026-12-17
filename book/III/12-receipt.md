@@ -17,6 +17,13 @@ A receipt can fail in at least four different ways.
 
 Passing one gate does not silently pass the next. A schema can reject malformed rows without authenticating their values. A digest can faithfully commit to an incomplete projection. A path can be well formed while the file is absent. A reproducible simulation can test software without measuring a bus in service.
 
+Nor does a valid digest bind fields it never covered. If the signature covers
+only the payload, an altered run identifier, timestamp, record type or case key
+may leave it valid. If the receipt omits source locators and interpretive notes,
+it may identify the scoring core while forgetting the reading that supplied
+the score. Name the projection exactly. Payload integrity is not envelope
+integrity, and neither alone establishes proposition fit.
+
 ## A source receipt is not an artifact receipt
 
 At the inspected Unfinished Commonwealth pin, the direct checkout ran 589

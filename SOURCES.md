@@ -1,6 +1,6 @@
 # Sources, inheritances and limits
 
-*Working edition of 16 December 2026*
+*Working edition of 17 December 2026*
 
 Eosphorus is a synthesis. Repeating a result here adds no independent witness to it. The links to code below identify fixed revisions. Each passage has a different job in the argument.
 
@@ -191,6 +191,39 @@ exact pin, the source suite produced 224 passes, one failure and 29 skips; the
 remaining failure concerns an environment-independent fallback-text fixture.
 These are bounded implementation and test results, not evidence about a real
 deployment's decisions.
+
+### TrustworthyAgentStack and meaning-assay · binding the subject
+
+[STACK-001](integration/notes/STACK-001.md) reads the 29 previously open paths
+at TrustworthyAgentStack `9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48`
+and all 32 inventoried paths at meaning-assay
+`86a64705f8d3b96c94f3923a7f1258f2c6ef34e4`. Their source suites produced
+32 and 50 passes respectively under a separately supplied pytest runner. The
+agent stack's integration validator and canonical JSON vectors passed; a
+meaning-assay wheel built, installed and ran its two documented CLI paths in a
+fresh temporary environment. These are useful source and temporary-artifact
+results, not authentication of a source revision, release or judgment.
+
+The agent-stack demo puts proposal, confirmation and verification stages in
+one process. Its payload digest and demo HMAC do not cover envelope run ID,
+record type or export time. Its validator can also accept a confirmation whose
+optional gate, action and target bindings are absent. The project expressly
+calls this a minimal proof and disclaims production execution isolation and
+key management. Eosphorus therefore retains the useful typed record flow but
+does not turn role labels into independent witnesses or payload integrity into
+context binding.
+
+meaning-assay usefully separates significance from warrant and leaves its case
+readings contestable. Its receipt binds score-bearing fields and aggregate
+outputs while omitting case summaries, full citation locators and interpretive
+notes; its bridge does not retain the council case key or verdict that affects
+reconciliation. The inspected historical readings are authored fixtures
+without proposition-level primary locators or independent adjudication. No
+historical or moral conclusion is imported. [Chapter XII](book/III/12-receipt.md),
+[Chapter XVIII](book/III/18-corroboration.md), the [travelling confirmation
+exercise](cases/existing-file.md) and the [formal boundary](formal/CORROBORATION_SCOPE.md)
+generalize only the warranted distinctions among payload integrity,
+proposition fit, context binding, approval fit and independent production.
 
 ## Disputed credit
 

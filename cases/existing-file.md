@@ -68,3 +68,23 @@ corroboration and satisfaction of a quantitative gate.
    credit, or do something else? Which conclusion would each choice warrant?
 8. If urgent protection does not depend on a confidence interval, what
    separate rule authorizes it and when must that rule be reviewed?
+
+## The travelling confirmation
+
+A final packet contains an intact payload and a confirmation marked `true`.
+Its integrity check covers the payload but not the envelope's case key, run
+identifier or record type. The confirmation has no field for the requested
+gate, action or target. A clerk changes the envelope to the current case and
+the checker still reports a valid packet.
+
+The checker has not failed at the question it was written to answer. The
+covered payload is intact. The transfer fails because the packet does not
+commit to the relations the decision needs. A role label inside the packet
+would not repair that failure, and calling the confirming stage an
+“independent verifier” would not establish a separate actor or evidence path.
+
+9. Which exact fields does the integrity check cover?
+10. What observation binds this payload to this case and proposition?
+11. Which gate, action and target did the confirmation approve?
+12. What external fact establishes that verification followed an independent
+    production path rather than another label inside one process?

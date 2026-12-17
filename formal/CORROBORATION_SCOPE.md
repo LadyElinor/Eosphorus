@@ -5,7 +5,9 @@ to the proposition. In this deliberately narrow model, corroboration is their
 conjunction. It also models a proposer-controlled selector, positive lineage
 evidence, a quantitative threshold warrant and two state
 boundaries: unverifiable authority cannot warrant `authorized`, and a passing
-result with a scope limit becomes `review`.
+result with a scope limit becomes `review`. It also separates payload integrity
+from proposition and context binding, and confirmation from approval fitted to
+a gate, action and target.
 
 | Declaration | Bounded result |
 | --- | --- |
@@ -14,6 +16,11 @@ result with a scope limit becomes `review`.
 | `independent_irrelevance_is_not_corroboration` | Independence alone does not support an unrelated proposition. |
 | `no_overlap_alone_is_insufficient` | Failure to detect overlap does not itself warrant independence. |
 | `independence_requires_external_witness` | Positive independence credit entails an external witness in this model. |
+| `payload_integrity_alone_is_insufficient` | An intact payload does not by itself bind a proposition or context. |
+| `receipt_transfer_requires_proposition` | A transfer warrant includes proposition binding. |
+| `receipt_transfer_requires_context` | A transfer warrant includes context binding. |
+| `bare_confirmation_is_insufficient` | A confirmation Boolean alone does not approve an act. |
+| `action_approval_requires_target` | An action-approval warrant includes the target relation. |
 | `missing_lower_bound_blocks_quantitative_warrant` | An absent lower bound cannot satisfy a quantitative warrant. |
 | `quantitative_warrant_requires_bound` | A satisfied quantitative warrant entails that its lower bound exists. |
 | `controlled_selector_requires_authority` | High confidence in a proposer-controlled selector entails current selector authority. |
@@ -24,8 +31,9 @@ result with a scope limit becomes `review`.
 These are logical boundaries, not an evidence engine. The module does not
 decide whether two observers are actually independent, whether evidence is
 relevant, whether a selector grant is authentic or whether an inference is
-sound. It does not choose a numerical threshold or forbid a separately
+sound. It does not verify a digest, signature, case key, gate, action or target.
+It does not choose a numerical threshold or forbid a separately
 authorized nonquantitative precautionary rule. `CorroborationScopeCases.lean`
-gives ten concrete examples. Real use
+gives fourteen concrete examples. Real use
 should replace the Boolean-like premises with revision-bound records and a
 challengeable support relation.

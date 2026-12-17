@@ -1,18 +1,22 @@
 import unittest
 
 from corroboration_scope import (
+    ApprovalBinding,
     Claim,
     ClaimKind,
     Effect,
     Evidence,
     LineageAssessment,
+    ReceiptBinding,
     SelectorAssessment,
     corroborates,
     effective_effect,
     quantitative_threshold_warrant,
     warrants_authorized,
+    warrants_action_approval,
     warrants_high_confidence,
     warrants_independence,
+    warrants_receipt_transfer,
 )
 
 
@@ -61,6 +65,25 @@ class CorroborationScopeTests(unittest.TestCase):
     def test_external_witness_and_no_overlap_warrant_independence(self):
         assessment = LineageAssessment(True, True)
         self.assertTrue(warrants_independence(assessment))
+
+    def test_payload_integrity_alone_does_not_warrant_receipt_transfer(self):
+        self.assertFalse(warrants_receipt_transfer(ReceiptBinding(True, False, False)))
+
+    def test_missing_context_blocks_otherwise_fitted_receipt(self):
+        self.assertFalse(warrants_receipt_transfer(ReceiptBinding(True, True, False)))
+
+    def test_complete_receipt_binding_can_warrant_transfer(self):
+        self.assertTrue(warrants_receipt_transfer(ReceiptBinding(True, True, True)))
+
+    def test_bare_confirmation_does_not_warrant_action(self):
+        self.assertFalse(
+            warrants_action_approval(ApprovalBinding(True, False, False, False))
+        )
+
+    def test_confirmation_bound_to_gate_action_and_target_can_qualify(self):
+        self.assertTrue(
+            warrants_action_approval(ApprovalBinding(True, True, True, True))
+        )
 
     def test_missing_lower_bound_cannot_clear_quantitative_gate(self):
         self.assertFalse(

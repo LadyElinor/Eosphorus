@@ -71,6 +71,14 @@ lineage, a separately checked production path or another fact that could have
 revealed dependence. The absence of detected overlap remains a necessary
 check, but it cannot supply the witness it tests.
 
+The same boundary applies to a record that says `verifier: second_process`.
+A role label and a correct order of stages describe a proposed separation;
+they do not show that a second actor, host or evidence path performed the
+check. One process may issue the proposal, confirmation and verification while
+giving each stage a different name. That can be a useful demonstration of
+message flow. It cannot carry an empirical claim of independence without an
+external fact that could reveal common control.
+
 The strongest objection is important. Two unnamed reviewers may in fact be
 independent, and conservative classification should not imply that they are
 dependent. The honest state is `unknown`: no penalty for a common source that
@@ -90,6 +98,33 @@ a separate nonquantitative ground for an emergency stay, escalation or block.
 That ground should be named, authorized and reviewable on its own terms. What
 it cannot honestly claim is that an absent interval satisfied a quantitative
 threshold.
+
+## The receipt must name what travelled
+
+A payload hash can remain valid while the envelope around it names a different
+run, time, record type or case. The hash still proves something useful: the
+covered payload did not change under the checked algorithm. It does not prove
+that the payload belonged to the surrounding context.
+
+The same incompleteness can occur inside a receipt. A digest may cover scored
+fields while omitting the source locator, interpretive note or rationale that
+gave those scores their meaning. Such a digest can warrant identity of the
+scoring core. It cannot warrant identity of the whole interpretation or its
+source basis. “Any drift” is therefore too broad unless every decisive field
+and its context is committed.
+
+Approval needs the same fit. A confirmation bit unbound to the requested gate,
+action and target says that something was confirmed. It does not say that this
+act was approved. A receipt from another case may be structurally valid and
+still be the wrong premise. Before a conclusion travels, require all three:
+
+1. integrity of the material actually covered;
+2. a defended relation to the proposition; and
+3. binding to the run, case, decision or act in which it will be used.
+
+These conditions do not make a receipt true, an approver legitimate or a
+verifier independent. They prevent narrower checks from silently changing
+their subject.
 
 ## The strongest objection
 
@@ -123,6 +158,12 @@ supply that relation.
    credit without an external witness to the relevant production paths.
 8. A missing quantitative bound shall not satisfy a quantitative threshold;
    any separate nonquantitative warrant shall be recorded as such.
+9. A verifier label shall not receive independence credit without evidence of
+   the relevant separation of actor, host or evidence path.
+10. A receipt shall state which fields it commits and shall not be reported as
+    binding a proposition, context or source basis it omits.
+11. A confirmation shall not authorize an act unless it is bound to the
+    applicable gate, action and target.
 
 The public question is simple: before a conclusion travels, who supplied the
 premise, and what made that premise fit?

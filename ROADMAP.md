@@ -10,13 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo TrustworthyAgentStack --batch 31
-python3 integration/progress.py --repo meaning-assay --batch 32
+python3 integration/progress.py --repo CER-Telemetry --batch 54
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · STACK-001.** [The completed TrustedRuntime checkpoint](integration/notes/TR-002.md) closes its 136-path snapshot and finds two further warrant gaps: blank lineage can receive positive independence credit, and a missing confidence band can pass a nominally quantitative blocking gate. Read sixty-one coupled open paths. At [TrustworthyAgentStack `9ff00cb`](https://github.com/LadyElinor/TrustworthyAgentStack/tree/9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48), inspect positions 1–10 and 13–31, exactly `README.md` through `docs/VITA_M1_1_SPEC.md` and `examples/minimal_mcp_agent/cer_emitter.py` through `tests/test_vita_m1_1.py`; do not credit already reviewed positions 11–12. At [meaning-assay `86a6470`](https://github.com/LadyElinor/meaning-assay/tree/86a64705f8d3b96c94f3923a7f1258f2c6ef34e4), inspect positions 1–32, exactly `README.md` through `tests/test_report.py`. Trace translated-case claims through the complete engine and compare canonicalization, routing, integration validation and adversarial tests with the independence, proposition-fit, missing-band and report-value boundaries. Reproduce each source at its pin and preserve simulation and structural validation as separate states from judgment validity.
+**Next · CER-001.** [STACK-001](integration/notes/STACK-001.md) closes the 61-path coupled review and separates payload integrity from proposition, context and approval binding. At [CER-Telemetry `31d3eb7`](https://github.com/LadyElinor/CER-Telemetry/tree/31d3eb7a52e7916736f764dfda13328d0cfd8902), read the fifty-four open positions 2, 4–12, 14–31 and 33–58: exactly `.gitignore`; `CER_CONTRIBUTION_LOOP_v0.1.md` through `assistant_tools/assistant_tools/verify_mcp_cer_ingest.py`; `assistant_tools/assistant_tools/workflow_smoke.py` through `package-lock.json`; and `queries/confirmation_compliance_violations_bounds.sql` through `tools/cer-telemetry/stats.js`. Do not credit positions 1, 3, 13 or 32 already read in BA-002. Trace receipt completeness, confirmation compliance, sanitization and export through both implementations. Reproduce the source at the pin and test whether envelope identity, actor separation, ledger completeness and approval fit are checked or only represented.
 
 ## Accelerated review
 
