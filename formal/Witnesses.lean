@@ -22,14 +22,8 @@ theorem more_routes (yes no extraYes extraNo : List Route)
 theorem pool_sufficient (a b : Route) (yes no : List Route)
     (ha : a ∈ yes) (hb : b ∈ no) (clean : pooled yes no = true) :
     pair yes no = true := by
-  have dis : ∀ x ∈ yes.flatten, x ∉ no.flatten := by
-    simpa [pooled, apart, List.all_eq_true] using clean
-  apply (pair_iff _ _).mpr
-  refine ⟨a, ha, b, hb, ?_⟩
-  intro o hoa hob
-  have left : o ∈ yes.flatten := List.mem_flatten.mpr ⟨a, ha, hoa⟩
-  have right : o ∈ no.flatten := List.mem_flatten.mpr ⟨b, hb, hob⟩
-  exact dis o left right
+  simp [pooled, apart, List.all_eq_true] at clean
+  exact (pair_iff _ _).mpr ⟨a, ha, b, hb, fun o ho => clean a ha o ho b hb⟩
 
 theorem common_origin (yes no : List Route) (o : Nat)
     (hy : ∀ a ∈ yes, o ∈ a) (hn : ∀ b ∈ no, o ∈ b) :
