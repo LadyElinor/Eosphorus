@@ -184,7 +184,16 @@ suite passed 92 tests. `verification_scope.py` and `inquiry.py` completed their
 direct examples. `git diff --check` reported no whitespace error. Lean is not
 installed in this workspace, so `formal/check.sh` stopped at
 `lean: command not found`; no local proof result is claimed. Branch-hosted Lean
-and example results are recorded after the exact candidate commit is checked.
+and example results supplied the missing check.
+
+Branch [run 191](https://github.com/LadyElinor/Eosphorus/actions/runs/50153832343)
+checked out exact commit `e96ff623d1acc0883347a7ea21324dbe0bf00d07` and passed both jobs. The
+examples job ran all 92 tests and the direct examples. The formal job installed
+Lean 4.19.0, compiled the full suite with warnings as errors, printed the axiom
+dependencies of the new mismatch and study results and found no `sorryAx`.
+GitHub's comparison against the recorded starting revision showed one commit,
+no divergence and exactly the thirteen intended paths. This later note-only
+commit must pass the same two jobs before `main` moves.
 
 ## Next exact checkpoint
 
