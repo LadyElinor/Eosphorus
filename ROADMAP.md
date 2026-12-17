@@ -10,13 +10,14 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo Curvy --batch 64
-python3 integration/progress.py --repo RH-Compression --batch 64
+python3 integration/progress.py --repo AConstellation --batch 64
+python3 integration/progress.py --repo AttestAgentConlang --batch 64
+python3 integration/progress.py --repo TrustedRuntime --batch 64
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CU-RH-001.** [The completed EthicsCouncil checkpoint](integration/notes/EC-003.md) finds that its standalone harness can print a mismatch and still exit zero; its ordinary tests do not load the committed expected-output file; and its five-case ledger test asserts six Booleans rather than the ledger's full descriptions. Review one related fifty-path batch about computational and formal warrants: all six paths in [Curvy at `213a740`](https://github.com/LadyElinor/Curvy/tree/213a7406d61bbf7e7caa22ab3bf8928842b76cf2), positions 1–6, and all forty-four paths in [RH-Compression at `5fd17da`](https://github.com/LadyElinor/RH-Compression/tree/5fd17dab5b7ed0639b9a2239e7b0a8bf329fec89), positions 1–44. Start with both READMEs and manifests, then inspect certificates, benchmark inputs, negative controls, build receipts and Lean before/after pairs. Reproduce feasible checks at the pins. Ask when a computed contrast, build success or receipt warrants a mathematical claim, and preserve counterexamples where a green check proves only a narrower property. Keep the two repository denominators and dispositions separate.
+**Next · AT-001.** [The completed mathematical-verification checkpoint](integration/notes/CU-RH-001.md) finds that a formal component receipt remains indexed by exact revision and target, while performance order can reverse across workloads. Review one related sixty-four-path batch about statements of completion and attested runtime identity: all eleven paths in [AConstellation at `84a01e2`](https://github.com/LadyElinor/AConstellation/tree/84a01e201b6fbe6aca22cc66ec959fb577de4b53), all twenty paths in [AttestAgentConlang at `a5bf324`](https://github.com/LadyElinor/AttestAgentConlang/tree/a5bf3243c8d200ac73ad195bc89b2e6c8ed86515), and [TrustedRuntime at `b58677a`](https://github.com/LadyElinor/TrustedRuntime/tree/b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2), positions 1–33 exactly `README.md` through `formation/archival-note-formation-integration.md`. Inspect the gap log, adversarial attestations, canonicalization and integration-status records before any runtime implementation. Test whether “done”, “signed”, “validated” and “integrated” bind the same artifact, identity, authority and dependency state. Keep all three repository denominators separate.
 
 ## Accelerated review
 

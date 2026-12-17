@@ -283,3 +283,5 @@ GeometricReasoner	67c5a7c32acedb708e578b62ca008ab54d75cb86	179	181	read	notes/GR
 EthicsCouncil	b496bc79fd6778afcefcf97dea26b32a8ce11fe0	1	64	read	notes/EC-001.md
 EthicsCouncil	b496bc79fd6778afcefcf97dea26b32a8ce11fe0	65	128	read	notes/EC-002.md
 EthicsCouncil	b496bc79fd6778afcefcf97dea26b32a8ce11fe0	129	136	read	notes/EC-003.md
+Curvy	213a7406d61bbf7e7caa22ab3bf8928842b76cf2	1	6	read	notes/CU-RH-001.md
+RH-Compression	5fd17dab5b7ed0639b9a2239e7b0a8bf329fec89	1	44	read	notes/CU-RH-001.md
