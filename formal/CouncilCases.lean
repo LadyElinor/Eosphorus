@@ -20,4 +20,18 @@ example : (reviseObjection objected false).score = objected.score := by
 example : ∃ readout : Readout, readout.score = 11 ∧ ¬ Ready readout := by
   exact score_alone_is_insufficient 11
 
+private def mixed : SignalReceipt := ⟨1, some 10, [10, 20], none⟩
+private def surveillance : SignalReceipt := ⟨2, some 20, [20], none⟩
+private def unknownA : SignalReceipt := ⟨3, none, [], some 30⟩
+private def unknownB : SignalReceipt := ⟨4, none, [], some 30⟩
+
+example : apparentKey mixed ≠ apparentKey surveillance := by decide
+example : SharesFamily mixed surveillance := by
+  exact ⟨20, by simp [mixed], by simp [surveillance]⟩
+example : apparentKey unknownA ≠ apparentKey unknownB := by decide
+example : ¬ SharesFamily unknownA unknownB := by
+  simp [SharesFamily, unknownA, unknownB]
+example : SharesAuditedOrigin unknownA unknownB := by
+  exact ⟨30, rfl, rfl⟩
+
 end Eosphorus.CouncilCases
