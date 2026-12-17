@@ -188,6 +188,24 @@ Fresh integration reports also returned 18/18 OPR controls, 29/29 OPS controls,
 All continued to report no authority or external execution. The source revision
 and tree after testing remained the pinned values above.
 
+## Eosphorus release validation
+
+The first hosted branch run, [run
+203](https://github.com/LadyElinor/Eosphorus/actions/runs/50175081047), passed the
+Python examples job and exposed a Lean proof-construction error: `by decide`
+could not synthesize a global `Decidable` instance for the quantified list
+predicates. The propositions were not weakened. The two counterexamples and
+five worked examples were rewritten as explicit simplification proofs. [Run
+204](https://github.com/LadyElinor/Eosphorus/actions/runs/50175366777) then
+passed both the examples and Lean 4.19 jobs.
+
+The candidate branch began at exact public `main`
+`33adc17a89786c0177d3d71599102e077f5fd879`. A comparison after the repair
+showed two commits ahead, zero behind, the same merge base and exactly the
+fifteen intended paths. This note-only receipt must pass the same two jobs
+before `main` moves. The final move remains conditional on the starting SHA
+still matching.
+
 ## Separate non-repository accounting
 
 This checkpoint reviewed no new linked version, public site or accessible
