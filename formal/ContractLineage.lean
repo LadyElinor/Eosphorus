@@ -58,7 +58,9 @@ theorem legacy_can_be_historical_without_being_current :
     ∃ receipt : Receipt,
       HistoricallyReviewable [1] receipt ∧
       ¬ CurrentAccepts 2 22 receipt := by
-  exact ⟨⟨1, 11, 7, 1, true⟩, by decide, by decide⟩
+  refine ⟨⟨1, 11, 7, 1, true⟩, ?_, ?_⟩
+  · simp [HistoricallyReviewable]
+  · simp [CurrentAccepts]
 
 /-- Merely changing the contract label cannot promote verification performed
 under an older contract. -/
