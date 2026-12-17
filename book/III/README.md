@@ -53,4 +53,4 @@ A clerk may have the best account of how the trouble arose, very little power to
 12. [A receipt must bind what mattered](12-receipt.md) · Which decisive input could change while the digest stayed fixed?
 13. [A backup has a horizon](13-recovery-horizon.md) · What can the restored prefix say about an effect after its cut?
 
-[The Lean arguments and their limits](../../formal/POWER.md) · [Measurement boundary](../../formal/MEASUREMENT.md) · [Receipt commitments](../../formal/COMMITMENT.md) · [Recovery horizon](../../formal/RECOVERY.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)
+[The Lean arguments and their limits](../../formal/POWER.md) · [Measurement boundary](../../formal/MEASUREMENT.md) · [Review boundary](../../formal/REVIEW.md) · [Receipt commitments](../../formal/COMMITMENT.md) · [Recovery horizon](../../formal/RECOVERY.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)

@@ -22,6 +22,16 @@ They do not make the system “decision-grade” or “production-ready.” The 
 
 The pinned source workflow does not settle these limits. Its checker job passed, but both Node jobs stopped during environment setup, before lint, JavaScript tests or the normalized determinism check ran. A green structural checker and a failed test workflow must remain two facts, not one favorable summary.
 
+## A benchmark is another report
+
+The GeometricReasoner comparison makes this boundary unusually visible. Its Challenger target was corrected after the cited notes failed to support a claimed four-manager poll. The Pentagon Papers protocol calls itself an exposed development case and claims neither an independent annotator nor unseen evaluation. The Nixon labels are selected anchors rather than an exhaustive corpus account. Its predicate-similarity experiment uses vocabulary held out inside one author's templates; the protected update failed its own validation rule, so the saved procedure retained cosine and proposed no historical equivalences.
+
+These are strengths of disclosure, not defects to hide. They also prevent a benchmark score from becoming a verdict on historical truth or portable reasoning ability. In the stored review worksheet, two complete judgment files agree on 60 of 67 passage pairs and disagree on seven. Each marks only one pair as exactly equivalent, but not the same pair. There is no adjudicated gold label in the inspected files. Preserve those judgments as assessments with reasons.
+
+The older model comparison supplies a different warning. Its saved outputs match both answers on 142 of 272 paired synthetic cases; the graph program matches all 272. The cases were generated from known paths, and their test checks a controlled grammar. That is useful evidence about these transformations. It is not an estimate over ordinary language, unfamiliar institutions or people. Pair totals also cannot show whether a rarely represented identity was handled at all.
+
+[The dial exercise](../../cases/verdict-gap.md#the-second-answer-key) separates agreement from truth and occurrence totals from coverage. The [Lean counterexamples](../../formal/REVIEW.md) prove only those boundaries.
+
 ## A proposed discipline
 
 For every consequential report, preserve four lines:
@@ -35,4 +45,4 @@ Changing line two need not alter line one. Equal measurements need not warrant e
 
 > A dial can show the same number under two different laws.
 
-The [dial exercise](../../cases/verdict-gap.md) supplies the counterexample. The [Lean model](../../formal/MEASUREMENT.md) proves only the boundary: matching measurements do not determine an assessment or transfer its warrant.
+The [dial exercise](../../cases/verdict-gap.md) supplies the counterexample. The [Lean measurement model](../../formal/MEASUREMENT.md) proves only that matching measurements do not determine an assessment or transfer its warrant. The [review model](../../formal/REVIEW.md) separately shows that matching assessments need not be sound and that a high occurrence count need not cover every person.

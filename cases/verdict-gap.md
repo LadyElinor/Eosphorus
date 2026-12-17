@@ -13,3 +13,11 @@ The second report may be right. Its number does not make it right. A stop can de
 5. Replace the red placard with an `unknown` assessment. Who is then responsible for deciding, and by when?
 
 A schema can require separate `findings` and `assessment` fields. It cannot ensure that the interpretation was competent, independent or timely. A report that refuses to invent a verdict may be more useful than a confident report whose route from observation to action is hidden.
+
+## The second answer key
+
+Now give the same twelve dials to two reviewers. They agree on eleven labels. That agreement can reveal a stable rule, a shared training example or a shared mistake. It does not tell us which. Keep the disagreement rather than resolving it by majority, and ask what observation could decide it.
+
+Suppose one instrument produced eleven readings while another produced one. An occurrence-weighted score can be excellent even if the second instrument is always mislabeled. Report the score and the per-instrument coverage. An unresolved item is different from a wrong answer, and a person who appears once is not less entitled to be named correctly.
+
+[The formal counterexamples](../formal/REVIEW.md) show only these logical limits. They do not choose an evaluator or a threshold.
