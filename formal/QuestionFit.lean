@@ -22,6 +22,10 @@ question-basis and value match. -/
 def Supports (receipt : Receipt) (claim : Claim) : Prop :=
   receipt.basis = claim.basis ∧ receipt.value = claim.value
 
+instance (receipt : Receipt) (claim : Claim) : Decidable (Supports receipt claim) := by
+  unfold Supports
+  infer_instance
+
 theorem support_requires_basis {receipt : Receipt} {claim : Claim}
     (h : Supports receipt claim) : receipt.basis = claim.basis :=
   h.1
