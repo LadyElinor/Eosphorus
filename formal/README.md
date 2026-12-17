@@ -123,3 +123,7 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [What a record can establish](INTAKE.md) characterizes answerable questions, exhibits a lost objection at every finite intake limit and connects a delivered hold to the dispatch proofs.
 
 [Which two witnesses?](WITNESSES.md) distinguishes a separate pair of accounts from a comparison of all their origins at once.
+
+## Compatibility and amalgamation
+
+[Finite compatibility controls](COMPATIBILITY.md) distinguish literal overlap gluing from existence of a joint nonnegative law, finite eventual checks from uniform infinite checks, and reconciliation from invariant-preserving updates. Read the separate verification receipt and the limits of the analogy.
