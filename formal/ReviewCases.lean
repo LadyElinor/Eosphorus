@@ -11,5 +11,5 @@ example : owner ⟨2, by decide⟩ = .frequent := by decide
 example : owner ⟨3, by decide⟩ = .single := by decide
 example : correct ⟨2, by decide⟩ = true := by decide
 example : correct ⟨3, by decide⟩ = false := by decide
-example : Covered .frequent := by decide
-example : ¬ Covered .single := by decide
+example : Covered .frequent = true := by decide
+example : Covered .single = false := by decide

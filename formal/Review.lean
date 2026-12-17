@@ -35,8 +35,8 @@ def owner (item : Fin 4) : Person :=
 def correct (item : Fin 4) : Bool :=
   item.val < 3
 
-def Covered (person : Person) : Prop :=
-  ∃ item, owner item = person ∧ correct item = true
+def Covered (person : Person) : Bool :=
+  (List.ofFn fun item => decide (owner item = person) && correct item).any id
 
 /-- Three correct occurrences out of four can coexist with no correct
 occurrence for a person who appears once. -/
@@ -45,7 +45,7 @@ theorem three_of_four_correct :
   decide
 
 theorem single_person_uncovered :
-    ¬ Covered .single := by
+    Covered .single = false := by
   decide
 
 end Eosphorus.Review
