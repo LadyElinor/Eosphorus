@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo unfinished-commonwealth --batch 64 --prefer docs --prefer tests --prefer lean
+python3 integration/progress.py --repo GeometricReasoner --batch 64 --prefer bench --prefer tests --prefer src
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CW-012.** [Recovery horizon](integration/notes/CW-011.md) · [Receipt commitments](integration/notes/SOPH-002.md) · [After approval, before dispatch](integration/notes/CW-006.md). Complete the original Unfinished Commonwealth snapshot at `d8dd2df34473b8ea82deda175aa82c27d708c990` by reading its final 24 open paths: `commonwealth/store.py` at position 97; `examples/agent_profile_v1/adapter.py` at 164; summary and record artifacts at 183–184, 188–191 and 200; `formal/README.md` at 216; formal comparison and audit tools at 222–223 and 227–231; measurement and isolation scripts at 233–234; and packaging, reproduction, UID and verification scripts at 235–239. Reproduce the pinned package failure if a trusted checkout can be obtained, compare the package allowlist with `examples.continuity_review`, and determine whether the published summaries are derived receipts or independent evidence. Preserve the original pin and failing run. Do not patch or rerun the source repository through Eosphorus.
+**Next · GR-003.** [Source and artifact receipts](integration/notes/CW-012.md) · [Identity under withdrawal](integration/notes/GR-001.md) · [Geometry without authority](integration/notes/GR-002.md). Resume GeometricReasoner at `67c5a7c32acedb708e578b62ca008ab54d75cb86` with the exact 64-path candidate returned by the progress tool: benchmark positions 8–11, 62, 73 and 85; tests 161–163, 165–167, 169–170 and 172–177; Challenger and extraction cases 13–14 and 16–22; Pentagon case 22, 24–31; semantic adapters 33–36; Nixon discovery 47, 49 and 52–55; review and similarity material 63, 65–77 excluding already reviewed 73; and guides 99, 102–103. Preserve the listed file paths from the progress output when writing the checkpoint. Ask whether an attractive geometry remains stable when a source, identity link or evaluator is withdrawn; compare reference labels with abstention and equal-weight per-person errors. Treat benchmark and reference files as authored evaluation inputs until their provenance and held-out status are established.
 
 ## Accelerated review
 

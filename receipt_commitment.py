@@ -66,3 +66,39 @@ def warrants_field_claim(references: Iterable[EvidenceReference]) -> bool:
         reviewable(reference) and reference.source_kind == "field"
         for reference in references
     )
+
+
+@dataclass(frozen=True, order=True)
+class RuntimeDependency:
+    """One declared in-artifact dependency.
+
+    The declaration is supplied by the caller.  This module checks closure of
+    that declaration; it does not discover imports or prove that the list is
+    complete.
+    """
+
+    consumer: str
+    dependency: str
+
+
+def unresolved_runtime_dependencies(
+    members: Iterable[str], requirements: Iterable[RuntimeDependency]
+) -> tuple[RuntimeDependency, ...]:
+    """Return dependencies missing for consumers shipped in an artifact."""
+
+    included = frozenset(members)
+    return tuple(
+        sorted(
+            edge
+            for edge in requirements
+            if edge.consumer in included and edge.dependency not in included
+        )
+    )
+
+
+def artifact_is_closed(
+    members: Iterable[str], requirements: Iterable[RuntimeDependency]
+) -> bool:
+    """Whether every declared dependency of every included consumer is included."""
+
+    return not unresolved_runtime_dependencies(members, requirements)

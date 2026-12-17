@@ -85,6 +85,42 @@ theorem simulations_alone_do_not_warrant_field (rows : Nat) :
     ¬ WarrantsFieldClaim ⟨rows, 0⟩ := by
   simp [WarrantsFieldClaim]
 
+/-- An artifact is closed relative to a supplied dependency relation when every
+included consumer has each of its declared dependencies.  The relation is an
+input: this definition does not discover imports or attest the files. -/
+structure RuntimeDependency where
+  consumer : Nat
+  dependency : Nat
+deriving DecidableEq, Repr
+
+def ArtifactClosed (members : List Nat)
+    (requirements : List RuntimeDependency) : Prop :=
+  ∀ edge, edge ∈ requirements → edge.consumer ∈ members →
+    edge.dependency ∈ members
+
+theorem missing_dependency_refutes_closure
+    {members : List Nat} {requirements : List RuntimeDependency}
+    {edge : RuntimeDependency}
+    (required : edge ∈ requirements) (consumer : edge.consumer ∈ members)
+    (missing : edge.dependency ∉ members) :
+    ¬ ArtifactClosed members requirements := by
+  intro closed
+  exact missing (closed edge required consumer)
+
+theorem closure_supplies_declared_dependency
+    {members : List Nat} {requirements : List RuntimeDependency}
+    (closed : ArtifactClosed members requirements)
+    {edge : RuntimeDependency} (required : edge ∈ requirements)
+    (consumer : edge.consumer ∈ members) : edge.dependency ∈ members :=
+  closed edge required consumer
+
+theorem included_consumer_does_not_imply_artifact_closure :
+    ∃ members : List Nat, ∃ requirements : List RuntimeDependency,
+      2 ∈ members ∧ ¬ ArtifactClosed members requirements := by
+  exact ⟨[1, 2], [⟨2, 3⟩], by decide,
+    missing_dependency_refutes_closure (edge := ⟨2, 3⟩)
+      (by decide) (by decide) (by decide)⟩
+
 #print axioms shallow_collision
 #print axioms shallow_not_adequate
 #print axioms complete_is_adequate
@@ -92,5 +128,8 @@ theorem simulations_alone_do_not_warrant_field (rows : Nat) :
 #print axioms locator_presence_does_not_imply_reviewable
 #print axioms reviewable_requires_resolution
 #print axioms simulations_alone_do_not_warrant_field
+#print axioms missing_dependency_refutes_closure
+#print axioms closure_supplies_declared_dependency
+#print axioms included_consumer_does_not_imply_artifact_closure
 
 end Eosphorus.Commitment

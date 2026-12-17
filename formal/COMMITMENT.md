@@ -11,10 +11,18 @@
 | `locator_presence_does_not_imply_reviewable` | A named evidence location can be unavailable even when its label is present. |
 | `reviewable_requires_resolution` | Reviewability includes actual resolution of the reference. |
 | `simulations_alone_do_not_warrant_field` | No number of simulation rows supplies a field row. |
+| `missing_dependency_refutes_closure` | An included consumer with a declared but absent dependency refutes artifact closure. |
+| `closure_supplies_declared_dependency` | Closure carries every declared dependency of an included consumer into the artifact. |
+| `included_consumer_does_not_imply_artifact_closure` | Shipping a verifier or test does not by itself ship what it needs. |
 
 The theorem does not require every receipt to disclose every setting. It requires the commitment to distinguish whatever settings matter to the claim being made. A cryptographic digest can serve that role only when its input contains those settings and a reviewer can obtain the committed material.
 
 The model does not authenticate a source, prove that a complete configuration is truthful, establish the collision resistance of a hash function, or show that a simulation is useless. Simulation can expose code paths and counterexamples. It cannot, without another argument, establish performance in a population or environment it did not observe.
+
+The artifact-closure results are relative to a supplied dependency list. They
+do not discover Python imports, native libraries, generated inputs or dynamic
+loads. A passing source-tree test and a closed declared manifest are therefore
+different warrants, and neither alone proves that an installed artifact works.
 
 Run with the rest of the suite:
 

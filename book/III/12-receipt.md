@@ -17,6 +17,35 @@ A receipt can fail in at least four different ways.
 
 Passing one gate does not silently pass the next. A schema can reject malformed rows without authenticating their values. A digest can faithfully commit to an incomplete projection. A path can be well formed while the file is absent. A reproducible simulation can test software without measuring a bus in service.
 
+## A source receipt is not an artifact receipt
+
+At the inspected Unfinished Commonwealth pin, the direct checkout ran 589
+tests successfully, with two declared skips. Its four package-verification
+jobs nevertheless failed. The built source archive included
+`tests/test_continuity_review.py`, whose import requires
+`examples/continuity_review.py`, but omitted that example module. The package
+script checks a long list of expected members and then runs the included
+verification script; its list does not name the missing module. The resulting
+failure is exact and narrow: the source tree's behavioral result does not
+warrant the distributable artifact at that pin.
+
+The converse shortcut would also be unsafe. An installed smoke test can show
+that one packaged path works without proving that the source history is
+authentic, every optional path is present, or a real deployment satisfies its
+operational conditions. Record the layer tested:
+
+| Receipt | What it can settle |
+| --- | --- |
+| Source-tree check | Behavior of the tested checkout under the recorded environment |
+| Membership check | Presence of named artifact members |
+| Dependency-closure check | Presence of declared dependencies of included consumers |
+| Clean-install check | Behavior reached from the built artifact, outside the source tree |
+
+The executable model now reports missing declared dependencies. Its Lean
+counterexample ships a consumer while omitting what that consumer requires.
+Both checks take the dependency relation as an input. They cannot discover an
+undeclared dynamic import, authenticate a build, or repair the source project.
+
 ## The thousand repetitions
 
 The inspected SOPHRON-CER revision contains a tuned ledger of 1,200 parseable rows: forty test identifiers with thirty replicates each. Every row labels itself `sim`; every challenge identifier is `NONE`. The ledger is useful evidence about the shape and declared outputs of that synthetic campaign. It is not 1,200 independent field observations.

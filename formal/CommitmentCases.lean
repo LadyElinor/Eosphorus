@@ -9,6 +9,7 @@ private def changedThreshold : Configuration := ⟨2, 10⟩
 private def missingLog : EvidenceReference := ⟨7, false, true⟩
 private def availableLog : EvidenceReference := ⟨8, true, true⟩
 private def syntheticLedger : EvidenceBatch := ⟨1200, 0⟩
+private def packagedTest : RuntimeDependency := ⟨2, 3⟩
 
 example : first ≠ changedThreshold := by decide
 example : shallowCommit first = shallowCommit changedThreshold := by decide
@@ -19,5 +20,15 @@ example : ¬ Reviewable missingLog := by simp [Reviewable, missingLog]
 example : Reviewable availableLog := by simp [Reviewable, availableLog]
 example : ¬ WarrantsFieldClaim syntheticLedger := by
   simp [WarrantsFieldClaim, syntheticLedger]
+example : ¬ ArtifactClosed [1, 2] [packagedTest] := by
+  apply missing_dependency_refutes_closure (edge := packagedTest)
+  · simp [packagedTest]
+  · simp [packagedTest]
+  · simp [packagedTest]
+example : ArtifactClosed [1, 2, 3] [packagedTest] := by
+  intro edge required consumer
+  simp [packagedTest] at required
+  subst edge
+  simp
 
 end Eosphorus.CommitmentCases

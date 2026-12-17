@@ -2,9 +2,12 @@ import unittest
 
 from receipt_commitment import (
     EvidenceReference,
+    RuntimeDependency,
+    artifact_is_closed,
     recursive_config_digest,
     reviewable,
     shallow_config_digest,
+    unresolved_runtime_dependencies,
     warrants_field_claim,
 )
 
@@ -43,6 +46,34 @@ class ReceiptCommitmentTests(unittest.TestCase):
     def test_resolved_relevant_field_reference_can_meet_structural_gate(self):
         references = [EvidenceReference("field/1", True, True, "field")]
         self.assertTrue(warrants_field_claim(references))
+
+    def test_included_test_does_not_supply_its_missing_runtime_dependency(self):
+        edge = RuntimeDependency(
+            "tests/test_continuity_review.py", "examples/continuity_review.py"
+        )
+        members = {"scripts/verify.py", "tests/test_continuity_review.py"}
+        self.assertEqual(unresolved_runtime_dependencies(members, [edge]), (edge,))
+        self.assertFalse(artifact_is_closed(members, [edge]))
+
+    def test_adding_the_declared_dependency_closes_this_small_artifact(self):
+        edge = RuntimeDependency("tests/review.py", "examples/review.py")
+        members = {"tests/review.py", "examples/review.py"}
+        self.assertEqual(unresolved_runtime_dependencies(members, [edge]), ())
+        self.assertTrue(artifact_is_closed(members, [edge]))
+
+    def test_requirement_for_an_unshipped_consumer_is_not_a_runtime_gap(self):
+        edge = RuntimeDependency("tests/optional.py", "examples/optional.py")
+        self.assertTrue(artifact_is_closed({"scripts/verify.py"}, [edge]))
+
+    def test_dependency_declarations_are_a_separate_input(self):
+        members = {"tests/review.py"}
+        self.assertTrue(artifact_is_closed(members, []))
+        self.assertFalse(
+            artifact_is_closed(
+                members,
+                [RuntimeDependency("tests/review.py", "examples/review.py")],
+            )
+        )
 
 
 if __name__ == "__main__":
