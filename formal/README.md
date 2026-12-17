@@ -1,6 +1,6 @@
 # What follows from the premises?
 
-[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage, the reach of a correction, the boundary between measurement and assessment, and what a replay receipt must retain. All three books use Lean's standard library. From the repository root with Lean 4.19.0 and Python 3.11 or later, run the complete suite.
+[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage, the reach of a correction, the boundary between measurement and assessment, what a replay receipt must retain and what a recovery point cannot say about events after its cut. All three books use Lean's standard library. From the repository root with Lean 4.19.0 and Python 3.11 or later, run the complete suite.
 
 ```sh
 bash formal/check.sh
@@ -98,7 +98,7 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Succession](SUCCESSION.md) examines a restart, retirement of an old approval and the limited role of an accepted coordinator.
 
-[Recovery](RECOVERY.md) separates a durable archive from an audience's live grant. Revocation can preserve the observation, objection and receipt without allowing restart to revive the old permission.
+[Recovery](RECOVERY.md) separates a durable archive from an audience's live grant and a stored prefix from events after its cut. Revocation can preserve the observation, objection and receipt without allowing restart to revive the old permission; it does not decide whether a post-cut effect occurred.
 
 [After refusal](AFTER_REFUSAL.md) keeps contact permission, an open duty and act-specific authority separate. It proves neither that a duty exists nor that an office may settle, publish or renew contact.
 

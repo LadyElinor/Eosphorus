@@ -16,4 +16,16 @@ example : policyRecord (restart (revoke store)) 5 old = none := by decide
 example : policyRecord (restart (revoke store)) 5 fresh = some record := by decide
 example : policyRecord (restart (revoke store)) 9 fresh = none := by decide
 
+private def absent : PossibleHistory := ⟨store, false⟩
+private def present : PossibleHistory := ⟨store, true⟩
+
+example : recoveryPoint absent = recoveryPoint present := rfl
+example : effectAfterCut absent ≠ effectAfterCut present := by decide
+example : ¬ ∃ read : Store → Bool, ∀ h : PossibleHistory,
+    read (recoveryPoint h) = effectAfterCut h := recovery_point_gap store
+example : policyRecord (restart (revoke store)) 5 old = none ∧
+    ¬ ∃ read : Store → Bool, ∀ h : PossibleHistory,
+      read (recoveryPoint h) = effectAfterCut h :=
+  safe_restore_keeps_gap store 5 old rfl
+
 end Eosphorus.RecoveryCases

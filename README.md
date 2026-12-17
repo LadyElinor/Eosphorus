@@ -69,6 +69,7 @@ Our work includes learning where our own inquiry should end.
 | X · [The objection that never reached the book](book/III/10-intake.md) | Would the register look any different if someone had tried to object? |
 | XI · [Measurement is not a verdict](book/III/11-measurement.md) | Who chose the threshold between an observed value and a consequential judgment? |
 | XII · [A receipt must bind what mattered](book/III/12-receipt.md) | Which decisive input could change while the receipt stayed the same? |
+| XIII · [A backup has a horizon](book/III/13-recovery-horizon.md) | What can a restored prefix say about an effect after its cut? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
 ## Cases across the books
@@ -129,7 +130,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises and receipt commitments. Thirty tests compare a finite search with direct enumeration across 2,304 small inquiry tables, exercise five structural report counterexamples and check seven commitment boundaries. The [formal suite](formal/README.md) contains **168 named results and 383 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments and recovery horizons. Thirty-six tests compare a finite search with direct enumeration across 2,304 small inquiry tables, exercise five structural report counterexamples, check seven commitment boundaries and test six recovery-cut cases. The [formal suite](formal/README.md) contains **170 named results and 387 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
