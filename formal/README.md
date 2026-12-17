@@ -106,6 +106,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Measurement and assessment](MEASUREMENT.md) keeps an observed value separate from a neutral, permissive or blocking interpretation. Matching measurements do not transfer a warrant.
 
+[Council scores and action](COUNCIL.md) keeps an aggregate finding separate from checked case evidence, unanswered objections and current authority. Equal scores do not transfer readiness for action.
+
 [Review agreement and coverage](REVIEW.md) shows that matching labels can share an error and that a strong occurrence total can leave a person represented once entirely uncovered.
 
 [Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, and simulation repetition from field observation.

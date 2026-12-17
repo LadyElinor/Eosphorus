@@ -70,6 +70,7 @@ Our work includes learning where our own inquiry should end.
 | XI · [Measurement is not a verdict](book/III/11-measurement.md) | Who chose the threshold between an observed value and a consequential judgment? |
 | XII · [A receipt must bind what mattered](book/III/12-receipt.md) | Which decisive input could change while the receipt stayed the same? |
 | XIII · [A backup has a horizon](book/III/13-recovery-horizon.md) | What can a restored prefix say about an effect after its cut? |
+| XIV · [The council is not an oracle](book/III/14-council-warrant.md) | Can equal scores conceal an objection, unchecked evidence or missing authority? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
 ## Cases across the books
@@ -107,6 +108,8 @@ Our work includes learning where our own inquiry should end.
 [The two that came from the wrong page](cases/question-fit.md) asks how a numerically correct answer can carry the wrong source. [The formal boundary](formal/QUESTION_FIT.md) keeps value and requested basis separate.
 
 [The dial and the placard](cases/verdict-gap.md) holds a measurement fixed while the assessment changes. [The formal boundary](formal/MEASUREMENT.md) keeps an observation from silently inheriting a verdict or warrant.
+
+[The three cards with the same number](cases/council-score.md) holds an ethical aggregate fixed while evidence status, an unanswered objection and authority change. [The council boundary](formal/COUNCIL.md) shows why the score alone cannot supply readiness for action.
 
 [The receipt for the missing log](cases/missing-log.md) separates a named artifact, an adequate commitment and evidence from the population named in a conclusion. [The formal boundary](formal/COMMITMENT.md) shows why a shallow receipt and any number of simulation rows cannot silently supply those missing premises.
 
