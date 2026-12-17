@@ -68,7 +68,7 @@ theorem failed_required_gate_blocks_internal
     (failed : receipt.requiredGatesPassed = false) :
     ¬ InternalPromotion receipt revision scope metric comparator := by
   intro promoted
-  have passed : receipt.requiredGatesPassed = true := promoted.2.2.2.2.2.2
+  have passed : receipt.requiredGatesPassed = true := promoted.2.2.2.2.2
   have impossible : false = true := failed.symm.trans passed
   contradiction
 
