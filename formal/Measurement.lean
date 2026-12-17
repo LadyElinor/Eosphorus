@@ -48,7 +48,7 @@ theorem unwarranted_forces_unknown {report : Report}
     (valid : Valid report) (unwarranted : report.warrant = false) :
     report.assessment = .unknown := by
   cases assessment : report.assessment with
-  | unknown => exact assessment
+  | unknown => rfl
   | allow =>
     have nonneutral : report.assessment ≠ .unknown := by
       rw [assessment]
