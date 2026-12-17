@@ -196,8 +196,11 @@ repository was changed.
 
 In Eosphorus, `python3 -m unittest discover -s tests -v` passed 118 tests,
 `python3 inquiry.py` completed, and `python3 research_promotion.py` printed the
-expected internal/physical boundary. Lean was unavailable locally; the pinned
-hosted Lean 4.19 job must pass before this checkpoint can reach `main`.
+expected internal/physical boundary. Lean was unavailable locally. Hosted
+[run 215](https://github.com/LadyElinor/Eosphorus/actions/runs/50186506795)
+then passed both the examples job and the complete pinned Lean 4.19 job,
+including warning-as-error compilation and the axiom-report check for all 253
+named declarations.
 
 ## Separate accounting
 
