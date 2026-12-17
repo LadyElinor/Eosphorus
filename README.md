@@ -115,7 +115,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **134 named results and 337 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **138 named results and 346 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -131,6 +131,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Reporting cutoff | [Timing bounds](formal/Horizon.lean) | [Boundary cases](formal/HorizonCases.lean) |
 | Distribution of delay | [Matched obligations](formal/Delay.lean) | [Costs and boundaries](formal/DelayCases.lean) |
 | Checked names | [Identification](formal/Names.lean) | [Swaps and splits](formal/NamesCases.lean) |
+| Witnesses | [Separate origins](formal/Witnesses.lean) | [Overlapping routes](formal/WitnessCases.lean) |
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 
 ## How to disagree with us

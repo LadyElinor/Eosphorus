@@ -10,14 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo GeometricReasoner --batch 60 --prefer conditional --prefer context --prefer scoring --prefer induce
+python3 integration/progress.py --repo Adiona --batch 42 --prefer recovery --prefer kernel --prefer warrant --prefer WIA
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · GR-002.** [CW-009](integration/notes/CW-009.md) found an attempted correction invisible in the journal. Follow [GR-001](integration/notes/GR-001.md) at GeometricReasoner 41, 46, 50–51, 96, 100 and 164. Can two apparently independent accounts depend on the same mistaken name binding? Test withdrawal, disputed receipt and a genuinely separate witness. Return to CW-010 at unfinished-commonwealth 94–95, 150, 199, 213 and 279. What must a successor carry forward when reconsidering an earlier decision?
-
-
+**Next · AD-001.** [Inventory audit](integration/notes/MAP-001.md) · [Witnesses](integration/notes/GR-002.md) · [Reconsideration](integration/notes/CW-010.md) · [Citations](integration/notes/BA-001.md). Start with Adiona 1–2, 16–18, 26, 32 and 41–42. After a disputed grant, what can a successor recover without reviving the old permission? Compare Babalon’s revoked evidence session under restart. Next take a Commonplace and First Principles pass on refusal and the obligations that survive it. Preserve the planned returns in each note and the separate SOPHRON-CER revision review.
 
 ## Accelerated review
 

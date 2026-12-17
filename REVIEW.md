@@ -48,6 +48,10 @@ Try [the three envelopes](book/III/09-inquiry.md). Freeze each answer before adm
 | Coverage | What was searched, when, in which language and under which identifiers? What was unavailable or outside the index? |
 | Repair | List each decision that relied on the disputed version. For each, record delivery of the correction, reconsideration, change of outcome and any loss still outstanding. |
 
+## What changed on reconsideration?
+
+Try [the second reading](cases/second-reading.md). Name the proposition changed by each new exhibit. Trace one account on each side, including the evidence used to identify people. Test how the answer changes when a shared source is withdrawn. Carry forward the original decision, dissent, costs and unresolved need. Who can revise the finding, who may act, and who will check whether relief reached the person?
+
 ## A proposed independent test
 
 1. Have a curator outside the authoring group choose unfamiliar public cases, including a decision that worked, one with mistaken identity, one with a duplicated source and one with a serious unresolved objection. Freeze the records as of the decision date. Keep later events separate.

@@ -58,6 +58,8 @@ The [judgment rules](https://github.com/LadyElinor/AcccountableCare/blob/3fd76c4
 
 In the [last-credit trial](https://github.com/LadyElinor/BAB4L0N/blob/70aa0c4cf27ba79bbc315c1d08c0d2701fd3856e/reports/LAST_CREDIT.md#L12-L45), selective and always-request policies each completed 30 of 32 handoffs correctly, spending 10 and 28 inspections respectively. Both sometimes supplied the right number with evidence inadequate for the question asked. These were synthetic questions from sixteen templates under common authorship. The trial motivates a distinction between access to evidence and use of evidence. It cannot establish a general advantage in research.
 
+The [matched follow-up](integration/notes/BA-001.md) corrected two known citation failures at 28 charges. Both policies scored 15/32 on a separate source selection task. [GR-002](integration/notes/GR-002.md) checks individual witness pairs. [CW-010](integration/notes/CW-010.md) tests a copy filed under a new identifier. [The inventory audit](integration/notes/MAP-001.md) distinguishes shared content and older linked revisions.
+
 ### Curvy
 
 The [prime-circle model](https://github.com/LadyElinor/Curvy/blob/213a7406d61bbf7e7caa22ab3bf8928842b76cf2/Curvy.lean#L27-L88) formalizes an Euler product for real part greater than one and shows that below every positive cutoff infinitely many distinct first frequencies of independent circles fail to be positive zero heights in the open critical strip. This is a methodological example. One exact agreement can coexist with a decisive failure on another prediction. No proposition about government is deduced from number theory.

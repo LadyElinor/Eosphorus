@@ -30,6 +30,16 @@ Agreement is visible in all three histories. The remedies differ. In the first w
 
 An instruction about the intended conclusion would help distinguish the first history. The terms of reference could support the second. A search register might tell us who looked for another measure. A shared dataset is quite compatible with honest disagreement about what to do.
 
+## Two witnesses who disagree
+
+One account says the editor received the notice. Another says the editor never received it. Both clerks consulted the same directory to put Rae Kim’s name on their reports. Set the directory aside. The disagreement about the editor survives. What remains of the claim about Kim?
+
+Now find two letters that name Kim directly, one on each side. A reviewer who reads only the first report on each side may miss the letters. A reviewer who puts every document on the table and asks whether the two piles share a source will still find the directory.
+
+Ask a smaller question. Can you lay down one account on each side and trace both all the way back without using the same source twice? Even then, ask whether the letter writers had quietly used the same directory.
+
+[Try the four accounts in every order](../../integration/notes/GR-002.md) · [Which two witnesses?](../../formal/WITNESSES.md)
+
 ## Buy one piece of contrary evidence
 
 Give the board enough money to commission one further inquiry. One member proposes a fourth review of the log. Another would run the connection for several evenings, advertise it in advance and compare use with a similar route whose connection stayed in place.

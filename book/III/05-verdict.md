@@ -62,6 +62,12 @@ When the clerk goes back to the stop, he finds that somebody has written a quest
 
 [The rider who stopped coming](../../cases/correction.md) takes up the question. Try counting the decisions awaiting review before the treasurer receives the correction. An empty queue can mean the correction never reached the desk.
 
+## The second hearing
+
+The clerk gives yesterday’s report a new exhibit number. The stamp can settle whether the second committee received it. Which new fact about the journey does it supply?
+
+In [the second reading](../../cases/second-reading.md), change one departure time while leaving the report intact. Ask the successor to show the first decision, the objection, the new observation and the cost of both hearings. Let someone else check the arithmetic. Then ask who still has time to act on the answer.
+
 ## Between signature and dispatch
 
 Suppose the county has signed an instruction to surrender the depot lease. The treasurer receives the correction while the instruction is still waiting to go out. Mara asks the clerk to telephone the person who sends it.
