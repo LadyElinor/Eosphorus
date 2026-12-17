@@ -116,6 +116,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Attested state](ATTESTED_STATE.md) keeps status labels separate from artifact, revision, actor, authority, dependency and workload bindings. It also separates performed observations from values exported into receipts.
 
+[Corroboration scope](CORROBORATION_SCOPE.md) requires independence and proposition fit separately, constrains proposer-controlled selectors and prevents unverifiable or scope-limited states from being promoted to authorization.
+
 [Review agreement and coverage](REVIEW.md) shows that matching labels can share an error and that a strong occurrence total can leave a person represented once entirely uncovered.
 
 [Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, and simulation repetition from field observation.

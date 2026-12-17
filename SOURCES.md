@@ -157,6 +157,20 @@ The exact source pin's [Actions run 217](https://github.com/LadyElinor/unfinishe
 
 The inspected [store](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/commonwealth/store.py) describes its hash-linked replay as local consistency rather than authenticated history. The [runtime comparison](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/compare_runtime.py) generates and checks finite Python-to-Lean propositions; the [source audit](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/source_audit.py) resolves reviewer-curated declarations, headings and theorem types. The exposed summary matrices and their digests are derived project receipts with explicit zero-action and operator-rewrite limits, not independent field evidence.
 
+### TrustedRuntime · independence and proposition fit
+
+[TR-001](integration/notes/TR-001.md) reads TrustedRuntime positions 34–97 at
+`b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2`. Its local changed-file evidence
+checks path existence but allows the resulting verified-local class to satisfy
+an independent-corroboration field for a wider proposal. Its meaning-case
+resolver also gives high fit quality to an explicit actor-context override.
+These implementation facts warrant the fictional [existing-file
+case](cases/existing-file.md) and the narrow [formal
+boundary](formal/CORROBORATION_SCOPE.md): independence and relevance are
+separate premises, and proposer control does not establish fit. They do not
+show that a real deployment made an incorrect decision, that local existence
+checks are useless, or that exact matching is the only valid support relation.
+
 ## Disputed credit
 
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.
