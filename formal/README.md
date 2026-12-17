@@ -114,6 +114,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Verification scope](VERIFICATION_SCOPE.md) keeps receipts indexed by revision and exact target, allows a failed larger run to preserve a supplied completed target, and exhibits a workload-dependent performance reversal.
 
+[Attested state](ATTESTED_STATE.md) keeps status labels separate from artifact, revision, actor, authority, dependency and workload bindings. It also separates performed observations from values exported into receipts.
+
 [Review agreement and coverage](REVIEW.md) shows that matching labels can share an error and that a strong occurrence total can leave a person represented once entirely uncovered.
 
 [Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, and simulation repetition from field observation.

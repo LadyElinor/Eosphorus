@@ -10,14 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo AConstellation --batch 64
-python3 integration/progress.py --repo AttestAgentConlang --batch 64
 python3 integration/progress.py --repo TrustedRuntime --batch 64
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · AT-001.** [The completed mathematical-verification checkpoint](integration/notes/CU-RH-001.md) finds that a formal component receipt remains indexed by exact revision and target, while performance order can reverse across workloads. Review one related sixty-four-path batch about statements of completion and attested runtime identity: all eleven paths in [AConstellation at `84a01e2`](https://github.com/LadyElinor/AConstellation/tree/84a01e201b6fbe6aca22cc66ec959fb577de4b53), all twenty paths in [AttestAgentConlang at `a5bf324`](https://github.com/LadyElinor/AttestAgentConlang/tree/a5bf3243c8d200ac73ad195bc89b2e6c8ed86515), and [TrustedRuntime at `b58677a`](https://github.com/LadyElinor/TrustedRuntime/tree/b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2), positions 1–33 exactly `README.md` through `formation/archival-note-formation-integration.md`. Inspect the gap log, adversarial attestations, canonicalization and integration-status records before any runtime implementation. Test whether “done”, “signed”, “validated” and “integrated” bind the same artifact, identity, authority and dependency state. Keep all three repository denominators separate.
+**Next · TR-001.** [The completed attested-state checkpoint](integration/notes/AT-001.md) finds that status agreement does not transfer across artifacts, revisions, identities, authorities, dependencies or workloads, and that a performed observation can fail to enter its receipt at a process boundary. Continue [TrustedRuntime at `b58677a`](https://github.com/LadyElinor/TrustedRuntime/tree/b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2), positions 34–97 exactly `formation/archival-patch-formation-integration.patch` through `src/trusted_runtime/l4_status.py`. Inspect the archived formation implementation, complete prototype, packaging and review repairs, authority store, bridge, engine, closure, policy, provenance, reports and status implementation. Reproduce the exact-pin stub-suite failure far enough to distinguish fixture drift, implementation drift and expectation error. Test whether proposed inputs can still affect any trust-conferring resolver path and whether computed integration labels bind the documented import, path and behavior facts. Do not credit positions 1–33 again.
 
 ## Accelerated review
 
