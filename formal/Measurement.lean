@@ -47,10 +47,22 @@ theorem nonneutral_requires_warrant {report : Report}
 theorem unwarranted_forces_unknown {report : Report}
     (valid : Valid report) (unwarranted : report.warrant = false) :
     report.assessment = .unknown := by
-  by_contra nonneutral
-  have required := valid nonneutral
-  rw [unwarranted] at required
-  contradiction
+  cases assessment : report.assessment with
+  | unknown => exact assessment
+  | allow =>
+    have nonneutral : report.assessment ≠ .unknown := by
+      rw [assessment]
+      decide
+    have required := valid nonneutral
+    have impossible : false = true := unwarranted.symm.trans required
+    contradiction
+  | block =>
+    have nonneutral : report.assessment ≠ .unknown := by
+      rw [assessment]
+      decide
+    have required := valid nonneutral
+    have impossible : false = true := unwarranted.symm.trans required
+    contradiction
 
 /-- Matching measurements cannot transfer the validity of an assessment. -/
 theorem measurement_equality_does_not_transfer_validity :
