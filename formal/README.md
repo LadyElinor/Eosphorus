@@ -1,6 +1,6 @@
 # What follows from the premises?
 
-[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage and the reach of a correction. All three books use Lean's standard library. From the repository root with Lean 4.19.0 and Python 3.11 or later, run the complete suite.
+[Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage, the reach of a correction and the boundary between measurement and assessment. All three books use Lean's standard library. From the repository root with Lean 4.19.0 and Python 3.11 or later, run the complete suite.
 
 ```sh
 bash formal/check.sh
@@ -103,6 +103,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 [After refusal](AFTER_REFUSAL.md) keeps contact permission, an open duty and act-specific authority separate. It proves neither that a duty exists nor that an office may settle, publish or renew contact.
 
 [Question fit](QUESTION_FIT.md) keeps a receipt's basis and value attached to the claim it supports. Numerical agreement alone cannot substitute for the requested source basis.
+
+[Measurement and assessment](MEASUREMENT.md) keeps an observed value separate from a neutral, permissive or blocking interpretation. Matching measurements do not transfer a warrant.
 
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
 

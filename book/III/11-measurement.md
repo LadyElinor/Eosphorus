@@ -1,0 +1,38 @@
+# Measurement is not a verdict
+
+The depot office received a report with a green heading. Five measurements followed. Each had a source identifier, a range and a warning that statistical power was unknown. At the bottom, in a different box, the assessment read **unknown**.
+
+“Then the report says nothing,” said one councillor.
+
+Mara put the report beside the lease. “It says what was measured. It does not pretend that the measurement chose what you should do.”
+
+## The power between fields
+
+A finding and an assessment answer different questions. A finding says what a specified method returned. An assessment says how someone interprets that return for a purpose. A decision adds a proposed act, authority, resources and consequences. The fields may travel together, but none is a substitute for the next.
+
+This separation protects more than scientific caution. It reveals power. Somebody chooses the threshold, the comparison class and the consequences of crossing it. If a system silently converts an observed score into `allow` or `block`, it hides those choices inside the instrument.
+
+The opposite mistake is possible too. An office may preserve an `unknown` assessment forever, using humility as a way to avoid the decision it alone is authorized to make. Separation therefore needs an owner and a due time: who must interpret the finding, who may act provisionally, who can challenge the threshold, and when must uncertainty be revisited?
+
+## What the SOPHRON comparison establishes
+
+At the pinned SOPHRON-CER revisions, the Safety Telemetry Report contract separates `findings` from `assessment`, caps primary signals, requires manifest fields and carries explicit humility flags. Its emitter leaves the overall assessment unknown. Those are warranted design boundaries.
+
+They do not make the system “decision-grade” or “production-ready.” The inspected adapter accepts arbitrary JSON objects from a directory, skips files that fail JSON parsing and does not validate the advertised receipt kind, manifest or semantic compatibility. Its `validated-sim` tier is awarded when an evidence array is merely nonempty; the emitted evidence-reference list is empty. The alignment evaluator applies a Wilson-style interval to means of bounded rubric scores as a proxy, not as a justified sampling model. Its three calibration receipts are examples, not independent field validation.
+
+The pinned source workflow does not settle these limits. Its checker job passed, but both Node jobs stopped during environment setup, before lint, JavaScript tests or the normalized determinism check ran. A green structural checker and a failed test workflow must remain two facts, not one favorable summary.
+
+## A proposed discipline
+
+For every consequential report, preserve four lines:
+
+1. **Measurement:** the value, population, method, uncertainty and exact source.
+2. **Assessment:** the interpretation, threshold and rival interpretation.
+3. **Warrant:** the authority and reasons for using that assessment here.
+4. **Action:** the act, deadline, interim protection, cost and review route.
+
+Changing line two need not alter line one. Equal measurements need not warrant equal assessments. A structurally valid report can still be substantively wrong. Conversely, a missing final verdict must not erase a valid observation.
+
+> A dial can show the same number under two different laws.
+
+The [dial exercise](../../cases/verdict-gap.md) supplies the counterexample. The [Lean model](../../formal/MEASUREMENT.md) proves only the boundary: matching measurements do not determine an assessment or transfer its warrant.

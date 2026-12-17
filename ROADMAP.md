@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo SOPHRON-CER --batch 64 --prefer alignment --prefer report --prefer test
+python3 integration/progress.py --repo SOPHRON-CER --batch 64 --prefer Reasoning --prefer schema --prefer raw
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · SOPH-001.** [Question fit](integration/notes/BA-002.md) · [Inventory audit](integration/notes/MAP-001.md). Finish the 19 open paths at linked SOPHRON-CER ancestor `cee2249709eb77f591cb0738b16c8b8c606d88dd`, starting with `lib/reporters/safety-report-reporter.js`, `lib/validators/invariant-validator.js` and `docs/ARCHITECTURE.md`. Separately inspect the inventoried descendant at `1daf28f9dbc9abecc532a80bd411fa21e827443d`, beginning with positions 3, 7–13, 37–40, 45, 58–66, 71, 84–85 and 91–96. Do not transfer linked-version credit to the 3,042-path denominator merely because a blob matches. Test the adapter and report contract, retain failed calibrations and keep measurement separate from assessment.
+**Next · SOPH-002.** [Measurement and assessment](integration/notes/SOPH-001.md) · [Question fit](integration/notes/BA-002.md) · [Inventory audit](integration/notes/MAP-001.md). Finish the 58 open paths in the inventoried SOPHRON-CER descendant `1daf28f9dbc9abecc532a80bd411fa21e827443d`, beginning with positions 1–2, 4–6, 14–36, 42–44, 46–52, 57, 67–70, 73–78, 80–81, 86–87, 89–90 and 97–99. Read raw campaigns with their schemas and checker outputs; preserve gate, advisory and skipped dispositions. The linked ancestor `cee2249709eb77f591cb0738b16c8b8c606d88dd` is separately complete at 42/42 and must not be recounted in the original inventory.
 
 ## Accelerated review
 

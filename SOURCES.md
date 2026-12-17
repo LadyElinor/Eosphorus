@@ -125,6 +125,14 @@ Chapter VIII borrows an observation about the Atlas's own coverage. In the versi
 
 [Power.lean](formal/Power.lean) builds on the earlier mandate, capacity and ledger definitions. [Depot.lean](formal/Depot.lean) supplies examples, including an office that receives a correction and reviews only one of two dependent decisions. The [proof guide](formal/POWER.md) identifies what is supplied to each theorem. None authenticates a historical record or justifies attributing intent.
 
+### SOPHRON-CER · measurement and assessment
+
+[SOPH-001](integration/notes/SOPH-001.md) compares the linked ancestor `cee2249…` with the inventoried descendant `1daf28f…`. The [Safety Telemetry Report specification](https://github.com/LadyElinor/SOPHRON-CER/blob/1daf28f9dbc9abecc532a80bd411fa21e827443d/docs/SAFETY_TELEMETRY_REPORT_SPEC_v0.1.md) separates findings from assessment, requires manifest fields and humility flags, and caps selected primary signals. The [emitter](https://github.com/LadyElinor/SOPHRON-CER/blob/1daf28f9dbc9abecc532a80bd411fa21e827443d/lib/reporters/safety-report-reporter.js) leaves its overall assessment unknown. Eosphorus adopts that separation, not the specification's “decision-grade” characterization.
+
+The inspected [CER adapter](https://github.com/LadyElinor/SOPHRON-CER/blob/1daf28f9dbc9abecc532a80bd411fa21e827443d/examples/adapter_from_cer_v01_receipts.js) parses any JSON file it can read and does not validate the advertised receipt kind, manifest or semantic compatibility. The `validated-sim` tier checks for a nonempty evidence array and does not establish field validity. The alignment evaluator labels Wilson-style intervals over bounded rubric-score means as a proxy; its example calibration set contains three supplied receipts. At the pinned commit, the Python checker job passed while both Node jobs failed during setup before tests or determinism ran. These facts warrant a boundary and a test plan, not an empirical safety claim.
+
+The fictional [dial exercise](cases/verdict-gap.md), executable structural checks in `report_boundary.py`, and [Lean countermodel](formal/MEASUREMENT.md) are Eosphorus additions. They cannot validate SOPHRON-CER or determine a real threshold.
+
 ## Disputed credit
 
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.

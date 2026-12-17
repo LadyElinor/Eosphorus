@@ -101,6 +101,10 @@ Try [the call that ended](cases/after-refusal.md). Separate the requested contac
 
 Try [the two that came from the wrong page](cases/question-fit.md). Give the same value to a summary and a journal, then ask what the journal establishes. Which error remains hidden? Rewrite the question without the classifier's familiar words and let another reader name the requested basis. Preserve disagreement. Add a deadline and propose one safe provisional act that does not pretend the missing source has been checked.
 
+## When the measurement acquires a verdict
+
+Try [the dial and the placard](cases/verdict-gap.md). Keep every finding fixed and change only the assessment. Who selected the threshold, comparison class and consequence? Now remove the warrant while preserving the measurement. Which statement remains publishable, which act must stop, and who owes a decision before the last useful hour? Treat a passed schema check as evidence of shape, not evidence that the behavior, source or interpretation is sound.
+
 ## When the office saves time
 
 Move [Ruth’s uninterrupted time](cases/afternoon.md) without changing its length. Can she still make the class? Ask who supplied cover, which work went uncounted and what bound on missing hours would change the conclusion. Give the office a more favorable interpretation while keeping the caregiver’s testimony fixed. Which findings should change?

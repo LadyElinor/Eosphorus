@@ -1,0 +1,15 @@
+# The dial and the placard
+
+Two invented inspectors read the same dial: **7**. One report leaves the operational judgment unknown. The other places a red **STOP** placard beside the dial. Both reports preserve the number, the instrument identifier and the inspection time.
+
+The second report may be right. Its number does not make it right. A stop can depend on a threshold, the relevant population, calibration, uncertainty, authority and the cost of waiting. Those belong to the route from measurement to assessment.
+
+## Try the boundary
+
+1. Hold the dial reading fixed and change only the threshold from 6 to 8. Which judgment changes?
+2. Hold the reading and threshold fixed but withdraw the calibration record. What remains measurable, and what becomes provisional?
+3. Give both inspectors the same copied record. Does agreement now provide an independent observation?
+4. Let the warning expire before a reviewer can reproduce the measurement. Which safe interim action preserves the most options?
+5. Replace the red placard with an `unknown` assessment. Who is then responsible for deciding, and by when?
+
+A schema can require separate `findings` and `assessment` fields. It cannot ensure that the interpretation was competent, independent or timely. A report that refuses to invent a verdict may be more useful than a confident report whose route from observation to action is hidden.

@@ -49,5 +49,6 @@ A clerk may have the best account of how the trouble arose, very little power to
 8. [How much of the world have we examined?](08-coverage.md) · When is an empty count informative?
 9. [The commonwealth examines itself](09-inquiry.md) · Can an investigation survive a change of mind?
 10. [The objection that never reached the book](10-intake.md) · Who can still warn the dispatcher when the hearings are full?
+11. [Measurement is not a verdict](11-measurement.md) · Who chose the threshold between a finding and an act?
 
-[The Lean arguments and their limits](../../formal/POWER.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)
+[The Lean arguments and their limits](../../formal/POWER.md) · [Measurement boundary](../../formal/MEASUREMENT.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)

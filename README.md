@@ -67,6 +67,7 @@ Our work includes learning where our own inquiry should end.
 | VII · [The symmetry of accountability](book/III/07-accountability.md) and VIII · [How much of the world have we examined?](book/III/08-coverage.md) | Whose explanation ended the inquiry? Who could never appear in the register? |
 | IX · [The commonwealth examines itself](book/III/09-inquiry.md) | What would we decide before opening the next envelope? |
 | X · [The objection that never reached the book](book/III/10-intake.md) | Would the register look any different if someone had tried to object? |
+| XI · [Measurement is not a verdict](book/III/11-measurement.md) | Who chose the threshold between an observed value and a consequential judgment? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
 ## Cases across the books
@@ -103,6 +104,8 @@ Our work includes learning where our own inquiry should end.
 
 [The two that came from the wrong page](cases/question-fit.md) asks how a numerically correct answer can carry the wrong source. [The formal boundary](formal/QUESTION_FIT.md) keeps value and requested basis separate.
 
+[The dial and the placard](cases/verdict-gap.md) holds a measurement fixed while the assessment changes. [The formal boundary](formal/MEASUREMENT.md) keeps an observation from silently inheriting a verdict or warrant.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -123,7 +126,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **156 named results and 367 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy, report boundaries and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables and exercise five structural report counterexamples. The [formal suite](formal/README.md) contains **161 named results and 375 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -142,6 +145,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Witnesses | [Separate origins](formal/Witnesses.lean) | [Overlapping routes](formal/WitnessCases.lean) |
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
+| Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
 
 ## How to disagree with us
 
