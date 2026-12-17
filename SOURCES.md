@@ -305,6 +305,26 @@ a reproducible-build claim. The [old-green-card exercise](cases/old-green-card.m
 preserve that distinction. They authenticate no digest or decoder, and they do
 not decide when a signer or release policy must require byte-identical archives.
 
+[CORTAC-003](integration/notes/CORTAC-003.md) reads positions 129–185 and closes
+the fixed 185-path snapshot. The current verifier again passed 571 tests across
+21 stages; the frozen scripted sandbox replayed all 22,400 episodes and matched
+its six recorded output hashes. The retained October verification summaries
+describe an earlier 121-check delivery and are historical records, not the
+current denominator.
+
+The sandbox's full and centralized-full arms are identical except for a topology
+label and produce identical traces in all 2,800 paired environments. Its
+independent review therefore treats the result as a negative control, not
+evidence for decentralization. OPR and OPS expose 18 and 29 fixed structural
+controls; the OPS counterexample accepts a nonblank irrelevant reason while
+reporting that no semantic assessment was performed. The scratch runner and
+triage perform real effects only in disposable SQLite state, with fabricated
+identities and no external authority. The [closed-file exercise](cases/closed-file.md),
+[receipt model](receipt_commitment.py) and [Lean boundary](formal/COMMITMENT.md)
+generalize the distinction among declared closure, semantic adequacy and
+inventory exactness. They do not validate a real complaint, authority,
+controller lineage, deployment or open-world admission process.
+
 ## Disputed credit
 
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.

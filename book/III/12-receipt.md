@@ -117,6 +117,31 @@ To call two runs “the same configuration” is to say which differences do not
 
 The [formal model](../../formal/COMMITMENT.md) calls a commitment adequate when equal receipts force equality of the settings relevant to its small question. A shallow commitment has a counterexample. A complete commitment works only because the model names both decisive settings. Neither theorem authenticates the inputs or establishes the truth of a result.
 
+## A closed file can still answer the wrong question
+
+The inspected CORTAC package makes a useful boundary executable. Its OPR and
+OPS fixtures expose eighteen and twenty-nine fixed structural controls. A
+complete supplied record passes those controls. So does an OPS trace whose
+reason is nonblank but explicitly irrelevant. The integration report therefore
+says `SUPPLIED_TRACE_CONSISTENT` while also saying semantic assessment was not
+performed. This is not a contradiction. The validator checks linkage, fields,
+versions, controllers and the declared remedy chain; prose relevance remains a
+separate judgment.
+
+The same limit applies to the inventory. CORTAC's bounded triage can preserve a
+new appeal that arrives after an earlier repair and before audit because the
+new version is not silently covered by the old disposition. Protected reserves
+and exact all-current-hold binding reduce starvation inside the supplied
+roster. They do not establish that the roster includes every claimant or that
+fabricated identifiers resist duplication.
+
+The [closed-file exercise](../../cases/closed-file.md) keeps the strongest
+objection: a deterministic structural validator should not be asked to discover
+an unbounded world. Closed-world verification is valuable precisely because it
+is reproducible. The constitutional work happens at the boundary: who may set
+the inventory, which cutoff was authorized, how an omitted person can reopen
+the file and who reviews whether a reason actually answers the objection.
+
 ## What the office owes when replay fails
 
 Failure to replay need not end the inquiry. Record:

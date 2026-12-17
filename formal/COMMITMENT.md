@@ -14,6 +14,9 @@
 | `missing_dependency_refutes_closure` | An included consumer with a declared but absent dependency refutes artifact closure. |
 | `closure_supplies_declared_dependency` | Closure carries every declared dependency of an included consumer into the artifact. |
 | `included_consumer_does_not_imply_artifact_closure` | Shipping a verifier or test does not by itself ship what it needs. |
+| `structural_closure_does_not_imply_semantic_adequacy` | Every declared item can have a nonblank reason while a supplied relevance assessment remains false. |
+| `declared_closure_does_not_imply_inventory_exactness` | Covering a declared inventory does not prove that the inventory contains every actual item. |
+| `semantic_adequacy_implies_declared_closure` | In this small model, a relevant nonblank reason for every declared item is enough for the narrower structural gate. |
 
 The theorem does not require every receipt to disclose every setting. It requires the commitment to distinguish whatever settings matter to the claim being made. A cryptographic digest can serve that role only when its input contains those settings and a reviewer can obtain the committed material.
 
@@ -23,6 +26,12 @@ The artifact-closure results are relative to a supplied dependency list. They
 do not discover Python imports, native libraries, generated inputs or dynamic
 loads. A passing source-tree test and a closed declared manifest are therefore
 different warrants, and neither alone proves that an installed artifact works.
+
+The decision-record results make the same closed-world boundary explicit. A
+deterministic validator can and should enforce the inventory it is given. It
+cannot discover an omitted objection or infer that a sentence answers the
+substance merely because the reason field is nonblank. `InventoryExact` and
+`relevant` are additional supplied premises, not discoveries of the model.
 
 Run with the rest of the suite:
 

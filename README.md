@@ -115,6 +115,8 @@ Our work includes learning where our own inquiry should end.
 
 [The receipt that was never counted](cases/silent-denominator.md) separates the quality of observed rows from coverage of expected steps. [The telemetry boundary](formal/TELEMETRY_BOUNDS.md) keeps unresolved candidates in a violation interval.
 
+[The file that closed exactly](cases/closed-file.md) separates coverage of a declared inventory from semantic adequacy and coverage of the wider world. [The commitment boundary](formal/COMMITMENT.md) preserves the value of closed-world checking without promoting it to discovery or truth.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.

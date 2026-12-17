@@ -1,11 +1,15 @@
 import unittest
 
 from receipt_commitment import (
+    DecisionReceipt,
     EvidenceReference,
     RuntimeDependency,
     artifact_is_closed,
+    declared_record_closed,
+    inventory_exact,
     recursive_config_digest,
     reviewable,
+    semantically_adequate,
     shallow_config_digest,
     unresolved_runtime_dependencies,
     warrants_field_claim,
@@ -74,6 +78,23 @@ class ReceiptCommitmentTests(unittest.TestCase):
                 [RuntimeDependency("tests/review.py", "examples/review.py")],
             )
         )
+
+    def test_nonblank_irrelevant_reason_can_close_structural_gate(self):
+        receipts = [DecisionReceipt("objection-1", "The form was blue.", False)]
+        self.assertTrue(declared_record_closed({"objection-1"}, receipts))
+        self.assertFalse(semantically_adequate({"objection-1"}, receipts))
+
+    def test_closed_declared_inventory_can_omit_actual_item(self):
+        receipts = [DecisionReceipt("objection-1", "Addresses its substance.", True)]
+        declared = {"objection-1"}
+        actual = {"objection-1", "objection-2"}
+        self.assertTrue(declared_record_closed(declared, receipts))
+        self.assertFalse(inventory_exact(declared, actual))
+
+    def test_exact_inventory_and_relevant_reasons_meet_both_small_gates(self):
+        receipts = [DecisionReceipt("objection-1", "Addresses its substance.", True)]
+        self.assertTrue(inventory_exact({"objection-1"}, {"objection-1"}))
+        self.assertTrue(semantically_adequate({"objection-1"}, receipts))
 
 
 if __name__ == "__main__":

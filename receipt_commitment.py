@@ -81,6 +81,52 @@ class RuntimeDependency:
     dependency: str
 
 
+@dataclass(frozen=True, order=True)
+class DecisionReceipt:
+    """One supplied item/reason pair in a closed-world decision record.
+
+    ``relevant`` is itself an assessment supplied to this small model.  The
+    structural checker below deliberately does not infer it from prose.
+    """
+
+    item: str
+    reason: str
+    relevant: bool
+
+
+def declared_record_closed(
+    declared_items: Iterable[str], receipts: Iterable[DecisionReceipt]
+) -> bool:
+    """Whether every declared item has a receipt with a nonblank reason."""
+
+    rows = tuple(receipts)
+    return all(
+        any(row.item == item and bool(row.reason.strip()) for row in rows)
+        for item in declared_items
+    )
+
+
+def semantically_adequate(
+    declared_items: Iterable[str], receipts: Iterable[DecisionReceipt]
+) -> bool:
+    """Whether each declared item has a supplied relevant, nonblank reason."""
+
+    rows = tuple(receipts)
+    return all(
+        any(
+            row.item == item and bool(row.reason.strip()) and row.relevant
+            for row in rows
+        )
+        for item in declared_items
+    )
+
+
+def inventory_exact(declared_items: Iterable[str], actual_items: Iterable[str]) -> bool:
+    """Compare the declared closed-world inventory with a separately supplied world."""
+
+    return frozenset(declared_items) == frozenset(actual_items)
+
+
 def unresolved_runtime_dependencies(
     members: Iterable[str], requirements: Iterable[RuntimeDependency]
 ) -> tuple[RuntimeDependency, ...]:

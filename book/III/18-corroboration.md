@@ -85,6 +85,16 @@ dependent. The honest state is `unknown`: no penalty for a common source that
 has not been shown, and no corroboration bonus for independence that has not
 been shown.
 
+The inspected CORTAC sandbox supplies a direct negative control. Its `full` and
+`centralized_full` arms have byte-identical policy, checks and costs and differ
+only in a topology label. Across all 2,800 paired synthetic environments their
+traces and outcomes are identical. That equality is evidence that this simulator
+does **not** identify an effect of organizational topology. The sandbox still
+usefully tests the coded consequences of quorum, review continuity,
+classification and budget rules. It called no model and authenticated no real
+controller. A role diagram becomes evidence of independence only when some
+observation could have distinguished the claimed production paths.
+
 ## A missing interval is not a high lower bound
 
 A policy may require a validated signal whose confidence lower bound clears a

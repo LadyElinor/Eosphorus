@@ -10,6 +10,8 @@ private def missingLog : EvidenceReference := ⟨7, false, true⟩
 private def availableLog : EvidenceReference := ⟨8, true, true⟩
 private def syntheticLedger : EvidenceBatch := ⟨1200, 0⟩
 private def packagedTest : RuntimeDependency := ⟨2, 3⟩
+private def irrelevantReason : DecisionReceipt := ⟨1, true, false⟩
+private def fittedReason : DecisionReceipt := ⟨1, true, true⟩
 
 example : first ≠ changedThreshold := by decide
 example : shallowCommit first = shallowCommit changedThreshold := by decide
@@ -30,5 +32,10 @@ example : ArtifactClosed [1, 2, 3] [packagedTest] := by
   simp [packagedTest] at required
   subst edge
   simp
+example : DeclaredRecordClosed [1] [irrelevantReason] := by decide
+example : ¬ SemanticallyAdequate [1] [irrelevantReason] := by decide
+example : SemanticallyAdequate [1] [fittedReason] := by decide
+example : ¬ InventoryExact [1] [1, 2] := by decide
+example : InventoryExact [1, 2] [2, 1] := by decide
 
 end Eosphorus.CommitmentCases

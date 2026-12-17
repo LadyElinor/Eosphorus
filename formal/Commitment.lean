@@ -121,6 +121,51 @@ theorem included_consumer_does_not_imply_artifact_closure :
     missing_dependency_refutes_closure (edge := ⟨2, 3⟩)
       (by decide) (by decide) (by decide)⟩
 
+/-- A closed-world decision receipt.  The relevance field is supplied; the
+model does not infer semantic fit from the text of the reason. -/
+structure DecisionReceipt where
+  item : Nat
+  reasonPresent : Bool
+  relevant : Bool
+deriving DecidableEq, Repr
+
+def DeclaredRecordClosed (inventory : List Nat)
+    (receipts : List DecisionReceipt) : Prop :=
+  ∀ item, item ∈ inventory → ∃ receipt, receipt ∈ receipts ∧
+    receipt.item = item ∧ receipt.reasonPresent = true
+
+def SemanticallyAdequate (inventory : List Nat)
+    (receipts : List DecisionReceipt) : Prop :=
+  ∀ item, item ∈ inventory → ∃ receipt, receipt ∈ receipts ∧
+    receipt.item = item ∧ receipt.reasonPresent = true ∧
+    receipt.relevant = true
+
+def InventoryExact (declared actual : List Nat) : Prop :=
+  ∀ item, item ∈ declared ↔ item ∈ actual
+
+/-- A nonblank but irrelevant reason can satisfy the structural record gate. -/
+theorem structural_closure_does_not_imply_semantic_adequacy :
+    ∃ inventory receipts,
+      DeclaredRecordClosed inventory receipts ∧
+      ¬ SemanticallyAdequate inventory receipts := by
+  exact ⟨[1], [⟨1, true, false⟩], by decide, by decide⟩
+
+/-- A record can cover its entire declared inventory while that declaration
+omits an item in a separately supplied account of the actual world. -/
+theorem declared_closure_does_not_imply_inventory_exactness :
+    ∃ declared actual receipts,
+      DeclaredRecordClosed declared receipts ∧
+      ¬ InventoryExact declared actual := by
+  exact ⟨[1], [1, 2], [⟨1, true, true⟩], by decide, by decide⟩
+
+theorem semantic_adequacy_implies_declared_closure
+    {inventory : List Nat} {receipts : List DecisionReceipt}
+    (adequate : SemanticallyAdequate inventory receipts) :
+    DeclaredRecordClosed inventory receipts := by
+  intro item included
+  obtain ⟨receipt, present, same, reason, _⟩ := adequate item included
+  exact ⟨receipt, present, same, reason⟩
+
 #print axioms shallow_collision
 #print axioms shallow_not_adequate
 #print axioms complete_is_adequate
@@ -131,5 +176,8 @@ theorem included_consumer_does_not_imply_artifact_closure :
 #print axioms missing_dependency_refutes_closure
 #print axioms closure_supplies_declared_dependency
 #print axioms included_consumer_does_not_imply_artifact_closure
+#print axioms structural_closure_does_not_imply_semantic_adequacy
+#print axioms declared_closure_does_not_imply_inventory_exactness
+#print axioms semantic_adequacy_implies_declared_closure
 
 end Eosphorus.Commitment

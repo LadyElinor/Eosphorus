@@ -126,7 +126,7 @@ reversal.
 
 [Review agreement and coverage](REVIEW.md) shows that matching labels can share an error and that a strong occurrence total can leave a person represented once entirely uncovered.
 
-[Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, and simulation repetition from field observation.
+[Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, simulation repetition from field observation, and declared structural closure from semantic adequacy or an exact inventory.
 
 [Contract lineage](CONTRACT_LINEAGE.md) separates exact acceptance under the
 current contract from retained review under an older decoder. Equal payloads

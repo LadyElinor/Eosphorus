@@ -10,12 +10,13 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo CORTAC --batch 57
+python3 integration/progress.py --repo Bohmian --batch 9
+python3 integration/progress.py --repo GRQM --batch 55
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CORTAC-003.** [CORTAC-002](integration/notes/CORTAC-002.md) closes positions 65–128 and separates current admissibility from historical reviewability, archive identity from payload-member identity, and reproducible assignment from public randomness or authority. At [CORTAC `9eb2a14`](https://github.com/LadyElinor/CORTAC/tree/9eb2a148892690dfdb107aab373b6d7895421eb9), read the final positions 129–185: exactly `package/wac_offline/opr_fixtures_v1.py` through `verification/witness_check.json`. Trace OPR, OPS, runner and triage behavior through their fixtures, records, scripts, provenance and verification outputs. Compare the sandbox's frozen source reference with the package path, reconcile every verification summary with the current test stages, and close the CORTAC denominator without promoting structural checks to truth, authority or deployment.
+**Next · PHYS-001.** [CORTAC-003](integration/notes/CORTAC-003.md) closes the 185-path CORTAC snapshot and separates declared structural closure from semantic adequacy, inventory exactness and organizational independence. Read all nine paths at [Bohmian `806f213`](https://github.com/LadyElinor/Bohmian/tree/806f2133376d31503743ea5680b4e975c1260645), then GRQM positions 1–55 at [`fd98bb9`](https://github.com/LadyElinor/GRQM/tree/fd98bb92c624ad86d2ef0e28ce869c7c2000c35c), from `README.md` through `archive/session-notes/2026-03/GR_QM_SN_SWEEP_NOTE_2026-03-11.md`. Compare the Bohmian envelope decision with GRQM's archived promotion, critique, mitigation and null-test records. Preserve negative and quarantined results; do not promote a toy proxy, preregistration or decision memo into physical confirmation.
 
 ## Accelerated review
 
