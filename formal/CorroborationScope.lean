@@ -20,6 +20,35 @@ theorem independent_irrelevance_is_not_corroboration
   intro h
   exact hr h.2
 
+def IndependenceWarrant
+    (externalWitness noDetectedOverlap : Prop) : Prop :=
+  externalWitness ∧ noDetectedOverlap
+
+theorem no_overlap_alone_is_insufficient (noDetectedOverlap : Prop) :
+    ¬ IndependenceWarrant False noDetectedOverlap := by
+  simp [IndependenceWarrant]
+
+theorem independence_requires_external_witness
+    {externalWitness noDetectedOverlap : Prop}
+    (h : IndependenceWarrant externalWitness noDetectedOverlap) :
+    externalWitness := by
+  exact h.1
+
+def QuantitativeThresholdWarrant
+    (validated hasLowerBound clearsThreshold : Prop) : Prop :=
+  validated ∧ hasLowerBound ∧ clearsThreshold
+
+theorem missing_lower_bound_blocks_quantitative_warrant
+    (validated clearsThreshold : Prop) :
+    ¬ QuantitativeThresholdWarrant validated False clearsThreshold := by
+  simp [QuantitativeThresholdWarrant]
+
+theorem quantitative_warrant_requires_bound
+    {validated hasLowerBound clearsThreshold : Prop}
+    (h : QuantitativeThresholdWarrant validated hasLowerBound clearsThreshold) :
+    hasLowerBound := by
+  exact h.2.1
+
 def SelectorHighConfidence
     (proposerControlled currentAuthority independentlyValidated : Prop) : Prop :=
   independentlyValidated ∧ (¬ proposerControlled ∨ currentAuthority)
@@ -63,6 +92,10 @@ theorem scope_limit_blocks_pass :
 #print axioms corroboration_requires_independence
 #print axioms corroboration_requires_relevance
 #print axioms independent_irrelevance_is_not_corroboration
+#print axioms no_overlap_alone_is_insufficient
+#print axioms independence_requires_external_witness
+#print axioms missing_lower_bound_blocks_quantitative_warrant
+#print axioms quantitative_warrant_requires_bound
 #print axioms controlled_selector_requires_authority
 #print axioms controlled_selector_requires_validation
 #print axioms unverifiable_does_not_authorize

@@ -5,11 +5,14 @@ from corroboration_scope import (
     ClaimKind,
     Effect,
     Evidence,
+    LineageAssessment,
     SelectorAssessment,
     corroborates,
     effective_effect,
+    quantitative_threshold_warrant,
     warrants_authorized,
     warrants_high_confidence,
+    warrants_independence,
 )
 
 
@@ -46,6 +49,38 @@ class CorroborationScopeTests(unittest.TestCase):
         result = effective_effect(Effect.PASS, has_scope_limit=True)
         self.assertIs(result, Effect.REVIEW)
         self.assertFalse(warrants_authorized(result, authority_resolved=True))
+
+    def test_no_detected_overlap_alone_does_not_warrant_independence(self):
+        assessment = LineageAssessment(False, True)
+        self.assertFalse(warrants_independence(assessment))
+
+    def test_unknown_lineage_does_not_warrant_independence(self):
+        assessment = LineageAssessment(False, False)
+        self.assertFalse(warrants_independence(assessment))
+
+    def test_external_witness_and_no_overlap_warrant_independence(self):
+        assessment = LineageAssessment(True, True)
+        self.assertTrue(warrants_independence(assessment))
+
+    def test_missing_lower_bound_cannot_clear_quantitative_gate(self):
+        self.assertFalse(
+            quantitative_threshold_warrant(
+                validated=True, lower_bound=None, threshold=0.8
+            )
+        )
+
+    def test_explicit_validated_lower_bound_can_clear_quantitative_gate(self):
+        self.assertTrue(
+            quantitative_threshold_warrant(
+                validated=True, lower_bound=0.81, threshold=0.8
+            )
+        )
+
+    def test_quantitative_gate_rejects_out_of_range_values(self):
+        with self.assertRaises(ValueError):
+            quantitative_threshold_warrant(
+                validated=True, lower_bound=1.01, threshold=0.8
+            )
 
 
 if __name__ == "__main__":

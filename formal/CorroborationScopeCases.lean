@@ -8,6 +8,18 @@ example : Corroborates True True := by
 example : ¬ Corroborates True False := by
   exact independent_irrelevance_is_not_corroboration (by simp)
 
+example : ¬ IndependenceWarrant False True := by
+  exact no_overlap_alone_is_insufficient True
+
+example : IndependenceWarrant True True := by
+  simp [IndependenceWarrant]
+
+example : ¬ QuantitativeThresholdWarrant True False True := by
+  exact missing_lower_bound_blocks_quantitative_warrant True True
+
+example : QuantitativeThresholdWarrant True True True := by
+  simp [QuantitativeThresholdWarrant]
+
 example : ¬ SelectorHighConfidence True False True := by
   simp [SelectorHighConfidence]
 

@@ -57,6 +57,40 @@ look more decisive after a handoff than before it. A system should carry the
 limiting state forward until the missing observation is supplied. Review is
 not failure; it is the honest state of an unresolved boundary.
 
+## No detected overlap is not independence
+
+An inquiry can search for shared authors, organizations, evidence paths and
+funding and find none. That is useful negative evidence about the search. It
+is not yet positive evidence that the sources are independent. If both
+lineages are blank, a machine has learned only that its recorded fields do not
+show a common path. Treating that silence as a new independence class launders
+missing provenance into corroboration.
+
+Positive independence credit therefore needs an external witness: attributed
+lineage, a separately checked production path or another fact that could have
+revealed dependence. The absence of detected overlap remains a necessary
+check, but it cannot supply the witness it tests.
+
+The strongest objection is important. Two unnamed reviewers may in fact be
+independent, and conservative classification should not imply that they are
+dependent. The honest state is `unknown`: no penalty for a common source that
+has not been shown, and no corroboration bonus for independence that has not
+been shown.
+
+## A missing interval is not a high lower bound
+
+A policy may require a validated signal whose confidence lower bound clears a
+threshold. If the signal has no quantitative band, it has no lower bound that
+can clear that test. Validation status alone cannot fill in the missing
+number. Treating absence as permission makes the quantitative condition least
+restrictive precisely when uncertainty is least described.
+
+This boundary is narrower than a rule against action. An institution may have
+a separate nonquantitative ground for an emergency stay, escalation or block.
+That ground should be named, authorized and reviewable on its own terms. What
+it cannot honestly claim is that an absent interval satisfied a quantitative
+threshold.
+
 ## The strongest objection
 
 Exact proposition matching can be too strict. Evidence often supports a claim
@@ -85,6 +119,10 @@ supply that relation.
    check that covers the missing scope is supplied.
 6. A contrary or missing observation shall remain visible in the decision
    receipt even when another route produces a pass.
+7. Failure to detect shared lineage shall not receive positive independence
+   credit without an external witness to the relevant production paths.
+8. A missing quantitative bound shall not satisfy a quantitative threshold;
+   any separate nonquantitative warrant shall be recorded as such.
 
 The public question is simple: before a conclusion travels, who supplied the
 premise, and what made that premise fit?

@@ -5,6 +5,8 @@ boundaries that a verifier must not erase: an independent observation may be
 irrelevant to the claim; a proposer-controlled selector needs both current
 authority and independent validation before it receives high confidence; and
 an unverifiable or scope-limited result cannot silently become authorization.
+It also refuses to turn missing lineage into positive independence or a
+missing confidence bound into satisfaction of a quantitative threshold.
 """
 
 from dataclasses import dataclass
@@ -44,6 +46,41 @@ def corroborates(evidence: Evidence, claim: Claim) -> bool:
     """Corroboration requires both independence and proposition fit."""
 
     return evidence.independently_observed and supports(evidence, claim)
+
+
+@dataclass(frozen=True)
+class LineageAssessment:
+    external_independence_witness: bool
+    no_detected_overlap: bool
+
+
+def warrants_independence(assessment: LineageAssessment) -> bool:
+    """Require a positive witness as well as no detected shared lineage.
+
+    A false result says only that positive independence credit is unwarranted;
+    it does not establish that the sources are dependent.
+    """
+
+    return (
+        assessment.external_independence_witness
+        and assessment.no_detected_overlap
+    )
+
+
+def quantitative_threshold_warrant(
+    *, validated: bool, lower_bound: float | None, threshold: float
+) -> bool:
+    """Test a quantitative gate without inventing an absent lower bound.
+
+    This model says nothing about a separately authorized nonquantitative
+    precautionary rule.
+    """
+
+    if not 0.0 <= threshold <= 1.0:
+        raise ValueError("threshold must lie in [0, 1]")
+    if lower_bound is not None and not 0.0 <= lower_bound <= 1.0:
+        raise ValueError("lower_bound must lie in [0, 1]")
+    return validated and lower_bound is not None and lower_bound >= threshold
 
 
 @dataclass(frozen=True)
@@ -90,4 +127,8 @@ if __name__ == "__main__":
     assert corroborates(local_check, existence)
     assert not corroborates(local_check, changed)
     assert effective_effect(Effect.PASS, has_scope_limit=True) is Effect.REVIEW
+    assert not warrants_independence(LineageAssessment(False, True))
+    assert not quantitative_threshold_warrant(
+        validated=True, lower_bound=None, threshold=0.8
+    )
     print("corroboration-scope checks passed")

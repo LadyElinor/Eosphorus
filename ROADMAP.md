@@ -10,12 +10,13 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo TrustedRuntime --batch 64
+python3 integration/progress.py --repo TrustworthyAgentStack --batch 31
+python3 integration/progress.py --repo meaning-assay --batch 32
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · TR-002.** [The completed corroboration-scope checkpoint](integration/notes/TR-001.md) finds that an independent observation can be irrelevant to the proposition, an actor-controlled selector can receive high confidence without validated fit, an unverifiable bridge can still say authorized, and a scope-dropping helper can turn review into pass. Close [TrustedRuntime at `b58677a`](https://github.com/LadyElinor/TrustedRuntime/tree/b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2), positions 98–136 exactly `src/trusted_runtime/review.py` through `tests/test_translation_mapping.py`. This 39-path batch is below the ordinary target because it completes the pinned source. Inspect the shared credal, lineage, model and receipt types, smoke path, scenario fixture and every current test. Check whether tests preserve or contradict the selector, proposition-fit, authorization-state, scope-limit and report-schema findings. Do not credit positions 1–97 again.
+**Next · STACK-001.** [The completed TrustedRuntime checkpoint](integration/notes/TR-002.md) closes its 136-path snapshot and finds two further warrant gaps: blank lineage can receive positive independence credit, and a missing confidence band can pass a nominally quantitative blocking gate. Read sixty-one coupled open paths. At [TrustworthyAgentStack `9ff00cb`](https://github.com/LadyElinor/TrustworthyAgentStack/tree/9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48), inspect positions 1–10 and 13–31, exactly `README.md` through `docs/VITA_M1_1_SPEC.md` and `examples/minimal_mcp_agent/cer_emitter.py` through `tests/test_vita_m1_1.py`; do not credit already reviewed positions 11–12. At [meaning-assay `86a6470`](https://github.com/LadyElinor/meaning-assay/tree/86a64705f8d3b96c94f3923a7f1258f2c6ef34e4), inspect positions 1–32, exactly `README.md` through `tests/test_report.py`. Trace translated-case claims through the complete engine and compare canonicalization, routing, integration validation and adversarial tests with the independence, proposition-fit, missing-band and report-value boundaries. Reproduce each source at its pin and preserve simulation and structural validation as separate states from judgment validity.
 
 ## Accelerated review
 

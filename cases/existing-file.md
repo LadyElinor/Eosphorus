@@ -41,3 +41,30 @@ in a field.
 The repair does not discard local existence checks. It binds them to the narrow
 claim they can answer and asks for separately fitted evidence for content,
 change, relevance and authority.
+
+## The blank lineage and the absent band
+
+At the next meeting, two short reviews arrive without author, organization,
+method or source fields. The service detects no overlap and assigns each review
+its own “independent third party” class. Their missing histories now count as
+two corroborating paths.
+
+One review also creates a blocking policy flag. Its qualitative status is
+`validated`, but its confidence band is absent. The policy is written to block
+only when a lower bound clears a stated threshold. The service substitutes its
+tier check for the missing interval and says that the quantitative condition
+passed.
+
+Neither conclusion follows. Blank lineage does not show dependence, but it
+does not establish independence. An absent lower bound does not fall below the
+threshold, but neither can it clear the threshold. The reviews may warrant
+investigation. A separately authorized precautionary rule may even warrant a
+temporary stay. Those are different propositions from independent
+corroboration and satisfaction of a quantitative gate.
+
+6. What external fact could distinguish two genuinely independent anonymous
+   reviews from two copies of one unknown source?
+7. Should an unknown lineage reduce confidence, suspend positive independence
+   credit, or do something else? Which conclusion would each choice warrant?
+8. If urgent protection does not depend on a confidence interval, what
+   separate rule authorizes it and when must that rule be reviewed?

@@ -171,6 +171,27 @@ separate premises, and proposer control does not establish fit. They do not
 show that a real deployment made an incorrect decision, that local existence
 checks are useless, or that exact matching is the only valid support relation.
 
+[TR-002](integration/notes/TR-002.md) reads positions 98–136 and closes the
+fixed 136-path TrustedRuntime snapshot. Two empty lineage descriptors receive
+separate independence classes because the correlation graph finds no recorded
+overlap; this turns missing provenance into positive independence credit. A
+validated, blocking-eligible tripwire with no credal interval also passes the
+source's tier-only blocking predicate, although the source's separate credal
+model represents an absent interval as `[0, 1]`. Eosphorus therefore withholds
+positive independence credit without an external lineage witness and refuses
+to treat a missing lower bound as clearing a quantitative threshold. This does
+not establish that unknown sources are dependent or forbid a separately
+authorized nonquantitative precautionary rule.
+
+The remaining tests preserve the earlier actor-named local-path behavior and
+do not catch the report renderer reading obsolete count fields. They also
+exercise useful closed authority channels, timestamp-aware replay, widened
+bands for same-hand evidence and separated integration-status axes. At the
+exact pin, the source suite produced 224 passes, one failure and 29 skips; the
+remaining failure concerns an environment-independent fallback-text fixture.
+These are bounded implementation and test results, not evidence about a real
+deployment's decisions.
+
 ## Disputed credit
 
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.
