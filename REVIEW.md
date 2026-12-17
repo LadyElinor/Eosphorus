@@ -97,6 +97,10 @@ Try [the sealed file](cases/recovery.md). Separate what the custodian can retrie
 
 Try [the call that ended](cases/after-refusal.md). Separate the requested contact from the duty claimed to remain and from authority to inspect, publish or settle. Replace an independently grounded debt with a promise conditional on accepting an offer. Which conclusion changes? Let the receiving record disappear. What remains unknown without asking the person again?
 
+## When the number came from the wrong page
+
+Try [the two that came from the wrong page](cases/question-fit.md). Give the same value to a summary and a journal, then ask what the journal establishes. Which error remains hidden? Rewrite the question without the classifier's familiar words and let another reader name the requested basis. Preserve disagreement. Add a deadline and propose one safe provisional act that does not pretend the missing source has been checked.
+
 ## When the office saves time
 
 Move [Ruth’s uninterrupted time](cases/afternoon.md) without changing its length. Can she still make the class? Ask who supplied cover, which work went uncounted and what bound on missing hours would change the conclusion. Give the office a more favorable interpretation while keeping the caregiver’s testimony fixed. Which findings should change?

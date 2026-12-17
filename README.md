@@ -49,9 +49,11 @@ Our work includes learning where our own inquiry should end.
 | V · [Questions at the council table](book/II/05-council.md) | What would we do at the last possible start? Whose ending did we write? |
 | VI · [The sealed drawer](book/II/06-recovery.md) | What can a successor recover after revocation? Which acts still need fresh authority? |
 | VII · [No closes one door](book/II/07-after-refusal.md) | Which act does refusal end? Which duty remains independently due? |
+| VIII · [The question travels with the answer](book/II/08-question.md) | Can the value be right while its citation answers the wrong question? |
 | [Continuity of responsibility](formal/CONTINUITY.md) | What survives a chain of transfers? Why can every desk agree to help and no hour work? |
 | [Recovery without promotion](formal/RECOVERY.md) | Why can a record survive while an old grant remains unusable after restart? |
 | [After refusal](formal/AFTER_REFUSAL.md) | Why is a refusal neither a receipt nor a warrant? |
+| [Question fit](formal/QUESTION_FIT.md) | Why does equal value not establish that a receipt supports the claim asked? |
 
 ## The third book
 
@@ -99,6 +101,8 @@ Our work includes learning where our own inquiry should end.
 
 [Whose Thursday was it?](cases/names.md) asks how every reply can find its letter while every promise goes to the wrong person.
 
+[The two that came from the wrong page](cases/question-fit.md) asks how a numerically correct answer can carry the wrong source. [The formal boundary](formal/QUESTION_FIT.md) keeps value and requested basis separate.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -119,7 +123,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **151 named results and 359 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **156 named results and 367 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -137,6 +141,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Checked names | [Identification](formal/Names.lean) | [Swaps and splits](formal/NamesCases.lean) |
 | Witnesses | [Separate origins](formal/Witnesses.lean) | [Overlapping routes](formal/WitnessCases.lean) |
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
+| Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 
 ## How to disagree with us
 

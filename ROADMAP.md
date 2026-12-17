@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo BAB4L0N --batch 32 --prefer last_credit --prefer attribution --prefer reports
+python3 integration/progress.py --repo SOPHRON-CER --batch 64 --prefer alignment --prefer report --prefer test
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · BA-002.** [After refusal](integration/notes/AD-002.md) · [Citations](integration/notes/BA-001.md) · [Inventory audit](integration/notes/MAP-001.md). Babalon 3, 22–24 and 41 have now been read; use them as already-counted context while processing the two larger open reports at 53 and 56 completely. Test matched acquisition under an independently worded challenge. Separately review the linked SOPHRON-CER revision `cee2249709eb77f591cb0738b16c8b8c606d88dd`, starting with `examples/adapter_from_cer_v01_receipts.js` and `package.json`, and test whether either pinned consumer depends on the changes. Keep public paths, linked versions, sites and conversations on separate denominators.
+**Next · SOPH-001.** [Question fit](integration/notes/BA-002.md) · [Inventory audit](integration/notes/MAP-001.md). Finish the 19 open paths at linked SOPHRON-CER ancestor `cee2249709eb77f591cb0738b16c8b8c606d88dd`, starting with `lib/reporters/safety-report-reporter.js`, `lib/validators/invariant-validator.js` and `docs/ARCHITECTURE.md`. Separately inspect the inventoried descendant at `1daf28f9dbc9abecc532a80bd411fa21e827443d`, beginning with positions 3, 7–13, 37–40, 45, 58–66, 71, 84–85 and 91–96. Do not transfer linked-version credit to the 3,042-path denominator merely because a blob matches. Test the adapter and report contract, retain failed calibrations and keep measurement separate from assessment.
 
 ## Accelerated review
 

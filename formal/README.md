@@ -102,6 +102,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [After refusal](AFTER_REFUSAL.md) keeps contact permission, an open duty and act-specific authority separate. It proves neither that a duty exists nor that an office may settle, publish or renew contact.
 
+[Question fit](QUESTION_FIT.md) keeps a receipt's basis and value attached to the claim it supports. Numerical agreement alone cannot substitute for the requested source basis.
+
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
 
 [Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.
