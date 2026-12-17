@@ -48,7 +48,7 @@ These are bounded code findings at the pinned revision. They do not show exploit
 
 The only source push run returned for the pinned descendant remains [27793056839](https://github.com/LadyElinor/SOPHRON-CER/actions/runs/27793056839). Its Python checker gate passed; both Node jobs failed during setup and skipped npm, lint, JavaScript tests and normalized determinism. Expired logs prevent a more specific diagnosis. The missing pipeline inputs prevent treating the retained tree as an end-to-end reproduction receipt.
 
-Destination checks and their exact GitHub runs will be recorded before `main` moves. Local source counting and destination tests are not evidence that the SOPHRON simulations measured a field system.
+Eosphorus passed 30 Python unit tests, including seven new receipt-commitment boundaries; `python3 inquiry.py`, `python3 integration/progress.py`, bytecode compilation and `git diff --check` also passed. The source count is 168 named Lean results and 383 examples. The local environment has no Lean compiler (`lean: command not found`). Destination branch run [127](https://github.com/LadyElinor/Eosphorus/actions/runs/49985420222) correctly rejected an incomplete structure-equality proof and an unavailable decidability shortcut while its Python/example job passed. After explicit proof reconstruction and unfolding, branch run [128](https://github.com/LadyElinor/Eosphorus/actions/runs/49985668365) passed both jobs, including the pinned Lean installation, every proof and each reported axiom dependency. These checks validate the branch revision; they are not evidence that the SOPHRON simulations measured a field system.
 
 ## Coverage
 
