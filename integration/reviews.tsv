@@ -293,3 +293,7 @@ TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	98	136	read	notes/TR-002
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	1	10	read	notes/STACK-001.md
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	13	31	read	notes/STACK-001.md
 meaning-assay	86a64705f8d3b96c94f3923a7f1258f2c6ef34e4	1	32	read	notes/STACK-001.md
+CER-Telemetry	31d3eb7a52e7916736f764dfda13328d0cfd8902	2	2	read	notes/CER-001.md
+CER-Telemetry	31d3eb7a52e7916736f764dfda13328d0cfd8902	4	12	read	notes/CER-001.md
+CER-Telemetry	31d3eb7a52e7916736f764dfda13328d0cfd8902	14	31	read	notes/CER-001.md
+CER-Telemetry	31d3eb7a52e7916736f764dfda13328d0cfd8902	33	58	read	notes/CER-001.md

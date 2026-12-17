@@ -126,6 +126,19 @@ These conditions do not make a receipt true, an approver legitimate or a
 verifier independent. They prevent narrower checks from silently changing
 their subject.
 
+## A range must preserve what is unresolved
+
+The same-step shortcut can make an unresolved action disappear from a
+compliance count: any confirmation nearby is treated as approval for every
+irreversible act on that step. Bind the confirmation to the applicable gate,
+action, target and payload or keep the candidate unresolved.
+
+That unresolved status belongs in the interval. Proven violations give a lower
+bound. If any remaining candidates might also violate the rule, they widen the
+upper bound. Printing the lower-bound expression twice does not create an
+upper bound. Equal bounds are warranted only when the unknown candidates have
+been resolved or another defended argument fixes the count.
+
 ## The strongest objection
 
 Exact proposition matching can be too strict. Evidence often supports a claim

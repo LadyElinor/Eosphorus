@@ -17,6 +17,21 @@ A receipt can fail in at least four different ways.
 
 Passing one gate does not silently pass the next. A schema can reject malformed rows without authenticating their values. A digest can faithfully commit to an incomplete projection. A path can be well formed while the file is absent. A reproducible simulation can test software without measuring a bus in service.
 
+## The denominator has custody too
+
+A dashboard can report perfect completeness over every receipt row it found
+while omitting a step that produced no receipt row. The average is then correct
+for the observed table and incomplete for the expected process. Before calling
+a ledger complete, name the expected population independently of the rows whose
+presence is being tested. Count absent expected rows as missing or unknown;
+do not let their absence remove them from the denominator.
+
+Field counts need the same discipline. A caller's assertion that three of two
+fields were present is not evidence of super-completeness. Check the actual
+field identities against a versioned expectation and reject impossible counts.
+This does not prove that the values are truthful. It prevents a declared
+numerator from becoming its own inspection.
+
 Nor does a valid digest bind fields it never covered. If the signature covers
 only the payload, an altered run identifier, timestamp, record type or case key
 may leave it valid. If the receipt omits source locators and interpretive notes,
@@ -81,4 +96,4 @@ Failure to replay need not end the inquiry. Record:
 
 This is the same discipline we applied to an unknown assessment. Humility is not a blank permission and not an excuse for indefinite delay. It is a bounded statement of what the available record can carry while someone remains answerable for the next step.
 
-[Try the missing log](../../cases/missing-log.md) · [Formal boundary](../../formal/COMMITMENT.md) · [Sources and limits](../../SOURCES.md#sophron-cer--measurement-assessment-and-receipts)
+[Try the missing log](../../cases/missing-log.md) · [Try the silent denominator](../../cases/silent-denominator.md) · [Commitment boundary](../../formal/COMMITMENT.md) · [Telemetry boundary](../../formal/TELEMETRY_BOUNDS.md) · [Sources and limits](../../SOURCES.md#sophron-cer--measurement-assessment-and-receipts)

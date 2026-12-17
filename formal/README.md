@@ -118,6 +118,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Corroboration scope](CORROBORATION_SCOPE.md) requires independence and proposition fit separately, constrains proposer-controlled selectors and prevents unverifiable or scope-limited states from being promoted to authorization.
 
+[Telemetry bounds](TELEMETRY_BOUNDS.md) require an expected receipt population and checked fields, and widen a violation upper bound when candidate actions remain unresolved.
+
 [Review agreement and coverage](REVIEW.md) shows that matching labels can share an error and that a strong occurrence total can leave a person represented once entirely uncovered.
 
 [Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, and simulation repetition from field observation.

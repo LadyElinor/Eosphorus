@@ -225,6 +225,39 @@ exercise](cases/existing-file.md) and the [formal boundary](formal/CORROBORATION
 generalize only the warranted distinctions among payload integrity,
 proposition fit, context binding, approval fit and independent production.
 
+### CER-Telemetry · denominators, approvals and bounds
+
+[CER-001](integration/notes/CER-001.md) reads the 54 previously open paths at
+CER-Telemetry `31d3eb7a52e7916736f764dfda13328d0cfd8902`. Its explicit attempts,
+outcomes, data-issue rows, hashed text and payload fields, tripwire maturity
+states and warnings against treating calibration as trusted enforcement are
+useful telemetry design material. The Python SOPHRON export binds record type,
+run, schema version and payload into its provenance hash. A hash is not a
+signature, and those mechanisms do not authenticate an actor or event.
+
+At the inspected pin, the confirmation query accepts any confirmed row on the
+same step and does not bind its scope, gate, action, target or payload. Its
+lower and upper violation counts are the same expression. The completeness
+query averages existing receipt rows only and permits caller-declared field
+counts above the expected count; missing receipts disappear from its
+denominator. A disposable counterexample produced zero violations for a sent
+purchase accompanied only by a credential-change confirmation, and a separate
+receipt example produced completeness 1.5. These results concern the supplied
+queries, not a deployment rate.
+
+The reusable balanced invariant checker reports measurement and provenance
+errors without requesting abort, contrary to the stronger default-policy
+language; the sanitizer writes before its limited scan; and the packaged
+command requires an undeclared `better-sqlite3` dependency. The long production
+and sampling guides contain useful proposals but are not an executable closed
+implementation at this revision, and their factual examples lack
+proposition-level citations. Eosphorus imports no historical, medical or field
+performance claim. The [silent-denominator exercise](cases/silent-denominator.md),
+[telemetry model](telemetry_bounds.py) and [Lean boundary](formal/TELEMETRY_BOUNDS.md)
+generalize only the requirements to name an expected population, check actual
+fields, bind a confirmation to its act and keep unresolved candidates in the
+upper count.
+
 ## Disputed credit
 
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.

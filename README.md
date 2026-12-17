@@ -113,6 +113,8 @@ Our work includes learning where our own inquiry should end.
 
 [The receipt for the missing log](cases/missing-log.md) separates a named artifact, an adequate commitment and evidence from the population named in a conclusion. [The formal boundary](formal/COMMITMENT.md) shows why a shallow receipt and any number of simulation rows cannot silently supply those missing premises.
 
+[The receipt that was never counted](cases/silent-denominator.md) separates the quality of observed rows from coverage of expected steps. [The telemetry boundary](formal/TELEMETRY_BOUNDS.md) keeps unresolved candidates in a violation interval.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -133,7 +135,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments and recovery horizons. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables, exercise five structural report counterexamples, check eleven commitment boundaries and test six recovery-cut cases. The [formal suite](formal/README.md) contains **175 named results and 394 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments, telemetry bounds and recovery horizons. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables; the remaining tests exercise structural counterexamples and bounded models. The [formal suite](formal/README.md) contains **229 named results and 455 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -154,6 +156,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
 | Receipt commitments | [Decisive settings and reviewability](formal/Commitment.lean) | [Shallow digests and synthetic ledgers](formal/CommitmentCases.lean) |
+| Telemetry bounds | [Expected populations and unresolved candidates](formal/TelemetryBounds.lean) | [Missing rows and widened intervals](formal/TelemetryBoundsCases.lean) |
 
 ## How to disagree with us
 
