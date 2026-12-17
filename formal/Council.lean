@@ -63,7 +63,7 @@ theorem missing_authority_blocks {readout : Readout}
 /-- For every aggregate score there is a readout that is not action-ready. -/
 theorem score_alone_is_insufficient (score : Nat) :
     ∃ readout : Readout, readout.score = score ∧ ¬ Ready readout := by
-  exact ⟨⟨score, false, false, false⟩, rfl, by decide⟩
+  exact ⟨⟨score, false, false, false⟩, rfl, unchecked_evidence_blocks rfl⟩
 
 #print axioms objection_revision_preserves_score
 #print axioms same_score_does_not_fix_objection
