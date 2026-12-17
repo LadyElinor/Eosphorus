@@ -54,4 +54,6 @@ A clerk may have the best account of how the trouble arose, very little power to
 13. [A backup has a horizon](13-recovery-horizon.md) · What can the restored prefix say about an effect after its cut?
 14. [The council is not an oracle](14-council-warrant.md) · What did the score—and the green process—leave unresolved about evidence, lineage, objection and authority?
 
+15. [Can all the promises be true together?](15-coherence.md) · When do locally feasible agreements fail as a whole?
+
 [The Lean arguments and their limits](../../formal/POWER.md) · [Measurement boundary](../../formal/MEASUREMENT.md) · [Council boundary](../../formal/COUNCIL.md) · [Regression-gate boundary](../../formal/REGRESSION.md) · [Review boundary](../../formal/REVIEW.md) · [Receipt commitments](../../formal/COMMITMENT.md) · [Recovery horizon](../../formal/RECOVERY.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)

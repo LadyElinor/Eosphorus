@@ -8,6 +8,8 @@ bash formal/check.sh
 
 For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each proof module prints the axiom dependencies of its named results. The general existence arguments and some later proofs, including the reservation results, use classical choice. Some equality proofs use propositional extensionality and quotient soundness. The finite Python search constructs its answers by enumeration.
 
+[Typed relational coherence](TYPED_COHERENCE.md) distinguishes relation semantics, finite joint feasibility and ordinary identity.
+
 ## The problem of the same record
 
 Let **H** be a set of possible histories, **r(h)** the public record of a history and **y(h)** the fact we want to know. If two histories share a record and differ on that fact, a reader restricted to the record receives the same input twice. Its single answer cannot be right in both histories.

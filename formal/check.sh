@@ -6,7 +6,7 @@ build="$(mktemp -d)"
 trap 'rm -rf "$build"' EXIT
 export LEAN_PATH="$build"
 lean --version
-for name in Eosphorus Continuity Ride Power Depot Care CareCases Selection SelectionCases Warrants WarrantCases Correction CorrectionCases Reservation ReservationCases Refusal RefusalCases Succession SuccessionCases Recovery RecoveryCases AfterRefusal AfterRefusalCases QuestionFit QuestionFitCases Measurement MeasurementCases Council CouncilCases Regression RegressionCases Review ReviewCases Commitment CommitmentCases Respite RespiteCases Together TogetherCases Urgency UrgencyCases Method MethodCases Dispatch DispatchCases Horizon HorizonCases Delay DelayCases Names NamesCases Intake IntakeCases Witnesses WitnessCases; do
+for name in Eosphorus Continuity Ride Power Depot Care CareCases Selection SelectionCases Warrants WarrantCases Correction CorrectionCases Reservation ReservationCases Refusal RefusalCases Succession SuccessionCases Recovery RecoveryCases AfterRefusal AfterRefusalCases QuestionFit QuestionFitCases Measurement MeasurementCases Council CouncilCases Regression RegressionCases Review ReviewCases Commitment CommitmentCases Respite RespiteCases Together TogetherCases Urgency UrgencyCases Method MethodCases Dispatch DispatchCases Horizon HorizonCases Delay DelayCases Names NamesCases Intake IntakeCases Witnesses WitnessCases TypedCoherence; do
   lean -DwarningAsError=true -o "$build/$name.olean" "$name.lean" | tee "$build/$name.log"
   if grep -w sorryAx "$build/$name.log"; then exit 1; fi
 done
