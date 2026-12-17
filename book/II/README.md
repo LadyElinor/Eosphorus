@@ -38,6 +38,7 @@ These examples make a case for asking the questions separately. They leave open 
 3. [Who bears the wait?](03-waiting.md) asks how an impressive improvement can concentrate harm, and what habits a measure teaches.
 4. [What we leave within reach](04-inheritance.md) follows the power to keep evidence, publish findings and leave a future generation able to change course.
 5. [Questions at the council table](05-council.md) offers a short sitting for a reading group and returns to Ruth.
+6. [The sealed drawer](06-recovery.md) asks what a successor may recover after revocation without reviving an old permission.
 
 [What the courier could bring](../../cases/thursday.md) tests the fourth condition. Give three people three possible meeting times and let every pair find an hour. Can the three of them meet?
 

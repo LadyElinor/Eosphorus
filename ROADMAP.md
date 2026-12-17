@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo Adiona --batch 42 --prefer recovery --prefer kernel --prefer warrant --prefer WIA
+python3 integration/progress.py --repo BAB4L0N --batch 24 --prefer improvement --prefer remedy_questions --prefer REPOSITORY_LESSONS
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · AD-001.** [Inventory audit](integration/notes/MAP-001.md) · [Witnesses](integration/notes/GR-002.md) · [Reconsideration](integration/notes/CW-010.md) · [Citations](integration/notes/BA-001.md). Start with Adiona 1–2, 16–18, 26, 32 and 41–42. After a disputed grant, what can a successor recover without reviving the old permission? Compare Babalon’s revoked evidence session under restart. Next take a Commonplace and First Principles pass on refusal and the obligations that survive it. Preserve the planned returns in each note and the separate SOPHRON-CER revision review.
+**Next · AD-002.** [Recovery](integration/notes/AD-001.md) · [Inventory audit](integration/notes/MAP-001.md) · [Reconsideration](integration/notes/CW-010.md) · [Citations](integration/notes/BA-001.md). In an access-controlled register, verify the current Commonplace and First Principles passages found by **right to refuse**, **seven first principles**, **Thursday reading group** and **obligations that survive refusal**. Compare only releasable conclusions with Babalon 20, 30 and 36 and unfinished-commonwealth 26–28, 177 and 180. Which duty survives a refusal, which act must stop and what can proceed without another account from the person? Preserve BA-001's return to Babalon 3, 22–24, 41, 53 and 56 and MAP-001's separate SOPHRON-CER revision review. Keep exact private document and conversation locators outside GitHub.
 
 ## Accelerated review
 

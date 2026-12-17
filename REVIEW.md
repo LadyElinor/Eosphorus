@@ -89,6 +89,10 @@ In [Ruth’s hearing](cases/refusal.md), hold the award rule fixed. Change the a
 
 In [the ride exercise](cases/restart.md), compare a refused handoff, an accepted handoff and a return to the first office. Which evidence belongs to this assignment? What remains due at six? Remove the receiving office while leaving its paperwork intact. Can anyone still act in time, and who is authorized only to find help?
 
+## After revocation
+
+Try [the sealed file](cases/recovery.md). Separate what the custodian can retrieve from what the successor may read, decide or execute. Restart the program without changing the authority generation. Which old permission remains unusable? Name the fresh grant needed for each proposed act. Keep the objection, remaining duty and refusal of contact visible. What evidence would show that the archive itself is complete and lawfully retained?
+
 ## When the office saves time
 
 Move [Ruth’s uninterrupted time](cases/afternoon.md) without changing its length. Can she still make the class? Ask who supplied cover, which work went uncounted and what bound on missing hours would change the conclusion. Give the office a more favorable interpretation while keeping the caregiver’s testimony fixed. Which findings should change?
