@@ -59,3 +59,7 @@ Our provisional rule is to keep an enforceable public commitment funded independ
 A harder question remains. What do we owe someone whose needs can be met only by another person's freely given presence? We can provide time, wages, transport and relief. We can make a request. What would justify claiming the presence itself?
 
 [Next · The terms of public power](03-government.md)
+
+### Agreement is not yet a common witness
+
+Three offices can each offer a perfectly consistent two-office plan, with identical expectations for each shared office, and still have no jointly feasible plan. In the elementary three-flag example, each pair requires opposite binary values; all three pairwise requirements cannot be satisfied at once. This is not evidence of dishonesty. It is a reason to seek an actual common witness before treating local promises as global feasibility. Preserve disputed readings and their provenance during reconciliation; do not mistake a procedure that retains an invariant for one that resolves conflicting invariants. The [finite compatibility formalization](../formal/COMPATIBILITY.md) proves the underlying logical distinctions, not a claim about what anyone morally owes.
