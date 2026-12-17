@@ -48,8 +48,10 @@ Our work includes learning where our own inquiry should end.
 | IV · [What we leave within reach](book/II/04-inheritance.md) | Who controls the record of a challenge? Which decisions will our successors still be able to change? |
 | V · [Questions at the council table](book/II/05-council.md) | What would we do at the last possible start? Whose ending did we write? |
 | VI · [The sealed drawer](book/II/06-recovery.md) | What can a successor recover after revocation? Which acts still need fresh authority? |
+| VII · [No closes one door](book/II/07-after-refusal.md) | Which act does refusal end? Which duty remains independently due? |
 | [Continuity of responsibility](formal/CONTINUITY.md) | What survives a chain of transfers? Why can every desk agree to help and no hour work? |
 | [Recovery without promotion](formal/RECOVERY.md) | Why can a record survive while an old grant remains unusable after restart? |
+| [After refusal](formal/AFTER_REFUSAL.md) | Why is a refusal neither a receipt nor a warrant? |
 
 ## The third book
 
@@ -117,7 +119,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **145 named results and 352 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting reports, time, privacy and competing promises. They compare a finite search with direct enumeration across 2,304 small inquiry tables. The [formal suite](formal/README.md) contains **151 named results and 359 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -125,7 +127,7 @@ The [Python tests](tests/test_inquiry.py) cover source withdrawal, conflicting r
 | Continuing duties | [Book II](formal/Continuity.lean), [Succession](formal/Succession.lean), [Recovery](formal/Recovery.lean) | [Ride](formal/Ride.lean), [Handoff](formal/SuccessionCases.lean), [Revocation](formal/RecoveryCases.lean) |
 | Payment | [Credit](formal/Care.lean), [Selection](formal/Selection.lean), [Reservation](formal/Reservation.lean) | [Credit](formal/CareCases.lean), [Choice](formal/SelectionCases.lean), [Holds](formal/ReservationCases.lean) |
 | Public judgments | [Warrants](formal/Warrants.lean), [Correction](formal/Correction.lean) | [Warning](formal/WarrantCases.lean), [Review](formal/CorrectionCases.lean) |
-| Freedom and care | [Refusal](formal/Refusal.lean), [Respite](formal/Respite.lean) | [Offers](formal/RefusalCases.lean), [Time](formal/RespiteCases.lean) |
+| Freedom and care | [Refusal](formal/Refusal.lean), [After refusal](formal/AfterRefusal.lean), [Respite](formal/Respite.lean) | [Offers](formal/RefusalCases.lean), [Remaining duties](formal/AfterRefusalCases.lean), [Time](formal/RespiteCases.lean) |
 | Association | [Shared time](formal/Together.lean) | [Thursday](formal/TogetherCases.lean) |
 | Timely review | [One reviewer](formal/Urgency.lean) | [Two rooms](formal/UrgencyCases.lean) |
 | Method choice | [Means and dispatch](formal/Method.lean) | [Boundaries](formal/MethodCases.lean) |

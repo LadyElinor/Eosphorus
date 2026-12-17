@@ -100,6 +100,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Recovery](RECOVERY.md) separates a durable archive from an audience's live grant. Revocation can preserve the observation, objection and receipt without allowing restart to revive the old permission.
 
+[After refusal](AFTER_REFUSAL.md) keeps contact permission, an open duty and act-specific authority separate. It proves neither that a duty exists nor that an office may settle, publish or renew contact.
+
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
 
 [Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.

@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo BAB4L0N --batch 24 --prefer improvement --prefer remedy_questions --prefer REPOSITORY_LESSONS
+python3 integration/progress.py --repo BAB4L0N --batch 32 --prefer last_credit --prefer attribution --prefer reports
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · AD-002.** [Recovery](integration/notes/AD-001.md) · [Inventory audit](integration/notes/MAP-001.md) · [Reconsideration](integration/notes/CW-010.md) · [Citations](integration/notes/BA-001.md). In an access-controlled register, verify the current Commonplace and First Principles passages found by **right to refuse**, **seven first principles**, **Thursday reading group** and **obligations that survive refusal**. Compare only releasable conclusions with Babalon 20, 30 and 36 and unfinished-commonwealth 26–28, 177 and 180. Which duty survives a refusal, which act must stop and what can proceed without another account from the person? Preserve BA-001's return to Babalon 3, 22–24, 41, 53 and 56 and MAP-001's separate SOPHRON-CER revision review. Keep exact private document and conversation locators outside GitHub.
+**Next · BA-002.** [After refusal](integration/notes/AD-002.md) · [Citations](integration/notes/BA-001.md) · [Inventory audit](integration/notes/MAP-001.md). Babalon 3, 22–24 and 41 have now been read; use them as already-counted context while processing the two larger open reports at 53 and 56 completely. Test matched acquisition under an independently worded challenge. Separately review the linked SOPHRON-CER revision `cee2249709eb77f591cb0738b16c8b8c606d88dd`, starting with `examples/adapter_from_cer_v01_receipts.js` and `package.json`, and test whether either pinned consumer depends on the changes. Keep public paths, linked versions, sites and conversations on separate denominators.
 
 ## Accelerated review
 

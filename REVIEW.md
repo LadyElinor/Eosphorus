@@ -93,6 +93,10 @@ In [the ride exercise](cases/restart.md), compare a refused handoff, an accepted
 
 Try [the sealed file](cases/recovery.md). Separate what the custodian can retrieve from what the successor may read, decide or execute. Restart the program without changing the authority generation. Which old permission remains unusable? Name the fresh grant needed for each proposed act. Keep the objection, remaining duty and refusal of contact visible. What evidence would show that the archive itself is complete and lawfully retained?
 
+## After refusal
+
+Try [the call that ended](cases/after-refusal.md). Separate the requested contact from the duty claimed to remain and from authority to inspect, publish or settle. Replace an independently grounded debt with a promise conditional on accepting an offer. Which conclusion changes? Let the receiving record disappear. What remains unknown without asking the person again?
+
 ## When the office saves time
 
 Move [Ruth’s uninterrupted time](cases/afternoon.md) without changing its length. Can she still make the class? Ask who supplied cover, which work went uncounted and what bound on missing hours would change the conclusion. Give the office a more favorable interpretation while keeping the caregiver’s testimony fixed. Which findings should change?
