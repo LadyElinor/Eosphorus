@@ -58,4 +58,6 @@ Our provisional rule is to keep an enforceable public commitment funded independ
 
 A harder question remains. What do we owe someone whose needs can be met only by another person's freely given presence? We can provide time, wages, transport and relief. We can make a request. What would justify claiming the presence itself?
 
+[Supplement · A gift does not become somebody else's claim](05-faithful-relationships.md) extends this grammar through the Book of Ruth, distinguishing regard, gifts, undertakings, independently owed duties, shared goods and authority.
+
 [Next · The terms of public power](03-government.md)

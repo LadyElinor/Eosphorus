@@ -1,0 +1,50 @@
+# A gift does not become somebody else's claim
+
+[Book I · What may we say of one another?](02-relationships.md)
+
+When Naomi prepares to return to Judah, she releases both daughters-in-law to seek a home of their own. Orpah returns; Ruth stays and makes an extraordinary promise. The narrative does not condemn Orpah. Naomi's blessing invokes *ḥesed*, faithful kindness, a word that recurs as the story unfolds ([Ruth 1:8–18](https://bible.usccb.org/bible/ruth/1), [2:20](https://bible.usccb.org/bible/ruth/2), [3:10](https://bible.usccb.org/bible/ruth/3)).
+
+The reading asks us to distinguish the freedom to offer love from the responsibility to honor a promise actually made. Releasing somebody is not an experiment in whether they love us. Nor is a promise to one person a standing grant to every office that benefits from it.
+
+## Distinguish six things a relationship can carry
+
+The earlier [reading](02-relationships.md) distinguished evidential, interpersonal and jurisdictional warrant. Extend its second category without conflating the others.
+
+| Kind | Question | A tempting but invalid promotion |
+| --- | --- | --- |
+| Regard and belonging | Is this person welcome in their own right? | Worth inferred from usefulness, ancestry, contribution or expected repayment. |
+| Gift | Who offered what, to whom, under what conditions? | A delivery becomes a creditor's claim to affection, testimony or another visit. |
+| Undertaking | Which particular commitment did someone actually assume? Who may rely on it, for what, until when, and with what release or handoff? | A history of gifts or a promise to a relative becomes an office's standing entitlement. |
+| Independent duty | What is owed under an independently defended obligation, regardless of a discretionary gift? | A gift or an apparent willingness to cooperate discharges a public duty; refusal proves the duty ended. |
+| Joint good | What depends on the distinct, concurrent and freely given participation of several people? | The sum of deliveries, individual invitations, or attendance is taken as proof of association, friendship, agreement or communion. |
+| Authority | Who may decide, allocate, bind a third party or record the relationship? | Kinship, gratitude, wealth, eyewitness attestation or goodwill is taken as authority to consent for another. |
+
+These are overlapping predicates, not mutually exclusive labels on persons. A payment may discharge an obligation while a conversation alongside it is an unsolicited gift. An explicit undertaking may create an obligation without creating a right to affection. A relationship can be asymmetric in needs, resources, labor and contributions while each person's dignity remains equal. Mutuality is not an exchange rate; a person who cannot reciprocate remains worthy of care.
+
+## Leave room at the edge of the field
+
+The commands about gleaning ([Leviticus 19:9–10](https://bible.usccb.org/bible/leviticus/19); [Deuteronomy 24:19–22](https://bible.usccb.org/bible/deuteronomy/24)) put limits on the pursuit of the owner's harvest. Ruth seeks access to grain; Boaz adds protection, water and additional provision ([Ruth 2:2–16](https://bible.usccb.org/bible/ruth/2)). Under our commitments, a modern institution should name the essential provision independently of discretionary generosity, assign a responsible body, fund it, and verify effective access rather than merely announce entitlement. A reserve is of little use if its gate is unsafe.
+
+The historical gleaning rule is not a proof of this proposed budget rule, nor is it a complete economic policy. The explicit moral premise is that a person should not have to accept a discretionary relationship to obtain an independently owed necessity. Actual delivery may satisfy a particular installment when properly evidenced; an office cannot infer its future discharge from repeated voluntary contributions. A publicly supported volunteer program can be legitimate if its terms are defensible and a viable fallback protects the duty. No rule makes the same capacity available twice; see the [competing promises](../cases/reservation.md) and [common time](../formal/TOGETHER.md) tests.
+
+## Under whose wing?
+
+Boaz blesses Ruth in the name of the God beneath whose wings she has sought refuge; Ruth later asks Boaz to spread the wing of his garment over her ([Ruth 2:12](https://bible.usccb.org/bible/ruth/2); [3:9](https://bible.usccb.org/bible/ruth/3), note on the wordplay). The theological interpretation is that human persons can participate in providence. The conclusion is not that provision proves God's preference or that every faithful act guarantees worldly reward. In theological terms, love is something received as well as something offered. A believer can take the prayer as an invitation to their own action, without claiming authority over the other person.
+
+Ruth asks for something herself. She is neither simply the beneficiary of Boaz's kindness nor the instrument of Naomi's future. In the ancient setting, her options are constrained; do not read the situation as evidence of perfectly free consent. Boaz acknowledges a nearer redeemer and takes the arrangement to the gate ([Ruth 3:12–13](https://bible.usccb.org/bible/ruth/3); [4:1–12](https://bible.usccb.org/bible/ruth/4)). Public attestation is meaningful; it does not itself settle the question of a person's own voice. Modern marriage, employment, and public-service obligations require their own grounds, including consent, rights and procedures. The ancient joining of land redemption and marriage is not our proposed law.
+
+## What a relationship adds to a world
+
+At the end, Naomi's grief is not erased. The women celebrate Ruth's loyalty and the child Obed, who becomes David's grandfather ([Ruth 4:13–22](https://bible.usccb.org/bible/ruth/4)). Matthew names Ruth in the ancestry of Jesus ([Matthew 1:5](https://bible.usccb.org/bible/matthew/1)). In this reading a person initially called a foreigner becomes part of a community's future. No one ought to earn welcome by supplying a future of historical importance.
+
+Consider a meal among friends. You can supply the room and the food. A friend can accept an invitation and another can decline it. They might both arrive and resent having had no choice. The goods of a common life cannot be promised in the same way as the food. They need a common opportunity and contributions made on freely defensible terms; whether delight, trust or love has come into being is a further question, not a field that an office is entitled to fill.
+
+We propose three boundaries for public action: protect the means of association, keep independent duties answerable, and leave the creation and meaning of a freely shared good to those who participate. A burden of care may be urgent; emergency or other public duties need their own warrant and narrow limits, not an inference from somebody's friendship. The institution can provide an opportunity for communion, but not claim to have produced communion.
+
+## The strongest objection
+
+Promises matter precisely because they persist through difficulty. If the language of gifts is used to excuse a worker, guardian or contractor simply abandoning a freely assumed duty, it harms those relying upon it. The response is to record the actual grounds, term, release and replacement conditions of the undertaking, and independently owed needs. The refusal of a proposed new contribution is separate from the question of what remains owed from an old one. Conversely, recording a person's presence, receipt or family status cannot be a license to demand their next contribution. Gratitude may be a virtue; it does not always create an enforceable debt.
+
+There is also a rival political account: communities may reasonably expect reciprocal help from members. We do not deny communal obligations, legal duties or just compensation. The proposition denied is their automatic inference from the receipt or history of a discretionary gift alone. Name the independently defended ground and allow the person to challenge it.
+
+[Try the evening-table case](../cases/faithful-relationships.md) · [Finite controls and their limits](../formal/RELATIONAL_CARE.md)

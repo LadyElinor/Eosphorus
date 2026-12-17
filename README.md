@@ -29,6 +29,7 @@ Our work includes learning where our own inquiry should end.
 | --- | --- |
 | I · [The room before the question](book/01-attention.md) | What does attention disclose? Where do our moral commitments enter the argument? |
 | II · [What may we say of one another?](book/02-relationships.md) | What warrants belief in a relationship, a claim upon a person or the exercise of power? |
+| Supplement · [A gift does not become somebody else's claim](book/05-faithful-relationships.md) | What distinguishes belonging, gifts, commitments, duties, joint goods and authority? |
 | III · [The terms of public power](book/03-government.md) | Who wrote the terms, who supplies the time and who can still change the outcome? |
 | IV · [Proverbs for the council table](book/04-proverbs.md) | Which saying would change our next question? When would it mislead us? |
 | Case I · [A vote in private](cases/ballot.md) | What does a public count leave out? What should an audit leave private? |
@@ -74,6 +75,8 @@ Our work includes learning where our own inquiry should end.
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
 ## Cases across the books
+
+[The evening table](cases/faithful-relationships.md) compares identical delivered meals with different fallback capacity, and identical attendance with different freedom of refusal. See the [relational care controls](formal/RELATIONAL_CARE.md).
 
 [The other forty](cases/credit.md) follows one disputed credit across two offices. A balance is settled while a destination objection remains open. [The formal account](formal/CARE.md) tests when new evidence should reopen the finding.
 
@@ -137,7 +140,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments, telemetry bounds and recovery horizons. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables; the remaining tests exercise structural counterexamples and bounded models. The [formal suite](formal/README.md) contains **229 named results and 455 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments, telemetry bounds and recovery horizons. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables; the remaining tests exercise structural counterexamples and bounded models. The [formal suite](formal/README.md) includes the four relational-care results; [run 208](https://github.com/LadyElinor/Eosphorus/actions/runs/50177325755) printed axiom reports for 247 distinct named declarations. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -146,7 +149,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Payment | [Credit](formal/Care.lean), [Selection](formal/Selection.lean), [Reservation](formal/Reservation.lean) | [Credit](formal/CareCases.lean), [Choice](formal/SelectionCases.lean), [Holds](formal/ReservationCases.lean) |
 | Public judgments | [Warrants](formal/Warrants.lean), [Correction](formal/Correction.lean) | [Warning](formal/WarrantCases.lean), [Review](formal/CorrectionCases.lean) |
 | Freedom and care | [Refusal](formal/Refusal.lean), [After refusal](formal/AfterRefusal.lean), [Respite](formal/Respite.lean) | [Offers](formal/RefusalCases.lean), [Remaining duties](formal/AfterRefusalCases.lean), [Time](formal/RespiteCases.lean) |
-| Association | [Shared time](formal/Together.lean) | [Thursday](formal/TogetherCases.lean) |
+| Association | [Shared time](formal/Together.lean), [relational care](formal/RelationalCare.lean) | [Thursday](formal/TogetherCases.lean), [evening table](cases/faithful-relationships.md) |
 | Timely review | [One reviewer](formal/Urgency.lean) | [Two rooms](formal/UrgencyCases.lean) |
 | Method choice | [Means and dispatch](formal/Method.lean) | [Boundaries](formal/MethodCases.lean) |
 | Before dispatch | [Evidence and stays](formal/Dispatch.lean) | [Release conditions](formal/DispatchCases.lean) |
