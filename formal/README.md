@@ -112,7 +112,11 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Regression gates](REGRESSION.md) keep successful process completion separate from clean comparisons. A zero exit code can coexist with a reported mismatch; the proposed narrow gate requires both supplied conditions and does not validate the baseline.
 
-[Verification scope](VERIFICATION_SCOPE.md) keeps receipts indexed by revision and exact target, allows a failed larger run to preserve a supplied completed target, and exhibits a workload-dependent performance reversal.
+[Verification scope](VERIFICATION_SCOPE.md) keeps receipts indexed by revision,
+target, inputs and artifact; separates public fixture integrity from withheld
+evaluation and executed observations; allows a failed larger run to preserve a
+supplied completed target; and exhibits a workload-dependent performance
+reversal.
 
 [Attested state](ATTESTED_STATE.md) keeps status labels separate from artifact, revision, actor, authority, dependency and workload bindings. It also separates performed observations from values exported into receipts.
 

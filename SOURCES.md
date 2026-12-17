@@ -258,6 +258,36 @@ generalize only the requirements to name an expected population, check actual
 fields, bind a confirmation to its act and keep unresolved candidates in the
 upper count.
 
+### CORTAC · exact software checks and an unexecuted study
+
+[CORTAC-001](integration/notes/CORTAC-001.md) reads positions 1–64 at CORTAC
+`9eb2a148892690dfdb107aab373b6d7895421eb9`. The source repeatedly distinguishes
+structural checks from factual truth, supplied independence from actual control,
+registration from authority, and a synthetic effect from external execution.
+Its checksum inventories matched every named byte. A fresh archived copy passed
+571 tests across 21 verification stages. A new 0.2.2 wheel built, installed and
+ran the profile, assemble and verify paths outside the checkout. The exact pin's
+four hosted Linux/Windows matrix jobs also passed. These results warrant a
+bounded software and portability claim, not a constitutional, deployment or
+outcome claim.
+
+The evaluation scaffold commits 216 exposed synthetic fixtures and their
+evaluator keys, seeds and schedules. Its proposed-main schedule contains 620
+planned slots; its 62 analysis rows are expressly fabricated null controls.
+The manifest is unsigned, unfrozen and source-gated, reports zero real model
+calls and zero scored runs, and lists 29 blockers. Exact fixture hashes therefore
+support reproducibility while leaving blinding and execution false. This is not
+a discovered defect hidden by the source: its documentation and refusal gates
+state the limits directly.
+
+[Chapter XVI](book/III/16-verification-scope.md), [the public-envelope
+exercise](cases/public-envelope.md), the [Python model](verification_scope.py)
+and [Lean boundary](formal/VERIFICATION_SCOPE.md) generalize only the distinction
+among target and artifact identity, public fixture integrity, withheld evaluator
+material, executed observations and a matched comparator. They do not validate
+CORTAC's proposed metrics, authenticate its principals or establish that a
+sealed holdout is necessary for ordinary public regression tests.
+
 ## Disputed credit
 
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.

@@ -55,7 +55,7 @@ A clerk may have the best account of how the trouble arose, very little power to
 14. [The council is not an oracle](14-council-warrant.md) · What did the score—and the green process—leave unresolved about evidence, lineage, objection and authority?
 
 15. [Can all the promises be true together?](15-coherence.md) · When do locally feasible agreements fail as a whole?
-16. [Which green result travels?](16-verification-scope.md) · When does a component check warrant a larger claim?
+16. [Which green result travels?](16-verification-scope.md) · When does a component check warrant a larger claim, and when is a planned public fixture not an executed blinded study?
 17. [What did the word bind?](17-attested-state.md) · Which artifact, identity, authority, dependency state and workload did a status actually cover?
 18. [Who supplied the premise?](18-corroboration.md) · When is an independent observation relevant to the proposition, and who chose the interpretive case?
 

@@ -43,13 +43,51 @@ The benchmark supplies another useful reversal. Across four cold serial comparis
 
 The included receipt checker also preserves a subtle point: a producer run with nonzero exit status can still list all three named outputs, while a successful run can omit two. The records must be judged per target. A listed digest still needs the artifact and independent kernel replay. Four offline checker tests passed here, and the published timing arithmetic was independently recalculated. The Lean repairs and upstream artifacts were not rebuilt here. The exact RH-Compression revision likewise exposes no GitHub Actions run or commit status.
 
+## The public answer key
+
+The inspected CORTAC revision separates a software demonstration from an
+outcome study with uncommon care. Its evaluation directory contains 216
+exposed synthetic tasks. The evaluator keys, seeds and schedules are committed
+beside them. The proposed main schedule contains 620 arm slots, all marked
+`PLANNED_NOT_EXECUTED`. The analysis report consumes 62 rows whose required
+origin is `FABRICATED_ANALYSIS_SMOKE`; it reports zero real model calls and zero
+scored study runs. Those rows are useful null controls for parsing, pairing and
+bootstrap arithmetic. They are not observations of the proposed arms.
+
+At the exact source pin, a fresh archived copy passed 571 tests in 21
+verification stages. Four successful hosted jobs checked the same commit on
+three Linux Python versions and Windows Python 3.12. A newly built wheel could
+be installed and exercised outside the source tree, including its packaged
+profile and schemas. These are substantial software and portability results.
+They do not turn the committed evaluator keys into a sealed holdout or the
+planned schedule into performed work. The source itself states both limits.
+
+This gives us two different receipts:
+
+| Receipt | Decisive binding | Claim it may support |
+| --- | --- | --- |
+| Regression or package receipt | revision, artifact, dependencies, platform and exact command | the named software path behaved as recorded |
+| Study receipt | frozen candidate, workload, evaluator material, access boundary, executed observations, matched comparator and retained failures | the named comparison was actually conducted under those conditions |
+
+A checksum inventory can cover the evaluator material exactly and still prove
+nothing about whether it was withheld from the system being evaluated.
+Likewise, a schedule digest can perfectly identify work that never ran.
+Integrity, blinding and execution are separate predicates.
+
+The strongest objection is that public answer keys are often a virtue. A unit
+test should be readable, reproducible and adversarially extended. That is
+correct. The need for withholding begins only when the claim depends on fresh
+performance against material not used to design the candidate. Do not demand a
+sealed holdout for a deterministic parser regression; do not call an exposed
+regression suite an independent outcome study.
+
 ## The strongest objection
 
 Modular proof engineering depends on results travelling. If every consumer rebuilt the world, formal verification would be unusable. A verified dependency should be reusable when its source, inputs, toolchain and artifact are the same.
 
 That objection is correct. The answer is not distrust of composition. It is typed composition: carry the exact target and dependency identity forward, let a matching consumer accept the artifact, and still run the final target's own build and replay. Reuse is warranted transfer under stated invariants, not a contagious green label.
 
-The [green-shards exercise](../../cases/green-shards.md) makes the target mismatch visible. Its [executable model](../../verification_scope.py) accepts exact receipts per target even when a larger run later exits nonzero, and rejects a replay for the wrong target or revision. The [Lean results](../../formal/VERIFICATION_SCOPE.md) prove those narrow distinctions and exhibit the measured workload reversal. None authenticates a real receipt.
+The [green-shards exercise](../../cases/green-shards.md) makes the target mismatch visible. [The public envelope](../../cases/public-envelope.md) separates integrity, withheld evaluation and execution. The [executable model](../../verification_scope.py) now requires the exact artifact digest as well as target, revision and inputs; its study gate separately binds workload and evaluator material and requires frozen inputs, withheld evaluation, executed observations and a matched comparator. The [Lean results](../../formal/VERIFICATION_SCOPE.md) prove only those supplied-field distinctions and exhibit the measured workload reversal. None authenticates a real receipt or validates a study design.
 
 ## Proposed article: named-target verification
 
@@ -63,8 +101,14 @@ When an institution relies on a computational or formal check, its public or rev
 6. the semantic and institutional questions left outside the checker; and
 7. the owner and trigger for reopening the result.
 
+For an empirical comparison, also name which material was hidden from the
+candidate, who controlled access, which planned rows actually ran, how failed
+or missing rows stayed in the denominator, and whether the comparator received
+matched information and resources. A public fixture may be excellent regression
+evidence. It must remain public in the description of what it can warrant.
+
 Partial success should remain available for the claim it actually checks. It should not be promoted to a larger target, and partial failure should not erase a completed, independently replayable artifact.
 
 > A green shard may be sound. It is not the whole bridge.
 
-[Try the three cards](../../cases/green-shards.md) · [Formal boundary](../../formal/VERIFICATION_SCOPE.md) · [A printed mismatch is not a gate](14-council-warrant.md)
+[Try the three cards](../../cases/green-shards.md) · [Open the public envelope](../../cases/public-envelope.md) · [Formal boundary](../../formal/VERIFICATION_SCOPE.md) · [A printed mismatch is not a gate](14-council-warrant.md)
