@@ -30,6 +30,16 @@ These are strengths of disclosure, not defects to hide. They also prevent a benc
 
 The older model comparison supplies a different warning. Its saved outputs match both answers on 142 of 272 paired synthetic cases; the graph program matches all 272. The cases were generated from known paths, and their test checks a controlled grammar. That is useful evidence about these transformations. It is not an estimate over ordinary language, unfamiliar institutions or people. Pair totals also cannot show whether a rarely represented identity was handled at all.
 
+## The policy is part of the score
+
+The frozen MiniBench replay contains 3,000 pairs, or 6,000 individual answers. Under the benchmark's compatibility policy the graph receives all 6,000 answer credits and all 3,000 strict pair credits. Under the open policy it receives 5,000 answer credits and 2,500 strict pair credits. The other 1,000 answers are not determinate errors: every one is reported as a conflict in condition D2.
+
+The executable readout explains the difference. When a marked specific fact is present, the compatibility policy lets it override ordinary evidence; the open policy retains both sides. The same closure therefore becomes a Boolean answer under one policy and a conflict under the other. A closed-world default is also available, although this frozen archive produced no unknown answers under either readout.
+
+This does not make the benchmark policy wrong. It means that “perfect” here includes agreement with a declared dispute policy. Report the evidence state, readout policy, conflicts, abstentions and answer key separately. A consequential office still owes a reason why that policy fits its question and what a conflict should protect.
+
+The denominator belongs to the claim too. In the Nixon transfer report, 29 of 40 selected anchors are exact in the full packet. Removing all judicial accounts leaves eight exact anchors among ten selected anchors. Eight out of ten is not an improvement over twenty-nine out of forty: the questions changed. The prospective test also missed five of nine required links, three of nine witness sets, both explicit condition links and one of two deadlines. A reduced packet can reveal dependence, but its smaller denominator cannot repair what disappeared with it.
+
 [The dial exercise](../../cases/verdict-gap.md#the-second-answer-key) separates agreement from truth and occurrence totals from coverage. The [Lean counterexamples](../../formal/REVIEW.md) prove only those boundaries.
 
 ## A proposed discipline

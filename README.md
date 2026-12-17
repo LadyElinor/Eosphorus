@@ -130,7 +130,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments and recovery horizons. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables, exercise five structural report counterexamples, check eleven commitment boundaries and test six recovery-cut cases. The [formal suite](formal/README.md) contains **173 named results and 389 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments and recovery horizons. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables, exercise five structural report counterexamples, check eleven commitment boundaries and test six recovery-cut cases. The [formal suite](formal/README.md) contains **175 named results and 394 Lean examples**. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |

@@ -20,4 +20,12 @@ Now give the same twelve dials to two reviewers. They agree on eleven labels. Th
 
 Suppose one instrument produced eleven readings while another produced one. An occurrence-weighted score can be excellent even if the second instrument is always mislabeled. Report the score and the per-instrument coverage. An unresolved item is different from a wrong answer, and a person who appears once is not less entitled to be named correctly.
 
+## The third answer key
+
+Give one dial two ordinary entries, one for **STOP** and one against it. Add a more specific entry for **STOP**. One rule preserves every side and returns **conflict**. Another lets the specific entry override the ordinary entries and returns **STOP**. Nothing new was observed. The answer changed because the policy for reading the record changed.
+
+Now delete the only dial either reviewer labeled incorrectly. Three correct answers out of four become three out of three. The selected score is perfect, but the omitted error is unrepaired. Write both denominators and say which item left.
+
+Try the stronger questions: Who warranted the override? Does a conflict protect the person exposed to the error, or merely count against the system? Would the policy remain defensible if the benchmark expected the opposite answer? A compatibility score can test faithful implementation of a rule. It cannot supply the rule's public warrant.
+
 [The formal counterexamples](../formal/REVIEW.md) show only these logical limits. They do not choose an evaluator or a threshold.

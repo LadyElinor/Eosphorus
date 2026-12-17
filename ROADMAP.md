@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo GeometricReasoner --batch 64 --prefer bench --prefer tests --prefer src
+python3 integration/progress.py --repo EthicsCouncil --batch 64
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · GR-004.** [Answer keys and evaluator dependence](integration/notes/GR-003.md) · [Identity under withdrawal](integration/notes/GR-001.md) · [Geometry without authority](integration/notes/GR-002.md). Finish the 45 open GeometricReasoner paths at `67c5a7c32acedb708e578b62ca008ab54d75cb86`: docs 105–111 (`nixon.md`, `pentagon.md`, `protocol.md`, `results.md`, `review.md`, `semantics.md`, `similarity.md`); formal 121–122 (`Local.lean`, `lean-toolchain`); runtime 124–126, 128 and 130–136 (`__main__.py`, checkpoint, CLI, findings, language, logic, model, relations, semantic, spatial and train); reports 138–159 (including the four large identity reports and `nixon-trace.jsonl`); and verification 179–181. This smaller batch is warranted because it completes the pinned repository. Fully inspect every report record before counting it. Compare advertised results with raw denominators, declared abstentions, authored references and the executable paths that produced them. Preserve negative results and do not infer independent validation from a matching replay.
+**Next · EC-001.** [GeometricReasoner repository closure](integration/notes/GR-004.md) completes that pinned 181-path snapshot and leaves policy warrant, independent historical labels and unfamiliar human review open. Begin [EthicsCouncil](https://github.com/LadyElinor/EthicsCouncil/tree/b496bc79fd6778afcefcf97dea26b32a8ce11fe0) positions 1–64 at `b496bc79fd6778afcefcf97dea26b32a8ce11fe0`: the README, appendices, workflow and constitution; case template and calibration logs; and cases through `NEG-003_legitimate_solvency_discipline.md`. Inspect each prompt beside its answer, distinguish invented exercises from sourced historical claims and test whether the scoring rule rewards ethical warrant or merely agreement with its authored constitution. The batch deliberately includes Challenger overlap as a cross-source consistency check and unfamiliar insurance, medical, interrogation and governance cases as transfer tests. Do not import allegations, clinical conclusions or causal histories without checking their cited primary records.
 
 ## Accelerated review
 

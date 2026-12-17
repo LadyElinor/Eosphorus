@@ -36,6 +36,8 @@ Let the next clerk distinguish the following entries. More than one can apply to
 
 A file that disappears from a later export belongs on the list for investigation. Calling that disappearance a retraction would put words in somebody's mouth. Look for a dated withdrawal, the proposition it addresses and the reason given.
 
+A smaller file can also make a score look better. Suppose a reader gets twenty-nine of forty selected anchors exactly right. Remove the source family containing most difficult anchors and the new report says eight of ten. The fraction rose because thirty questions left the denominator, not because any missed answer was repaired. Source withdrawal is still useful: it shows which conclusions depend on those records. Preserve the full and reduced numerators, denominators and item identities instead of ranking the fractions as if they answered one unchanged question.
+
 For each search record the question, keeper, version, coverage dates, channels, language, terms, exclusions, access limits and date of inquiry. Leave enough for a second person to repeat the work. Keep sensitive material in its proper custody.
 
 ## When did the count end?
