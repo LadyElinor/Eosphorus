@@ -42,7 +42,9 @@ Chapter XVI, the [fictional exercise](../../cases/green-shards.md), [Python mode
 
 ## Checks
 
-Before branch publication, `python3 integration/progress.py` reported 933 read, zero excluded, zero blocked and 2,109 open. The local source-reproduction checks and full Eosphorus checks are recorded with the branch run below. A documentation-only locator commit must pass the same jobs before `main` moves.
+Before branch publication, `python3 integration/progress.py` reported 933 read, zero excluded, zero blocked and 2,109 open. All 56 Eosphorus Python unit tests passed, as did `python3 inquiry.py`, `python3 council_lineage.py`, `python3 regression_gate.py`, `python3 verification_scope.py` and `git diff --check`. Four RH-Compression receipt-checker tests passed in a temporary exact-pinned copy, and independent arithmetic reproduced the benchmark percentages stated above. The temporary copy was deleted. The local host has no Lean executable, so `bash formal/check.sh` stopped with `lean: command not found`; this is not a passing Lean result.
+
+Branch [run 168](https://github.com/LadyElinor/Eosphorus/actions/runs/50065256038) passed both jobs. The examples job passed all 56 Python tests and `inquiry.py`. The formal job installed pinned Lean 4.19.0 and compiled the complete suite, including five new named results and eight new examples while retaining the concurrent `TypedCoherence` module. The later documentation-only commit that adds this locator must pass both jobs before `main` moves.
 
 ## Open questions
 
