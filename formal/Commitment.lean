@@ -40,7 +40,11 @@ theorem complete_is_adequate : Adequate completeCommit := by
     cases second with
     | mk secondThreshold secondBudget =>
       simp [completeCommit] at same
-      exact same
+      cases same with
+      | intro thresholds budgets =>
+        cases thresholds
+        cases budgets
+        rfl
 
 theorem adequate_recovers_configuration {commit : Configuration → Receipt}
     (adequate : Adequate commit) {first second : Configuration}
@@ -61,7 +65,7 @@ def Reviewable (reference : EvidenceReference) : Prop :=
 theorem locator_presence_does_not_imply_reviewable :
     ∃ reference : EvidenceReference,
       reference.locator = 7 ∧ ¬ Reviewable reference := by
-  exact ⟨⟨7, false, true⟩, rfl, by decide⟩
+  exact ⟨⟨7, false, true⟩, rfl, by simp [Reviewable]⟩
 
 theorem reviewable_requires_resolution {reference : EvidenceReference}
     (reviewable : Reviewable reference) : reference.resolvable = true :=

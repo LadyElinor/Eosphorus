@@ -15,8 +15,9 @@ example : shallowCommit first = shallowCommit changedThreshold := by decide
 example : completeCommit first ≠ completeCommit changedThreshold := by decide
 example : ¬ Adequate shallowCommit := shallow_not_adequate
 example : Adequate completeCommit := complete_is_adequate
-example : ¬ Reviewable missingLog := by decide
-example : Reviewable availableLog := by decide
-example : ¬ WarrantsFieldClaim syntheticLedger := by decide
+example : ¬ Reviewable missingLog := by simp [Reviewable, missingLog]
+example : Reviewable availableLog := by simp [Reviewable, availableLog]
+example : ¬ WarrantsFieldClaim syntheticLedger := by
+  simp [WarrantsFieldClaim, syntheticLedger]
 
 end Eosphorus.CommitmentCases
