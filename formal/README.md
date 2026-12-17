@@ -152,3 +152,5 @@ verification.
 [What a record can establish](INTAKE.md) characterizes answerable questions, exhibits a lost objection at every finite intake limit and connects a delivered hold to the dispatch proofs.
 
 [Which two witnesses?](WITNESSES.md) distinguishes a separate pair of accounts from a comparison of all their origins at once.
+
+[Relational care](RELATIONAL_CARE.md) separates gifts and actual deliveries from independent capacity, exact undertakings from third-party reliance, and common opportunities from attendance. The formal predicates do not decide whether love or communion exists.
