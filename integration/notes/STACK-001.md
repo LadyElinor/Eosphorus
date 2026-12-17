@@ -144,7 +144,14 @@ unit suite produced 80 passes. `inquiry.py` and `corroboration_scope.py` passed
 their direct examples. Lean is not installed in this workspace, so
 `formal/check.sh` stopped at `lean: command not found`; the Lean files require
 the branch's hosted proof job before integration. No local result is reported
-for those proofs.
+for those proofs. Branch [run
+183](https://github.com/LadyElinor/Eosphorus/actions/runs/50129262247) passed both
+jobs at commit `bb20315`: all 80 Python tests, the two direct examples and the
+complete pinned Lean 4.19 suite under warnings as errors. The five new named
+Lean results printed their axiom dependencies and the formal checker completed
+successfully. GitHub's comparison against the recorded starting revision
+showed one commit, no divergence and exactly the twelve intended changed
+paths. This later note-only commit must pass the same jobs before `main` moves.
 
 ## Next exact checkpoint
 
