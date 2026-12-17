@@ -128,6 +128,11 @@ reversal.
 
 [Receipt commitments](COMMITMENT.md) distinguish a digest label from an adequate commitment to decisive settings, an evidence locator from a resolvable reference, and simulation repetition from field observation.
 
+[Contract lineage](CONTRACT_LINEAGE.md) separates exact acceptance under the
+current contract from retained review under an older decoder. Equal payloads
+need not identify equal archive bytes, and a new label cannot promote an old
+verification.
+
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
 
 [Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.

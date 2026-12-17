@@ -68,6 +68,39 @@ counterexample ships a consumer while omitting what that consumer requires.
 Both checks take the dependency relation as an input. They cannot discover an
 undeclared dynamic import, authenticate a build, or repair the source project.
 
+## The current gate is not the historical decoder
+
+A current verifier should fail closed when a receipt was created under an
+older contract that omitted fields now required for acceptance. That rejection
+answers a present-tense question: **may this exact record satisfy today's
+gate?** It does not answer whether the old check ran, what its contract meant,
+or whether the record should remain available for correction and history.
+
+The inspected CORTAC tree makes the distinction concrete. Its preserved v0.1
+assignment reports use a smaller certificate contract. The v0.2.2 verifier
+accepts the exact current v2 fixture and rejects the old v1 fixture for its
+version, field set, controller boundary and cross-check contract. That is the
+right current behavior. The source also keeps the v1 results rather than
+rewriting them to look current.
+
+Two fresh wheels from the same pinned source supplied a second boundary. Their
+archive SHA-256 values differed, while all 28 member names and member bytes
+matched; only ZIP timestamps on six distribution-metadata entries differed.
+For an installed payload comparison, the member identity may answer the useful
+question. For an exact signed release or a byte-reproducibility claim, it does
+not. State which identity the receipt requires.
+
+A durable archive therefore keeps three judgments apart:
+
+1. **current admissibility** under the exact active contract;
+2. **historical reviewability** under a retained, identified old decoder; and
+3. **migration** through an explicit transformation whose losses and new
+   claims are reviewable.
+
+Never promote an old receipt by changing its label. Never erase it merely
+because the live gateway properly refuses it. Preservation does not certify
+truth or revive authority; it preserves the possibility of accountable review.
+
 ## The thousand repetitions
 
 The inspected SOPHRON-CER revision contains a tuned ledger of 1,200 parseable rows: forty test identifiers with thirty replicates each. Every row labels itself `sim`; every challenge identifier is `NONE`. The ledger is useful evidence about the shape and declared outputs of that synthetic campaign. It is not 1,200 independent field observations.
@@ -96,4 +129,4 @@ Failure to replay need not end the inquiry. Record:
 
 This is the same discipline we applied to an unknown assessment. Humility is not a blank permission and not an excuse for indefinite delay. It is a bounded statement of what the available record can carry while someone remains answerable for the next step.
 
-[Try the missing log](../../cases/missing-log.md) · [Try the silent denominator](../../cases/silent-denominator.md) · [Commitment boundary](../../formal/COMMITMENT.md) · [Telemetry boundary](../../formal/TELEMETRY_BOUNDS.md) · [Sources and limits](../../SOURCES.md#sophron-cer--measurement-assessment-and-receipts)
+[Try the missing log](../../cases/missing-log.md) · [Try the old green card](../../cases/old-green-card.md) · [Try the silent denominator](../../cases/silent-denominator.md) · [Commitment boundary](../../formal/COMMITMENT.md) · [Contract-lineage boundary](../../formal/CONTRACT_LINEAGE.md) · [Telemetry boundary](../../formal/TELEMETRY_BOUNDS.md) · [Sources and limits](../../SOURCES.md#sophron-cer--measurement-assessment-and-receipts)

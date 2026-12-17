@@ -288,6 +288,23 @@ material, executed observations and a matched comparator. They do not validate
 CORTAC's proposed metrics, authenticate its principals or establish that a
 sealed holdout is necessary for ordinary public regression tests.
 
+[CORTAC-002](integration/notes/CORTAC-002.md) reads positions 65–128 at the same
+pin. Its current v2 verifier accepts the exact v0.2.2 fixture and fails closed
+against preserved v1 reports that omit the newer controller, cross-check and
+field-set contract. Keeping those older bytes does not make them currently
+admissible; rejecting them today does not show that the historical run never
+occurred. Review of an old result requires its identified decoder, provenance
+and custody, and still does not establish truth or present authority.
+
+Two wheels freshly built from the same source pin had different archive
+SHA-256 values but the same 28 member names and byte-identical members. The
+difference was confined to ZIP timestamps on six distribution-metadata entries.
+This supports a payload-member equality finding, not exact archive identity or
+a reproducible-build claim. The [old-green-card exercise](cases/old-green-card.md),
+[Python predicates](contract_lineage.py) and [Lean boundary](formal/CONTRACT_LINEAGE.md)
+preserve that distinction. They authenticate no digest or decoder, and they do
+not decide when a signer or release policy must require byte-identical archives.
+
 ## Disputed credit
 
 [CARE-001](integration/notes/CARE-001.md) traces five Answerable Care sources and records the limits of their comparison with Babalon. [The other forty](cases/credit.md) is fictional. Its one-credit rule is a separate Eosphorus model.

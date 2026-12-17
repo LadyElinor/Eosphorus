@@ -10,12 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo CORTAC --batch 64
+python3 integration/progress.py --repo CORTAC --batch 57
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · CORTAC-002.** [CORTAC-001](integration/notes/CORTAC-001.md) closes positions 1–64 and separates package verification from outcome evidence, public fixture integrity from evaluator blinding, and a complete schedule from executed observations. At [CORTAC `9eb2a14`](https://github.com/LadyElinor/CORTAC/tree/9eb2a148892690dfdb107aab373b6d7895421eb9), read positions 65–128: exactly `package/fixtures/ballot.json` through `package/wac_offline/lottery.py`. Trace fixtures into historical and current results, inspect every package test, and compare amendment, decision, governance, I/O and lottery behavior with their schemas. Test legacy-certificate rejection, controller-independence additions, protected-limit failure, exact denominator arithmetic and installed-artifact behavior. Preserve historical outputs under their original software contracts.
+**Next · CORTAC-003.** [CORTAC-002](integration/notes/CORTAC-002.md) closes positions 65–128 and separates current admissibility from historical reviewability, archive identity from payload-member identity, and reproducible assignment from public randomness or authority. At [CORTAC `9eb2a14`](https://github.com/LadyElinor/CORTAC/tree/9eb2a148892690dfdb107aab373b6d7895421eb9), read the final positions 129–185: exactly `package/wac_offline/opr_fixtures_v1.py` through `verification/witness_check.json`. Trace OPR, OPS, runner and triage behavior through their fixtures, records, scripts, provenance and verification outputs. Compare the sandbox's frozen source reference with the package path, reconcile every verification summary with the current test stages, and close the CORTAC denominator without promoting structural checks to truth, authority or deployment.
 
 ## Accelerated review
 
