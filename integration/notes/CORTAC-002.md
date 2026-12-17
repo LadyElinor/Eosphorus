@@ -181,6 +181,14 @@ comparison against the recorded starting revision showed two commits, no
 divergence and exactly the fourteen intended paths. This later note-only commit
 must pass the same two jobs before `main` moves.
 
+After that guarded move, a tree-mode audit found that the Git-object upload had
+preserved `formal/check.sh` bytes but changed its executable mode from `100755`
+to `100644`. The mode-only correction restored `100755`; branch
+[run 199](https://github.com/LadyElinor/Eosphorus/actions/runs/50166258325)
+passed both jobs. This final note-only commit must pass them again before a
+second matching-lease fast-forward. The correction changes no source text or
+argument.
+
 ## Next exact checkpoint
 
 **CORTAC-003 · final fifty-seven paths.** At the same fixed CORTAC revision,
