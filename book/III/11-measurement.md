@@ -42,6 +42,56 @@ The denominator belongs to the claim too. In the Nixon transfer report, 29 of 40
 
 [The dial exercise](../../cases/verdict-gap.md#the-second-answer-key) separates agreement from truth and occurrence totals from coverage. The [Lean counterexamples](../../formal/REVIEW.md) prove only those boundaries.
 
+## A promotion can be local and honest
+
+The GRQM archive uses words such as *pass*, *proven*, *promotion* and *open*.
+Read with their stated qualifiers, these are internal research statuses. One
+claim was promoted only for an in-core toy envelope after two same-day
+RK-family receipts and a cross-receipt audit agreed at the reported precision.
+The closure note kept the edge lane blocked. That is a bounded governance
+decision about a probe; it is not an observation that nature follows the toy
+model.
+
+The archive also preserves reasons not to widen that language. A
+Born–Oppenheimer diagnostic passed its first corridor criteria, then produced
+large method-induced spread under its phase-two stress check and received a
+no-go for broader adoption. Neither tested nonlinear regularizer passed all
+three preregistered edge criteria. Two LQC-style probes failed to reduce the
+correction-to-classical ratio below one. A longer Schrödinger–Newton toy sweep
+crossed its detection threshold in three of six rows, while all six failed the
+recorded drift and localization governance checks. These negative results are
+part of the finding, not debris to remove after a favorable run.
+
+The separate Bohmian artifact makes the boundary sharper. Its declared result
+is `HOLD_FOUNDATION`: 242 of 540 cases failed at least one recorded criterion.
+All thirty-six within-lane zero-amplitude checks passed, but all nine
+cross-lane zero comparisons failed the stated null threshold. The two lanes
+therefore did not share the same zero baseline. Near `Omega_m = 0.30`, the
+reported Bohmian width was much smaller than the alpha lane under the chosen
+`final_a` spread metric; this run did not support widening. Above that region,
+refinement failures, solver sensitivity and the imposed floor become
+prominent.
+
+The strongest objection is that a project needs permission to allocate effort
+before it has empirical confirmation. Correct. A local promotion can mean
+“retain this code path,” “fund the next discriminating run,” or “accept this
+result inside the declared toy envelope.” The mistake is not making that
+decision. It is dropping the revision, scope, metric, comparator or failed
+conditions when the status travels.
+
+There is a further reproducibility limit. At the pinned GRQM revision the old
+phase-two runner is quarantined because its `grqm.core` dependency is absent
+from the reduced public source surface. The exact-pin package tests pass, and
+the artifact tables are internally inspectable, but the public pin does not
+freshly regenerate that historical artifact. An archived receipt and a current
+runnable reproducer are different assets.
+
+[The boundary-map exercise](../../cases/boundary-map.md) asks which status may
+travel. The [Lean model](../../formal/RESEARCH_PROMOTION.md) proves only that
+internal promotion is scoped and weaker than a deliberately spare physical-
+support predicate. Even that stronger predicate contains supplied Booleans; it
+is not a machine-checked scientific standard.
+
 ## A proposed discipline
 
 For every consequential report, preserve four lines:
@@ -50,6 +100,10 @@ For every consequential report, preserve four lines:
 2. **Assessment:** the interpretation, threshold and rival interpretation.
 3. **Warrant:** the authority and reasons for using that assessment here.
 4. **Action:** the act, deadline, interim protection, cost and review route.
+
+For a research promotion, add a fifth line: **Boundary:** the revision, tested
+scope, metric, comparator, failed gates, model-validity conditions and the next
+evidence that could widen or close the claim.
 
 Changing line two need not alter line one. Equal measurements need not warrant equal assessments. A structurally valid report can still be substantively wrong. Conversely, a missing final verdict must not erase a valid observation.
 

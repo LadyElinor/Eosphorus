@@ -64,6 +64,21 @@ The [matched follow-up](integration/notes/BA-001.md) corrected two known citatio
 
 The [prime-circle model](https://github.com/LadyElinor/Curvy/blob/213a7406d61bbf7e7caa22ab3bf8928842b76cf2/Curvy.lean#L27-L88) formalizes an Euler product for real part greater than one and shows that below every positive cutoff infinitely many distinct first frequencies of independent circles fail to be positive zero heights in the open critical strip. This is a methodological example. One exact agreement can coexist with a decisive failure on another prediction. No proposition about government is deduced from number theory.
 
+### GRQM and Bohmian
+
+[PHYS-001](integration/notes/PHYS-001.md) compares all nine files in the pinned
+[Bohmian artifact lane](https://github.com/LadyElinor/Bohmian/tree/806f2133376d31503743ea5680b4e975c1260645)
+with the first 55 paths in pinned
+[GRQM](https://github.com/LadyElinor/GRQM/tree/fd98bb92c624ad86d2ef0e28ce869c7c2000c35c).
+The sources call themselves toy or proxy research, retain failed and
+quarantined lanes, and distinguish internal governance status from physical
+interpretation. Eosphorus adopts that distinction. It does not adopt the toy
+equations as a theory of nature, treat same-day receipts as organizationally
+independent replication, or infer an empirical result from deterministic
+tables. The archived phase-two runner is quarantined at the GRQM pin because a
+dependency is absent from the reduced public source surface; the historical
+Bohmian output was inspected but not freshly regenerated.
+
 ## What Book I adds
 
 Book I joins a philosophical argument for reciprocal justification, a distinction among three kinds of relationship, eight proposed articles, sixteen sayings, a historical inquiry, a finite scheduling experiment and a set of formal statements. Its central challenge is the change from a separate promise to each resident to a common plan for everyone. No claim of priority is made for the mathematics.

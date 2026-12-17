@@ -72,6 +72,7 @@ Our work includes learning where our own inquiry should end.
 | XII · [A receipt must bind what mattered](book/III/12-receipt.md) | Which decisive input could change while the receipt stayed the same? |
 | XIII · [A backup has a horizon](book/III/13-recovery-horizon.md) | What can a restored prefix say about an effect after its cut? |
 | XIV · [The council is not an oracle](book/III/14-council-warrant.md) | Can equal scores conceal an objection, unchecked evidence or missing authority? |
+| Boundary exercise · [The boundary map with the green corner](cases/boundary-map.md) | Which internal promotion may travel, and what would still be needed for a physical claim? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
 ## Cases across the books
@@ -120,6 +121,11 @@ Our work includes learning where our own inquiry should end.
 
 [The file that closed exactly](cases/closed-file.md) separates coverage of a declared inventory from semantic adequacy and coverage of the wider world. [The commitment boundary](formal/COMMITMENT.md) preserves the value of closed-world checking without promoting it to discovery or truth.
 
+[The boundary map with the green corner](cases/boundary-map.md) separates a
+local research gate from physical support and keeps failed nulls, scope and
+model validity attached to a status. [The formal boundary](formal/RESEARCH_PROMOTION.md)
+tests why the green label cannot travel by itself.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -160,6 +166,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
+| Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
 | Receipt commitments | [Decisive settings and reviewability](formal/Commitment.lean) | [Shallow digests and synthetic ledgers](formal/CommitmentCases.lean) |
 | Telemetry bounds | [Expected populations and unresolved candidates](formal/TelemetryBounds.lean) | [Missing rows and widened intervals](formal/TelemetryBoundsCases.lean) |
 
