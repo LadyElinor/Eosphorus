@@ -16,6 +16,8 @@ currently being evaluated. A TTL stamped anew at each evaluation never ages,
 and two locally acceptable requests can exceed one advertised cap unless use
 is accumulated under a stable grant identity.
 
+The [annotation-binding module](ANNOTATION_BINDING.md) checks whether a dated annotation actually belongs to the exact record presented. It rejects conflicting short-key candidates instead of allowing input order to determine the displayed date. It does not authenticate tenure or mandate.
+
 ## The first opportunity
 
 `Eosphorus.Power.earliest test n` searches integer ticks from zero through **n**, inclusive. `first_opportunity` proves by induction on the bound that the answer satisfies `First`.

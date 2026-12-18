@@ -20,11 +20,14 @@ of 3,042 paths across 31 original pinned repositories** are recorded as
 read; there are zero open, excluded or blocked inventory paths.
 [ESCROW-001](integration/notes/ESCROW-001.md) closes the final snapshot.
 [EDITION-001](integration/notes/EDITION-001.md) reconciles the separate
-denominators. **Next · EDITION-002:** finish the explicitly bounded
-linked material, published-site and accessible-conversation coverage
-where available, using the access-controlled register for private
-locators; account for remaining unknown archives and independent
-reader validation. Do not re-count the completed Git inventory or
+denominators. [EDITION-002](integration/notes/EDITION-002.md) recovers
+two site source snapshots, reviews 50 related supplementary path-versions
+and adds an annotation-binding counterexample. The linked Git ledger now
+has 149 entries. **Next · EDITION-003:** resume the exact next site-source
+and current-manuscript locators in the access-controlled register, inspect
+the two public historical review-guide versions named in EDITION-002,
+and distinguish published views, source trees, and accessible original
+conversation turns. Do not re-count the completed Git inventory or
 represent an unverified archive as fully reviewed.
 
 

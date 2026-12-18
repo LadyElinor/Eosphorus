@@ -134,3 +134,17 @@ TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_g
 agent-usdc-escrow	8d26f26280e0a58c1bf7a611a5f35accb274c4a0	README.md	read	notes/ESCROW-001.md	historical deployment referenced by proof images
 agent-usdc-escrow	8d26f26280e0a58c1bf7a611a5f35accb274c4a0	contracts/AgentEscrow.sol	read	notes/ESCROW-001.md	earlier contract without duration guard
 agent-usdc-escrow	903a83a31eb0163ae524d4d774fbdcf084402b65	BSEscrow.md	read	notes/ESCROW-001.md	later address file
+AcccountableCare	5299bf3284b1d03a875ec5f0aef2d288d5e053c6	AnswerableCare/Duty.lean	read	notes/EDITION-002.md	same blob at 3fd76c4db12ebb48817fe58a17912d97be64e27d
+AcccountableCare	5299bf3284b1d03a875ec5f0aef2d288d5e053c6	AnswerableCare/Cases.lean	read	notes/EDITION-002.md	same blob at 3fd76c4db12ebb48817fe58a17912d97be64e27d
+AcccountableCare	5299bf3284b1d03a875ec5f0aef2d288d5e053c6	AnswerableCare/PressureCases.lean	read	notes/EDITION-002.md	same blob at 3fd76c4db12ebb48817fe58a17912d97be64e27d
+AcccountableCare	5299bf3284b1d03a875ec5f0aef2d288d5e053c6	AnswerableCare/CareUnderPressure.lean	read	notes/EDITION-002.md	same blob at 3fd76c4db12ebb48817fe58a17912d97be64e27d
+unfinished-commonwealth	6a40254ef35cc9b665e66ad7fdecd29131770d3e	formal/answerable-care/CommonwealthCare.lean	read	notes/EDITION-002.md	same blob at d8dd2df34473b8ea82deda175aa82c27d708c990
+unfinished-commonwealth	6a40254ef35cc9b665e66ad7fdecd29131770d3e	formal/Commonwealth/Review.lean	read	notes/EDITION-002.md	same blob at d8dd2df34473b8ea82deda175aa82c27d708c990
+unfinished-commonwealth	6a40254ef35cc9b665e66ad7fdecd29131770d3e	formal/Commonwealth/Institutions.lean	read	notes/EDITION-002.md	same blob at d8dd2df34473b8ea82deda175aa82c27d708c990
+unfinished-commonwealth	6ad7d3ffd2e051bb9d1112daf3d54887ec91e958	docs/INHERITED_ASSUMPTIONS.md	read	notes/EDITION-002.md	historical linked path; absent at original inventory pin
+unfinished-commonwealth	6ad7d3ffd2e051bb9d1112daf3d54887ec91e958	docs/CONSULTATIVE_GOVERNANCE.md	read	notes/EDITION-002.md	historical linked path; absent at original inventory pin
+unfinished-commonwealth	6ad7d3ffd2e051bb9d1112daf3d54887ec91e958	docs/PREAMBLE_AND_GUIDING_PRINCIPLES.md	read	notes/EDITION-002.md	changed at d8dd2df34473b8ea82deda175aa82c27d708c990
+unfinished-commonwealth	6ad7d3ffd2e051bb9d1112daf3d54887ec91e958	examples/decision-review-worksheet.md	read	notes/EDITION-002.md	changed at d8dd2df34473b8ea82deda175aa82c27d708c990
+unfinished-commonwealth	6ad7d3ffd2e051bb9d1112daf3d54887ec91e958	examples/consultation-v1.json	read	notes/EDITION-002.md	historical linked path; absent at original inventory pin
+unfinished-commonwealth	6ad7d3ffd2e051bb9d1112daf3d54887ec91e958	examples/source-trace-v1.json	read	notes/EDITION-002.md	historical linked path; absent at original inventory pin
+unfinished-commonwealth	6ad7d3ffd2e051bb9d1112daf3d54887ec91e958	commonwealth/source_trace_v1.py	read	notes/EDITION-002.md	historical linked path; absent at original inventory pin

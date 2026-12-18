@@ -50,7 +50,7 @@ A clerk may have the best account of how the trouble arose, very little power to
 9. [The commonwealth examines itself](09-inquiry.md) · Can an investigation survive a change of mind?
 10. [The objection that never reached the book](10-intake.md) · Who can still warn the dispatcher when the hearings are full?
 11. [Measurement is not a verdict](11-measurement.md) · Who chose the threshold between a finding and an act?
-12. [A receipt must bind what mattered](12-receipt.md) · Which decisive input or contract version could change while the receipt still looked familiar? Does the manifest contain the payload, did a successful run test its failure door, and was a ready protocol ever registered and executed?
+12. [A receipt must bind what mattered](12-receipt.md) · Which decisive input or contract version could change while the receipt still looked familiar? Does the manifest contain the payload, did a successful run test its failure door, did a checked annotation reach the display, and was a ready protocol ever registered and executed?
 13. [A backup has a horizon](13-recovery-horizon.md) · What can the restored prefix say about an effect after its cut?
 14. [The council is not an oracle](14-council-warrant.md) · What did the score—and the green process—leave unresolved about evidence, lineage, objection and authority?
 

@@ -514,3 +514,30 @@ and the extended [commitment model](../../formal/COMMITMENT.md) make that small
 boundary explicit.
 
 [Try the missing log](../../cases/missing-log.md) · [Try the old green card](../../cases/old-green-card.md) · [Try the silent denominator](../../cases/silent-denominator.md) · [Try the relocated entrypoint](../../cases/relocated-entrypoint.md) · [Commitment boundary](../../formal/COMMITMENT.md) · [Contract-lineage boundary](../../formal/CONTRACT_LINEAGE.md) · [Telemetry boundary](../../formal/TELEMETRY_BOUNDS.md) · [Sources and limits](../../SOURCES.md#sophron-cer--measurement-assessment-and-receipts)
+
+
+## The checked note and the displayed note
+
+A program may provide a perfectly sound test for a narrow question while
+its reporting path never asks that question. Imagine a dated personnel
+annotation checked against a complete record of filing, person, office,
+role and revision. A later display loads annotations independently, using
+only the short filing label. Two incompatible notes can occupy the same
+slot. The order of the input then determines which date the reader sees.
+
+The defect is not evidence that the source records were false. It is a
+gap between the check and the use: a passed test of the checker does not
+establish that the displayed annotation passed it. Ask what body performed
+the check, which exact object left that stage, and whether the consumer
+uses that object. A trusted, uniquely normalized, bound upstream result can
+make repeated validation unnecessary. A difference in identity or revision,
+a missing annotation, or an unreconciled conflict cannot silently become
+continuity of service.
+
+Try [the note beside the wrong name](../../cases/unbound-annotation.md).
+The [annotation boundary](../../formal/ANNOTATION_BINDING.md) proves that
+the narrow selection gate accepts only a fully bound annotation with the
+specified chronology and rejects two candidates for one short label in
+either order. Its invented counterexample changes the emitted date without
+changing the separate validator. It proves no real appointment, mandate
+or institutional outcome.
