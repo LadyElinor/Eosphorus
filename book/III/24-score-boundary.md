@@ -1,0 +1,67 @@
+# XXIV · The same order, a different door
+
+Two offices send Mara the same ranked list. In both she is first. The older
+office records 82 points; the newer one records 72. The entrance requirement
+is 80. The list is unchanged. The entrance is not.
+
+If the council had asked only who stood first, both systems would have answered
+correctly. If they had asked who qualified for the service, the answers would
+have differed. Neither result could decide why 80 ought to be the requirement.
+Every report should keep the question it actually answered attached to the
+result it offers as evidence.
+
+## A useful failed comparison
+
+The pinned [TurboveClaw arithmetic isolation
+script](https://github.com/LadyElinor/TurboveClaw/blob/efe29a184986cbf562a9847c2ac52a2990bfaca2/benchmarks/rabitq_poc/kernel_math_comparison.py)
+provides a particularly good counterexample. It holds synthetic integer
+lookup tables and codes fixed, then compares simulated accumulator arithmetic
+against unbounded integer sums. At dimension 3072 and maximum lookup value
+127, the simulated old unflushed x86 path disagrees with the reference on all
+200 supplied vectors (maximum decoded score difference 1310.72). Its top-ten
+set still agrees completely. The periodic-flush variants agree with the
+reference in the tested cells, and the low-dimensional control does too.
+
+The first agreement is not false merely because the second fails. It is a
+rank-set observation, not a score identity. A threshold downstream may need
+accurate magnitudes, and a new dataset may expose rank differences that the
+synthetic draw did not. These are simulations of kernel arithmetic, not a
+replayed production build on two architectures.
+
+## The baseline that moved
+
+The same repository retains a historical comparison plot and the script that
+generates it. The script reads the directory used for current results as its
+old baseline. At the historical parent revision, GloVe 2-bit recall@1 was
+0.5053; the retained correction gives 0.5524. At the fixed inventory pin the
+current result is 0.5637. Substituting the current result into the old
+comparison reverses the apparent direction: +4.71 percentage points becomes
+−1.13 points. The old plot remains a useful artifact of its moment. Its
+generator no longer recovers that moment from today's inputs.
+
+Comparison receipts therefore need the actual baseline bytes and revision,
+not only the artifact being tested. Keep metric definition, candidate set,
+unit, query population, environment and treatment attached to both sides.
+Do not infer a universal performance claim from a selected set of latency
+medians or a fixed retrieval metric; preserve the cases in which the
+alternative wins.
+
+## The decision is another question
+
+Ranking can be all that is needed for one narrowly defined task, and it can
+remain excellent despite absolute score error. A threshold can legitimately
+move when the scoring scale is deliberately changed. That change must be
+announced, defended and tested against people and outcomes, not inferred from
+ordering. A common order at one moment is also not evidence that future scores
+will have a common translation or that an unseen person's eligibility is safe.
+
+The [formal argument](../../formal/SCORE_BOUNDARY.md) proves that a common
+integer translation preserves weak order, and that shifting a threshold with
+that translation preserves the threshold test. It also shows that agreement
+at every integer threshold fixes the scores, whereas agreement in ordering
+does not. These are consequences of the definitions, not a proof of the
+values or conditions a council ought to use.
+
+[Try the two identical lists](../../cases/same-order.md). The important
+question is what changed for those on the list, not whether all their places
+in it were preserved.

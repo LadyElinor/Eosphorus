@@ -15,22 +15,19 @@ python3 integration/progress.py --repo TurboveClaw --batch 100
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · TURBO-001.** [RFL-001](integration/notes/RFL-001.md) closes all 16
-paths at pinned
-[`RegimeFrontierLab@4ec3364`](https://github.com/LadyElinor/RegimeFrontierLab/tree/4ec33646dbfe930093f48d4da73b1f77f3131323),
-bringing the fixed inventory to **2,830 read and 212 open**. Its retained table
-arithmetic is internally coherent and its smoke command deterministic, but the
-packaged follow-up lacks its expected raw runs and corpora. A missing requested
-corpus silently receives the default vocabulary, and a final connectivity
-field is the last scheduled sample rather than a terminal observation.
-Eosphorus now binds requested and applied inputs and observation and target
-times separately. Run `integration/progress.py --repo TurboveClaw --batch 100`
-and read positions **1–100** at pinned
-`efe29a184986cbf562a9847c2ac52a2990bfaca2`, from the top-level account and
-release workflows through the retained RabitQ benchmark artifacts and first
-three suite programs. Reproduce comparison arithmetic, inspect both PNGs and
-keep architecture, dataset, bit-width, thread count, raw inputs and benchmark
-selection attached to every performance claim.
+**Next · TURBO-002.** [TURBO-001](integration/notes/TURBO-001.md) closes
+TurboveClaw positions 1–100, bringing the fixed inventory to **2,930 read
+and 112 open**. A replay of old unflushed synthetic kernel arithmetic kept all
+ten rank-set members while every tested score differed from the reference;
+the historical recall generator also substituted a current baseline for an
+older one, reversing four deltas. Eosphorus now distinguishes order, score
+and threshold agreement. At pin `efe29a184986cbf562a9847c2ac52a2990bfaca2`,
+inspect positions **101–180**, starting with
+`benchmarks/suite/recall_d3072_2bit.py` and ending with
+`turbovec/tests/tqplus_calibration.rs`. Read remaining scripts and plots,
+integrations, downstream build lock, core and tests; preserve separate
+runtime/host/packaging limits. After that, `agent-usdc-escrow` positions 1–32
+at `2c68fef17eca2c871941ecc0a8249bcda113e76f` are the last inventory paths.
 
 ## Accelerated review
 

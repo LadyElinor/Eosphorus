@@ -127,6 +127,11 @@ named in a request from the input actually applied, and a last recorded sample
 from a target-time value. It supplies fallback and stale-sample countermodels
 without claiming that either occurred in an uninspected system.
 
+[Score boundary](SCORE_BOUNDARY.md) distinguishes weak-order agreement, pointwise
+score agreement and threshold agreement. A common translation preserves ranks
+but can change eligibility at a fixed threshold; translating the threshold too
+preserves that mathematical test, not its legitimacy.
+
 [Parameter binding](PARAMETER_BINDING.md) separates an applied value from a
 scale printed in a report. It shows why a display-only change cannot constitute
 a matched parameter contrast, even when both records are internally coherent.

@@ -10,4 +10,8 @@ for name in Eosphorus Continuity AuthorityHistory AuthorityHistoryCases Statutor
   lean -DwarningAsError=true -o "$build/$name.olean" "$name.lean" | tee "$build/$name.log"
   if grep -w sorryAx "$build/$name.log"; then exit 1; fi
 done
+for name in ScoreBoundary ScoreBoundaryCases; do
+  lean -DwarningAsError=true -o "$build/$name.olean" "$name.lean" | tee "$build/$name.log"
+  if grep -w sorryAx "$build/$name.log"; then exit 1; fi
+done
 python3 check_reservation.py

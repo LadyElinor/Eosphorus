@@ -119,3 +119,15 @@ TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	python_validator/
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	python_validator/test_bridge.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	scripts/route_task.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	scripts/run_demo_stack.sh	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TurboveClaw	7cd50707ec68e939eda0b91fdb8234c72bb3c077	benchmarks/results/recall_d1536_2bit.json	read	notes/TURBO-001.md	old baseline before correction
+TurboveClaw	7cd50707ec68e939eda0b91fdb8234c72bb3c077	benchmarks/results/recall_d1536_4bit.json	read	notes/TURBO-001.md	old baseline before correction
+TurboveClaw	7cd50707ec68e939eda0b91fdb8234c72bb3c077	benchmarks/results/recall_d3072_2bit.json	read	notes/TURBO-001.md	old baseline before correction
+TurboveClaw	7cd50707ec68e939eda0b91fdb8234c72bb3c077	benchmarks/results/recall_d3072_4bit.json	read	notes/TURBO-001.md	old baseline before correction
+TurboveClaw	7cd50707ec68e939eda0b91fdb8234c72bb3c077	benchmarks/results/recall_glove_2bit.json	read	notes/TURBO-001.md	old baseline before correction
+TurboveClaw	7cd50707ec68e939eda0b91fdb8234c72bb3c077	benchmarks/results/recall_glove_4bit.json	read	notes/TURBO-001.md	old baseline before correction
+TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_d1536_2bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
+TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_d1536_4bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
+TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_d3072_2bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
+TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_d3072_4bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
+TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_glove_2bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
+TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_glove_4bit.json	read	notes/TURBO-001.md	length-renormalized prototype results

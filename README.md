@@ -223,6 +223,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
 | Bounded claims | [Intervals, recurrence and finite-prefix limits](formal/BoundedClaim.lean) | [Subranges, endpoint gaps and opposite futures](formal/BoundedClaimCases.lean) |
 | Input and observation binding | [Applied inputs and target-time values](formal/ObservationBinding.lean) | [Fallback and stale-sample counterexamples](formal/ObservationBindingCases.lean) |
+| Score boundary | [Ordering and thresholds](formal/ScoreBoundary.lean) | [Unchanged ranks with changed eligibility and a broken tie](formal/ScoreBoundaryCases.lean) |
 | Parameter binding | [Applied values, declarations and receipt tags](formal/ParameterBinding.lean) | [Display-only, receipt-only and behavioral contrasts](formal/ParameterBindingCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |

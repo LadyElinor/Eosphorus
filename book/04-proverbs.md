@@ -1,6 +1,6 @@
 # IV · Proverbs for the council table
 
-*A first gathering of nineteen new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
+*A first gathering of twenty new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
 
 Read one aloud. Let the person who bears the cost answer first if they wish to speak. Give another reader the task of finding where the saying would mislead. A proverb earns its place here by improving the next question.
 
@@ -94,6 +94,12 @@ would establish recurrence beyond it?
 Which input was requested, which one was available and which bytes were
 actually applied? If a fallback answered instead, did the decision inherit a
 claim the fallback never tested?
+
+**20. The order of the queue does not tell us who may enter.**
+
+Which comparison checked the rank, which checked the value, and which checked
+the door? Who fixed the threshold, and did changing the scale change anyone's
+opportunity?
 
 ## Put two sayings in opposition
 
