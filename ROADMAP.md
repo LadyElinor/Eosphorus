@@ -10,12 +10,27 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo PerhapsThisBugWillDo --batch 80 --prefer simulators --prefer models --prefer verification --prefer tests
+python3 integration/progress.py --repo TurboveClaw --batch 100
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · RHPC-001.** [ROVER-002](integration/notes/ROVER-002.md) closes all 161 paths at pinned [`PerhapsThisBugWillDo@84904cb`](https://github.com/LadyElinor/PerhapsThisBugWillDo/tree/84904cbea653b98b85d3a012dc3806c62761c884), bringing the fixed inventory to **2,764 read and 278 open**. Its full-scenario hash can change while the adapter selects the same fixed incline model and leaves several declared fields unapplied; its ODE placeholder can record completion without physics execution while candidly retaining partial and placeholder status. Eosphorus now separates commitment from influence and completion from execution. Run `integration/progress.py --repo RH-Prime-Centers --batch 50` and read positions **1–50** at pinned `d79d0b207acba2bbc32e9730971fc88bcb57f161`, from the top-level account through the window, quartic and checkpoint-loss notes. Re-run the certificates and Lean modules, inspect both PDFs in full and preserve the boundary between a verified arithmetic computation and any civic, physical or empirical interpretation.
+**Next · TURBO-001.** [RFL-001](integration/notes/RFL-001.md) closes all 16
+paths at pinned
+[`RegimeFrontierLab@4ec3364`](https://github.com/LadyElinor/RegimeFrontierLab/tree/4ec33646dbfe930093f48d4da73b1f77f3131323),
+bringing the fixed inventory to **2,830 read and 212 open**. Its retained table
+arithmetic is internally coherent and its smoke command deterministic, but the
+packaged follow-up lacks its expected raw runs and corpora. A missing requested
+corpus silently receives the default vocabulary, and a final connectivity
+field is the last scheduled sample rather than a terminal observation.
+Eosphorus now binds requested and applied inputs and observation and target
+times separately. Run `integration/progress.py --repo TurboveClaw --batch 100`
+and read positions **1–100** at pinned
+`efe29a184986cbf562a9847c2ac52a2990bfaca2`, from the top-level account and
+release workflows through the retained RabitQ benchmark artifacts and first
+three suite programs. Reproduce comparison arithmetic, inspect both PNGs and
+keep architecture, dataset, bit-width, thread count, raw inputs and benchmark
+selection attached to every performance claim.
 
 ## Accelerated review
 
