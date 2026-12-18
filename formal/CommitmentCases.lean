@@ -52,5 +52,15 @@ example : ¬ InventoryExact [1] [1, 2] := by
 example : InventoryExact [1, 2] [2, 1] := by
   intro item
   simp [or_comm]
+example : ¬ KeyMatchCovered ⟨0, 0, 0⟩ := by decide
+example : KeyMatchCovered ⟨7, 0, 7⟩ := by decide
+example : ¬ KeyMatchCovered ⟨7, 1, 7⟩ := by decide
+example : AdmittedByCutoff 20 ⟨7, 20⟩ := by decide
+example : ¬ AdmittedByCutoff 20 ⟨7, 21⟩ := by decide
+example : ∃ first second : FreezeEntry,
+    first.label = second.label ∧
+    AdmittedByCutoff 20 first ∧
+    ¬ AdmittedByCutoff 20 second := by
+  exact equal_freeze_labels_do_not_transfer_admission
 
 end Eosphorus.CommitmentCases

@@ -21,6 +21,11 @@
 | `structural_closure_does_not_imply_semantic_adequacy` | Every declared item can have a nonblank reason while a supplied relevance assessment remains false. |
 | `declared_closure_does_not_imply_inventory_exactness` | Covering a declared inventory does not prove that the inventory contains every actual item. |
 | `semantic_adequacy_implies_declared_closure` | In this small model, a relevant nonblank reason for every declared item is enough for the narrower structural gate. |
+| `zero_shared_keys_do_not_establish_coverage` | Zero mismatches over zero shared keys cannot satisfy a positive semantic-coverage requirement. |
+| `no_mismatch_can_be_vacuous` | A receipt can truthfully report no mismatches while covering no required field. |
+| `covered_key_match_requires_positive_floor` | Covered key matching includes a positive declared minimum. |
+| `post_cut_entry_is_not_admitted` | An observation after the supplied cutoff cannot belong to that freeze. |
+| `equal_freeze_labels_do_not_transfer_admission` | Equal labels can accompany opposite chronological-admission results. |
 
 The theorem does not require every receipt to disclose every setting. It requires the commitment to distinguish whatever settings matter to the claim being made. A cryptographic digest can serve that role only when its input contains those settings and a reviewer can obtain the committed material.
 
@@ -44,6 +49,14 @@ deterministic validator can and should enforce the inventory it is given. It
 cannot discover an omitted objection or infer that a sentence answers the
 substance merely because the reason field is nonblank. `InventoryExact` and
 `relevant` are additional supplied premises, not discoveries of the model.
+
+The key-coverage results make a related vacuity explicit. “Every shared key
+matched” is true when there are no shared keys unless the consuming contract
+requires a positive floor or an exact field set. The model uses a count, not
+field identities, and therefore cannot establish that the right keys were
+compared. The freeze results use supplied integer times. They establish only
+that a post-cut observation cannot belong to the earlier modeled freeze; they
+do not authenticate a clock, date, label or event.
 
 Run with the rest of the suite:
 

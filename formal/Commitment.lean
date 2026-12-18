@@ -215,6 +215,64 @@ theorem semantic_adequacy_implies_declared_closure
   obtain ⟨receipt, present, same, reason, _⟩ := adequate item included
   exact ⟨receipt, present, same, reason⟩
 
+/-- A summary-key receipt needs a positive declared coverage floor.  A zero
+mismatch count is otherwise compatible with comparing no keys at all. -/
+structure KeyMatchReceipt where
+  sharedKeys : Nat
+  mismatchedSharedKeys : Nat
+  minimumSharedKeys : Nat
+deriving DecidableEq, Repr
+
+def KeyMatchCovered (receipt : KeyMatchReceipt) : Prop :=
+  0 < receipt.minimumSharedKeys ∧
+  receipt.minimumSharedKeys ≤ receipt.sharedKeys ∧
+  receipt.mismatchedSharedKeys = 0
+
+instance (receipt : KeyMatchReceipt) : Decidable (KeyMatchCovered receipt) := by
+  unfold KeyMatchCovered
+  infer_instance
+
+theorem zero_shared_keys_do_not_establish_coverage :
+    ¬ KeyMatchCovered ⟨0, 0, 0⟩ := by decide
+
+theorem no_mismatch_can_be_vacuous :
+    ∃ receipt : KeyMatchReceipt,
+      receipt.mismatchedSharedKeys = 0 ∧ ¬ KeyMatchCovered receipt := by
+  exact ⟨⟨0, 0, 0⟩, rfl, by decide⟩
+
+theorem covered_key_match_requires_positive_floor
+    {receipt : KeyMatchReceipt} (covered : KeyMatchCovered receipt) :
+    0 < receipt.minimumSharedKeys :=
+  covered.1
+
+/-- An item's label does not place its observation before a supplied cutoff. -/
+structure FreezeEntry where
+  label : Nat
+  observedAt : Nat
+deriving DecidableEq, Repr
+
+def AdmittedByCutoff (cutoff : Nat) (entry : FreezeEntry) : Prop :=
+  entry.observedAt ≤ cutoff
+
+instance (cutoff : Nat) (entry : FreezeEntry) :
+    Decidable (AdmittedByCutoff cutoff entry) := by
+  unfold AdmittedByCutoff
+  infer_instance
+
+theorem post_cut_entry_is_not_admitted
+    {cutoff : Nat} {entry : FreezeEntry}
+    (post : cutoff < entry.observedAt) :
+    ¬ AdmittedByCutoff cutoff entry := by
+  intro admitted
+  exact (Nat.not_lt_of_ge admitted) post
+
+theorem equal_freeze_labels_do_not_transfer_admission :
+    ∃ first second : FreezeEntry,
+      first.label = second.label ∧
+      AdmittedByCutoff 20 first ∧
+      ¬ AdmittedByCutoff 20 second := by
+  exact ⟨⟨7, 19⟩, ⟨7, 21⟩, rfl, by decide, by decide⟩
+
 #print axioms shallow_collision
 #print axioms shallow_not_adequate
 #print axioms complete_is_adequate
@@ -232,5 +290,10 @@ theorem semantic_adequacy_implies_declared_closure
 #print axioms structural_closure_does_not_imply_semantic_adequacy
 #print axioms declared_closure_does_not_imply_inventory_exactness
 #print axioms semantic_adequacy_implies_declared_closure
+#print axioms zero_shared_keys_do_not_establish_coverage
+#print axioms no_mismatch_can_be_vacuous
+#print axioms covered_key_match_requires_positive_floor
+#print axioms post_cut_entry_is_not_admitted
+#print axioms equal_freeze_labels_do_not_transfer_admission
 
 end Eosphorus.Commitment

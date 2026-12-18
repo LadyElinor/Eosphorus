@@ -189,3 +189,59 @@ def relative_dependency_resolves(dependency: RelativeDependency) -> bool:
     return resolved_relative_target(dependency) == str(
         PurePosixPath(dependency.expected)
     )
+
+
+@dataclass(frozen=True)
+class KeyMatchReceipt:
+    """Coverage for a summary-key comparison.
+
+    A zero mismatch count says nothing when no keys were compared.  The
+    minimum is part of the consuming contract, not something inferred from the
+    output files.
+    """
+
+    shared_keys: int
+    mismatched_shared_keys: int
+    minimum_shared_keys: int
+
+    def __post_init__(self) -> None:
+        if min(
+            self.shared_keys,
+            self.mismatched_shared_keys,
+            self.minimum_shared_keys,
+        ) < 0:
+            raise ValueError("key counts must be nonnegative")
+        if self.mismatched_shared_keys > self.shared_keys:
+            raise ValueError("mismatches cannot exceed shared keys")
+
+
+def key_match_has_coverage(receipt: KeyMatchReceipt) -> bool:
+    """Require a positive floor, enough shared keys and no mismatches."""
+
+    return (
+        receipt.minimum_shared_keys > 0
+        and receipt.shared_keys >= receipt.minimum_shared_keys
+        and receipt.mismatched_shared_keys == 0
+    )
+
+
+@dataclass(frozen=True)
+class FrozenItem:
+    """One supplied event time and label considered for a fixed cutoff."""
+
+    label: str
+    observed_at: int
+
+    def __post_init__(self) -> None:
+        if not self.label:
+            raise ValueError("label must be nonempty")
+        if self.observed_at < 0:
+            raise ValueError("observed_at must be nonnegative")
+
+
+def admitted_before_cutoff(item: FrozenItem, cutoff: int) -> bool:
+    """Whether the supplied observation is no later than the supplied cutoff."""
+
+    if cutoff < 0:
+        raise ValueError("cutoff must be nonnegative")
+    return item.observed_at <= cutoff

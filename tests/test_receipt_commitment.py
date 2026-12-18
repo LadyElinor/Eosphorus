@@ -3,11 +3,15 @@ import unittest
 from receipt_commitment import (
     DecisionReceipt,
     EvidenceReference,
+    FrozenItem,
+    KeyMatchReceipt,
     RuntimeDependency,
     RelativeDependency,
+    admitted_before_cutoff,
     artifact_is_closed,
     declared_record_closed,
     inventory_exact,
+    key_match_has_coverage,
     recursive_config_digest,
     relative_dependency_resolves,
     resolved_relative_target,
@@ -127,6 +131,31 @@ class ReceiptCommitmentTests(unittest.TestCase):
         dependency = RelativeDependency("bin/tool.mjs", "/tools/index.js", "tools/index.js")
         with self.assertRaises(ValueError):
             resolved_relative_target(dependency)
+
+    def test_zero_mismatches_over_zero_shared_keys_is_vacuous(self):
+        receipt = KeyMatchReceipt(0, 0, 0)
+        self.assertFalse(key_match_has_coverage(receipt))
+
+    def test_positive_key_floor_can_be_met(self):
+        receipt = KeyMatchReceipt(7, 0, 7)
+        self.assertTrue(key_match_has_coverage(receipt))
+
+    def test_mismatch_blocks_covered_key_match(self):
+        receipt = KeyMatchReceipt(7, 1, 7)
+        self.assertFalse(key_match_has_coverage(receipt))
+
+    def test_post_cut_item_is_not_admitted_to_freeze(self):
+        self.assertFalse(admitted_before_cutoff(FrozenItem("run", 21), 20))
+
+    def test_cutoff_item_is_admitted(self):
+        self.assertTrue(admitted_before_cutoff(FrozenItem("run", 20), 20))
+
+    def test_equal_labels_do_not_transfer_chronological_admission(self):
+        timely = FrozenItem("frozen", 19)
+        later = FrozenItem("frozen", 21)
+        self.assertEqual(timely.label, later.label)
+        self.assertTrue(admitted_before_cutoff(timely, 20))
+        self.assertFalse(admitted_before_cutoff(later, 20))
 
 
 if __name__ == "__main__":

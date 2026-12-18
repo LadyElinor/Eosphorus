@@ -230,6 +230,67 @@ boundary](../../formal/STUDY_REGISTRATION.md) preserve those distinctions.
 They authenticate no registry, provider call or analysis. They show only why a
 later state cannot be inferred from an earlier label.
 
+## Agreement over nothing is not agreement about the work
+
+A comparison can report zero disagreements because every compared field
+matched. It can report the same number because there were no shared fields to
+compare. Unless the consuming contract requires a positive minimum or an exact
+field set, the two outcomes can look equally successful.
+
+The pinned Noether-Lefschetz pilot supplies a direct example. Its Track A
+receipt computes byte identity, text identity and mismatches among shared
+summary keys. A mode that requires shared keys to match still succeeds when
+the two inputs share zero tracked keys. A later optional minimum-key guard
+correctly rejects that case. The guard has to be invoked, however; its presence
+in the program does not strengthen a consumer that omits it. A clean replay
+against two different project documents confirmed both outcomes: the
+key-match-only command exited successfully over zero shared keys, while the
+same comparison with a minimum of one failed.
+
+The appropriate claim is therefore conditional: seven shared tracked fields
+with no mismatches can establish equality of those seven reported fields. It
+does not establish byte determinism, equality of omitted settings or identity
+of the scientific procedure. **Agreement over nothing is not agreement about
+the work.** Name the required keys, require at least one, and keep semantic
+equality distinct from full-output identity.
+
+## A seal cannot make tomorrow yesterday
+
+A release label is also a field, not an intervention in time. The same pinned
+pilot contains a repository directory labeled `v3-frozen-2026-02-26`. Its
+manifest and result surface include artifacts named for March 19 through March
+21 and receipt hardening attributed to that later interval. The initial Git
+commit is timestamped February 26 and already contains those later-labeled
+items. On the public record alone, those facts do not identify which clock,
+filename convention or commit date describes an actual event. Git dates can be
+rewritten, and numeral-bearing filenames can be identifiers rather than
+contemporaneous timestamps. They do establish a narrower contradiction: the
+bundle cannot serve as evidence of a contemporaneous pre-outcome freeze until
+an independently ordered record resolves the chronology.
+
+This does not require deleting the directory or accusing its authors of an
+intent the record cannot establish. Preserve it as a historical bundle. Call
+it registered or preregistered only if an external identifier binds the exact
+admitted bytes before the relevant outcomes. A later observation does not
+enter an earlier freeze merely because it carries the same label. **A seal
+cannot make tomorrow yesterday.**
+
+The scientific boundary is equally important. The release's positive
+denominator was narrowed after detector development to two explicit
+Weierstrass fixtures. Those fixtures are the same hard-coded reducible,
+singular forms the exact-template detector recognizes. Its two-for-two result
+is useful plumbing evidence. Repeating that fixed detector-fixture pair under
+new seed labels does not create independent geometric sensitivity evidence.
+The pilot's canonical status document is more careful: it describes finite
+heuristic screening and disclaims Picard-rank, full-smoothness and
+Noether-Lefschetz certification. That narrower statement should control.
+
+The executable receipt model and its Lean counterpart now separate two
+conditions: a positive shared-key floor for semantic coverage, and a supplied
+observation time no later than the supplied cutoff for chronological
+admission. Neither model authenticates the chosen keys, a clock, a registry or
+the mathematics. Those remain evidence and human-review obligations.
+
 ## The current gate is not the historical decoder
 
 A current verifier should fail closed when a receipt was created under an
