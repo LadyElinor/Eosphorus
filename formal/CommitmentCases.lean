@@ -55,6 +55,9 @@ example : InventoryExact [1, 2] [2, 1] := by
 example : ¬ KeyMatchCovered ⟨0, 0, 0⟩ := by decide
 example : KeyMatchCovered ⟨7, 0, 7⟩ := by decide
 example : ¬ KeyMatchCovered ⟨7, 1, 7⟩ := by decide
+example : ¬ RequiredKeysMatch ⟨[1, 2], [1, 3], [1, 3], []⟩ := by decide
+example : RequiredKeysMatch ⟨[1, 2], [1, 2, 3], [2, 1], []⟩ := by decide
+example : ¬ RequiredKeysMatch ⟨[1, 2], [1, 2], [1, 2], [2]⟩ := by decide
 example : AdmittedByCutoff 20 ⟨7, 20⟩ := by decide
 example : ¬ AdmittedByCutoff 20 ⟨7, 21⟩ := by decide
 example : ∃ first second : FreezeEntry,

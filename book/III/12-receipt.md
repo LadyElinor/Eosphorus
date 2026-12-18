@@ -251,8 +251,18 @@ The appropriate claim is therefore conditional: seven shared tracked fields
 with no mismatches can establish equality of those seven reported fields. It
 does not establish byte determinism, equality of omitted settings or identity
 of the scientific procedure. **Agreement over nothing is not agreement about
-the work.** Name the required keys, require at least one, and keep semantic
-equality distinct from full-output identity.
+the work.** A positive count is still insufficient when the consumer needs
+particular fields: two artifacts can each supply seven tracked keys while both
+omit the same decisive eighth. Name the exact required keys, require each in
+both artifacts, and keep semantic equality distinct from full-output identity.
+
+The remaining run ledger supplies the useful positive boundary. Two reruns of
+the same random experiment are byte-identical in UTF-16. A third copy has the
+same normalized text in UTF-8 and therefore different bytes. A semantic
+receipt can legitimately accept the latter pair if encoding is outside its
+claim and every named scientific field is present and equal. It must not call
+that result byte reproducibility or allow an arbitrary minimum count to stand
+in for the named contract.
 
 ## A seal cannot make tomorrow yesterday
 
@@ -281,6 +291,19 @@ Weierstrass fixtures. Those fixtures are the same hard-coded reducible,
 singular forms the exact-template detector recognizes. Its two-for-two result
 is useful plumbing evidence. Repeating that fixed detector-fixture pair under
 new seed labels does not create independent geometric sensitivity evidence.
+The complete retained positive run makes the selection effect measurable: it
+reports two hits among six elliptic controls, a rate of one third, and fails
+the declared 0.8 gate. The mode-aligned scorer then counts only those two hits,
+reports two of two and passes. No hit was repaired; four failed controls left
+the denominator. **A passing gate cannot choose away its failed controls.**
+
+The sentinel sequence is not an independent replication series. Seeds change,
+and one random sentinel also reduces the conic bank, prime list and smoothness
+sampling budget. Exact repeat pairs establish deterministic execution for
+their fixed configuration. Changed configurations can explore robustness, but
+their repeated zero template hits cannot be pooled as identical trials or
+promoted beyond the detector's already narrow domain.
+
 The pilot's canonical status document is more careful: it describes finite
 heuristic screening and disclaims Picard-rank, full-smoothness and
 Noether-Lefschetz certification. That narrower statement should control.
@@ -288,7 +311,10 @@ Noether-Lefschetz certification. That narrower statement should control.
 The executable receipt model and its Lean counterpart now separate two
 conditions: a positive shared-key floor for semantic coverage, and a supplied
 observation time no later than the supplied cutoff for chronological
-admission. Neither model authenticates the chosen keys, a clock, a registry or
+admission. The strengthened receipt model also requires every named field in
+both artifacts. The validation model preserves the originally supplied control
+population before treating a reported pass as warranted. Neither model decides
+which keys or controls matter, authenticates a clock or registry, or validates
 the mathematics. Those remain evidence and human-review obligations.
 
 ## The current gate is not the historical decoder

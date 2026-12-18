@@ -5,6 +5,7 @@ from receipt_commitment import (
     EvidenceReference,
     FrozenItem,
     KeyMatchReceipt,
+    RequiredKeyReceipt,
     RuntimeDependency,
     RelativeDependency,
     admitted_before_cutoff,
@@ -16,6 +17,7 @@ from receipt_commitment import (
     relative_dependency_resolves,
     resolved_relative_target,
     reviewable,
+    required_keys_match,
     semantically_adequate,
     shallow_config_digest,
     unresolved_runtime_dependencies,
@@ -143,6 +145,39 @@ class ReceiptCommitmentTests(unittest.TestCase):
     def test_mismatch_blocks_covered_key_match(self):
         receipt = KeyMatchReceipt(7, 1, 7)
         self.assertFalse(key_match_has_coverage(receipt))
+
+    def test_equal_key_counts_do_not_establish_required_key_identity(self):
+        receipt = RequiredKeyReceipt(
+            frozenset({"seed", "samples"}),
+            frozenset({"seed", "mode"}),
+            frozenset({"seed", "mode"}),
+            frozenset(),
+        )
+        self.assertFalse(required_keys_match(receipt))
+
+    def test_every_named_required_key_can_match(self):
+        receipt = RequiredKeyReceipt(
+            frozenset({"seed", "samples"}),
+            frozenset({"seed", "samples", "encoding"}),
+            frozenset({"seed", "samples"}),
+            frozenset(),
+        )
+        self.assertTrue(required_keys_match(receipt))
+
+    def test_required_key_mismatch_blocks_exact_coverage(self):
+        receipt = RequiredKeyReceipt(
+            frozenset({"seed", "samples"}),
+            frozenset({"seed", "samples"}),
+            frozenset({"seed", "samples"}),
+            frozenset({"samples"}),
+        )
+        self.assertFalse(required_keys_match(receipt))
+
+    def test_empty_required_key_set_is_not_exact_coverage(self):
+        receipt = RequiredKeyReceipt(
+            frozenset(), frozenset({"seed"}), frozenset({"seed"}), frozenset()
+        )
+        self.assertFalse(required_keys_match(receipt))
 
     def test_post_cut_item_is_not_admitted_to_freeze(self):
         self.assertFalse(admitted_before_cutoff(FrozenItem("run", 21), 20))

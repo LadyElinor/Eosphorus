@@ -15,5 +15,13 @@ example : WarrantedForUse reviewed := by decide
 example : ¬ WarrantedForUse unbound := by decide
 example : ¬ WarrantedForUse outOfScope := by decide
 example : internalOnly.rubricConforms = reviewed.rubricConforms := by decide
+example : ¬ ReportedControlGatePassed
+    ⟨[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6], 2, 5⟩ := by decide
+example : ReportedControlGatePassed
+    ⟨[1, 2, 3, 4, 5, 6], [1, 2], 2, 2⟩ := by decide
+example : ¬ WarrantedControlGatePassed
+    ⟨[1, 2, 3, 4, 5, 6], [1, 2], 2, 2⟩ := by decide
+example : WarrantedControlGatePassed
+    ⟨[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6], 5, 5⟩ := by decide
 
 end Eosphorus.ValidationWarrantCases

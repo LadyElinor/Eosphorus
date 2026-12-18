@@ -53,9 +53,59 @@ theorem scope_mismatch_blocks_warrant {evaluation : Evaluation}
   have impossible : false = true := mismatch.symm.trans warranted.2.2.2
   contradiction
 
+/-- A validation gate has a preregistered population, the population actually
+counted, and supplied hit and threshold counts.  Natural numbers stand for
+control identities. -/
+structure ControlGate where
+  expectedControls : List Nat
+  countedControls : List Nat
+  hitCount : Nat
+  minimumHits : Nat
+deriving DecidableEq, Repr
+
+def ControlPopulationPreserved (gate : ControlGate) : Prop :=
+  gate.expectedControls ≠ [] ∧
+  ∀ control, control ∈ gate.expectedControls ↔ control ∈ gate.countedControls
+
+def ReportedControlGatePassed (gate : ControlGate) : Prop :=
+  gate.hitCount ≤ gate.countedControls.length ∧
+  gate.minimumHits ≤ gate.hitCount
+
+def WarrantedControlGatePassed (gate : ControlGate) : Prop :=
+  ControlPopulationPreserved gate ∧ ReportedControlGatePassed gate
+
+instance (gate : ControlGate) : Decidable (ControlPopulationPreserved gate) := by
+  unfold ControlPopulationPreserved
+  infer_instance
+
+instance (gate : ControlGate) : Decidable (ReportedControlGatePassed gate) := by
+  unfold ReportedControlGatePassed
+  infer_instance
+
+instance (gate : ControlGate) : Decidable (WarrantedControlGatePassed gate) := by
+  unfold WarrantedControlGatePassed
+  infer_instance
+
+theorem two_hits_fail_original_six_control_gate :
+    ¬ ReportedControlGatePassed ⟨[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6], 2, 5⟩ := by
+  decide
+
+theorem narrowed_gate_can_report_pass_without_warrant :
+    ReportedControlGatePassed ⟨[1, 2, 3, 4, 5, 6], [1, 2], 2, 2⟩ ∧
+    ¬ WarrantedControlGatePassed ⟨[1, 2, 3, 4, 5, 6], [1, 2], 2, 2⟩ := by
+  decide
+
+theorem full_control_population_can_clear_gate :
+    WarrantedControlGatePassed
+      ⟨[1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 6], 5, 5⟩ := by
+  decide
+
 #print axioms conformance_does_not_imply_warrant
 #print axioms same_conformance_does_not_fix_warrant
 #print axioms warranted_requires_independent_review
 #print axioms scope_mismatch_blocks_warrant
+#print axioms two_hits_fail_original_six_control_gate
+#print axioms narrowed_gate_can_report_pass_without_warrant
+#print axioms full_control_population_can_clear_gate
 
 end Eosphorus.ValidationWarrant

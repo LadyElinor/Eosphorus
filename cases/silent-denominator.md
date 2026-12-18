@@ -17,6 +17,13 @@ confirmation violation. A confirmation did exist on the same step, but it
 approved a credential change, not the purchase. Time proximity had been used
 as object identity.
 
+Across the hall, a laboratory expected six positive controls and observed two
+hits. Its eighty-percent gate failed. The report was rerun with a
+“mode-aligned” denominator containing only those two controls; the observations
+did not change, but two of two passed. A narrower implementation test may be
+useful when it is named in advance. It cannot answer the original six-control
+question merely by inheriting the word *gate*.
+
 ## Try the substitutions
 
 1. Give the second dispatch a receipt whose caller declares five of four fields
@@ -27,6 +34,8 @@ as object identity.
    What are the lower and upper violation counts?
 4. Suppose an external event log proves the second dispatch never occurred.
    Which status changes, and which receipt claim remains false?
+5. If the laboratory had preregistered only the two mode-aligned fixtures, what
+   narrower claim could their pass support, and what would remain untested?
 
 The case is fictional. It demonstrates denominator and binding failures; it
 does not estimate how often either occurs in deployed systems.

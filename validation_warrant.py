@@ -31,6 +31,45 @@ def warranted_for_use(evaluation: Evaluation) -> bool:
     )
 
 
+@dataclass(frozen=True)
+class ControlGate:
+    """One supplied validation population and reported pass threshold."""
+
+    expected_controls: frozenset[str]
+    counted_controls: frozenset[str]
+    hit_controls: frozenset[str]
+    minimum_hits: int
+
+    def __post_init__(self) -> None:
+        all_controls = (
+            self.expected_controls | self.counted_controls | self.hit_controls
+        )
+        if any(not control.strip() for control in all_controls):
+            raise ValueError("control identifiers must be nonblank")
+        if self.minimum_hits < 0:
+            raise ValueError("minimum_hits must be nonnegative")
+        if not self.hit_controls <= self.counted_controls:
+            raise ValueError("every reported hit must be in the counted population")
+
+
+def reported_control_gate_passed(gate: ControlGate) -> bool:
+    """Whether the supplied counted subset clears its supplied threshold."""
+
+    return len(gate.hit_controls) >= gate.minimum_hits
+
+
+def control_population_preserved(gate: ControlGate) -> bool:
+    """Whether the counted controls are exactly the preregistered population."""
+
+    return bool(gate.expected_controls) and gate.counted_controls == gate.expected_controls
+
+
+def warranted_control_gate_passed(gate: ControlGate) -> bool:
+    """A reported pass that keeps the expected control identities fixed."""
+
+    return control_population_preserved(gate) and reported_control_gate_passed(gate)
+
+
 def examples() -> dict[str, bool]:
     internal_only = Evaluation(True, True, False, True)
     externally_reviewed = Evaluation(True, True, True, True)

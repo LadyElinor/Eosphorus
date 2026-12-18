@@ -226,6 +226,39 @@ def key_match_has_coverage(receipt: KeyMatchReceipt) -> bool:
 
 
 @dataclass(frozen=True)
+class RequiredKeyReceipt:
+    """A named-field comparison for one consuming contract.
+
+    Counts alone cannot show that the same required fields were present in
+    both artifacts.  These sets are supplied observations; this model does not
+    parse either artifact or decide which fields ought to be required.
+    """
+
+    required_keys: frozenset[str]
+    keys_a: frozenset[str]
+    keys_b: frozenset[str]
+    mismatched_keys: frozenset[str]
+
+    def __post_init__(self) -> None:
+        all_keys = self.required_keys | self.keys_a | self.keys_b | self.mismatched_keys
+        if any(not key.strip() for key in all_keys):
+            raise ValueError("key names must be nonblank")
+        if not self.mismatched_keys <= (self.keys_a & self.keys_b):
+            raise ValueError("a mismatched key must be present in both artifacts")
+
+
+def required_keys_match(receipt: RequiredKeyReceipt) -> bool:
+    """Require every named field in both artifacts with no required mismatch."""
+
+    return (
+        bool(receipt.required_keys)
+        and receipt.required_keys <= receipt.keys_a
+        and receipt.required_keys <= receipt.keys_b
+        and not (receipt.required_keys & receipt.mismatched_keys)
+    )
+
+
+@dataclass(frozen=True)
 class FrozenItem:
     """One supplied event time and label considered for a fixed cutoff."""
 

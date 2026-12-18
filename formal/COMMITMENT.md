@@ -24,6 +24,10 @@
 | `zero_shared_keys_do_not_establish_coverage` | Zero mismatches over zero shared keys cannot satisfy a positive semantic-coverage requirement. |
 | `no_mismatch_can_be_vacuous` | A receipt can truthfully report no mismatches while covering no required field. |
 | `covered_key_match_requires_positive_floor` | Covered key matching includes a positive declared minimum. |
+| `equal_key_counts_do_not_establish_required_identity` | Equal field counts can conceal that a named required field is absent from both artifacts. |
+| `empty_required_keys_do_not_establish_exact_coverage` | An empty required-field contract cannot establish exact semantic coverage. |
+| `named_required_keys_can_match` | Every named required field can be present in both artifacts with no required mismatch. |
+| `required_key_mismatch_blocks_exact_coverage` | A mismatch on one required field defeats the exact named-field gate. |
 | `post_cut_entry_is_not_admitted` | An observation after the supplied cutoff cannot belong to that freeze. |
 | `equal_freeze_labels_do_not_transfer_admission` | Equal labels can accompany opposite chronological-admission results. |
 
@@ -52,11 +56,14 @@ substance merely because the reason field is nonblank. `InventoryExact` and
 
 The key-coverage results make a related vacuity explicit. “Every shared key
 matched” is true when there are no shared keys unless the consuming contract
-requires a positive floor or an exact field set. The model uses a count, not
-field identities, and therefore cannot establish that the right keys were
-compared. The freeze results use supplied integer times. They establish only
-that a post-cut observation cannot belong to the earlier modeled freeze; they
-do not authenticate a clock, date, label or event.
+requires a positive floor. A positive count is still weaker than a named field
+set: two receipts can each contain two fields while both omit the same required
+one. `RequiredKeysMatch` therefore checks supplied identities in both artifacts
+and rejects mismatches on the required set. It does not decide which fields
+matter, parse an artifact or require equality of irrelevant extras. The freeze
+results use supplied integer times. They establish only that a post-cut
+observation cannot belong to the earlier modeled freeze; they do not
+authenticate a clock, date, label or event.
 
 Run with the rest of the suite:
 

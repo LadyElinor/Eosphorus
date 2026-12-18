@@ -245,6 +245,38 @@ theorem covered_key_match_requires_positive_floor
     0 < receipt.minimumSharedKeys :=
   covered.1
 
+/-- A positive count is still weaker than naming the required fields.  This
+small model uses natural numbers as field identifiers. -/
+structure RequiredKeyReceipt where
+  requiredKeys : List Nat
+  keysA : List Nat
+  keysB : List Nat
+  mismatchedKeys : List Nat
+deriving DecidableEq, Repr
+
+def RequiredKeysMatch (receipt : RequiredKeyReceipt) : Prop :=
+  receipt.requiredKeys ≠ [] ∧
+  ∀ key ∈ receipt.requiredKeys,
+    key ∈ receipt.keysA ∧
+    key ∈ receipt.keysB ∧
+    key ∉ receipt.mismatchedKeys
+
+instance (receipt : RequiredKeyReceipt) : Decidable (RequiredKeysMatch receipt) := by
+  unfold RequiredKeysMatch
+  infer_instance
+
+theorem equal_key_counts_do_not_establish_required_identity :
+    ¬ RequiredKeysMatch ⟨[1, 2], [1, 3], [1, 3], []⟩ := by decide
+
+theorem empty_required_keys_do_not_establish_exact_coverage :
+    ¬ RequiredKeysMatch ⟨[], [1], [1], []⟩ := by decide
+
+theorem named_required_keys_can_match :
+    RequiredKeysMatch ⟨[1, 2], [1, 2, 3], [2, 1], []⟩ := by decide
+
+theorem required_key_mismatch_blocks_exact_coverage :
+    ¬ RequiredKeysMatch ⟨[1, 2], [1, 2], [1, 2], [2]⟩ := by decide
+
 /-- An item's label does not place its observation before a supplied cutoff. -/
 structure FreezeEntry where
   label : Nat
@@ -293,6 +325,10 @@ theorem equal_freeze_labels_do_not_transfer_admission :
 #print axioms zero_shared_keys_do_not_establish_coverage
 #print axioms no_mismatch_can_be_vacuous
 #print axioms covered_key_match_requires_positive_floor
+#print axioms equal_key_counts_do_not_establish_required_identity
+#print axioms empty_required_keys_do_not_establish_exact_coverage
+#print axioms named_required_keys_can_match
+#print axioms required_key_mismatch_blocks_exact_coverage
 #print axioms post_cut_entry_is_not_admitted
 #print axioms equal_freeze_labels_do_not_transfer_admission
 
