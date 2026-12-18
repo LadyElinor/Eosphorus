@@ -206,3 +206,5 @@ aggregate operation cap.
 [Which two witnesses?](WITNESSES.md) distinguishes a separate pair of accounts from a comparison of all their origins at once.
 
 [Relational care](RELATIONAL_CARE.md) separates gifts and actual deliveries from independent capacity, exact undertakings from third-party reliance, and common opportunities from attendance. The formal predicates do not decide whether love or communion exists.
+
+[Hindrance](Hindrance.lean) · [Book III example and limits](../book/III/hindrance.md) · pointwise burden, mandate and receipt.
