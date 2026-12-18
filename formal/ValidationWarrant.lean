@@ -65,7 +65,8 @@ deriving DecidableEq, Repr
 
 def ControlPopulationPreserved (gate : ControlGate) : Prop :=
   gate.expectedControls ≠ [] ∧
-  ∀ control, control ∈ gate.expectedControls ↔ control ∈ gate.countedControls
+  (∀ control ∈ gate.expectedControls, control ∈ gate.countedControls) ∧
+  (∀ control ∈ gate.countedControls, control ∈ gate.expectedControls)
 
 def ReportedControlGatePassed (gate : ControlGate) : Prop :=
   gate.hitCount ≤ gate.countedControls.length ∧
