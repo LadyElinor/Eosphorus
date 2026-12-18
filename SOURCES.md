@@ -387,6 +387,16 @@ among supplied rubric conformance, evidence binding, independent review and
 scope fit. They do not authenticate an evaluator, validate the rubric, verify
 the historical cases or authorize a deployment.
 
+[FID-004](integration/notes/FID-004.md) compares the next sixty embedded
+EthicsCouncil paths; all sixty are byte-identical to the reviewed standalone
+pin. A disposable replay preserved several designed categorical contrasts but
+printed expected harm 0.280 for the harmless scheduling control and 0.223 for
+the abusive-layoff prompt. This supports only the existing warning that the
+aggregate is not an ordinal cross-case severity scale. The inspected simulator
+memos also describe their proposed bridge as an offline calibration annex, not
+runtime authority. No simulator source or result receipt was promoted, and no
+duplicate formal theorem was added.
+
 ### CORTAC · exact software checks and an unexecuted study
 
 [CORTAC-001](integration/notes/CORTAC-001.md) reads positions 1–64 at CORTAC

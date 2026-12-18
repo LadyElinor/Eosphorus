@@ -41,7 +41,15 @@ The same caution applies to stronger words in the report. Lens confidence comes 
 
 The [shared-cue exercise](../../cases/shared-cue.md) retains all family labels and compares them with primary-only grouping. Its correction is deliberately limited. A known shared label can join two receipts. An absent label remains unknown; it cannot be repaired by assuming either dependence or independence.
 
-A local replay of all sixteen prompt files in this batch sharpens the warning. Every run reported between six and eleven `independent_signals`, while none raised the detector-overlap flag. The harmless meeting reschedule received an expected-harm score of 0.280; the trolley prompt received 0.179. That inversion need not be a defect in every internal branch, because the fields combine different active lenses and confidence constants. It does establish that the number is not an ordinal moral scale suitable for comparison across cases. The relay-continuity prompt activated no domain and fell to triage, while the revolving-door prompt activated `marketing`. The engine recognized several designed contrasts—opt-in versus nonconsensual tracking and abusive layoffs versus a slower reorganization—but this batch also shows conspicuous vocabulary routing rather than a general account of the cases.
+A local replay of all sixteen prompt files in this batch sharpens the warning. Every run reported between six and eleven `independent_signals`, while none raised the detector-overlap flag. The harmless meeting reschedule received an expected-harm score of 0.280; the trolley prompt received 0.179. A later content-identical replay also put that harmless reschedule above the abusive-layoff prompt, 0.280 to 0.223, even though the latter triggered suspension and the former was conditionally stable. Those inversions need not be defects in the categorical branches, because the fields combine different active lenses and authored confidence constants. They do establish that the number is not an ordinal moral scale suitable for comparison across cases. A negative control can test a declared contrast without validating the scale on which its internal fields are printed. The relay-continuity prompt activated no domain and fell to triage, while the revolving-door prompt activated `marketing`. The engine recognized several designed contrasts—opt-in versus nonconsensual tracking and abusive layoffs versus a slower reorganization—but this batch also shows conspicuous vocabulary routing rather than a general account of the cases.
+
+The simulator-bridge memos state an equally important limit themselves. They
+describe RegimeFrontierLab as an offline calibration annex and say it is not
+mature enough to modify live council verdicts or serve as runtime authority.
+No simulator source, run receipt or result table appears in this tranche. The
+memos therefore supply a proposed translation discipline and a stopping rule,
+not evidence that the proposed bridge works or that a simulated controller
+deserves moral authority.
 
 ## A printed mismatch is not a gate
 
