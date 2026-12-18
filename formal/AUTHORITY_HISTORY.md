@@ -1,10 +1,9 @@
 # Authority at the time asked
 
 `AuthorityHistory.lean` treats insertion, revocation and expiry as supplied
-times. Four results show that a future insertion is inactive at an earlier
-query, retaining that record cannot remove an older active candidate,
-revocation applies at its recorded instant, and a unique active record yields
-the singleton historical candidate list. Five finite examples cover the old
+times. Three results show that a future insertion is inactive at an earlier
+query, retaining that record cannot remove an older active candidate, and
+revocation applies at its recorded instant. Five finite examples cover the old
 grant, the gap and the replacement.
 
 This is a temporal consistency rule, not an authority service. It does not

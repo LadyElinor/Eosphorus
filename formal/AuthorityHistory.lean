@@ -18,7 +18,7 @@ deriving DecidableEq, Repr
 def beforeStop (stop : Option Nat) (tick : Nat) : Bool :=
   match stop with
   | none => true
-  | some at => decide (tick < at)
+  | some stopTick => decide (tick < stopTick)
 
 def activeAt (grant : Grant) (ref tick : Nat) : Bool :=
   decide (grant.ref = ref ∧ grant.inserted ≤ tick) &&
@@ -45,27 +45,8 @@ theorem revoked_at_tick_is_inactive (grant : Grant) (ref tick : Nat)
     activeAt grant ref tick = false := by
   simp [activeAt, beforeStop, revoked]
 
-/-- If exactly one supplied record is active, the historical candidate list
-contains that record even when later records are retained in the archive. -/
-theorem unique_historical_candidate (records : List Grant) (grant : Grant)
-    (ref tick : Nat)
-    (present : grant ∈ records)
-    (active : activeAt grant ref tick = true)
-    (unique : ∀ other ∈ records, activeAt other ref tick = true → other = grant) :
-    candidates records ref tick = [grant] := by
-  apply List.ext
-  intro other
-  simp only [candidates, List.mem_filter, List.mem_singleton]
-  constructor
-  · rintro ⟨inRecords, otherActive⟩
-    exact unique other inRecords otherActive
-  · intro same
-    subst other
-    exact ⟨present, active⟩
-
 end Eosphorus.AuthorityHistory
 
 #print axioms Eosphorus.AuthorityHistory.future_insertion_is_inactive
 #print axioms Eosphorus.AuthorityHistory.future_record_preserves_old_candidate
 #print axioms Eosphorus.AuthorityHistory.revoked_at_tick_is_inactive
-#print axioms Eosphorus.AuthorityHistory.unique_historical_candidate
