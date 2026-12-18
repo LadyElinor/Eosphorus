@@ -16,6 +16,8 @@ Choose one decision and a date. Put the case into words that a person living wit
 | Dependence | Remove the dominant source and its copies. Which conclusions remain? |
 | Value | What commitment makes the facts matter here? What serious competing good might we sacrifice? |
 | Authority | Who can decide, who can execute, and who can suspend the act? Check scope, term and revocation. |
+| Rule changes | Preserve the original wording, date and version. Which rights, duties and deadlines survive? Who verified each subsection and any proposed replacement? |
+| Exact act | Which prerequisite creates power? Record the eligible group, attendance, vote, exceptions, limits on subsequent action and public record owed. |
 | Alternatives | Include delay, refusal, a less intrusive offer and an interim measure. Test them against the same constraints. |
 | Resources | Who supplies the time and money? Which other promise relies on that same capacity? |
 | Review | Name someone independent enough to hear the objection and powerful enough to intervene. Give a deadline and a fallback. |
@@ -25,6 +27,8 @@ Choose one decision and a date. Put the case into words that a person living wit
 Record the disposition of each material objection separately. A person can be heard and still disagree. Retain dissent without demanding an endorsement. A later correction should say which sentence changed, why, who relied on it and which decisions need another look.
 
 ## When the work changes hands
+
+If the [number on the letter](book/II/10-changed-number.md) changed, keep the original and proposed references side by side. Name who must resolve the discrepancy, who can act in the meantime, and the earlier of the legal cutoff and the last useful opportunity. Preserve both dates.
 
 Use the [ride](book/II/02-ride.md) to rehearse these questions. Leave private reasons out of the record whenever the answer does not depend on them.
 

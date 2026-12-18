@@ -10,6 +10,8 @@ For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each p
 
 [Typed relational coherence](TYPED_COHERENCE.md) distinguishes relation semantics, finite joint feasibility and ordinary identity.
 
+[Statutory change](STATUTORY_CHANGE.md) tests continuing responsibility, the limits of a vote and a renumbered repeal range.
+
 ## The problem of the same record
 
 Let **H** be a set of possible histories, **r(h)** the public record of a history and **y(h)** the fact we want to know. If two histories share a record and differ on that fact, a reader restricted to the record receives the same input twice. Its single answer cannot be right in both histories.

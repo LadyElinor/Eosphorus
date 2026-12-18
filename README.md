@@ -79,6 +79,8 @@ Our work includes learning where our own inquiry should end.
 
 ## Cases across the books
 
+[The repeal with no matching range](cases/county-number.md) connects [a surviving duty](book/II/10-changed-number.md) to [the limits of a vote](book/III/21-closed-door.md). [Run the statutory change examples](formal/STATUTORY_CHANGE.md).
+
 [The evening table](cases/faithful-relationships.md) compares identical delivered meals with different fallback capacity, and identical attendance with different freedom of refusal. See the [relational care controls](formal/RELATIONAL_CARE.md).
 
 [The other forty](cases/credit.md) follows one disputed credit across two offices. A balance is settled while a destination objection remains open. [The formal account](formal/CARE.md) tests when new evidence should reopen the finding.

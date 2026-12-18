@@ -60,6 +60,7 @@ A clerk may have the best account of how the trouble arose, very little power to
 18. [Who supplied the premise?](18-corroboration.md) · When is an independent observation relevant to the proposition, and who chose the interpretive case?
 19. [What crossed the boundary?](19-execution-boundary.md) · When does a governed proposal become evidence of an actual operation and effect?
 20. [A label is not a lever](20-parameter-binding.md) · Did the value named as the treatment enter the operation, or did only its display change?
+21. [What did the vote authorize?](21-closed-door.md) asks how a clerk can count every hand correctly and still record the wrong decision.
 
 [Try the file that closed exactly](../../cases/closed-file.md) · [Try the manifest with no boxes](../../cases/manifest-without-boxes.md) · [Try the envelope marked ready](../../cases/sealed-tomorrow.md) · [Try the notice approved but not sent](../../cases/approved-but-not-done.md) · [Try the tool that moved unchanged](../../cases/relocated-entrypoint.md) · [Try the twelve green squares](../../cases/rubric-conformance.md)
 
