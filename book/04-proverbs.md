@@ -1,6 +1,6 @@
 # IV · Proverbs for the council table
 
-*A first gathering of seventeen new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
+*A first gathering of eighteen new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
 
 Read one aloud. Let the person who bears the cost answer first if they wish to speak. Give another reader the task of finding where the saying would mislead. A proverb earns its place here by improving the next question.
 
@@ -82,6 +82,12 @@ Names carry intention and make retrieval possible. They do not prove that the
 bytes, format or revision beneath them are the ones promised. Compare the
 retained thing with the claim before allowing the label to inherit the
 artifact's authority.
+
+**18. A closed interval can be complete without being the future.**
+
+What connects the last checked point to another qualifying window? Which
+bridge covers the spaces inside the interval, and which separate argument
+would establish recurrence beyond it?
 
 ## Put two sayings in opposition
 

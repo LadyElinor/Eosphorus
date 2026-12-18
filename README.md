@@ -145,6 +145,11 @@ local research gate from physical support and keeps failed nulls, scope and
 model validity attached to a status. [The formal boundary](formal/RESEARCH_PROMOTION.md)
 tests why the green label cannot travel by itself.
 
+[The last checked window](cases/last-window.md) separates complete coverage of
+a bounded interval from coverage between samples and from recurrence beyond
+the interval. The [formal boundary](formal/BOUNDED_CLAIM.md) gives every finite
+prefix two compatible later histories with opposite recurrence.
+
 [The red light that changed its name](cases/red-light.md) keeps gate failure,
 instability and numerical guard contact separate. [The formal accounting
 boundary](formal/FAILURE_ACCOUNTING.md) shows why a well-formed aggregate does
@@ -210,6 +215,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
 | Public criteria and hidden scores | [Public determinacy](formal/PublicCriterion.lean) | [Two allocations under one visible rule](formal/PublicCriterionCases.lean) |
 | Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
+| Bounded claims | [Intervals, recurrence and finite-prefix limits](formal/BoundedClaim.lean) | [Subranges, endpoint gaps and opposite futures](formal/BoundedClaimCases.lean) |
 | Parameter binding | [Applied values, declarations and receipt tags](formal/ParameterBinding.lean) | [Display-only, receipt-only and behavioral contrasts](formal/ParameterBindingCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |
@@ -225,4 +231,4 @@ Start with one sentence. Name the source, counterexample, omitted person or riva
 
 The [review sheet](REVIEW.md) is for readers working alone or in company. Our first unresolved challenge is to give an independent reader an unfamiliar decision and ask whether our method helps someone get a consequential mistake corrected before the last useful hour.
 
-*Working edition · 17 December 2026*
+*Working edition · 18 December 2026*

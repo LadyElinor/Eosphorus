@@ -289,6 +289,25 @@ or that the source misrepresented its candidly labeled placeholder. Eight
 nondefault branches and the later site and accessible conversation remain
 separate denominators.
 
+[RHPC-001](integration/notes/RHPC-001.md) closes the 50-path inventoried
+RH-Prime-Centers snapshot at
+`d79d0b207acba2bbc32e9730971fc88bcb57f161`. The exact integer verifier covers
+the declared continuous finite interval, including possible normalized minima
+inside affine pieces, and its synthetic regression catches a dip missed by
+both endpoints. Independent scripts reproduce the smaller windows, loss
+certificate, discrete tent identity, quartic anchors and finite spectra. These
+are bounded arithmetic and formal results. They do not supply the separately
+stated recurrence or signed late-window estimate. The source's own modified-
+weight countermodel defeats a local-estimate inference while expressly
+breaking a deeper prime-power identity; Eosphorus preserves that limit rather
+than treating it as a counterexample to the prime statement. [Chapter
+XXII](book/III/22-bounded-certificate.md), the [fictional window
+exercise](cases/last-window.md), [Python model](bounded_claim.py) and [Lean
+boundary](formal/BOUNDED_CLAIM.md) generalize only the scope distinction. They
+prove no result about primes, future institutional performance or authority to
+act. One nondefault source branch, the linked public site and accessible
+conversation remain separate, uncounted collections.
+
 The inspected [store](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/commonwealth/store.py) describes its hash-linked replay as local consistency rather than authenticated history. The [runtime comparison](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/compare_runtime.py) generates and checks finite Python-to-Lean propositions; the [source audit](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/source_audit.py) resolves reviewer-curated declarations, headings and theorem types. The exposed summary matrices and their digests are derived project receipts with explicit zero-action and operator-rewrite limits, not independent field evidence.
 
 ### TrustedRuntime · independence and proposition fit
