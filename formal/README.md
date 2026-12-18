@@ -122,6 +122,11 @@ range, continuum check, replay and recorded assumptions. They preserve the
 difference between endpoint checks, complete finite coverage and recurrence
 beyond every finite cutoff.
 
+[Input and observation binding](OBSERVATION_BINDING.md) separates the input
+named in a request from the input actually applied, and a last recorded sample
+from a target-time value. It supplies fallback and stale-sample countermodels
+without claiming that either occurred in an uninspected system.
+
 [Parameter binding](PARAMETER_BINDING.md) separates an applied value from a
 scale printed in a report. It shows why a display-only change cannot constitute
 a matched parameter contrast, even when both records are internally coherent.

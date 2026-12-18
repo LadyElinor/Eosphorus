@@ -308,6 +308,31 @@ prove no result about primes, future institutional performance or authority to
 act. One nondefault source branch, the linked public site and accessible
 conversation remain separate, uncounted collections.
 
+[RFL-001](integration/notes/RFL-001.md) closes the 16-path inventoried
+RegimeFrontierLab snapshot at
+`4ec33646dbfe930093f48d4da73b1f77f3131323`. Its deterministic smoke command
+replayed byte for byte, and the retained E1 summary, Pareto and plan arithmetic
+are internally coherent. The E2 arm means reproduce the printed differences;
+the retained flourishing-difference interval crosses zero while the
+cooperative-score interval does not. These are simulator and proxy results,
+not observations of social flourishing or safety.
+
+The distribution does not contain the raw runs, corpora or receipts expected
+by its advertised packaged follow-up, so that command and both precursor
+follow-ups stop before reproducing the retained tables. The core loader also
+continues on any corpus-loading exception. A nonexistent requested path and no
+requested corpus produced identical dynamics under a fixed seed. Its final
+LCC value is copied from the last scheduled history sample: changing only the
+reporting interval changed that printed value while the terminal soup remained
+identical. [Chapter XXIII](book/III/23-observation-binding.md), the [fictional
+exercise](cases/unopened-corpus.md), [Python model](observation_binding.py) and
+[Lean boundary](formal/OBSERVATION_BINDING.md) therefore bind the applied input
+and observation time separately. They do not show that the historical source
+runs never occurred, validate the proxies or authenticate any supplied field.
+The three-commit history, sole branch, absent tags and Releases and absence of
+linked public sites or conversations remain separately accounted in the
+checkpoint.
+
 The inspected [store](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/commonwealth/store.py) describes its hash-linked replay as local consistency rather than authenticated history. The [runtime comparison](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/compare_runtime.py) generates and checks finite Python-to-Lean propositions; the [source audit](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/source_audit.py) resolves reviewer-curated declarations, headings and theorem types. The exposed summary matrices and their digests are derived project receipts with explicit zero-action and operator-rewrite limits, not independent field evidence.
 
 ### TrustedRuntime · independence and proposition fit

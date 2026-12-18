@@ -150,6 +150,12 @@ a bounded interval from coverage between samples and from recurrence beyond
 the interval. The [formal boundary](formal/BOUNDED_CLAIM.md) gives every finite
 prefix two compatible later histories with opposite recurrence.
 
+[The corpus the receipt did not open](cases/unopened-corpus.md) separates a
+requested path from the input actually applied and a last scheduled sample
+from a target-time measurement. The [formal boundary](formal/OBSERVATION_BINDING.md)
+shows why different requests can share one fallback and why an earlier sample
+needs a separate no-change premise.
+
 [The red light that changed its name](cases/red-light.md) keeps gate failure,
 instability and numerical guard contact separate. [The formal accounting
 boundary](formal/FAILURE_ACCOUNTING.md) shows why a well-formed aggregate does
@@ -216,6 +222,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Public criteria and hidden scores | [Public determinacy](formal/PublicCriterion.lean) | [Two allocations under one visible rule](formal/PublicCriterionCases.lean) |
 | Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
 | Bounded claims | [Intervals, recurrence and finite-prefix limits](formal/BoundedClaim.lean) | [Subranges, endpoint gaps and opposite futures](formal/BoundedClaimCases.lean) |
+| Input and observation binding | [Applied inputs and target-time values](formal/ObservationBinding.lean) | [Fallback and stale-sample counterexamples](formal/ObservationBindingCases.lean) |
 | Parameter binding | [Applied values, declarations and receipt tags](formal/ParameterBinding.lean) | [Display-only, receipt-only and behavioral contrasts](formal/ParameterBindingCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |

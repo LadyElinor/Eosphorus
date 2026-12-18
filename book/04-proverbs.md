@@ -1,6 +1,6 @@
 # IV · Proverbs for the council table
 
-*A first gathering of eighteen new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
+*A first gathering of nineteen new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
 
 Read one aloud. Let the person who bears the cost answer first if they wish to speak. Give another reader the task of finding where the saying would mislead. A proverb earns its place here by improving the next question.
 
@@ -88,6 +88,12 @@ artifact's authority.
 What connects the last checked point to another qualifying window? Which
 bridge covers the spaces inside the interval, and which separate argument
 would establish recurrence beyond it?
+
+**19. A path in the receipt is not a file in the run.**
+
+Which input was requested, which one was available and which bytes were
+actually applied? If a fallback answered instead, did the decision inherit a
+claim the fallback never tested?
 
 ## Put two sayings in opposition
 
