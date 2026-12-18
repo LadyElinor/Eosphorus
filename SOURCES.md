@@ -139,6 +139,37 @@ and exercised path. They do not authenticate a digest, validate every JSON
 Schema condition, reconstruct missing artifacts or establish a scientific
 claim.
 
+[METH-002](integration/notes/METH-002.md) reads the next fifty ERBA paths at
+the same pin: the claim matrix, three specifications, provenance recovery,
+reference implementation, registration bundle, prompts, runner, reports,
+schemas and top-level reproduction entry points. The completion report's 240
+scripted episodes and 1,480 receipts parse consistently; its JSONL receipt
+stream exactly equals the receipts nested in the report. The structurally
+independent but non-blind reference implementation reports zero differences
+across 2,160 compared episode fields. These remain instrument and
+self-consistency results, not real-model evidence or independent scientific
+replication.
+
+All twenty files named by the registration checksum verify. The freeze
+manifest, prompt manifest, registered runner and fault-surface contract are
+internally consistent. The bundle nevertheless says it is ready but not
+externally timestamped, and the model-run manifest is unfilled. A disposable
+registered-runner test retained 720 of 720 injected timeout failures, serialized
+them and validated each record against the registered v1 schema. That positive
+control exercises ledger retention and shape; it does not validate a provider,
+retry policy, exclusion rule or statistical analysis.
+
+Two reproducibility limits remain visible. The pinned public tree omits the
+two source ZIPs and `erba1_runner` directory required by its top-level
+`reproduce.sh`, and the historical 95-file package manifest disagrees only on
+the current top-level README. The official seven-script suite still passes in
+a clean archive of the pin. Eosphorus therefore records a scope mismatch, not
+a retraction of the frozen completion package. The [ready-envelope
+exercise](cases/sealed-tomorrow.md), [Python checks](study_registration.py) and
+[Lean boundary](formal/STUDY_REGISTRATION.md) generalize only the distinction
+among preparation, external registration, execution, ledger closure and
+analysis. They authenticate none of those supplied fields.
+
 ## What Book I adds
 
 Book I joins a philosophical argument for reciprocal justification, a distinction among three kinds of relationship, eight proposed articles, sixteen sayings, a historical inquiry, a finite scheduling experiment and a set of formal statements. Its central challenge is the change from a separate promise to each resident to a common plan for everyone. No claim of priority is made for the mathematics.

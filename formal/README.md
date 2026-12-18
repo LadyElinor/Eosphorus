@@ -123,6 +123,11 @@ separate from an available payload, a retained record separate from admission
 under a supplied contract, and an empty failure list separate from a direct
 failure-path test.
 
+[Study registration](STUDY_REGISTRATION.md) keeps a prepared protocol,
+external registration, an executed real-model matrix and a finalized analysis
+as separate supplied states. It counts retained non-completions in the ledger
+while refusing to promote a dry run with zero real-model calls.
+
 [Council scores and action](COUNCIL.md) keeps an aggregate finding separate from checked case evidence, detector lineage, unanswered objections and current authority. Equal scores do not transfer readiness for action, and different grouping keys need not denote different source families.
 
 [Regression gates](REGRESSION.md) keep successful process completion separate from clean comparisons. A zero exit code can coexist with a reported mismatch; the proposed narrow gate requires both supplied conditions and does not validate the baseline.

@@ -138,6 +138,11 @@ identifier separate from an available payload and a success-only run separate
 from a direct failure-record test. [The formal admission boundary](formal/ARTIFACT_ADMISSION.md)
 shows why retention and an empty exception suite do not establish admission.
 
+[The envelope marked “ready”](cases/sealed-tomorrow.md) keeps a prepared
+protocol, external registration, real-model execution and analysis separate.
+[The formal study boundary](formal/STUDY_REGISTRATION.md) shows why internal
+hashes and a complete dry-run ledger do not supply the missing acts.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -181,6 +186,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |
+| Study registration | [Preparation, external registration, execution and analysis](formal/StudyRegistration.lean) | [Dry runs, retained failures and complete ledgers](formal/StudyRegistrationCases.lean) |
 | Receipt commitments | [Decisive settings and reviewability](formal/Commitment.lean) | [Shallow digests and synthetic ledgers](formal/CommitmentCases.lean) |
 | Telemetry bounds | [Expected populations and unresolved candidates](formal/TelemetryBounds.lean) | [Missing rows and widened intervals](formal/TelemetryBoundsCases.lean) |
 

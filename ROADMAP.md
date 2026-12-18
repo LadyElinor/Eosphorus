@@ -10,13 +10,12 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo CTMU-F --batch 7
-python3 integration/progress.py --repo ERBA --batch 57
+python3 integration/progress.py --repo ERBA --batch 70
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · METH-002.** [METH-001](integration/notes/METH-001.md) closes CTMU-F, finds fifteen reproduction/provenance payloads named but absent at the public pin, preserves the finite manuscript's non-identification limits, and shows that ERBA's later registered failure schema corrects its unadopted proposal even though a success-only dry run never exercises that path. Continue ERBA at [`7a9cd96`](https://github.com/LadyElinor/ERBA/tree/7a9cd9694c67e83fa5c084a1b4bb0a5c8c31d506). Read positions 60–92 and 94–110, exactly fifty open paths, from `paper/claim_evidence_matrix.csv` through `registration/runner_protocol.json` and then `registration/task-fixture.schema.v4.json` through `tasks/manifest.json`; position 93 is already credited to METH-001. Reconcile the paper's claims with the frozen registration bundle, provenance recovery, reference harness, reports, schemas and reproduction scripts. Test the complete registered failure path. Preserve the distinction among a ready protocol, external registration and executed real-model evidence.
+**Next · METH-003.** [METH-002](integration/notes/METH-002.md) verifies the internally frozen registration bundle, exercises all 720 registered failure-ledger cells, preserves task 001's reconstruction limit and distinguishes a ready protocol from external registration, real-model execution and analysis. It also finds that the official current suite passes while the top-level eleven-step reproduction requires archives and directories absent from the public pin. Continue ERBA at [`7a9cd96`](https://github.com/LadyElinor/ERBA/tree/7a9cd9694c67e83fa5c084a1b4bb0a5c8c31d506). Read positions 111–180, exactly seventy open paths, from `tasks/task_001/initial_state.json` through `tools/validate_pack.py`. Inspect all task triples, tests and tools; recompute their baselines and provenance digests; and seek counterexamples to solvability, protected-path enforcement and judgment-only oracle behavior. Preserve the D5/D6 corrections. Closing this fixed snapshot will not establish completeness across releases, branches or unavailable archives.
 
 ## Accelerated review
 

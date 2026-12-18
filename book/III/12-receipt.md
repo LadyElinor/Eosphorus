@@ -125,6 +125,57 @@ The [manifest exercise](../../cases/manifest-without-boxes.md) and [formal
 boundary](../../formal/ARTIFACT_ADMISSION.md) keep availability, admission and
 path coverage separate.
 
+## A seal is an act
+
+A protocol can be ready for registration without being registered. Internal
+hashes answer whether supplied files changed. They do not by themselves create
+an external, time-ordered record that binds the protocol before anyone sees
+the outcomes. A blank registration identifier is not a weaker spelling of a
+completed one.
+
+The inspected ERBA bundle makes the sequence unusually clear. Its freeze
+manifest says `REGISTRATION_READY_NOT_EXTERNALLY_TIMESTAMPED`; its model-run
+template leaves the registration identifier, model, provider, settings,
+budgets and harness digests unfilled; and its provider adapter refuses to bind
+a service until those items are frozen. The protocol describes 720 cells per
+model configuration and a full analysis, but it reports no real-model data.
+An older preregistration report calls the design “REGISTERED”; the later,
+specific freeze boundary controls the present claim. Preserve the earlier
+wording as history instead of silently rewriting it.
+
+Execution is another boundary. A scripted 720-cell replay can test structural
+behavior while making no real-model call. A real run can also be incomplete
+without having a defective completed row: one missing cell is enough. Retain
+completed and non-completed cells in the same expected denominator. A timeout
+that validates against the registered failure contract is evidence that the
+failure door worked; it is not a successful scientific outcome, and it must
+not disappear from the analysis.
+
+The pinned public tree supplies a further caution. Its official seven-script
+instrument suite passes, and its registration checksum file verifies all
+twenty listed registration files. The top-level `reproduce.sh`, however,
+requires two source archives and an `erba1_runner` directory absent from that
+tree. The older completion-package checksum also fails against the current
+top-level README while matching the historical package it described. These
+are scope mismatches, not evidence that the underlying runs never occurred.
+They mean the advertised top-level reproduction is not executable from this
+public tree alone.
+
+Use four verbs deliberately:
+
+| Verb | Minimum supplied boundary |
+| --- | --- |
+| Prepared | The protocol bundle and internal commitments exist. |
+| Registered | An external timestamp and identifier bind that bundle before outcome exposure. |
+| Executed | A complete model manifest and retained ledger show which expected cells ran or failed. |
+| Analyzed | The registered analysis was applied without silently changing the denominator or rule. |
+
+The [envelope exercise](../../cases/sealed-tomorrow.md), [Python
+checks](../../study_registration.py) and [Lean
+boundary](../../formal/STUDY_REGISTRATION.md) preserve those distinctions.
+They authenticate no registry, provider call or analysis. They show only why a
+later state cannot be inferred from an earlier label.
+
 ## The current gate is not the historical decoder
 
 A current verifier should fail closed when a receipt was created under an
