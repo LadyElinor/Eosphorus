@@ -25,6 +25,20 @@ different interventions, trace the claimed treatment to the state transition:
 4. retain the raw outputs, including failed gates; and
 5. distinguish a changed display from a changed behavior.
 
+There is a harder variant. A receipt can hash the entire declared scenario,
+so changing a field changes the receipt, while the backend still never reads
+that field. The commitment is then complete as a record of the request and
+silent about whether the request became an applied treatment. Ask for both:
+
+- **commitment sensitivity:** would changing the declared value change the
+  receipt? and
+- **behavioral sensitivity:** with the other modeled inputs fixed, does the
+  value reach the executed transition or an observation capable of detecting
+  that change?
+
+Neither test replaces the other. An incomplete digest can hide a treatment;
+a complete digest can faithfully remember an ignored dial.
+
 This is a necessary audit, not a complete causal design. A parameter may enter
 the code and still be scientifically meaningless. A changed output may reflect
 another uncontrolled difference. A faithful implementation may execute a
@@ -81,6 +95,16 @@ template. The executable and formal exercises attached to this chapter prove
 only the smallest durable point: changing a report label while preserving the
 applied transition cannot constitute the claimed parameter contrast.
 
+The completed lunar-rover snapshot supplies the second counterexample. Its
+canonical scenario is hashed in full. Yet the MuJoCo adapter maps every
+positive slope to the same fixed incline model, whose file fixes the incline
+at 25 degrees. The traced path applies scenario gravity and timing, but not the
+scenario body mass, stance-leg count, preload, terrain class or directional
+gains. Two declarations can therefore yield different parameter hashes while
+selecting the same model and leaving these declared fields outside the traced
+transition. This does not show that the trace is useless or that every field
+is ignored. It shows that receipt sensitivity is not an influence witness.
+
 > A label can move without moving the world.
 
 The proverb is useful wherever a policy tier, dosage, threat level or model
@@ -89,4 +113,4 @@ output proves equal treatment; distinct interventions can sometimes share an
 outcome. The question is narrower: what entered the operation, and what merely
 named it afterward?
 
-[Formal boundary](../../formal/PARAMETER_BINDING.md) · [Executable controls](../../parameter_binding.py) · [Review note](../../integration/notes/NLP-001.md)
+[Formal boundary](../../formal/PARAMETER_BINDING.md) · [Executable controls](../../parameter_binding.py) · [Original review note](../../integration/notes/NLP-001.md) · [Rover review](../../integration/notes/ROVER-002.md)

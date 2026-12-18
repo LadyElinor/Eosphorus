@@ -35,3 +35,13 @@ example : FreshnessWarrant True True True := by
 
 example : afterPersistence TrustClass.untrusted 1000 = TrustClass.untrusted := by
   exact persistence_does_not_upgrade TrustClass.untrusted 1000
+
+example : ¬ CompletionWarrantsExecution
+    { completed := true, operationPerformed := false,
+      effectObserved := false, outputBound := false } := by
+  exact completed_placeholder_is_not_execution
+
+example : CompletionWarrantsExecution
+    { completed := true, operationPerformed := true,
+      effectObserved := true, outputBound := true } := by
+  exact completed_observed_bound_run_can_warrant_execution

@@ -75,6 +75,27 @@ def warrants_freshness(receipt: FreshnessReceipt) -> bool:
     )
 
 
+@dataclass(frozen=True)
+class CompletionReceipt:
+    """Keep a terminal status separate from execution and observed effect."""
+
+    completed: bool
+    operation_performed: bool
+    effect_observed: bool
+    output_bound: bool
+
+
+def completion_warrants_execution(receipt: CompletionReceipt) -> bool:
+    """Completion is sufficient only with the other supplied execution facts."""
+
+    return (
+        receipt.completed
+        and receipt.operation_performed
+        and receipt.effect_observed
+        and receipt.output_bound
+    )
+
+
 def persisted_trust_class(original: str, copies: int) -> str:
     """Copying a record does not silently promote its provenance."""
 

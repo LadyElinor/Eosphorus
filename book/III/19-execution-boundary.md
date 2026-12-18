@@ -15,6 +15,13 @@ the last mile untouched. A well-formed proposal proves what was proposed. An
 approval proves what an identified authority allowed, within the limits of the
 approval record. Neither proves what a tool actually did.
 
+“Completed” has the same limit. A driver can complete a placeholder branch,
+write a terminal row and exit normally without running the operation named by
+the surrounding report. Completion answers whether that branch terminated. An
+execution warrant additionally needs evidence that the operation was
+performed, that its effect was observed and that the output is bound to that
+effect.
+
 ## Keep three receipts apart
 
 | Record | Narrow question it can answer |
@@ -153,3 +160,11 @@ The [invented notice](../../cases/approved-but-not-done.md), [Python
 counterexamples](../../tests/test_execution_boundary.py) and [Lean
 model](../../formal/EXECUTION_BOUNDARY.md) remove these premises one at a time.
 They authenticate no tool, mediator, credential, policy, person or delivery.
+
+The pinned lunar-rover verification code makes the completion boundary
+concrete. Its ODE scaffold records `completed=true` while its own notes say
+that no physics execution occurred and the runtime remains blocked. The
+comparative report preserves the placeholder label and does not pass its
+evidence gate. That honesty is valuable. The counterexample concerns any
+reader who lifts the completion field out of that context and reports an
+executed simulation.

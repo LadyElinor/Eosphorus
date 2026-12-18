@@ -84,6 +84,41 @@ theorem persistence_does_not_upgrade
     afterPersistence trust copies = trust := by
   rfl
 
+/-- A terminal status does not itself say whether an operation ran, produced
+an observed effect or bound that effect to an output. -/
+structure CompletionReceipt where
+  completed : Bool
+  operationPerformed : Bool
+  effectObserved : Bool
+  outputBound : Bool
+deriving DecidableEq, Repr
+
+def CompletionWarrantsExecution (receipt : CompletionReceipt) : Prop :=
+  receipt.completed = true ∧
+  receipt.operationPerformed = true ∧
+  receipt.effectObserved = true ∧
+  receipt.outputBound = true
+
+instance (receipt : CompletionReceipt) :
+    Decidable (CompletionWarrantsExecution receipt) := by
+  unfold CompletionWarrantsExecution
+  infer_instance
+
+/-- A placeholder can terminate cleanly without executing the named work. -/
+theorem completed_placeholder_is_not_execution :
+    ¬ CompletionWarrantsExecution
+      { completed := true, operationPerformed := false,
+        effectObserved := false, outputBound := false } := by
+  decide
+
+/-- Modeled completion warrants execution only when every independent premise
+is supplied. -/
+theorem completed_observed_bound_run_can_warrant_execution :
+    CompletionWarrantsExecution
+      { completed := true, operationPerformed := true,
+        effectObserved := true, outputBound := true } := by
+  decide
+
 #print axioms exact_mediated_effect_warrants
 #print axioms proposal_alone_is_not_execution
 #print axioms authentication_without_effect_is_insufficient
@@ -91,5 +126,7 @@ theorem persistence_does_not_upgrade
 #print axioms ephemeral_acceptance_is_not_freshness
 #print axioms freshness_requires_durability
 #print axioms persistence_does_not_upgrade
+#print axioms completed_placeholder_is_not_execution
+#print axioms completed_observed_bound_run_can_warrant_execution
 
 end ExecutionBoundary

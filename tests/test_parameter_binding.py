@@ -2,9 +2,13 @@ import unittest
 
 from parameter_binding import (
     ParameterRun,
+    ReceiptParameterRun,
+    behavior_contrast,
     examples,
     label_only_change,
     matched_parameter_contrast,
+    receipt_contrast,
+    receipt_only_change,
 )
 
 
@@ -37,6 +41,24 @@ class ParameterBindingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             ParameterRun("r1", 10, 1, 0)
 
+    def test_changed_receipt_can_bind_an_ignored_parameter(self):
+        first = ReceiptParameterRun("r1", 20, 0, 10, "digest:a")
+        second = ReceiptParameterRun("r1", 50, 0, 10, "digest:b")
+        self.assertTrue(receipt_contrast(first, second))
+        self.assertTrue(receipt_only_change(first, second))
+        self.assertFalse(behavior_contrast(first, second))
+
+    def test_changed_applied_value_and_output_form_behavior_contrast(self):
+        first = ReceiptParameterRun("r1", 20, 20, 30, "digest:a")
+        second = ReceiptParameterRun("r1", 50, 50, 60, "digest:b")
+        self.assertTrue(receipt_contrast(first, second))
+        self.assertTrue(behavior_contrast(first, second))
+        self.assertFalse(receipt_only_change(first, second))
+
+    def test_blank_receipt_tag_is_rejected(self):
+        with self.assertRaises(ValueError):
+            ReceiptParameterRun("r1", 20, 0, 10, "")
+
     def test_examples_preserve_the_boundary(self):
         self.assertEqual(
             examples(),
@@ -44,6 +66,8 @@ class ParameterBindingTests(unittest.TestCase):
                 "relabelled_is_label_only": True,
                 "relabelled_is_contrast": False,
                 "applied_change_is_contrast": True,
+                "receipt_changes_without_behavior": True,
+                "receipt_change_is_behavior_contrast": False,
             },
         )
 

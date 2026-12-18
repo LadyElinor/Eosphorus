@@ -203,14 +203,14 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Distribution of delay | [Matched obligations](formal/Delay.lean) | [Costs and boundaries](formal/DelayCases.lean) |
 | Checked names | [Identification](formal/Names.lean) | [Swaps and splits](formal/NamesCases.lean) |
 | Witnesses | [Separate origins](formal/Witnesses.lean) | [Overlapping routes](formal/WitnessCases.lean) |
-| Governed execution | [Operation and freshness](formal/ExecutionBoundary.lean) | [Boundary cases](formal/ExecutionBoundaryCases.lean) |
+| Governed execution | [Operation, completion and freshness](formal/ExecutionBoundary.lean) | [Boundary cases](formal/ExecutionBoundaryCases.lean) |
 | Authority budgets | [Fixed clocks and cumulative use](formal/BudgetContinuity.lean) | [Expiry and cap counterexamples](formal/BudgetContinuityCases.lean) |
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
 | Public criteria and hidden scores | [Public determinacy](formal/PublicCriterion.lean) | [Two allocations under one visible rule](formal/PublicCriterionCases.lean) |
 | Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
-| Parameter binding | [Applied values and report labels](formal/ParameterBinding.lean) | [Display-only changes and matched contrasts](formal/ParameterBindingCases.lean) |
+| Parameter binding | [Applied values, declarations and receipt tags](formal/ParameterBinding.lean) | [Display-only, receipt-only and behavioral contrasts](formal/ParameterBindingCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |
 | Artifact identity | [Payload, format and revision bindings](formal/ArtifactBinding.lean) | [Stale, mislabeled and fully bound receipts](formal/ArtifactBindingCases.lean) |

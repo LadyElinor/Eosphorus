@@ -78,10 +78,67 @@ theorem applied_change_can_form_contrast :
   exact ⟨⟨1, 10, 1, 1000000, 11⟩,
     ⟨1, 10, 3, 1000000, 13⟩, by decide, by decide, by decide⟩
 
+/-- A receipt can bind a declared parameter without showing that the parameter
+entered the transition.  `receiptTag` is an opaque supplied identifier. -/
+structure ReceiptRun where
+  revision : Nat
+  declaredParameter : Nat
+  appliedParameter : Nat
+  output : Nat
+  receiptTag : Nat
+deriving DecidableEq, Repr
+
+/-- The declared parameter and opaque receipt identifier both changed. -/
+def ReceiptContrast (left right : ReceiptRun) : Prop :=
+  left.revision = right.revision ∧
+  left.declaredParameter ≠ right.declaredParameter ∧
+  left.receiptTag ≠ right.receiptTag
+
+/-- The applied parameter and result both changed at one revision. -/
+def BehaviorContrast (left right : ReceiptRun) : Prop :=
+  left.revision = right.revision ∧
+  left.appliedParameter ≠ right.appliedParameter ∧
+  left.output ≠ right.output
+
+/-- A changed receipt accompanies an unchanged applied value and output. -/
+def ReceiptOnlyChange (left right : ReceiptRun) : Prop :=
+  ReceiptContrast left right ∧
+  left.appliedParameter = right.appliedParameter ∧
+  left.output = right.output
+
+instance (left right : ReceiptRun) : Decidable (ReceiptContrast left right) := by
+  unfold ReceiptContrast
+  infer_instance
+
+instance (left right : ReceiptRun) : Decidable (BehaviorContrast left right) := by
+  unfold BehaviorContrast
+  infer_instance
+
+instance (left right : ReceiptRun) : Decidable (ReceiptOnlyChange left right) := by
+  unfold ReceiptOnlyChange
+  infer_instance
+
+/-- A receipt-only change cannot satisfy the modeled behavior contrast. -/
+theorem receipt_only_blocks_behavior_contrast
+    {left right : ReceiptRun} (changed : ReceiptOnlyChange left right) :
+    ¬ BehaviorContrast left right := by
+  intro contrast
+  exact contrast.2.1 changed.2.1
+
+/-- Different declared values and receipt identifiers can coexist with the
+same applied value and output. -/
+theorem changed_receipt_can_bind_ignored_parameter :
+    ∃ left right : ReceiptRun,
+      ReceiptContrast left right ∧
+      ¬ BehaviorContrast left right := by
+  exact ⟨⟨1, 20, 0, 10, 101⟩, ⟨1, 50, 0, 10, 202⟩, by decide, by decide⟩
+
 #print axioms label_only_blocks_parameter_contrast
 #print axioms contrast_requires_applied_change
 #print axioms contrast_requires_output_change
 #print axioms different_labels_can_describe_same_behavior
 #print axioms applied_change_can_form_contrast
+#print axioms receipt_only_blocks_behavior_contrast
+#print axioms changed_receipt_can_bind_ignored_parameter
 
 end Eosphorus.ParameterBinding

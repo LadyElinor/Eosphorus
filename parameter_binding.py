@@ -35,6 +35,59 @@ class ParameterRun:
         return self.applied_delta / self.reported_scale
 
 
+@dataclass(frozen=True)
+class ReceiptParameterRun:
+    """A receipt may commit to a declared value that the run never applies.
+
+    ``receipt_tag`` stands for an already-supplied commitment identifier.  The
+    model does not calculate or authenticate it.  Keeping it separate from the
+    applied value prevents a changed digest from becoming evidence that the
+    declared parameter reached the transition.
+    """
+
+    revision: str
+    declared_value: int
+    applied_value: int
+    output_value: int
+    receipt_tag: str
+
+    def __post_init__(self) -> None:
+        if not self.revision:
+            raise ValueError("revision must be nonempty")
+        if not self.receipt_tag:
+            raise ValueError("receipt_tag must be nonempty")
+
+
+def receipt_contrast(left: ReceiptParameterRun, right: ReceiptParameterRun) -> bool:
+    """Recognize a changed declared value and commitment at one revision."""
+
+    return (
+        left.revision == right.revision
+        and left.declared_value != right.declared_value
+        and left.receipt_tag != right.receipt_tag
+    )
+
+
+def behavior_contrast(left: ReceiptParameterRun, right: ReceiptParameterRun) -> bool:
+    """Require both the applied value and modeled output to change."""
+
+    return (
+        left.revision == right.revision
+        and left.applied_value != right.applied_value
+        and left.output_value != right.output_value
+    )
+
+
+def receipt_only_change(left: ReceiptParameterRun, right: ReceiptParameterRun) -> bool:
+    """The receipt changes while the applied transition remains equal."""
+
+    return (
+        receipt_contrast(left, right)
+        and left.applied_value == right.applied_value
+        and left.output_value == right.output_value
+    )
+
+
 def matched_parameter_contrast(left: ParameterRun, right: ParameterRun) -> bool:
     """Require the applied value, not merely its display, to change.
 
@@ -66,10 +119,14 @@ def examples() -> dict[str, bool]:
     baseline = ParameterRun("r1", 10, 1, 1_000_000)
     relabelled = ParameterRun("r1", 10, 1, 10_000)
     intervened = ParameterRun("r1", 10, 3, 1_000_000)
+    receipt_a = ReceiptParameterRun("r1", 20, 0, 10, "digest:a")
+    receipt_b = ReceiptParameterRun("r1", 50, 0, 10, "digest:b")
     return {
         "relabelled_is_label_only": label_only_change(baseline, relabelled),
         "relabelled_is_contrast": matched_parameter_contrast(baseline, relabelled),
         "applied_change_is_contrast": matched_parameter_contrast(baseline, intervened),
+        "receipt_changes_without_behavior": receipt_only_change(receipt_a, receipt_b),
+        "receipt_change_is_behavior_contrast": behavior_contrast(receipt_a, receipt_b),
     }
 
 

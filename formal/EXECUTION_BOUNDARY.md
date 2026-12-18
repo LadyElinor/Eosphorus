@@ -12,9 +12,16 @@ effect observed at an execution boundary.
 | `ephemeral_acceptance_is_not_freshness` | A nonce accepted without durable state does not establish cross-restart freshness. |
 | `freshness_requires_durability` | Durability is a premise of the modeled freshness warrant. |
 | `persistence_does_not_upgrade` | Repetition or storage does not silently promote provenance. |
+| `completed_placeholder_is_not_execution` | A terminal status can be true while operation, effect and output binding are false. |
+| `completed_observed_bound_run_can_warrant_execution` | Completion can satisfy the narrow modeled warrant when the independent execution premises are also supplied. |
 
 These are implications over supplied values. The model does not execute a
 tool, authenticate a mediator, observe a network or prove that a response
 digest describes the world. A compromised mediator can supply false premises.
 An external execution plane is therefore an evidence source and control
 boundary, not an oracle.
+
+`CompletionReceipt` is deliberately smaller than the operation receipt. It
+formalizes only the refusal to infer execution from a terminal Boolean. It
+does not identify an engine, validate a trace or establish that an observed
+effect came from the named operation.

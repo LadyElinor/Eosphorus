@@ -1,11 +1,13 @@
 import unittest
 
 from execution_boundary import (
+    CompletionReceipt,
     Disposition,
     ExecutionReceipt,
     FreshnessReceipt,
     Operation,
     operation_digest,
+    completion_warrants_execution,
     persisted_trust_class,
     warrants_execution,
     warrants_freshness,
@@ -72,6 +74,14 @@ class ExecutionBoundaryTests(unittest.TestCase):
     def test_persistence_does_not_upgrade_provenance(self):
         self.assertEqual(persisted_trust_class("untrusted_observation", 1000),
                          "untrusted_observation")
+
+    def test_completed_placeholder_is_not_execution(self):
+        receipt = CompletionReceipt(True, False, False, False)
+        self.assertFalse(completion_warrants_execution(receipt))
+
+    def test_completed_observed_bound_run_can_warrant_execution(self):
+        receipt = CompletionReceipt(True, True, True, True)
+        self.assertTrue(completion_warrants_execution(receipt))
 
     def test_negative_copy_count_is_rejected(self):
         with self.assertRaises(ValueError):

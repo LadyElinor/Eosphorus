@@ -24,4 +24,16 @@ example : ∃ left right : Run,
     Honest left ∧ Honest right ∧ ParameterContrast left right := by
   exact applied_change_can_form_contrast
 
+private def declaredTwenty : ReceiptRun := ⟨1, 20, 0, 10, 101⟩
+private def declaredFifty : ReceiptRun := ⟨1, 50, 0, 10, 202⟩
+private def appliedFifty : ReceiptRun := ⟨1, 50, 50, 60, 202⟩
+
+example : ReceiptContrast declaredTwenty declaredFifty := by decide
+example : ReceiptOnlyChange declaredTwenty declaredFifty := by decide
+example : ¬ BehaviorContrast declaredTwenty declaredFifty := by decide
+example : BehaviorContrast declaredTwenty appliedFifty := by decide
+example : ∃ left right : ReceiptRun,
+    ReceiptContrast left right ∧ ¬ BehaviorContrast left right := by
+  exact changed_receipt_can_bind_ignored_parameter
+
 end Eosphorus.ParameterBindingCases

@@ -17,6 +17,13 @@ A receipt can fail in at least four different ways.
 
 Passing one gate does not silently pass the next. A schema can reject malformed rows without authenticating their values. A digest can faithfully commit to an incomplete projection. A path can be well formed while the file is absent. A reproducible simulation can test software without measuring a bus in service.
 
+Nor does a complete parameter digest prove that every covered value entered
+the executed model. Commitment asks what the receipt remembers. Influence asks
+what the operation used. A receipt can change when a declared dial changes
+even while an adapter selects the same fixed model and ignores the dial. The
+[parameter-binding chapter](20-parameter-binding.md) keeps those questions
+separate.
+
 ## The denominator has custody too
 
 A dashboard can report perfect completeness over every receipt row it found

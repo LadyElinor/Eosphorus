@@ -273,6 +273,22 @@ the scaffold is useless, that AP214 geometry is corrupt or that a freshly
 generated CI receipt is stale. Eight nondefault branches and later site and
 conversation work remain separate from the fixed pin.
 
+[ROVER-002](integration/notes/ROVER-002.md) closes the 161-path
+PerhapsThisBugWillDo snapshot at the same fixed revision. The canonical
+scenario is hashed in full, but the MuJoCo adapter maps every positive slope to
+one fixed 25-degree incline model and the traced path does not apply several
+declared scenario fields, including body mass, stance count, preload, terrain
+and directional gains. The ODE scaffold records completion while expressly
+performing no physics execution; its surrounding report honestly retains
+placeholder status and evidence failure. These implementation facts support
+the added receipt-versus-influence and completion-versus-execution boundaries
+in [Chapter XX](book/III/20-parameter-binding.md), [Chapter
+XIX](book/III/19-execution-boundary.md) and their formal models. They do not
+show that every scenario field is ignored, that the MuJoCo trace is invalid,
+or that the source misrepresented its candidly labeled placeholder. Eight
+nondefault branches and the later site and accessible conversation remain
+separate denominators.
+
 The inspected [store](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/commonwealth/store.py) describes its hash-linked replay as local consistency rather than authenticated history. The [runtime comparison](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/compare_runtime.py) generates and checks finite Python-to-Lean propositions; the [source audit](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/source_audit.py) resolves reviewer-curated declarations, headings and theorem types. The exposed summary matrices and their digests are derived project receipts with explicit zero-action and operator-rewrite limits, not independent field evidence.
 
 ### TrustedRuntime · independence and proposition fit
