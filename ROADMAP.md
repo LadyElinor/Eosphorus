@@ -15,15 +15,13 @@ python3 integration/progress.py --repo TurboveClaw --batch 100
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · TURBO-003.** [TURBO-002](integration/notes/TURBO-002.md)
-records 62 additional fully inspected paths, including all remaining
-benchmarks and charts, and distinguishes an effective selection from the
-intended restriction. The fixed inventory is **2,992 read and 50 open**.
-At pin `efe29a184986cbf562a9847c2ac52a2990bfaca2`, inspect positions
-147–153, 163, 166, 168–169, 171–176 and 178
-(18 remaining core, search and test paths). Then inspect `agent-usdc-escrow` positions 1–32 at
-`2c68fef17eca2c871941ecc0a8249bcda113e76f`. Keep independent review,
-linked versions, public sites and conversations separate.
+**Next · ESCROW-001.** [TURBO-003](integration/notes/TURBO-003.md)
+completes the 180 TurboveClaw paths. The fixed inventory is **3,010 read
+and 32 open**. Inspect `agent-usdc-escrow` positions 1–32 at
+`2c68fef17eca2c871941ecc0a8249bcda113e76f` without transactions or
+deployment. Then reconcile the bounded edition and separate coverage
+registers; preserve unresolved independent validation.
+
 
 ## Accelerated review
 

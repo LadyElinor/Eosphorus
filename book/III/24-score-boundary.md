@@ -90,3 +90,20 @@ not evidence that a disclosure or interrupted save occurred.
 [The second comparison](../../integration/notes/TURBO-002.md) records
 the source details, and the [formal argument](../../formal/SCORE_BOUNDARY.md)
 separates the effective and intended restrictions.
+
+## The comparison must be capable of failing for the right reason
+
+A test of recognition cannot distinguish two subjects if the two supposed
+subjects are actually the same stimulus. In the pinned retrieval tests,
+one deterministic generator starts its xorshift state at zero for two
+experiments. Zero is a fixed point, so its 200 nominal database rows are
+identical. The example is a defect in the test fixture, not evidence of
+a deployed system's accuracy or failure. Other tests use nonzero seeds.
+
+Check the realized population, not only its requested size: count distinct
+inputs, hold out genuinely different evidence, and test the alternate
+execution path against an independent reference. A passing range check
+cannot show that a replacement has reached a cache; repeated IDs cannot
+establish that different records were actually compared. An older reader
+may legitimately recover less information, but a successful reopen must
+not be promoted into full fidelity. See [the final retrieval review](../../integration/notes/TURBO-003.md).
