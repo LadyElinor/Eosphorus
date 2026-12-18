@@ -140,8 +140,13 @@ must not be asserted as the historical hosted cause.
 
 On the integration branch, all **225 Python tests** passed, including six new
 artifact-binding cases, and the inquiry replay passed. `git diff --check`
-passed. Lean is unavailable in the local runner, so hosted Lean compilation is
-mandatory before any update to `main`.
+passed. Lean is unavailable in the local runner, so hosted Lean compilation
+was mandatory. Commit
+[`904de4a`](https://github.com/LadyElinor/Eosphorus/commit/904de4a21a4bae886262e17886974b910d4264cf)
+was exactly one commit and sixteen expected changed files ahead of the matching
+starting SHA. Hosted [run 298](https://github.com/LadyElinor/Eosphorus/actions/runs/50364279584)
+passed both `examples` and `formal`. Only then was `main` fast-forwarded from
+the unchanged starting SHA; no force update or concurrent edit was overwritten.
 
 ## Strongest objections and limits
 
