@@ -6,12 +6,15 @@ first four and requires frozen inputs and all required gates to have passed.
 `PhysicalSupport` adds supplied model-validity, empirical-observation and
 independent-replication conditions.
 
-Six named results show that the stronger predicate contains the internal gate
-and model-validity condition, that a scope mismatch or failed required gate
-blocks internal promotion, and that internal promotion can coexist both with a
-lack of physical support and with a failed model-validity condition. Nine
-worked examples exercise revision-matched, scope-mismatched, metric-mismatched,
-failed-gate and fully supplied cases.
+Nine named results show that the stronger predicate contains the internal gate,
+model-validity, empirical-observation and independent-replication conditions;
+that a scope mismatch or failed required gate blocks internal promotion; and
+that internal promotion can coexist both with a lack of physical support and
+with a failed model-validity condition. A further counterexample gives a
+receipt a supplied independent-replication label while its supplied empirical-
+observation field is false. Twelve worked examples exercise revision-matched,
+scope-mismatched, metric-mismatched, failed-gate, declared-replication and fully
+supplied cases.
 
 From `formal/`, run:
 

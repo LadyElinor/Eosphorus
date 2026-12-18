@@ -56,6 +56,18 @@ theorem physical_support_requires_model_validity
     receipt.modelValidInScope = true :=
   supported.2.1
 
+theorem physical_support_requires_empirical_observation
+    {receipt : ProbeReceipt} {revision scope metric comparator : Nat}
+    (supported : PhysicalSupport receipt revision scope metric comparator) :
+    receipt.empiricalObservation = true :=
+  supported.2.2.1
+
+theorem physical_support_requires_independent_replication
+    {receipt : ProbeReceipt} {revision scope metric comparator : Nat}
+    (supported : PhysicalSupport receipt revision scope metric comparator) :
+    receipt.independentReplication = true :=
+  supported.2.2.2
+
 theorem scope_mismatch_blocks_internal
     {receipt : ProbeReceipt} {revision scope metric comparator : Nat}
     (mismatch : receipt.scope ≠ scope) :
@@ -88,11 +100,24 @@ theorem numerical_success_can_coexist_with_invalid_model :
       receipt.modelValidInScope = false := by
   exact ⟨⟨7, 300, 1, 2, true, true, false, false, false⟩, by decide, rfl⟩
 
+/-- A supplied replication label can coexist with no supplied empirical
+observation.  A serialization contract may preserve both fields; it does not
+make the first evidence for the second. -/
+theorem replication_label_does_not_establish_observation :
+    ∃ receipt : ProbeReceipt,
+      receipt.independentReplication = true ∧
+      receipt.empiricalObservation = false ∧
+      ¬ PhysicalSupport receipt 7 300 1 2 := by
+  exact ⟨⟨7, 300, 1, 2, true, true, true, false, true⟩, rfl, rfl, by decide⟩
+
 #print axioms physical_support_requires_internal
 #print axioms physical_support_requires_model_validity
+#print axioms physical_support_requires_empirical_observation
+#print axioms physical_support_requires_independent_replication
 #print axioms scope_mismatch_blocks_internal
 #print axioms failed_required_gate_blocks_internal
 #print axioms internal_promotion_does_not_establish_physical_support
 #print axioms numerical_success_can_coexist_with_invalid_model
+#print axioms replication_label_does_not_establish_observation
 
 end Eosphorus.ResearchPromotion

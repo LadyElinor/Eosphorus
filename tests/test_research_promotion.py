@@ -68,6 +68,15 @@ class ResearchPromotionTests(unittest.TestCase):
         complete = receipt(empirical_observation=True, independent_replication=True)
         self.assertTrue(supports_physical_claim(complete, **ARGS))
 
+    def test_replication_label_cannot_replace_an_observation(self):
+        declared = receipt(
+            empirical_observation=False,
+            independent_replication=True,
+        )
+        self.assertTrue(declared.independent_replication)
+        self.assertFalse(declared.empirical_observation)
+        self.assertFalse(supports_physical_claim(declared, **ARGS))
+
     def test_examples_preserve_the_boundary(self):
         self.assertEqual(
             examples(),

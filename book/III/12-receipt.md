@@ -225,6 +225,35 @@ To call two runs “the same configuration” is to say which differences do not
 
 The [formal model](../../formal/COMMITMENT.md) calls a commitment adequate when equal receipts force equality of the settings relevant to its small question. A shallow commitment has a counterexample. A complete commitment works only because the model names both decisive settings. Neither theorem authenticates the inputs or establishes the truth of a result.
 
+## A contract can preserve an assertion without proving it
+
+The native Fidelis contracts make this boundary unusually plain. Their stated
+role is neutral serialization, not substantive scoring or execution policy.
+The mind-ontology receipt keeps probe mode, observations, an interpretation,
+a causal-support label, provenance and an optional receipt reference in one
+typed object. It correctly prevents a behavioral black-box receipt from
+carrying white-box geometry or intervention observations.
+
+That is a shape rule. A disposable construction at the pinned revision also
+accepted an interventional receipt with empty identifiers, no observations,
+no controls, unavailable provenance and no receipt reference while its two
+labels said `reference_pattern_observed` and `independently_replicated`. The
+object serialized successfully. This is not evidence that the package falsely
+validated a study: its README expressly limits the package to observational
+and serialization-oriented contracts. A neutral record type may need to
+represent a disputed or unsupported assertion without endorsing it.
+
+The duty falls on the consumer. Before the label travels as a warrant, bind it
+to the observations, revisions, comparator, replication identities and
+provenance required for that use. Preserve the original declaration even when
+the gate refuses it; do not silently upgrade the declaration into evidence or
+erase it from the record. The [research-promotion model](../../formal/RESEARCH_PROMOTION.md)
+now makes the narrow implication explicit: its stronger supplied predicate
+requires an empirical-observation field and an independent-replication field,
+while a counterexample gives the replication label without the observation.
+The proof authenticates neither field and does not define a complete scientific
+standard.
+
 ## A closed file can still answer the wrong question
 
 The inspected CORTAC package makes a useful boundary executable. Its OPR and

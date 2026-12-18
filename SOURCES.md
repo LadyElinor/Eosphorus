@@ -397,6 +397,25 @@ memos also describe their proposed bridge as an offline calibration annex, not
 runtime authority. No simulator source or result receipt was promoted, and no
 duplicate formal theorem was added.
 
+[FID-005](integration/notes/FID-005.md) closes the embedded EthicsCouncil and
+meaning-assay ranges, inspects the eight native `fidelis-contracts` paths and
+begins SOPHRON. The unchanged vendored blobs reuse the completed standalone
+reads without becoming independent witnesses. The meaning-assay README's only
+monorepo change adds a warranted maturity sentence: research scaffold, not a
+validated moral adjudicator.
+
+The native contracts intentionally define neutral serialization rather than
+substantive validation. Their mind-ontology receipt enforces some probe-mode
+shape exclusions, but a disposable construction also serialized an
+`independently_replicated` and `reference_pattern_observed` declaration with no
+observations, controls, provenance, receipt reference or nonempty identifiers.
+This does not contradict the package's stated role. It identifies the consumer
+boundary: preserve the producer's declaration, but do not promote it without
+fitted observations, revisions, comparators, replication identities and
+provenance. [Chapter XII](book/III/12-receipt.md) and the extended
+[research-promotion boundary](formal/RESEARCH_PROMOTION.md) generalize only that logical
+separation; they authenticate no study, receipt or claim about mind.
+
 ### CORTAC · exact software checks and an unexecuted study
 
 [CORTAC-001](integration/notes/CORTAC-001.md) reads positions 1–64 at CORTAC
