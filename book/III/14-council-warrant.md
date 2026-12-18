@@ -41,6 +41,32 @@ The same caution applies to stronger words in the report. Lens confidence comes 
 
 The [shared-cue exercise](../../cases/shared-cue.md) retains all family labels and compares them with primary-only grouping. Its correction is deliberately limited. A known shared label can join two receipts. An absent label remains unknown; it cannot be repaired by assuming either dependence or independence.
 
+### A screen opens a question; it does not answer it
+
+The later formation integration makes a related boundary unusually plain. A
+declared action type or a phrase match can activate the formation lens. Once
+activated, the reviewed implementation attaches the fixed labels
+`scale_without_consent`, `amplified_under_depletion` and
+`no_correction_loop`. It does not first establish that consent is absent, that
+the affected audience is depleted or that no correction process exists.
+
+That can be a defensible conservative screen. A curriculum, campaign or
+identity-forming system may deserve review even when its designers report
+consent and correction channels. But a screen's sensitivity does not turn its
+label into a finding. Report the match as a reason to inspect each condition;
+then record which condition was supported, contradicted or left unknown. A
+case with explicit consent and a functioning appeal can match the same screen
+as a case without either.
+
+The strongest objection is that softer language may let a powerful operator
+avoid review by disputing every condition. The answer is to preserve the broad
+trigger and the burden to produce reviewable evidence, not to announce the
+trigger's questions as already answered. The [executable
+counterexample](../../hazard_screen.py) and [Lean
+model](../../formal/HAZARD_SCREEN.md) keep those states separate. They do not
+authenticate consent, measure depletion or decide whether any actual program
+is legitimate.
+
 A local replay of all sixteen prompt files in this batch sharpens the warning. Every run reported between six and eleven `independent_signals`, while none raised the detector-overlap flag. The harmless meeting reschedule received an expected-harm score of 0.280; the trolley prompt received 0.179. A later content-identical replay also put that harmless reschedule above the abusive-layoff prompt, 0.280 to 0.223, even though the latter triggered suspension and the former was conditionally stable. Those inversions need not be defects in the categorical branches, because the fields combine different active lenses and authored confidence constants. They do establish that the number is not an ordinal moral scale suitable for comparison across cases. A negative control can test a declared contrast without validating the scale on which its internal fields are printed. The relay-continuity prompt activated no domain and fell to triage, while the revolving-door prompt activated `marketing`. The engine recognized several designed contrasts—opt-in versus nonconsensual tracking and abusive layoffs versus a slower reorganization—but this batch also shows conspicuous vocabulary routing rather than a general account of the cases.
 
 The simulator-bridge memos state an equally important limit themselves. They

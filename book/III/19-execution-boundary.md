@@ -87,6 +87,34 @@ ledger can call an item resolved while a default adapter does not carry the new
 fields, or while an example corpus no longer satisfies the verifier's exact
 binding rule. “Resolved” is a claim to retest, not a dispensation from testing.
 
+The full dependency read resolves two of that batch's apparent conflicts.
+First, the all-real smoke test patches the status precheck. The smoke function
+then constructs a decision whose engine computes integration mode again from
+the actual environment, and the artifact deliberately prefers that computed
+mode. On a stub-only clone the precheck says `all-real` while the decision says
+`stub`. The failing expectation patches one stage and asserts the result of
+another. A repair must either inject the same detector into both stages or
+preserve both values under distinct names; letting the precheck overwrite the
+decision would make the artifact less truthful.
+
+Second, one duplicate-key test sends the same governed request twice and
+expects the second to halt as a duplicate. In this environment both decisions
+are already halted or deferred before authorization, and the implementation
+registers a key only for a consequential `PROCEED` path. Other current tests
+expressly require `HALT` and `CONFIRM_HUMAN` not to consume the key. The older
+expectation is therefore stale under the present contract. Reserving every
+failed proposal would let an unauthorized or malformed attempt poison a later
+valid operation.
+
+The strongest reply is concurrency: waiting until after an effect is too late
+to stop two authorized workers from acting. Correct. Reservation belongs in
+the transaction at the authoritative executor boundary—after the exact act is
+authorized, before its effect, durably and atomically with the resulting
+receipt. The reviewed runtime exposes only a process-local, preview-only seam;
+it validates no approval artifact, authority, expiry or durable external
+reservation. Its non-consumption rule is safer than poisoning a key, but it
+does not close the race.
+
 ## The strongest objection
 
 Requiring mediation for every consequential action can centralize power and

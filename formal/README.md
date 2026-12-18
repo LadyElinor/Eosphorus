@@ -132,6 +132,10 @@ while refusing to promote a dry run with zero real-model calls.
 
 [Council scores and action](COUNCIL.md) keeps an aggregate finding separate from checked case evidence, detector lineage, unanswered objections and current authority. Equal scores do not transfer readiness for action, and different grouping keys need not denote different source families.
 
+[Hazard screens](HAZARD_SCREEN.md) keep a conservative matching trigger
+separate from the conditions named by later findings. Equal triggers can
+accompany opposite consent, correction-loop and depletion findings.
+
 [Regression gates](REGRESSION.md) keep successful process completion separate from clean comparisons. A zero exit code can coexist with a reported mismatch; the proposed narrow gate requires both supplied conditions and does not validate the baseline.
 
 [Validation warrants](VALIDATION_WARRANT.md) keep internal rubric conformance

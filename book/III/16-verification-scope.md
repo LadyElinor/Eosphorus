@@ -83,6 +83,22 @@ regression suite an independent outcome study.
 
 ## The strongest objection
 
+An expectation also inherits the weakest environment in which it claims to
+hold. In the reviewed runtime fixture, a fallback-confidence note and a
+translated-family question are classified as environment-independent. The
+real meaning adapter emits them; the dependency-free stub emits generic
+unavailability and review language instead. The fixture therefore asks the
+stub to prove a contract that its producer does not implement.
+
+There are two honest repairs, and the green color does not choose between
+them. If the qualification belongs to every result, the fallback producer
+must emit it without the optional adapter. If it describes only the real
+translation path, the expectation belongs in the adapter-dependent tier. A
+third repair—deleting the assertion until the suite passes—would erase the
+question. Environment-independent is a claim about production as well as
+assertion: every field in that tier needs a dependency-independent path or an
+explicit declaration that it is unavailable.
+
 Modular proof engineering depends on results travelling. If every consumer rebuilt the world, formal verification would be unusable. A verified dependency should be reusable when its source, inputs, toolchain and artifact are the same.
 
 That objection is correct. The answer is not distrust of composition. It is typed composition: carry the exact target and dependency identity forward, let a matching consumer accept the artifact, and still run the final target's own build and replay. Reuse is warranted transfer under stated invariants, not a contagious green label.
