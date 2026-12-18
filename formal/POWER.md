@@ -10,6 +10,12 @@ It adds seven named logical boundaries and six examples concerning exact
 operation binding, witnessed effect, replay durability and persistence of
 provenance. It authenticates none of the supplied premises.
 
+The [budget-continuity module](BUDGET_CONTINUITY.md) adds a related boundary:
+the clock and operation count belong to the grant, not to whichever request is
+currently being evaluated. A TTL stamped anew at each evaluation never ages,
+and two locally acceptable requests can exceed one advertised cap unless use
+is accumulated under a stable grant identity.
+
 ## The first opportunity
 
 `Eosphorus.Power.earliest test n` searches integer ticks from zero through **n**, inclusive. `first_opportunity` proves by induction on the bound that the answer satisfies `First`.

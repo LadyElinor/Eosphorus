@@ -200,6 +200,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Checked names | [Identification](formal/Names.lean) | [Swaps and splits](formal/NamesCases.lean) |
 | Witnesses | [Separate origins](formal/Witnesses.lean) | [Overlapping routes](formal/WitnessCases.lean) |
 | Governed execution | [Operation and freshness](formal/ExecutionBoundary.lean) | [Boundary cases](formal/ExecutionBoundaryCases.lean) |
+| Authority budgets | [Fixed clocks and cumulative use](formal/BudgetContinuity.lean) | [Expiry and cap counterexamples](formal/BudgetContinuityCases.lean) |
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |

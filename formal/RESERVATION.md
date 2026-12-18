@@ -20,5 +20,10 @@ The last proof works by induction. Rejection leaves the remaining requests to co
 - Reversing two eligible requests changes the winner. The bound says nothing about priority or fairness.
 - A new revision or amount creates a different key. Reconcile any earlier hold before opening a replacement. Installments, releases, returns and cancellation require a richer history.
 - A lost acknowledgment leaves execution unknown. The hold can persist forever. The proof establishes no deadline for resolution and no evidence of a credit.
+- An invalidated administration needs an explicit terminal rule for every
+  pending hold. Merely recording that the administration is invalid does not
+  say whether its cases are released, permanently burned or forbidden from
+  later transmission. A later burn must also be idempotent. These lifecycle
+  rules are outside the present two-state occupancy proof.
 
 Run `bash formal/check.sh` from the root. After compiling the proofs, the check extracts the production definitions and fixtures into temporary Lean files. It removes the occupancy check or the exact choice check, one at a time. Each baseline proposition must evaluate to true and the corresponding weakened proposition to false. A compile error fails the check. The test uses Python and the same Lean compiler as the proof suite.

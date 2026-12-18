@@ -170,6 +170,11 @@ query time. Retaining a future replacement cannot erase an older active
 candidate, and overlapping candidates must be surfaced rather than decided by
 global sort order.
 
+[Budget continuity](BUDGET_CONTINUITY.md) keeps a grant's issue time and
+cumulative use outside the individual request. Reissuing a TTL at every query
+cannot demonstrate expiry, and per-request checks from zero do not enforce an
+aggregate operation cap.
+
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
 
 [Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.

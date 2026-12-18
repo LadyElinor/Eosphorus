@@ -40,6 +40,24 @@ Try the exercise again with a fresh group. Give one group the four columns and a
 
 If the extra work consumes the last useful hour, shorten it. If both groups do equally well, ask what the columns added. The exercise is proposed here. We have no results from a trial with readers.
 
+## Two controls that must survive the meeting
+
+Suppose the council gives a clerk one operation for fifteen minutes. Ask when
+the fifteen minutes began and where the first operation is recorded. If the
+clock is restarted whenever the clerk asks and every request is checked as if
+none had come before, the words *fifteen minutes* and *one operation* describe
+no cumulative restraint.
+
+Now suppose a blind review reserves three cases before they are transmitted.
+The administration is invalidated. Ask what happens to each reservation. A
+complete rule must distinguish release, permanent burn and prohibition of
+later transmission, and it must make a repeated transmission idempotent. The
+word *invalidated* by itself settles none of these states.
+
+These are implementation questions, but not merely technical ones. A control
+that forgets its own beginning or leaves a reservation without a terminal
+state changes who can act and who must wait.
+
 ## A line for the minutes
 
 At the end of the evening the clerk read aloud what he had written.
