@@ -83,6 +83,8 @@ Our work includes learning where our own inquiry should end.
 
 [The evening table](cases/faithful-relationships.md) compares identical delivered meals with different fallback capacity, and identical attendance with different freedom of refusal. See the [relational care controls](formal/RELATIONAL_CARE.md).
 
+[The second register](cases/remembrance.md) explores whom cemetery records can miss and why completing a memorial leaves separate duties of investigation and prevention open.
+
 [The other forty](cases/credit.md) follows one disputed credit across two offices. A balance is settled while a destination objection remains open. [The formal account](formal/CARE.md) tests when new evidence should reopen the finding.
 
 [The destination left off the form](cases/choice.md) asks when an earlier comparison must be reopened. [The selection audit](formal/SELECTION.md) checks the evidence at both dates.
