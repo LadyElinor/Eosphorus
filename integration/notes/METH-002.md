@@ -222,8 +222,14 @@ sha256sum -c reports/SHA256SUMS
 94/95 match; current README differs from the historical package manifest
 ```
 
-The source checkout remained detached and clean. Eosphorus checks and hosted
-results are recorded with the checkpoint commit.
+The source checkout remained detached and clean. In Eosphorus, all **144**
+Python tests passed and `inquiry.py` completed. Lean was unavailable locally.
+Hosted [run 227](https://github.com/LadyElinor/Eosphorus/actions/runs/50211445799)
+passed both the examples job and the full pinned Lean 4.19 job. Its log reports
+that all six new study-registration declarations depend on no axioms. The
+candidate commit changed exactly the fifteen paths recorded by this checkpoint
+and had parent `4395236f0f5aa00ebf73cefc611a240dc950298d`; `main` was advanced
+non-forcibly only after those checks passed.
 
 ## Separate accounting
 
