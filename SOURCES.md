@@ -100,6 +100,45 @@ background scalar equation, finite exact-point samples and curvature estimate
 retain their stated premises and cannot adjudicate the microscopic mass-
 generation dispute.
 
+### CTMU-F and ERBA
+
+[METH-001](integration/notes/METH-001.md) reads all seven paths in pinned
+[CTMU-F](https://github.com/LadyElinor/CTMU-F/tree/a049498c83b0cfe85adb91d19e4c302b5eb03202)
+and ERBA's first 57 open paths at
+[`7a9cd96`](https://github.com/LadyElinor/ERBA/tree/7a9cd9694c67e83fa5c084a1b4bb0a5c8c31d506),
+plus the registered failure-record schema needed to test the ERBA emitter's
+own compatibility claim. CTMU-F's manifest names nineteen payloads. Four
+present files match; fifteen named reproduction or provenance payloads are
+absent from the seven-file public tree. The present PDF and TeX are not named
+by that manifest. The deposit therefore supports manuscript inspection and
+recovery by digest, but not the README's advertised local rerun at this pin.
+
+The CTMU-inspired model is an eight-configuration finite construction with 512
+supported six-transition histories. The manuscripts prove a bounded-state
+forward Markov representation of the tilted path law and preserve important
+counterweights: unrestricted utility makes a positive target law
+non-identifying, the global tilt changes the initial distribution, the reward
+favors stasis and finite-horizon choices need not survive extension. Eosphorus
+imports none of this as empirical evidence for CTMU, mind, physics or spacetime.
+
+ERBA's retained ERBA-0 results are scripted instrument checks, not model
+capability evidence. The stored 720-cell ERBA-1 scaffold run is also a dry run:
+all cells complete, so no non-completion record is observed. An early
+`v0.1-proposal` schema states that no harness adopted it and rejects the later
+emitter shape. The registered v1 schema changes that contract and accepts four
+direct constructed emitter records covering timeout, rate limit, adapter and
+harness failures. Eosphorus therefore adopts the positive version-bound lesson,
+not a claim that the registered contract is broken. No real model result,
+external preregistration, authorship, scientific exclusion analysis or public
+release conformance report is supplied by the reviewed range.
+
+The [manifest exercise](cases/manifest-without-boxes.md), Python checks in
+`artifact_admission.py` and [Lean boundary](formal/ARTIFACT_ADMISSION.md)
+generalize only the distinctions among declaration, availability, admission
+and exercised path. They do not authenticate a digest, validate every JSON
+Schema condition, reconstruct missing artifacts or establish a scientific
+claim.
+
 ## What Book I adds
 
 Book I joins a philosophical argument for reciprocal justification, a distinction among three kinds of relationship, eight proposed articles, sixteen sayings, a historical inquiry, a finite scheduling experiment and a set of formal statements. Its central challenge is the change from a separate promise to each resident to a common plan for everyone. No claim of priority is made for the mathematics.

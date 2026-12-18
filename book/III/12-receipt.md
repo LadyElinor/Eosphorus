@@ -68,6 +68,63 @@ counterexample ships a consumer while omitting what that consumer requires.
 Both checks take the dependency relation as an input. They cannot discover an
 undeclared dynamic import, authenticate a build, or repair the source project.
 
+## The manifest cannot carry the boxes
+
+A public package can contain a digest for an artifact that it does not contain.
+The digest may be an excellent recovery locator. It is not the payload. At the
+inspected CTMU-F pin, the tree has seven files. Its manifest names nineteen:
+four present payloads match their digests and fifteen reproduction or
+provenance payloads are absent. The PDF and TeX manuscripts in the tree are not
+listed in that manifest. The README nevertheless describes the missing
+reproduction directories as package contents.
+
+This corrects the available warrant without deciding the mathematics. The two
+manuscript lines describe an exact finite construction, distinguish it from
+empirical support for CTMU and state serious limits: unrestricted utilities
+can reproduce any positive target law, the global tilt changes the initial
+distribution, the construction favors stasis and its finite-horizon policy is
+not generally consistent under extension. Those are inspectable arguments.
+The advertised 26-test rerun and supplementary calculations are not executable
+from this pinned public tree because their named programs, inputs and logs are
+missing.
+
+Record the distinction:
+
+| State | Warranted statement |
+| --- | --- |
+| Name only | A locator or expected member has been declared. |
+| Available | The payload can be obtained at the recorded boundary. |
+| Digest-matched | Supplied bytes match the supplied identifier. |
+| Executed | A named command ran in a recorded environment. |
+| Interpreted | The result bears on the proposition actually asked. |
+
+None of the lower rows follows merely from the one above it. “Missing here”
+also does not mean “never existed.” It means that a present reader cannot use
+this deposit as the claimed reproduction package.
+
+## A successful day may not test the failure door
+
+An empty exception list can pass every check quantified over the exceptions.
+That is useful evidence that the ordinary run produced none. It is no evidence
+that a future exception will have the fields, status and evidence needed by
+the downstream reader.
+
+The inspected ERBA pin makes both sides visible. Its 720-cell scaffold dry run
+records 720 completions and no non-completions. An early schema is explicitly a
+proposal “not yet adopted by any harness”; it is incompatible with the later
+emitter. A registered v1 schema elsewhere in the same pin changes the record
+shape and accepts constructed timeout, rate-limit, adapter and harness failure
+records from that emitter. The direct positive controls settle a boundary the
+success-only run could not. They do not turn the dry run into real-model
+evidence: ERBA itself says that no real model cells have run.
+
+Bind a record to the exact reader that will consume it. Preserve the earlier
+proposal as history, not as the live gate. Then inject at least one expected
+failure before claiming that “never silently drop” is an exercised property.
+The [manifest exercise](../../cases/manifest-without-boxes.md) and [formal
+boundary](../../formal/ARTIFACT_ADMISSION.md) keep availability, admission and
+path coverage separate.
+
 ## The current gate is not the historical decoder
 
 A current verifier should fail closed when a receipt was created under an

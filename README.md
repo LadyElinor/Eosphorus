@@ -74,6 +74,7 @@ Our work includes learning where our own inquiry should end.
 | XIV · [The council is not an oracle](book/III/14-council-warrant.md) | Can equal scores conceal an objection, unchecked evidence or missing authority? |
 | Boundary exercise · [The boundary map with the green corner](cases/boundary-map.md) | Which internal promotion may travel, and what would still be needed for a physical claim? |
 | Counting exercise · [The red light that changed its name](cases/red-light.md) | Does a failed-gate union measure instability, guard contact, or something else? |
+| Admission exercise · [The manifest with no boxes](cases/manifest-without-boxes.md) | Is a named payload available, and did a success-only run exercise the failure record? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
 ## Cases across the books
@@ -132,6 +133,11 @@ instability and numerical guard contact separate. [The formal accounting
 boundary](formal/FAILURE_ACCOUNTING.md) shows why a well-formed aggregate does
 not license relabelling one category as another.
 
+[The manifest with no boxes](cases/manifest-without-boxes.md) keeps a declared
+identifier separate from an available payload and a success-only run separate
+from a direct failure-record test. [The formal admission boundary](formal/ARTIFACT_ADMISSION.md)
+shows why retention and an empty exception suite do not establish admission.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -174,6 +180,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
 | Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
+| Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |
 | Receipt commitments | [Decisive settings and reviewability](formal/Commitment.lean) | [Shallow digests and synthetic ledgers](formal/CommitmentCases.lean) |
 | Telemetry bounds | [Expected populations and unresolved candidates](formal/TelemetryBounds.lean) | [Missing rows and widened intervals](formal/TelemetryBoundsCases.lean) |
 
