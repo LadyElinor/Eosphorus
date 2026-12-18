@@ -12,7 +12,7 @@ theorem score_composed_with_public_view_is_determined
     (judge : Record → Bool) :
     ScoreDeterminedBy publicView (fun candidate => judge (publicView candidate)) := by
   intro first second same
-  rw [same]
+  exact congrArg judge same
 
 /-- One pair with the same public view and opposite hidden scores refutes
 public determinacy.  This says nothing about whether either score is correct. -/
