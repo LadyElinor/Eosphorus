@@ -128,3 +128,27 @@ Partial success should remain available for the claim it actually checks. It sho
 > A green shard may be sound. It is not the whole bridge.
 
 [Try the three cards](../../cases/green-shards.md) · [Open the public envelope](../../cases/public-envelope.md) · [Formal boundary](../../formal/VERIFICATION_SCOPE.md) · [A printed mismatch is not a gate](14-council-warrant.md)
+
+## The envelope from Tuesday
+
+A replay can filter the records by date and still give the reader the
+answer that came later. A request made on Tuesday may acquire a Friday
+disposition inside the same object. Copying the entire Tuesday object
+into Tuesday's packet passes a record-level cutoff while carrying
+Friday's annotation. The same risk reaches prompts, source descriptions,
+nested data and links.
+
+Use two otherwise identical invented fixtures whose later answers differ.
+If the earlier serialized packet differs, the later answer can affect the
+earlier exercise. The [field-scoped case](../../cases/replay-field-boundary.md)
+and [formal model](../../formal/REPLAY_SCOPE.md) separate the release of a
+record from the availability of its individual fields. Unknown dates stay
+out of the earlier packet; they stay in the historical register.
+
+A genuinely immutable and reviewed contemporaneous packet may require no
+second projection. An open-book exercise can use later information if
+its claim concerns retrospective learning. A projection is not a guarantee
+against hindsight in an allowed summary, external source access, or
+prior familiarity. The actual participant input and access boundary must
+be checked before a blinded-performance claim. Neither the packet nor its
+test establishes historical awareness or successful intervention.

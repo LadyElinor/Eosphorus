@@ -23,12 +23,13 @@ read; there are zero open, excluded or blocked inventory paths.
 denominators. [EDITION-002](integration/notes/EDITION-002.md) recovers
 two site source snapshots, reviews 50 related supplementary path-versions
 and adds an annotation-binding counterexample. The linked Git ledger now
-has 149 entries. **Next · EDITION-003:** resume the exact next site-source
-and current-manuscript locators in the access-controlled register, inspect
-the two public historical review-guide versions named in EDITION-002,
-and distinguish published views, source trees, and accessible original
-conversation turns. Do not re-count the completed Git inventory or
-represent an unverified archive as fully reviewed.
+has 149 entries at that checkpoint. [EDITION-003](integration/notes/EDITION-003.md)
+reviews 27 further path-versions, bringing the linked Git ledger to 151
+entries, and adds a temporal field-release counterexample. **Next ·
+EDITION-004:** continue the exact site-source and manuscript locators
+in the private register; keep published views and original conversations
+separate from source trees. Do not re-count the completed Git inventory
+or represent an unverified archive as fully reviewed.
 
 
 ## Accelerated review
