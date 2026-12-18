@@ -9,7 +9,7 @@ def incomplete : ManifestState := ⟨[1, 2], [1], [1]⟩
 example : ¬ AvailableComplete incomplete := by
   intro complete
   have available := complete 2 (by simp [incomplete])
-  simpa [incomplete] using available
+  simp [incomplete] at available
 
 example : VerificationSound incomplete := by
   simp [VerificationSound, incomplete]
@@ -17,7 +17,7 @@ example : VerificationSound incomplete := by
 example : ¬ VerifiedComplete incomplete := by
   intro complete
   have verified := complete 2 (by simp [incomplete])
-  simpa [incomplete] using verified
+  simp [incomplete] at verified
 
 example : Admissible registeredContract directFailureSample :=
   direct_failure_sample_is_admissible
