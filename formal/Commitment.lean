@@ -138,7 +138,8 @@ context changes. -/
 theorem same_content_does_not_imply_same_runnability :
     ∃ first second : ContextualArtifact,
       first.content = second.content ∧ Runnable first ∧ ¬ Runnable second := by
-  exact ⟨⟨7, 1, 2⟩, ⟨7, 4, 2⟩, rfl, by decide, by decide⟩
+  exact ⟨⟨7, 1, 2⟩, ⟨7, 4, 2⟩, rfl,
+    by simp [Runnable], by simp [Runnable]⟩
 
 /-- Rebinding the supplied dependency target to the relocated context restores
 the narrow predicate in this model. -/
