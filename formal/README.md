@@ -115,6 +115,10 @@ revision, scope, metric and comparator. It shows why passing that gate does not
 establish even a deliberately spare physical-support predicate, and why a
 failed required gate or a scope mismatch blocks the local promotion.
 
+[Parameter binding](PARAMETER_BINDING.md) separates an applied value from a
+scale printed in a report. It shows why a display-only change cannot constitute
+a matched parameter contrast, even when both records are internally coherent.
+
 [Failure accounting](FAILURE_ACCOUNTING.md) keeps a failed-gate union,
 instability and numerical-guard contact as distinct supplied counts. A
 well-formed tally need not make the categories equal, and equal totals would
