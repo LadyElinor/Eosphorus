@@ -223,3 +223,7 @@ aggregate operation cap.
 [Relational care](RELATIONAL_CARE.md) separates gifts and actual deliveries from independent capacity, exact undertakings from third-party reliance, and common opportunities from attendance. The formal predicates do not decide whether love or communion exists.
 
 [Hindrance](Hindrance.lean) · [Book III example and limits](../book/III/hindrance.md) · pointwise burden, mandate and receipt.
+
+[Settlement reporting](SETTLEMENT_REPORTING.md) separates the repeatable
+job flag from the non-idempotent aggregate and models competing late
+completion and refund guards.

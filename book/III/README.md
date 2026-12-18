@@ -64,6 +64,7 @@ A clerk may have the best account of how the trouble arose, very little power to
 22. [The last checked window](22-bounded-certificate.md) · When is a finite certificate complete, what covers the spaces between samples, and what still has to establish recurrence?
 23. [The corpus the receipt did not open](23-observation-binding.md) · Which input entered the run, and when was a value marked final actually observed?
 24. [The same order, a different door](24-score-boundary.md) · What does a shared ranking leave unresolved about scores and eligibility?
+25. [One payment, two counts](25-settlement.md) · What keeps a repeated receipt from inflating reputation, and what does a terminal flag leave unresolved?
 
 [Try the file that closed exactly](../../cases/closed-file.md) · [Try the last checked window](../../cases/last-window.md) · [Try the unopened corpus](../../cases/unopened-corpus.md) · [Try the manifest with no boxes](../../cases/manifest-without-boxes.md) · [Try the crate with the newer label](../../cases/labeled-crate.md) · [Try the envelope marked ready](../../cases/sealed-tomorrow.md) · [Try the notice approved but not sent](../../cases/approved-but-not-done.md) · [Try the tool that moved unchanged](../../cases/relocated-entrypoint.md) · [Try the twelve green squares](../../cases/rubric-conformance.md)
 

@@ -131,3 +131,6 @@ TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_d
 TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_d3072_4bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
 TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_glove_2bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
 TurboveClaw	8e03739f0052806fd848211db7d6c94846c56f17	benchmarks/results/recall_glove_4bit.json	read	notes/TURBO-001.md	length-renormalized prototype results
+agent-usdc-escrow	8d26f26280e0a58c1bf7a611a5f35accb274c4a0	README.md	read	notes/ESCROW-001.md	historical deployment referenced by proof images
+agent-usdc-escrow	8d26f26280e0a58c1bf7a611a5f35accb274c4a0	contracts/AgentEscrow.sol	read	notes/ESCROW-001.md	earlier contract without duration guard
+agent-usdc-escrow	903a83a31eb0163ae524d4d774fbdcf084402b65	BSEscrow.md	read	notes/ESCROW-001.md	later address file
