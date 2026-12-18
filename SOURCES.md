@@ -662,3 +662,8 @@ The [Book of Ruth](https://bible.usccb.org/bible/ruth/0), in particular [1:8–1
 - [Utah § 52-4-204](https://le.utah.gov/xcode/Title52/Chapter4/C52-4-S204_2024050120240501.pdf), (1)(a)(iii)(A)–(B), (2)–(4), and [§ 52-4-205](https://le.utah.gov/xcode/Title52/Chapter4/C52-4-S205_2026050620260506.pdf). The reader must check the purpose and all applicable special provisions. The model does not classify an actual meeting.
 - [County records and enrolled text](cases/county-number.md). The check concerns the printed reference and its possible targets. Neither legislative intent nor the legal effect of a future repeal is inferred. [Source fingerprints](cases/county-sources.sha256) record the copies examined. A digest checks identity only.
 - [Indiana General Assembly, Title 1](https://iga.in.gov/laws/2026/ic/titles/1), IC 1-1-4-1 introductory language and (2), and IC 1-1-1.1-8. Indiana examples use the [Open Indiana Law December 8 extraction](https://huggingface.co/datasets/open-indiana-law/indiana-code-snapshots/tree/main/snapshots/2026-12-08-core) of the 2026 compilation. That copy is unofficial. Direct reconciliation with the Assembly remains open. The joint-authority comparison is narrow and does not import Utah meeting rules into Indiana.
+
+[TURBO-002](integration/notes/TURBO-002.md) records eight regenerated diagrams,
+format and binding discrepancies, and the distinction between an effective
+selection and an intended restriction. The containment argument and controls
+are Eosphorus additions; no real access-control incident is established.

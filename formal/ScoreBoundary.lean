@@ -42,6 +42,29 @@ theorem same_order_opposite_eligibility :
     have impossible := (agreement true).mp (by decide)
     exact (by decide : ¬ (80 ≤ second true)) impossible
 
+/-- Output containment in the effective scope is not enough on its own. -/
+def Contained {α : Type} (output scope : α → Prop) : Prop :=
+  ∀ a, output a → scope a
+
+theorem scope_transfer {α : Type} (output effective intended : α → Prop)
+    (inside : Contained output effective)
+    (bound : Contained effective intended) : Contained output intended := by
+  intro a h
+  exact bound a (inside a h)
+
+theorem unfiltered_fallback_counterexample :
+    Contained (fun a : Bool => a = false) (fun _ => True) ∧
+    ¬ Contained (fun a : Bool => a = false) (fun a => a = true) := by
+  constructor
+  · intro a h
+    trivial
+  · intro contained
+    have impossible := contained false rfl
+    cases impossible
+
+#print axioms scope_transfer
+#print axioms unfiltered_fallback_counterexample
+
 #print axioms translation_preserves_order
 #print axioms shift_threshold_with_score
 #print axioms all_thresholds_fix_scores

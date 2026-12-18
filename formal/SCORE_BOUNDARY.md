@@ -18,3 +18,11 @@ population and explicitly compares the three notions. No result verifies an
 unseen candidate population, the source of a score, a real calibration or the
 value and authority of a decision rule. The general lesson applies to any
 rank-only regression, not just vector search.
+
+The scope extension distinguishes output containment in an effective selection
+from containment in the intended authorization. `scope_transfer` needs both
+output-to-effective and effective-to-intended containment;
+`unfiltered_fallback_counterexample` exhibits output admitted by an unrestricted
+effective selection but forbidden by the intended one. It does not establish
+that any concrete caller's policy is legitimate or that any source disclosed
+restricted records.

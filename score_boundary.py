@@ -35,6 +35,16 @@ def compare_scores(first: dict[str, int], second: dict[str, int],
                            eligible_a, eligible_b)
 
 
+def scope_agreement(output: frozenset[str], effective: frozenset[str],
+                    intended: frozenset[str]) -> tuple[bool, bool, bool]:
+    """Report effective-result containment, scope binding, actual containment.
+
+    Sets are supplied explicitly. An empty set is not an unrestricted query.
+    This is not an authorization engine or a test of source retrieval code.
+    """
+    return output <= effective, effective <= intended, output <= intended
+
+
 if __name__ == "__main__":
     print(compare_scores({"first": 82, "second": 76},
                          {"first": 72, "second": 66}, 80))

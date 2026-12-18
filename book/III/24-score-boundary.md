@@ -65,3 +65,28 @@ values or conditions a council ought to use.
 [Try the two identical lists](../../cases/same-order.md). The important
 question is what changed for those on the list, not whether all their places
 in it were preserved.
+
+## The restriction that disappeared
+
+A retrieval service may correctly return the highest-ranked records permitted
+by the restriction it actually applied, yet apply a different restriction from
+the one its caller intended. The pinned TurboveClaw Agno adapter documents
+that structured list filters are ignored, and its implementation returns
+`None` for these (unfiltered search). Its dictionary filter has separate
+semantics. The core stable-ID allowlist, by contrast, validates supplied IDs.
+Compatibility with an upstream interface can explain a permissive fallback;
+it cannot authorize disclosure of records that the caller had no right to see.
+For an access-control use, an unsupported restriction must stop the selection
+rather than silently become no restriction. An explicitly unrestricted
+search is a separate, warranted decision.
+
+Likewise the adapter saves its index and document mapping in two files.
+Each can carry the expected format and IDs while referring to different
+generations of a collection. Bind the pair to one verified revision and
+verify the records against the authorized scope before using the results.
+A reader of one file cannot certify the other. This is a proposed safeguard,
+not evidence that a disclosure or interrupted save occurred.
+
+[The second comparison](../../integration/notes/TURBO-002.md) records
+the source details, and the [formal argument](../../formal/SCORE_BOUNDARY.md)
+separates the effective and intended restrictions.

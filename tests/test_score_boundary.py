@@ -1,6 +1,6 @@
 import unittest
 
-from score_boundary import compare_scores
+from score_boundary import compare_scores, scope_agreement
 
 
 class ScoreBoundaryTests(unittest.TestCase):
@@ -27,6 +27,20 @@ class ScoreBoundaryTests(unittest.TestCase):
         self.assertTrue(result.order_agrees and result.scores_agree
                         and result.eligibility_agrees)
         self.assertEqual(result.first_eligible, {"a"})
+
+    def test_ignored_restriction(self):
+        self.assertEqual(scope_agreement(frozenset({"b"}), frozenset({"a", "b"}),
+                                         frozenset({"a"})), (True, False, False))
+
+    def test_empty_scope_not_unrestricted(self):
+        self.assertEqual(scope_agreement(frozenset(), frozenset(), frozenset()),
+                         (True, True, True))
+        self.assertEqual(scope_agreement(frozenset({"a"}), frozenset(), frozenset()),
+                         (False, True, False))
+
+    def test_accidentally_safe_not_policy_binding(self):
+        self.assertEqual(scope_agreement(frozenset({"a"}), frozenset({"a", "b"}),
+                                         frozenset({"a"})), (True, False, True))
 
     def test_population_and_type_boundaries(self):
         for a, b in [({}, {}), ({"x": 1}, {"y": 1}), ({"x": 1}, {"x": 1, "y": 2})]:
