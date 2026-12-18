@@ -244,6 +244,23 @@ bash formal/check.sh
 NOT RUN LOCALLY: Lean executable absent; require the hosted Lean 4.19.0 gate
 ```
 
+Hosted branch verification:
+
+```text
+GitHub Actions run 50219813005 at 9edb9bb
+examples PASS; formal FAIL at the new composed-view proof before lambda reduction
+
+correction dc6dc3d replaces rewriting with congrArg
+
+GitHub Actions run 50219981719 at dc6dc3d
+examples PASS
+formal PASS with Lean 4.19.0, warnings as errors and the sorryAx log gate
+```
+
+The failed proof attempt is retained in branch history. It did not reach
+`main`. The corrected comparison is exactly fourteen Eosphorus paths, three
+commits ahead of the matching destination start and zero commits behind.
+
 ## Separate surfaces and remaining questions
 
 This checkpoint counts seventy fully read default-branch paths and no partial
