@@ -134,6 +134,10 @@ while refusing to promote a dry run with zero real-model calls.
 
 [Regression gates](REGRESSION.md) keep successful process completion separate from clean comparisons. A zero exit code can coexist with a reported mismatch; the proposed narrow gate requires both supplied conditions and does not validate the baseline.
 
+[Validation warrants](VALIDATION_WARRANT.md) keep internal rubric conformance
+separate from evidence binding, independent review and scope fit. Equal
+conformance states can accompany opposite local warrant states.
+
 [Verification scope](VERIFICATION_SCOPE.md) keeps receipts indexed by revision,
 target, inputs and artifact; separates public fixture integrity from withheld
 evaluation and executed observations; allows a failed larger run to preserve a

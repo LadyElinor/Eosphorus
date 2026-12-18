@@ -119,6 +119,12 @@ Our work includes learning where our own inquiry should end.
 
 [The three cards with the same number](cases/council-score.md) holds an ethical aggregate fixed while evidence status, an unanswered objection and authority change. [The council boundary](formal/COUNCIL.md) shows why the score alone cannot supply readiness for action.
 
+[The twelve green squares](cases/rubric-conformance.md) keeps internal rubric
+conformance separate from evidence binding, independent review and scope fit.
+The [validation-warrant boundary](formal/VALIDATION_WARRANT.md) shows why a
+clean development-set result cannot silently become validation for a proposed
+use.
+
 [The receipt for the missing log](cases/missing-log.md) separates a named artifact, an adequate commitment and evidence from the population named in a conclusion. [The formal boundary](formal/COMMITMENT.md) shows why a shallow receipt and any number of simulation rows cannot silently supply those missing premises.
 
 [The tool that moved without changing](cases/relocated-entrypoint.md) holds
@@ -202,6 +208,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |
 | Study registration | [Preparation, external registration, execution and analysis](formal/StudyRegistration.lean) | [Dry runs, retained failures and complete ledgers](formal/StudyRegistrationCases.lean) |
+| Validation warrant | [Conformance, evidence, independence and scope](formal/ValidationWarrant.lean) | [Internal, reviewed and out-of-scope evaluations](formal/ValidationWarrantCases.lean) |
 | Receipt commitments | [Decisive settings and reviewability](formal/Commitment.lean) | [Shallow digests and synthetic ledgers](formal/CommitmentCases.lean) |
 | Telemetry bounds | [Expected populations and unresolved candidates](formal/TelemetryBounds.lean) | [Missing rows and widened intervals](formal/TelemetryBoundsCases.lean) |
 

@@ -376,6 +376,17 @@ tests pass. The [relocation exercise](cases/relocated-entrypoint.md) and extende
 [commitment boundary](formal/COMMITMENT.md) generalize only the difference
 between content identity and behavior in a supplied location-sensitive context.
 
+[FID-003](integration/notes/FID-003.md) compares sixty embedded EthicsCouncil
+paths with the fully reviewed standalone pin. Fifty-nine blobs are unchanged;
+the README alone now says explicitly that the heuristic research harness is not
+validated ethical adjudication. The change is a warranted maturity correction,
+not new corroboration or validation. The [twelve-green-squares
+exercise](cases/rubric-conformance.md), [Python model](validation_warrant.py)
+and [Lean boundary](formal/VALIDATION_WARRANT.md) generalize only the separation
+among supplied rubric conformance, evidence binding, independent review and
+scope fit. They do not authenticate an evaluator, validate the rubric, verify
+the historical cases or authorize a deployment.
+
 ### CORTAC · exact software checks and an unexecuted study
 
 [CORTAC-001](integration/notes/CORTAC-001.md) reads positions 1–64 at CORTAC

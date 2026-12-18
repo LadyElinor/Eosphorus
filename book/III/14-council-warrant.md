@@ -61,6 +61,32 @@ The ordinary source tests do not load the committed sixteen-case expected-output
 
 The weight-update schema does not cure these limits. It records a numerical `independent_signal` and permits an approved status without requiring a reviewer. It contains no evidence or revision locator, denominator, expiry, validator-separation field or upper bound for the proposed multiplier. The inspected files do not establish a live learning procedure. The schema is proposal scaffolding and should remain labeled as such.
 
+## The honest caveat changes the claim
+
+The vendored copy later strengthens its README. It now calls the program a
+research harness and says explicitly that it is not validated ethical
+adjudication. Fifty-nine files in the inspected tranche are byte-identical to
+the standalone revision; the caveat is the only changed blob. This is a useful
+correction of status. It does not change the detector logic, case provenance,
+calibration corpus, harness exit behavior or independence taxonomy, so none of
+the earlier limits disappears.
+
+The distinction is not between a bad test and a good one. An author-written
+regression suite can give strong evidence that a refactor still conforms to a
+declared constitution. Validation for a proposed use asks additional
+questions: was the evidence bound to the evaluated case, could an evaluator
+independent of rule development challenge it, and does the tested scope fit
+the use? Independence is neither always required for internal conformance nor
+sufficient for moral truth. It is one premise that cannot be inferred from a
+green result produced by the development rubric itself.
+
+The [twelve-green-squares exercise](../../cases/rubric-conformance.md) gives
+two evaluations the same conformance state and different validation premises.
+Its [Python model](../../validation_warrant.py) and [Lean
+counterexample](../../formal/VALIDATION_WARRANT.md) formalize only that
+separation. They cannot authenticate an evaluator, decide that a case set is
+representative or authorize deployment.
+
 The [green-mismatch exercise](../../cases/green-mismatch.md) separates completion, comparison and warrant. Its [small executable gate](../../regression_gate.py) rejects both a reported mismatch with exit zero and a clean report from a failed process. The [Lean counterexample](../../formal/REGRESSION.md) proves the same narrow boundary. None of them validates an expectation or repairs the source harness.
 
 ## A score can leave the decisive objection untouched
