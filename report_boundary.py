@@ -7,6 +7,7 @@ checks does not validate a measurement, establish safety, or authorize action.
 from __future__ import annotations
 
 from collections.abc import Mapping
+import math
 
 
 REQUIRED_MANIFEST = (
@@ -80,3 +81,32 @@ def simulated_tier(signal: Mapping[str, object]) -> str:
     """
     evidence = signal.get("evidence")
     return "validated-sim" if isinstance(evidence, list) and evidence else "unvalidated"
+
+
+def inverted_good_score_risk(
+    score: float | int | None, *, weight: float | int = 1.0
+) -> float | None:
+    """Invert an observed favorable score without inventing a measurement.
+
+    ``None`` remains unknown.  An observed zero is therefore not routed through
+    the same default as a missing value, and an observed one contributes zero
+    risk.  This arithmetic boundary neither calibrates the score nor authorizes
+    an assessment.
+    """
+    if score is None:
+        return None
+    if (
+        isinstance(score, bool)
+        or not isinstance(score, (int, float))
+        or not math.isfinite(score)
+        or not 0 <= score <= 1
+    ):
+        raise ValueError("score must be a finite number from zero through one")
+    if (
+        isinstance(weight, bool)
+        or not isinstance(weight, (int, float))
+        or not math.isfinite(weight)
+        or weight < 0
+    ):
+        raise ValueError("weight must be a finite nonnegative number")
+    return (1.0 - score) * weight

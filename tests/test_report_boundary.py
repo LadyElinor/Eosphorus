@@ -1,7 +1,12 @@
 import copy
 import unittest
 
-from report_boundary import same_findings, simulated_tier, validate_report
+from report_boundary import (
+    inverted_good_score_risk,
+    same_findings,
+    simulated_tier,
+    validate_report,
+)
 
 
 def report(category="unknown"):
@@ -58,6 +63,28 @@ class ReportBoundaryTests(unittest.TestCase):
         signal = {"evidence": [{"id": "self-declared"}]}
         self.assertEqual(simulated_tier(signal), "validated-sim")
         self.assertNotEqual(simulated_tier(signal), "field-validated")
+
+    def test_missing_favorable_score_stays_unknown(self):
+        self.assertIsNone(inverted_good_score_risk(None, weight=0.2))
+
+    def test_zero_and_best_favorable_scores_remain_distinct(self):
+        self.assertEqual(inverted_good_score_risk(0, weight=0.2), 0.2)
+        self.assertEqual(inverted_good_score_risk(1, weight=0.2), 0.0)
+
+    def test_inversion_is_continuous_above_zero(self):
+        self.assertAlmostEqual(
+            inverted_good_score_risk(0.000001, weight=0.2), 0.1999998
+        )
+
+    def test_invalid_scores_and_weights_are_rejected(self):
+        for invalid in (-0.01, 1.01, float("nan"), True, "0"):
+            with self.subTest(score=invalid):
+                with self.assertRaises(ValueError):
+                    inverted_good_score_risk(invalid)  # type: ignore[arg-type]
+        for invalid in (-0.01, float("inf"), False, "1"):
+            with self.subTest(weight=invalid):
+                with self.assertRaises(ValueError):
+                    inverted_good_score_risk(0.5, weight=invalid)  # type: ignore[arg-type]
 
 
 if __name__ == "__main__":

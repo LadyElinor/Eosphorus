@@ -32,6 +32,27 @@ guide present use, however, the maturity qualification must travel to them or
 they must be marked historical. A correction published in one conspicuous file
 does not correct the decisions made from another.
 
+The remaining evaluator exposes a different category error at a single
+boundary. Its aggregate inverts corrigibility because a higher score is
+supposed to be favorable, but it obtains the score through a falsy default:
+`score || 1`. In a direct replay with every other adverse signal at zero and a
+shift score of `0.55`, a missing corrigibility score, an observed score of
+zero and an observed score of one all produced aggregate risk `0.11` and the
+category `low`. Replacing zero with `0.000001` produced `0.3099998` and
+`moderate`. The discontinuity comes from the default, not from evidence.
+
+Missing, measured zero and measured best are three different states. A
+missing value may require review or a declared imputation rule. It must not
+silently become the best possible observation, and an observed zero must not
+become missing merely because a programming language treats it as false. This
+does not show that the authored aggregate is a calibrated probability, that
+its weights are correct or that any field decision caused harm. It shows that
+the implementation contradicts its own stated direction at an exact boundary.
+The neighboring Trusted Runtime contract supplies the useful rival default:
+unvalidated or unavailable evidence cannot by itself support a favorable
+consequential gate. That principle is only a declared contract until its
+consumers and tests uphold it.
+
 ## A benchmark is another report
 
 The GeometricReasoner comparison makes this boundary unusually visible. Its Challenger target was corrected after the cited notes failed to support a claimed four-manager poll. The Pentagon Papers protocol calls itself an exposed development case and claims neither an independent annotator nor unseen evaluation. The Nixon labels are selected anchors rather than an exhaustive corpus account. Its predicate-similarity experiment uses vocabulary held out inside one author's templates; the protected update failed its own validation rule, so the saved procedure retained cosine and proposed no historical equivalences.
@@ -200,8 +221,8 @@ When reporting failures, add a sixth line: **Category:** the exact predicate,
 its denominator, overlapping predicates, guard hits and whether the number is
 a union, intersection or disjoint count.
 
-Changing line two need not alter line one. Equal measurements need not warrant equal assessments. A structurally valid report can still be substantively wrong. Conversely, a missing final verdict must not erase a valid observation.
+Changing line two need not alter line one. Equal measurements need not warrant equal assessments. A structurally valid report can still be substantively wrong. Conversely, a missing final verdict must not erase a valid observation, and a missing observation must not be promoted into a favorable one.
 
-> A dial can show the same number under two different laws.
+> A dial can show the same number under two different laws. An empty dial is not a perfect score.
 
 The [dial exercise](../../cases/verdict-gap.md) supplies the counterexample. The [Lean measurement model](../../formal/MEASUREMENT.md) proves only that matching measurements do not determine an assessment or transfer its warrant. The [review model](../../formal/REVIEW.md) separately shows that matching assessments need not be sound and that a high occurrence count need not cover every person.

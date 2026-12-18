@@ -15,6 +15,18 @@ structure Report where
   warrant : Bool
 deriving DecidableEq, Repr
 
+/-- A missing measurement and an observed zero are different states. -/
+inductive Observation where
+  | missing
+  | observed (value : Nat)
+deriving DecidableEq, Repr
+
+/-- A favorable score is inverted only when it was observed.  The subtraction
+is clamped by `min`; this is arithmetic, not a calibration claim. -/
+def invertedGoodScoreRisk (weight : Nat) : Observation → Option Nat
+  | .missing => none
+  | .observed score => some (weight - min score weight)
+
 /-- Non-neutral assessments require the supplied warrant bit. -/
 def Valid (report : Report) : Prop :=
   report.assessment ≠ .unknown → report.warrant = true
@@ -70,10 +82,30 @@ theorem measurement_equality_does_not_transfer_validity :
       first.measurement = second.measurement ∧ Valid first ∧ ¬ Valid second := by
   refine ⟨⟨7, .unknown, false⟩, ⟨7, .allow, false⟩, rfl, ?_, ?_⟩ <;> decide
 
+theorem missing_score_stays_unknown (weight : Nat) :
+    invertedGoodScoreRisk weight .missing = none := by
+  rfl
+
+theorem observed_zero_is_not_missing :
+    Observation.observed 0 ≠ .missing := by
+  decide
+
+theorem zero_good_score_has_full_risk (weight : Nat) :
+    invertedGoodScoreRisk weight (.observed 0) = some weight := by
+  simp [invertedGoodScoreRisk]
+
+theorem full_good_score_has_zero_risk (weight : Nat) :
+    invertedGoodScoreRisk weight (.observed weight) = some 0 := by
+  simp [invertedGoodScoreRisk]
+
 #print axioms revision_preserves_measurement
 #print axioms same_measurement_does_not_fix_assessment
 #print axioms nonneutral_requires_warrant
 #print axioms unwarranted_forces_unknown
 #print axioms measurement_equality_does_not_transfer_validity
+#print axioms missing_score_stays_unknown
+#print axioms observed_zero_is_not_missing
+#print axioms zero_good_score_has_full_risk
+#print axioms full_good_score_has_zero_risk
 
 end Eosphorus.Measurement

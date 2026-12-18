@@ -19,5 +19,9 @@ example : (reviseAssessment permitted .unknown false).measurement = permitted.me
   exact revision_preserves_measurement _ _ _
 example : ∃ a b : Report, a.measurement = b.measurement ∧ Valid a ∧ ¬ Valid b := by
   exact measurement_equality_does_not_transfer_validity
+example : invertedGoodScoreRisk 20 .missing = none := by decide
+example : invertedGoodScoreRisk 20 (.observed 0) = some 20 := by decide
+example : invertedGoodScoreRisk 20 (.observed 20) = some 0 := by decide
+example : Observation.observed 0 ≠ .missing := by decide
 
 end Eosphorus.MeasurementCases
