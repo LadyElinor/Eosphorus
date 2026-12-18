@@ -10,6 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import hashlib
 import json
+from pathlib import PurePosixPath
 from typing import Any, Iterable
 
 
@@ -148,3 +149,43 @@ def artifact_is_closed(
     """Whether every declared dependency of every included consumer is included."""
 
     return not unresolved_runtime_dependencies(members, requirements)
+
+
+@dataclass(frozen=True)
+class RelativeDependency:
+    """A location-sensitive reference made by one included file.
+
+    The same file bytes can resolve this reference differently after the file
+    moves.  This model normalizes POSIX paths only; it neither loads a module
+    nor models a language-specific resolver.
+    """
+
+    consumer: str
+    reference: str
+    expected: str
+
+
+def resolved_relative_target(dependency: RelativeDependency) -> str:
+    """Resolve a supplied relative reference from the consumer's directory."""
+
+    if PurePosixPath(dependency.reference).is_absolute():
+        raise ValueError("reference must be relative")
+    combined = PurePosixPath(dependency.consumer).parent / dependency.reference
+    parts: list[str] = []
+    for part in combined.parts:
+        if part in ("", "."):
+            continue
+        if part == "..":
+            if parts:
+                parts.pop()
+            continue
+        parts.append(part)
+    return str(PurePosixPath(*parts))
+
+
+def relative_dependency_resolves(dependency: RelativeDependency) -> bool:
+    """Whether this location-sensitive reference reaches its supplied target."""
+
+    return resolved_relative_target(dependency) == str(
+        PurePosixPath(dependency.expected)
+    )

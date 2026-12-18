@@ -121,6 +121,11 @@ Our work includes learning where our own inquiry should end.
 
 [The receipt for the missing log](cases/missing-log.md) separates a named artifact, an adequate commitment and evidence from the population named in a conclusion. [The formal boundary](formal/COMMITMENT.md) shows why a shallow receipt and any number of simulation rows cannot silently supply those missing premises.
 
+[The tool that moved without changing](cases/relocated-entrypoint.md) holds
+content fixed while changing a location-sensitive dependency context. The
+[extended commitment boundary](formal/COMMITMENT.md) shows why byte identity
+alone does not establish equal runnability after relocation.
+
 [The receipt that was never counted](cases/silent-denominator.md) separates the quality of observed rows from coverage of expected steps. [The telemetry boundary](formal/TELEMETRY_BOUNDS.md) keeps unresolved candidates in a violation interval.
 
 [The file that closed exactly](cases/closed-file.md) separates coverage of a declared inventory from semantic adequacy and coverage of the wider world. [The commitment boundary](formal/COMMITMENT.md) preserves the value of closed-world checking without promoting it to discovery or truth.

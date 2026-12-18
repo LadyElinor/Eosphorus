@@ -121,6 +121,31 @@ theorem included_consumer_does_not_imply_artifact_closure :
     missing_dependency_refutes_closure (edge := ⟨2, 3⟩)
       (by decide) (by decide) (by decide)⟩
 
+/-- A deliberately small context model for a location-sensitive artifact.
+`content` stands for unchanged bytes.  The dependency target is modeled as one
+slot after the consumer's location; real path resolution is outside Lean. -/
+structure ContextualArtifact where
+  content : Nat
+  location : Nat
+  dependencyTarget : Nat
+deriving DecidableEq, Repr
+
+def Runnable (artifact : ContextualArtifact) : Prop :=
+  artifact.location + 1 = artifact.dependencyTarget
+
+/-- Equal content does not imply equal runnability when location-sensitive
+context changes. -/
+theorem same_content_does_not_imply_same_runnability :
+    ∃ first second : ContextualArtifact,
+      first.content = second.content ∧ Runnable first ∧ ¬ Runnable second := by
+  exact ⟨⟨7, 1, 2⟩, ⟨7, 4, 2⟩, rfl, by decide, by decide⟩
+
+/-- Rebinding the supplied dependency target to the relocated context restores
+the narrow predicate in this model. -/
+theorem rebinding_restores_small_context (content location : Nat) :
+    Runnable ⟨content, location, location + 1⟩ := by
+  rfl
+
 /-- A closed-world decision receipt.  The relevance field is supplied; the
 model does not infer semantic fit from the text of the reason. -/
 structure DecisionReceipt where
@@ -180,6 +205,8 @@ theorem semantic_adequacy_implies_declared_closure
 #print axioms missing_dependency_refutes_closure
 #print axioms closure_supplies_declared_dependency
 #print axioms included_consumer_does_not_imply_artifact_closure
+#print axioms same_content_does_not_imply_same_runnability
+#print axioms rebinding_restores_small_context
 #print axioms structural_closure_does_not_imply_semantic_adequacy
 #print axioms declared_closure_does_not_imply_inventory_exactness
 #print axioms semantic_adequacy_implies_declared_closure

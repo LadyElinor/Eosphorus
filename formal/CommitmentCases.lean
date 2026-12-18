@@ -32,6 +32,11 @@ example : ArtifactClosed [1, 2, 3] [packagedTest] := by
   simp [packagedTest] at required
   subst edge
   simp
+example : Runnable ⟨7, 1, 2⟩ := by decide
+example : ¬ Runnable ⟨7, 4, 2⟩ := by decide
+example : (⟨7, 1, 2⟩ : ContextualArtifact).content =
+    (⟨7, 4, 2⟩ : ContextualArtifact).content := by decide
+example : Runnable ⟨7, 4, 5⟩ := by decide
 example : DeclaredRecordClosed [1] [irrelevantReason] := by
   simp [DeclaredRecordClosed, irrelevantReason]
 example : ¬ SemanticallyAdequate [1] [irrelevantReason] := by

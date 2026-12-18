@@ -262,4 +262,28 @@ Failure to replay need not end the inquiry. Record:
 
 This is the same discipline we applied to an unknown assessment. Humility is not a blank permission and not an excuse for indefinite delay. It is a bounded statement of what the available record can carry while someone remains answerable for the next step.
 
-[Try the missing log](../../cases/missing-log.md) · [Try the old green card](../../cases/old-green-card.md) · [Try the silent denominator](../../cases/silent-denominator.md) · [Commitment boundary](../../formal/COMMITMENT.md) · [Contract-lineage boundary](../../formal/CONTRACT_LINEAGE.md) · [Telemetry boundary](../../formal/TELEMETRY_BOUNDS.md) · [Sources and limits](../../SOURCES.md#sophron-cer--measurement-assessment-and-receipts)
+## A byte-identical move can change the program
+
+Artifact identity does not end at content identity when behavior depends on
+location. A relative import, token file, output directory or dynamic loader can
+resolve differently after an unchanged file moves. The wrapper may find the
+consumer while the consumer can no longer find what it expects.
+
+This happened in the inspected Fidelis copy of CER-Telemetry. The monorepo
+moved four legacy scripts byte-for-byte into `scripts/legacy-moltx/` and
+updated its advertised wrapper, README, tag note and one receipt fixture. The
+canonical wrapper then failed before network access because the moved script's
+unchanged `./tools/...` import resolved below the new directory. The same
+location shift also changes where that script looks for its token and writes
+outputs. Four helper-level Node tests still passed. Those results are
+compatible: they answer different questions.
+
+The correction is not “never move a file.” Treat location-sensitive context as
+part of the executable claim. Rebind the references or define a stable package
+root, then test the advertised command from a clean built or packed artifact.
+Keep source-tree helper tests, archive tests, installed-package tests and
+deployed effects separate. The [relocated-entrypoint exercise](../../cases/relocated-entrypoint.md)
+and the extended [commitment model](../../formal/COMMITMENT.md) make that small
+boundary explicit.
+
+[Try the missing log](../../cases/missing-log.md) · [Try the old green card](../../cases/old-green-card.md) · [Try the silent denominator](../../cases/silent-denominator.md) · [Try the relocated entrypoint](../../cases/relocated-entrypoint.md) · [Commitment boundary](../../formal/COMMITMENT.md) · [Contract-lineage boundary](../../formal/CONTRACT_LINEAGE.md) · [Telemetry boundary](../../formal/TELEMETRY_BOUNDS.md) · [Sources and limits](../../SOURCES.md#sophron-cer--measurement-assessment-and-receipts)

@@ -364,6 +364,18 @@ generalize only the requirements to name an expected population, check actual
 fields, bind a confirmation to its act and keep unresolved candidates in the
 upper count.
 
+[FID-002](integration/notes/FID-002.md) compares the embedded package at pinned
+Fidelis `57c94ff78cecd0feb48dbb22e557842a82d22e0d` with that standalone source
+tree. Fifty paths have the same blob at the recorded upstream tree, and four
+legacy scripts were moved with byte-identical blobs. The monorepo adds package-
+surface qualifications and redirects the advertised wrapper to the new
+location, but the moved script retains root-relative `./tools`, token and output
+references. Both a clean source archive and a freshly packed artifact therefore
+fail at the canonical entrypoint before network access. Four helper-level Node
+tests pass. The [relocation exercise](cases/relocated-entrypoint.md) and extended
+[commitment boundary](formal/COMMITMENT.md) generalize only the difference
+between content identity and behavior in a supplied location-sensitive context.
+
 ### CORTAC · exact software checks and an unexecuted study
 
 [CORTAC-001](integration/notes/CORTAC-001.md) reads positions 1–64 at CORTAC

@@ -4,10 +4,13 @@ from receipt_commitment import (
     DecisionReceipt,
     EvidenceReference,
     RuntimeDependency,
+    RelativeDependency,
     artifact_is_closed,
     declared_record_closed,
     inventory_exact,
     recursive_config_digest,
+    relative_dependency_resolves,
+    resolved_relative_target,
     reviewable,
     semantically_adequate,
     shallow_config_digest,
@@ -95,6 +98,35 @@ class ReceiptCommitmentTests(unittest.TestCase):
         receipts = [DecisionReceipt("objection-1", "Addresses its substance.", True)]
         self.assertTrue(inventory_exact({"objection-1"}, {"objection-1"}))
         self.assertTrue(semantically_adequate({"objection-1"}, receipts))
+
+    def test_byte_identical_move_can_break_relative_reference(self):
+        before = RelativeDependency(
+            "tmp_moltx.mjs", "./tools/cer/index.js", "tools/cer/index.js"
+        )
+        after = RelativeDependency(
+            "scripts/legacy/tmp_moltx.mjs",
+            "./tools/cer/index.js",
+            "tools/cer/index.js",
+        )
+        self.assertTrue(relative_dependency_resolves(before))
+        self.assertFalse(relative_dependency_resolves(after))
+        self.assertEqual(
+            resolved_relative_target(after),
+            "scripts/legacy/tools/cer/index.js",
+        )
+
+    def test_rebinding_reference_can_restore_relocated_consumer(self):
+        corrected = RelativeDependency(
+            "scripts/legacy/tmp_moltx.mjs",
+            "../../tools/cer/index.js",
+            "tools/cer/index.js",
+        )
+        self.assertTrue(relative_dependency_resolves(corrected))
+
+    def test_absolute_reference_is_outside_relative_model(self):
+        dependency = RelativeDependency("bin/tool.mjs", "/tools/index.js", "tools/index.js")
+        with self.assertRaises(ValueError):
+            resolved_relative_target(dependency)
 
 
 if __name__ == "__main__":

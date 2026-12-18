@@ -14,6 +14,8 @@
 | `missing_dependency_refutes_closure` | An included consumer with a declared but absent dependency refutes artifact closure. |
 | `closure_supplies_declared_dependency` | Closure carries every declared dependency of an included consumer into the artifact. |
 | `included_consumer_does_not_imply_artifact_closure` | Shipping a verifier or test does not by itself ship what it needs. |
+| `same_content_does_not_imply_same_runnability` | Two artifacts can have identical modeled content while a location-sensitive dependency resolves in one context and fails in another. |
+| `rebinding_restores_small_context` | Updating the supplied dependency target to match a moved consumer restores this model's narrow runnability predicate. |
 | `structural_closure_does_not_imply_semantic_adequacy` | Every declared item can have a nonblank reason while a supplied relevance assessment remains false. |
 | `declared_closure_does_not_imply_inventory_exactness` | Covering a declared inventory does not prove that the inventory contains every actual item. |
 | `semantic_adequacy_implies_declared_closure` | In this small model, a relevant nonblank reason for every declared item is enough for the narrower structural gate. |
@@ -26,6 +28,11 @@ The artifact-closure results are relative to a supplied dependency list. They
 do not discover Python imports, native libraries, generated inputs or dynamic
 loads. A passing source-tree test and a closed declared manifest are therefore
 different warrants, and neither alone proves that an installed artifact works.
+Byte identity is also narrower than executable identity. A relocation can keep
+the consumer bytes unchanged while changing relative imports, token locations,
+output directories or loader context. The context model represents only one
+numeric relative target. It does not execute a resolver, establish package
+installation or prove that rebinding is safe.
 
 The decision-record results make the same closed-world boundary explicit. A
 deterministic validator can and should enforce the inventory it is given. It
