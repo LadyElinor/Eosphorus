@@ -14,6 +14,12 @@ example : ¬ IndependenceWarrant False True := by
 example : IndependenceWarrant True True := by
   simp [IndependenceWarrant]
 
+example : ¬ IndependentVerifierWarrant True False False False := by
+  exact verifier_role_alone_is_insufficient
+
+example : IndependentVerifierWarrant True True True True := by
+  simp [IndependentVerifierWarrant]
+
 example : ¬ ReceiptTransferWarrant True False False := by
   exact payload_integrity_alone_is_insufficient
 

@@ -88,3 +88,21 @@ would not repair that failure, and calling the confirming stage an
 11. Which gate, action and target did the confirmation approve?
 12. What external fact establishes that verification followed an independent
     production path rather than another label inside one process?
+
+## The chain whose earlier links are absent
+
+The archive keeps one current receipt for each component. Every receipt names
+the digest of its predecessor, and every current digest recomputes correctly.
+The archive replaces the old file when a new receipt is issued. None of the
+named predecessors is present in the current directory.
+
+The clerk reports “eight valid receipt chains.” A reviewer corrects the phrase
+to “eight valid current receipts with unresolved predecessor links.” The
+earlier objects may exist in version history or another archive; their absence
+here does not prove that they never existed. It does mean this directory alone
+cannot replay the histories its heads name.
+
+13. Where must a predecessor object be retained, and for how long?
+14. Does the current verifier check only the head, or traverse every link?
+15. What recovery locator would let an unfamiliar reviewer obtain a missing
+    predecessor without trusting the current operator's summary?

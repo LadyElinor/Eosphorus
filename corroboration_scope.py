@@ -8,7 +8,9 @@ an unverifiable or scope-limited result cannot silently become authorization.
 It also refuses to turn missing lineage into positive independence, a missing
 confidence bound into satisfaction of a quantitative threshold, payload
 integrity into a receipt for an unbound proposition, or a bare confirmation
-into approval for an unbound act.
+into approval for an unbound act.  A declared verifier role likewise remains
+a label until the supplied production boundary shows the separations required
+by the local gate.
 """
 
 from dataclasses import dataclass
@@ -66,6 +68,34 @@ def warrants_independence(assessment: LineageAssessment) -> bool:
     return (
         assessment.external_independence_witness
         and assessment.no_detected_overlap
+    )
+
+
+@dataclass(frozen=True)
+class VerifierSeparation:
+    """A deliberately demanding local gate for an independent-verifier claim.
+
+    These fields are supplied observations, not discoveries of this model.
+    Another application may defend a different separation rule. Merely
+    declaring the role does not fill any of the other fields.
+    """
+
+    role_declared: bool
+    distinct_operator: bool
+    distinct_trust_root: bool
+    independent_evidence_path: bool
+
+
+def warrants_declared_verifier_independence(
+    separation: VerifierSeparation,
+) -> bool:
+    """Require the declared role and every separation named by this gate."""
+
+    return (
+        separation.role_declared
+        and separation.distinct_operator
+        and separation.distinct_trust_root
+        and separation.independent_evidence_path
     )
 
 
@@ -176,6 +206,9 @@ if __name__ == "__main__":
     assert not corroborates(local_check, changed)
     assert effective_effect(Effect.PASS, has_scope_limit=True) is Effect.REVIEW
     assert not warrants_independence(LineageAssessment(False, True))
+    assert not warrants_declared_verifier_independence(
+        VerifierSeparation(True, False, False, False)
+    )
     assert not quantitative_threshold_warrant(
         validated=True, lower_bound=None, threshold=0.8
     )

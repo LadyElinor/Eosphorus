@@ -71,6 +71,25 @@ theorem reviewable_requires_resolution {reference : EvidenceReference}
     (reviewable : Reviewable reference) : reference.resolvable = true :=
   reviewable.1
 
+/-- A receipt can name a predecessor digest without retaining the predecessor
+needed to traverse the history. -/
+structure ReceiptLink where
+  previousDigestPresent : Bool
+  predecessorAvailable : Bool
+deriving DecidableEq, Repr
+
+def ChainHistoryReviewable (link : ReceiptLink) : Prop :=
+  link.previousDigestPresent = true ∧ link.predecessorAvailable = true
+
+theorem predecessor_digest_alone_does_not_supply_history :
+    ¬ ChainHistoryReviewable ⟨true, false⟩ := by
+  simp [ChainHistoryReviewable]
+
+theorem chain_history_requires_available_predecessor {link : ReceiptLink}
+    (reviewable : ChainHistoryReviewable link) :
+    link.predecessorAvailable = true :=
+  reviewable.2
+
 /-- Repetition inside a simulation does not turn a batch into a field
 observation.  Simulations can still test code and logical consequences. -/
 structure EvidenceBatch where
@@ -202,6 +221,8 @@ theorem semantic_adequacy_implies_declared_closure
 #print axioms adequate_recovers_configuration
 #print axioms locator_presence_does_not_imply_reviewable
 #print axioms reviewable_requires_resolution
+#print axioms predecessor_digest_alone_does_not_supply_history
+#print axioms chain_history_requires_available_predecessor
 #print axioms simulations_alone_do_not_warrant_field
 #print axioms missing_dependency_refutes_closure
 #print axioms closure_supplies_declared_dependency

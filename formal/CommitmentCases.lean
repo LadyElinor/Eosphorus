@@ -20,6 +20,10 @@ example : ¬ Adequate shallowCommit := shallow_not_adequate
 example : Adequate completeCommit := complete_is_adequate
 example : ¬ Reviewable missingLog := by simp [Reviewable, missingLog]
 example : Reviewable availableLog := by simp [Reviewable, availableLog]
+example : ¬ ChainHistoryReviewable ⟨true, false⟩ := by
+  exact predecessor_digest_alone_does_not_supply_history
+example : ChainHistoryReviewable ⟨true, true⟩ := by
+  simp [ChainHistoryReviewable]
 example : ¬ WarrantsFieldClaim syntheticLedger := by
   simp [WarrantsFieldClaim, syntheticLedger]
 example : ¬ ArtifactClosed [1, 2] [packagedTest] := by

@@ -39,6 +39,44 @@ it may identify the scoring core while forgetting the reading that supplied
 the score. Name the projection exactly. Payload integrity is not envelope
 integrity, and neither alone establishes proposition fit.
 
+## A chain head is not a chain archive
+
+A current receipt may contain the digest of the receipt it replaced. That
+link is useful: if the predecessor is later supplied, a reviewer can test the
+relation. It does not make the predecessor available. Keeping only the latest
+object while overwriting the earlier one preserves a chain head, not the
+history needed to traverse the chain.
+
+The pinned Fidelis workspace makes this distinction concrete. Its eight
+current import receipts all recompute to their own stated digest, and all
+eight name a predecessor digest. None of those predecessor digests resolves
+to another object in the retained receipt directory. The import script writes
+one current receipt per component and replaces that component's earlier file.
+The profile verifier checks the current digest and the syntax of the previous
+digest; it does not require the predecessor object.
+
+That is not evidence that the predecessors never existed. They may survive in
+Git history, another archive or a release packet. The correction is narrower:
+a current, self-consistent receipt can support the present import boundary,
+while historical review remains unresolved until the named predecessors are
+retained or recoverable under an explicit custody rule.
+
+## One version number can name incompatible readers
+
+The same imported stack has two CER contracts labeled `0.1`. Its unsigned
+bridge envelope admits three record types. Its signed event envelope admits a
+different event family. More narrowly, the event emitter always writes
+`canonical_json_version`, while the closed event JSON Schema neither declares
+nor permits that field. The Python ingester requires the field, but validates
+its own rule rather than loading the JSON Schema. Thus an emitted record can
+pass the ingester and fail the nominal closed schema without either reader
+malfunctioning relative to its own code.
+
+A version string is not a contract identity when several incompatible field
+sets or validators share it. Bind a receipt to the exact schema bytes and
+reader, preserve which path was exercised and do not describe successful
+self-validation as cross-contract conformance.
+
 ## A source receipt is not an artifact receipt
 
 At the inspected Unfinished Commonwealth pin, the direct checkout ran 589

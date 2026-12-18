@@ -9,6 +9,7 @@ from corroboration_scope import (
     LineageAssessment,
     ReceiptBinding,
     SelectorAssessment,
+    VerifierSeparation,
     corroborates,
     effective_effect,
     quantitative_threshold_warrant,
@@ -16,6 +17,7 @@ from corroboration_scope import (
     warrants_action_approval,
     warrants_high_confidence,
     warrants_independence,
+    warrants_declared_verifier_independence,
     warrants_receipt_transfer,
 )
 
@@ -65,6 +67,14 @@ class CorroborationScopeTests(unittest.TestCase):
     def test_external_witness_and_no_overlap_warrant_independence(self):
         assessment = LineageAssessment(True, True)
         self.assertTrue(warrants_independence(assessment))
+
+    def test_declared_verifier_role_alone_does_not_warrant_independence(self):
+        separation = VerifierSeparation(True, False, False, False)
+        self.assertFalse(warrants_declared_verifier_independence(separation))
+
+    def test_observed_local_separations_can_satisfy_the_declared_gate(self):
+        separation = VerifierSeparation(True, True, True, True)
+        self.assertTrue(warrants_declared_verifier_independence(separation))
 
     def test_payload_integrity_alone_does_not_warrant_receipt_transfer(self):
         self.assertFalse(warrants_receipt_transfer(ReceiptBinding(True, False, False)))

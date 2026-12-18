@@ -10,6 +10,8 @@
 | `adequate_recovers_configuration` | Any adequate commitment transfers receipt equality back to configuration equality. |
 | `locator_presence_does_not_imply_reviewable` | A named evidence location can be unavailable even when its label is present. |
 | `reviewable_requires_resolution` | Reviewability includes actual resolution of the reference. |
+| `predecessor_digest_alone_does_not_supply_history` | A predecessor digest without the predecessor object does not make a receipt history reviewable. |
+| `chain_history_requires_available_predecessor` | Reviewability of the modeled link includes availability of its predecessor. |
 | `simulations_alone_do_not_warrant_field` | No number of simulation rows supplies a field row. |
 | `missing_dependency_refutes_closure` | An included consumer with a declared but absent dependency refutes artifact closure. |
 | `closure_supplies_declared_dependency` | Closure carries every declared dependency of an included consumer into the artifact. |
@@ -28,6 +30,9 @@ The artifact-closure results are relative to a supplied dependency list. They
 do not discover Python imports, native libraries, generated inputs or dynamic
 loads. A passing source-tree test and a closed declared manifest are therefore
 different warrants, and neither alone proves that an installed artifact works.
+Likewise, a current receipt that names its predecessor is a chain head, not a
+retained chain archive. The predecessor may exist elsewhere, but traversal
+requires that a reviewer can actually resolve it.
 Byte identity is also narrower than executable identity. A relocation can keep
 the consumer bytes unchanged while changing relative imports, token locations,
 output directories or loader context. The context model represents only one

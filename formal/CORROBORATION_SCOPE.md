@@ -16,6 +16,10 @@ a gate, action and target.
 | `independent_irrelevance_is_not_corroboration` | Independence alone does not support an unrelated proposition. |
 | `no_overlap_alone_is_insufficient` | Failure to detect overlap does not itself warrant independence. |
 | `independence_requires_external_witness` | Positive independence credit entails an external witness in this model. |
+| `verifier_role_alone_is_insufficient` | Naming a verifier does not establish the production separations required by this local gate. |
+| `independent_verifier_requires_distinct_operator` | The modeled independent-verifier warrant includes a distinct operator. |
+| `independent_verifier_requires_distinct_trust_root` | The modeled warrant includes a distinct trust root. |
+| `independent_verifier_requires_independent_evidence_path` | The modeled warrant includes an independent evidence path. |
 | `payload_integrity_alone_is_insufficient` | An intact payload does not by itself bind a proposition or context. |
 | `receipt_transfer_requires_proposition` | A transfer warrant includes proposition binding. |
 | `receipt_transfer_requires_context` | A transfer warrant includes context binding. |
@@ -32,8 +36,10 @@ These are logical boundaries, not an evidence engine. The module does not
 decide whether two observers are actually independent, whether evidence is
 relevant, whether a selector grant is authentic or whether an inference is
 sound. It does not verify a digest, signature, case key, gate, action or target.
+The three verifier separations are a deliberately demanding local rule, not a
+universal definition of independence; each is a supplied premise.
 It does not choose a numerical threshold or forbid a separately
 authorized nonquantitative precautionary rule. `CorroborationScopeCases.lean`
-gives fourteen concrete examples. Real use
+gives sixteen concrete examples. Real use
 should replace the Boolean-like premises with revision-bound records and a
 challengeable support relation.

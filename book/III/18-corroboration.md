@@ -79,6 +79,23 @@ giving each stage a different name. That can be a useful demonstration of
 message flow. It cannot carry an empirical claim of independence without an
 external fact that could reveal common control.
 
+The pinned Fidelis agent-stack demo supplies a direct negative control. One
+Python function emits the candidate, an `independent_verification` record and
+a `verification_result` in sequence. The verifier identifier and `confirmed`
+result are literals, and the same emitter signs every payload with the same
+demo trust root. The validator checks ordering, identifiers and payload
+signatures; it does not require a distinct operator, key, process or evidence
+path for the record named `independent_verification`. Its thirty-two package
+tests pass. That result supports the demonstrated record flow and its local
+invariants, not empirical verifier independence.
+
+This does not show that the architecture could never host an independent
+verifier. The source documents present the separation as a pattern and call
+the implementation a minimal proof. A production claim would need a fact the
+demo does not supply: distinct custody or execution, a separately controlled
+trust root, an independently produced artifact, and a failure path that the
+proposer cannot turn into confirmation by choosing a label.
+
 The strongest objection is important. Two unnamed reviewers may in fact be
 independent, and conservative classification should not imply that they are
 dependent. The honest state is `unknown`: no penalty for a common source that

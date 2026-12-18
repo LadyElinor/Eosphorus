@@ -331,6 +331,31 @@ exercise](cases/existing-file.md) and the [formal boundary](formal/CORROBORATION
 generalize only the warranted distinctions among payload integrity,
 proposition fit, context binding, approval fit and independent production.
 
+[FID-010](integration/notes/FID-010.md) closes the remaining forty-two paths in
+the pinned Fidelis snapshot and separately inspects twenty-one corresponding
+TrustworthyAgentStack paths at the standalone pin. Nineteen blobs match. The
+two differing documents only replace “SOPHRON-style” with the later
+“SOPHRON-CER-style” wording in the import.
+
+The imported package's thirty-two tests pass. In a disposable exact-pin replay,
+its own validator accepted all eleven demo records after every envelope
+`run_id` was changed without recomputing a signature. This is expected from
+the implementation: its digest and HMAC cover only `payload`. The same emitter
+writes `canonical_json_version`, which the closed event JSON Schema does not
+permit, while the Python ingester requires the field under its separate rule.
+These are contract and commitment boundaries, not a claim that payload
+integrity failed.
+
+All eight retained import receipts recompute correctly and name predecessor
+digests; none of those predecessors resolves inside the current receipt
+directory. The sync script replaces the one receipt file for each component,
+and the profile verifier validates the current object without traversing its
+history. The predecessors may survive elsewhere, so the finding is unresolved
+local custody, not nonexistence. [Chapter XII](book/III/12-receipt.md), the
+expanded [receipt model](formal/COMMITMENT.md), [Chapter
+XVIII](book/III/18-corroboration.md) and the expanded [corroboration
+model](formal/CORROBORATION_SCOPE.md) preserve only these bounded distinctions.
+
 ### CER-Telemetry · denominators, approvals and bounds
 
 [CER-001](integration/notes/CER-001.md) reads the 54 previously open paths at

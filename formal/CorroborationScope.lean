@@ -34,6 +34,39 @@ theorem independence_requires_external_witness
     externalWitness := by
   exact h.1
 
+/-- A declared role is only one input to this deliberately strong local
+independent-verifier gate. The model does not discover any separation. -/
+def IndependentVerifierWarrant
+    (roleDeclared distinctOperator distinctTrustRoot
+      independentEvidencePath : Prop) : Prop :=
+  roleDeclared ∧ distinctOperator ∧ distinctTrustRoot ∧
+    independentEvidencePath
+
+theorem verifier_role_alone_is_insufficient :
+    ¬ IndependentVerifierWarrant True False False False := by
+  simp [IndependentVerifierWarrant]
+
+theorem independent_verifier_requires_distinct_operator
+    {roleDeclared distinctOperator distinctTrustRoot
+      independentEvidencePath : Prop}
+    (h : IndependentVerifierWarrant roleDeclared distinctOperator
+      distinctTrustRoot independentEvidencePath) : distinctOperator := by
+  exact h.2.1
+
+theorem independent_verifier_requires_distinct_trust_root
+    {roleDeclared distinctOperator distinctTrustRoot
+      independentEvidencePath : Prop}
+    (h : IndependentVerifierWarrant roleDeclared distinctOperator
+      distinctTrustRoot independentEvidencePath) : distinctTrustRoot := by
+  exact h.2.2.1
+
+theorem independent_verifier_requires_independent_evidence_path
+    {roleDeclared distinctOperator distinctTrustRoot
+      independentEvidencePath : Prop}
+    (h : IndependentVerifierWarrant roleDeclared distinctOperator
+      distinctTrustRoot independentEvidencePath) : independentEvidencePath := by
+  exact h.2.2.2
+
 def ReceiptTransferWarrant
     (payloadBound propositionBound contextBound : Prop) : Prop :=
   payloadBound ∧ propositionBound ∧ contextBound
@@ -128,6 +161,10 @@ theorem scope_limit_blocks_pass :
 #print axioms independent_irrelevance_is_not_corroboration
 #print axioms no_overlap_alone_is_insufficient
 #print axioms independence_requires_external_witness
+#print axioms verifier_role_alone_is_insufficient
+#print axioms independent_verifier_requires_distinct_operator
+#print axioms independent_verifier_requires_distinct_trust_root
+#print axioms independent_verifier_requires_independent_evidence_path
 #print axioms payload_integrity_alone_is_insufficient
 #print axioms receipt_transfer_requires_proposition
 #print axioms receipt_transfer_requires_context

@@ -98,3 +98,24 @@ TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	tests/test_vita_m
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	.gitignore	read	notes/FID-009.md	same blob in Fidelis 57c94ff
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	README.md	read	notes/FID-009.md	changed in Fidelis 57c94ff; standalone version inspected
 TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	contracts/canonical_json_vectors_v0_1.json	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	contracts/cer_envelope_v0_1.schema.json	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	contracts/cer_event_schema_v0_1.json	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	docs/INDEPENDENT_VERIFIER_CER_SKETCH.md	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	docs/INDEPENDENT_VERIFIER_PATTERN_MEMO.md	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	docs/TASK_ROUTING_RUBRIC.md	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	docs/TRUSTWORTHYAGENTSTACK_VS_DEFENDING_CODE_REFERENCE_HARNESS.md	read	notes/FID-010.md	changed in Fidelis 57c94ff; standalone version inspected
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	docs/VITA_M1_1_SPEC.md	read	notes/FID-010.md	changed in Fidelis 57c94ff; standalone version inspected
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	examples/minimal_mcp_agent/cer_emitter.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	examples/minimal_mcp_agent/demo.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	examples/minimal_mcp_agent/hash_utils.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	examples/minimal_mcp_agent/mock_ethics_council.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	examples/minimal_mcp_agent/sophron_ingest.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	examples/minimal_mcp_agent/vita_m1_1.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	node_collector/cerEmitter.js	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	node_collector/demoCollector.js	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	node_collector/package.json	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	pyproject.toml	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	python_validator/sophron_validate.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	python_validator/test_bridge.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	scripts/route_task.py	read	notes/FID-010.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	scripts/run_demo_stack.sh	read	notes/FID-010.md	same blob in Fidelis 57c94ff
