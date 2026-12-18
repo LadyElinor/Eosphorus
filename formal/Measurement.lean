@@ -30,7 +30,7 @@ def invertedGoodScoreRisk (weight : Nat) : Observation → Option Nat
 /-- Stability is an observed comparison, not a default attached to one run. -/
 def repeatedAgreement {α : Type} [DecidableEq α] (first : α) : Option α → Option Bool
   | none => none
-  | some repeat => some (decide (repeat = first))
+  | some repeated => some (decide (repeated = first))
 
 /-- Non-neutral assessments require the supplied warrant bit. -/
 def Valid (report : Report) : Prop :=
@@ -112,8 +112,8 @@ theorem equal_repeat_observes_agreement {α : Type} [DecidableEq α]
   simp [repeatedAgreement]
 
 theorem unequal_repeat_observes_disagreement {α : Type} [DecidableEq α]
-    (first repeat : α) (different : repeat ≠ first) :
-    repeatedAgreement first (some repeat) = some false := by
+    (first repeated : α) (different : repeated ≠ first) :
+    repeatedAgreement first (some repeated) = some false := by
   simp [repeatedAgreement, different]
 
 #print axioms revision_preserves_measurement
