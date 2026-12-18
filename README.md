@@ -145,6 +145,12 @@ protocol, external registration, real-model execution and analysis separate.
 [The formal study boundary](formal/STUDY_REGISTRATION.md) shows why internal
 hashes and a complete dry-run ledger do not supply the missing acts.
 
+[The notice approved but not sent](cases/approved-but-not-done.md) separates a
+governed proposal and approval from the exact operation and observed effect at
+an execution boundary. [The formal execution boundary](formal/EXECUTION_BOUNDARY.md)
+also tests why process-local nonce state cannot warrant freshness across a
+restart and why persistence does not upgrade provenance.
+
 ## A rule for reading the work
 
 > A sentence travels faster after it loses its conditions.
@@ -165,7 +171,7 @@ python3 -m unittest discover -s tests -v
 bash formal/check.sh
 ```
 
-The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments, telemetry bounds and recovery horizons. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables; the remaining tests exercise structural counterexamples and bounded models. The [formal suite](formal/README.md) includes the four relational-care results; [run 223](https://github.com/LadyElinor/Eosphorus/actions/runs/50203830880) printed axiom reports for 262 distinct named declarations. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
+The [Python tests](tests/) cover source withdrawal, conflicting reports, time, privacy, report boundaries, competing promises, receipt commitments, telemetry bounds, recovery horizons and mediated-execution claims. Forty tests compare a finite search with direct enumeration across 2,304 small inquiry tables; the remaining tests exercise structural counterexamples and bounded models. The [formal suite](formal/README.md) includes the four relational-care results; [run 223](https://github.com/LadyElinor/Eosphorus/actions/runs/50203830880) printed axiom reports for 262 distinct named declarations before the later execution-boundary additions. [GitHub checks](https://github.com/LadyElinor/Eosphorus/actions/workflows/check.yml) run on pushes and pull requests. Neither program takes decisions about people.
 
 | Area | Proofs | Worked examples |
 | --- | --- | --- |
@@ -182,6 +188,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Distribution of delay | [Matched obligations](formal/Delay.lean) | [Costs and boundaries](formal/DelayCases.lean) |
 | Checked names | [Identification](formal/Names.lean) | [Swaps and splits](formal/NamesCases.lean) |
 | Witnesses | [Separate origins](formal/Witnesses.lean) | [Overlapping routes](formal/WitnessCases.lean) |
+| Governed execution | [Operation and freshness](formal/ExecutionBoundary.lean) | [Boundary cases](formal/ExecutionBoundaryCases.lean) |
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |

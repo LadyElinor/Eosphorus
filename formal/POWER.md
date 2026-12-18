@@ -1,8 +1,14 @@
 # The Anatomy of Power in Lean
 
-[Book III](../book/III/README.md) · [Power.lean](Power.lean) · [Depot.lean](Depot.lean) · [Earlier proofs](README.md)
+[Book III](../book/III/README.md) · [Power.lean](Power.lean) · [Depot.lean](Depot.lean) · [ExecutionBoundary.lean](ExecutionBoundary.lean) · [Earlier proofs](README.md)
 
 From the repository root run `bash formal/check.sh` with Lean 4.19.0. The script builds from source in dependency order and treats warnings as errors. It reports the axiom dependencies of each named theorem. The new modules contain seven principal results, four supporting results and 37 checked examples. All examples in this book use `by decide`.
+
+The later [execution-boundary module](EXECUTION_BOUNDARY.md) is deliberately
+separate from the original route and veto counts summarized in that sentence.
+It adds seven named logical boundaries and six examples concerning exact
+operation binding, witnessed effect, replay durability and persistence of
+provenance. It authenticates none of the supplied premises.
 
 ## The first opportunity
 
