@@ -132,8 +132,16 @@ Hummingbird disposable invalidation/transmission replay
 pending after invalidation: 1; BURNED events after two transmissions: 2
 ```
 
-The Eosphorus Python suite, inquiry replay, formal suite and hosted branch
-checks are recorded in the verification commit that follows this review note.
+On the integration branch, destination
+[run 271](https://github.com/LadyElinor/Eosphorus/actions/runs/50317782406)
+passed both hosted jobs at code commit
+`ca5607d684540476ae6f02776d649f97eb0bd4b1`. The examples job passed all
+192 Python tests and the inquiry replay. The formal job installed Lean 4.19.0,
+compiled the complete formal suite (including the four new results and eight
+boundary examples), and passed the repository's axiom and `sorry` checks. An
+earlier branch run exposed an import-order error and was not accepted; the
+cited code commit fixes it. The verification-receipt commit that records these
+results must itself pass both jobs before the branch may advance `main`.
 
 ## Unresolved questions
 
