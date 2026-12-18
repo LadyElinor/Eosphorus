@@ -261,6 +261,18 @@ The exact source pin's [Actions run 217](https://github.com/LadyElinor/unfinishe
 
 [CW-012](integration/notes/CW-012.md) closes the 286-path Unfinished Commonwealth snapshot. The inspected [package builder](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/scripts/package.py) verifies many named archive members before running the included [verification script](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/scripts/verify.py), but it does not check for `examples/continuity_review.py`; the included continuity test imports that absent module. This supports the source/artifact distinction added to [Chapter XII](book/III/12-receipt.md) and the [commitment model](formal/COMMITMENT.md). It does not establish that the defect is difficult to repair or that the source behavior failed.
 
+[ROVER-001](integration/notes/ROVER-001.md) reads 82 paths at pinned
+PerhapsThisBugWillDo `84904cbea653b98b85d3a012dc3806c62761c884`.
+The committed receipt's declared parameter, URDF and STEP digests disagree
+with the retained bytes, and its artifact checker does not recompute the
+declared artifact hashes. The STEP file named for AP242 declares AP214 in its
+header; the retained FCStd and URDF are seed scaffolds. This supports the
+identity distinction added to [Chapter XII](book/III/12-receipt.md) and the
+[artifact-binding boundary](formal/ARTIFACT_BINDING.md). It does not show that
+the scaffold is useless, that AP214 geometry is corrupt or that a freshly
+generated CI receipt is stale. Eight nondefault branches and later site and
+conversation work remain separate from the fixed pin.
+
 The inspected [store](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/commonwealth/store.py) describes its hash-linked replay as local consistency rather than authenticated history. The [runtime comparison](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/compare_runtime.py) generates and checks finite Python-to-Lean propositions; the [source audit](https://github.com/LadyElinor/unfinished-commonwealth/blob/d8dd2df34473b8ea82deda175aa82c27d708c990/formal/source_audit.py) resolves reviewer-curated declarations, headings and theorem types. The exposed summary matrices and their digests are derived project receipts with explicit zero-action and operator-rewrite limits, not independent field evidence.
 
 ### TrustedRuntime · independence and proposition fit

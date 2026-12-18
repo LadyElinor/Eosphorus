@@ -131,6 +131,10 @@ separate from an available payload, a retained record separate from admission
 under a supplied contract, and an empty failure list separate from a direct
 failure-path test.
 
+[Artifact identity](ARTIFACT_BINDING.md) keeps presence and non-emptiness
+separate from matching payload, format and source-revision observations. It
+also refuses to treat equal blank fields as bindings.
+
 [Study registration](STUDY_REGISTRATION.md) keeps a prepared protocol,
 external registration, an executed real-model matrix and a finalized analysis
 as separate supplied states. It counts retained non-completions in the ledger

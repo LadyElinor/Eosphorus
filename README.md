@@ -213,6 +213,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Parameter binding | [Applied values and report labels](formal/ParameterBinding.lean) | [Display-only changes and matched contrasts](formal/ParameterBindingCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |
+| Artifact identity | [Payload, format and revision bindings](formal/ArtifactBinding.lean) | [Stale, mislabeled and fully bound receipts](formal/ArtifactBindingCases.lean) |
 | Study registration | [Preparation, external registration, execution and analysis](formal/StudyRegistration.lean) | [Dry runs, retained failures and complete ledgers](formal/StudyRegistrationCases.lean) |
 | Validation warrant | [Conformance, evidence, independence and scope](formal/ValidationWarrant.lean) | [Internal, reviewed and out-of-scope evaluations](formal/ValidationWarrantCases.lean) |
 | Receipt commitments | [Decisive settings and reviewability](formal/Commitment.lean) | [Shallow digests and synthetic ledgers](formal/CommitmentCases.lean) |

@@ -106,6 +106,56 @@ counterexample ships a consumer while omitting what that consumer requires.
 Both checks take the dependency relation as an input. They cannot discover an
 undeclared dynamic import, authenticate a build, or repair the source project.
 
+## A filename is a promise, not a witness
+
+The pinned lunar-rover workshop contains a useful but incomplete handoff. Its
+committed export receipt names parameter, URDF and STEP digests, a source
+revision and a byte total. The retained artifacts are present and nonempty.
+Yet fresh digests at the pinned revision disagree with all three declared
+digests, the two exported files total 148,996 rather than 152,400 bytes, and
+the receipt names an older revision. The receipt checker reaches the changed
+parameter digest, but does not recompute either artifact digest, compare the
+declared revision with the checkout or reconcile the declared size.
+
+Format supplies a separate boundary. The export is named `ap242`, while its
+own STEP header declares AP214. The source carefully calls AP242 a
+tool-dependent target in one macro, but the design and handoff surfaces also
+describe an AP242 bundle. A filename and an intended target are not parser
+observations. The retained FreeCAD file is likewise a valuable seed scaffold:
+it contains five simple seed boxes and no spreadsheet expressions or
+PartDesign body. The URDF expressly remains a four-link placeholder. Correct
+identity would not promote either artifact into finished geometry.
+
+The strongest defense is important. The workflow regenerates a receipt before
+checking it, so a CI artifact can describe the current run even when the
+committed handoff is stale. That does not repair the committed receipt, and
+the current checker would still accept declared artifact digests without
+comparing them to the bytes. Preserve both facts.
+
+Require four independent bindings before using an artifact receipt as an
+identity warrant:
+
+| Binding | Minimum comparison |
+| --- | --- |
+| Payload | Declared digest against retained bytes |
+| Format | Declared format against a parser observation |
+| Revision | Declared source revision against the producing checkout |
+| Bundle | Declared members and sizes against the retained set |
+
+These checks still do not establish correct geometry, adequate tolerances,
+load capacity or safety. The source's red-team report properly leaves the
+physical model open. Its current summary should also be read with its later
+qualification: gravity now enters an explicit load boundary, but that repair
+does not close the load path or validate the model. A declared gate with free
+gain and preload knobs is evidence about that toy model, not a lunar safety
+certificate.
+
+The [labeled-crate exercise](../../cases/labeled-crate.md), [Python
+checks](../../artifact_binding.py) and [Lean
+boundary](../../formal/ARTIFACT_BINDING.md) make the identity distinction
+executable. They take the digest, format and revision observations as inputs;
+they do not parse or authenticate the source artifacts.
+
 The Fidelis SOPHRON import supplies a concrete form of that boundary. Its
 package normalization removed `pino-pretty` as apparently unexercised, but the
 retained logger still names that transport and the retained adapter requests
