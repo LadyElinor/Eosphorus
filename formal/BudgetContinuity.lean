@@ -1,10 +1,10 @@
+import Std
+
 /-!
 An authority budget has one supplied issue time and cumulative use.  These
 definitions do not authenticate the grant, choose a clock or implement a
 durable counter.
 -/
-import Std
-
 set_option autoImplicit false
 namespace Eosphorus.BudgetContinuity
 
