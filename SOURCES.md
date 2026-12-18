@@ -416,6 +416,26 @@ provenance. [Chapter XII](book/III/12-receipt.md) and the extended
 [research-promotion boundary](formal/RESEARCH_PROMOTION.md) generalize only that logical
 separation; they authenticate no study, receipt or claim about mind.
 
+[FID-006](integration/notes/FID-006.md) reads sixty consecutive embedded
+SOPHRON paths plus the logger and package manifest. Fifty-seven blobs are
+byte-identical to the reviewed standalone pin. The README now correctly calls
+the package a mixed validator/analysis prototype with scope ambiguity, while
+the implementation summary and migration/quickstart documents retain broader
+production-readiness language. The package manifest also removes
+`pino-pretty`, although the unchanged logger still names that transport and
+the unchanged CER adapter enables pretty logging.
+
+A disposable replay using the retained dependency installation passed 42 of
+43 Node tests; the adapter test failed because `pino-pretty` could not be
+resolved. The normalized alignment-evaluation receipt was stable across two
+runs. The Python aggregate runner passed five available gates and reported ten
+missing-fixture gates as advisory skips. The lint command found no ESLint
+configuration and exited before checking files. These mixed results support
+the passing paths and the exact dependency-closure objection; they do not
+justify a package-wide production or release claim. [Chapters XI and XII](book/III/README.md)
+apply the already formalized correction-propagation and dependency-closure
+boundaries. No duplicate theorem was added.
+
 ### CORTAC · exact software checks and an unexecuted study
 
 [CORTAC-001](integration/notes/CORTAC-001.md) reads positions 1–64 at CORTAC

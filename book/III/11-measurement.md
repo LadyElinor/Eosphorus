@@ -22,6 +22,16 @@ They do not make the system “decision-grade” or “production-ready.” The 
 
 The pinned source workflow does not settle these limits. Its checker job passed, but both Node jobs stopped during environment setup, before lint, JavaScript tests or the normalized determinism check ran. A green structural checker and a failed test workflow must remain two facts, not one favorable summary.
 
+The later Fidelis import makes a useful correction and exposes how corrections
+can stop too soon. Its README now calls the package a mixed validator/analysis
+prototype with scope ambiguity. The implementation summary still calls the
+same surface complete and production-ready, while the migration and quickstart
+guides retain present-tense production and five-minute-start language. Old
+documents may remain valuable records of an intended migration. If they still
+guide present use, however, the maturity qualification must travel to them or
+they must be marked historical. A correction published in one conspicuous file
+does not correct the decisions made from another.
+
 ## A benchmark is another report
 
 The GeometricReasoner comparison makes this boundary unusually visible. Its Challenger target was corrected after the cited notes failed to support a claimed four-manager poll. The Pentagon Papers protocol calls itself an exposed development case and claims neither an independent annotator nor unseen evaluation. The Nixon labels are selected anchors rather than an exhaustive corpus account. Its predicate-similarity experiment uses vocabulary held out inside one author's templates; the protected update failed its own validation rule, so the saved procedure retained cosine and proposed no historical equivalences.

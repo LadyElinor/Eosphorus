@@ -68,6 +68,22 @@ counterexample ships a consumer while omitting what that consumer requires.
 Both checks take the dependency relation as an input. They cannot discover an
 undeclared dynamic import, authenticate a build, or repair the source project.
 
+The Fidelis SOPHRON import supplies a concrete form of that boundary. Its
+package normalization removed `pino-pretty` as apparently unexercised, but the
+retained logger still names that transport and the retained adapter requests
+pretty logging. In a disposable replay, forty-two of forty-three Node tests
+passed; the adapter test failed at logger construction because the transport
+could not be resolved. The normalized alignment-evaluation replay was stable,
+and five available Python gates passed while ten missing-fixture gates were
+reported as advisory skips. Those successful results remain evidence for their
+own paths. They do not close the consumer's dependency graph.
+
+The same replay found no ESLint configuration, so an installed lint command
+failed before checking the files. “Dependency removed,” “test suite mostly
+green,” “deterministic example,” and “enforced lint gate” are four different
+claims. A release receipt must preserve the distinctions, including the exact
+failure, rather than averaging them into a maturity label.
+
 ## The manifest cannot carry the boxes
 
 A public package can contain a digest for an artifact that it does not contain.
