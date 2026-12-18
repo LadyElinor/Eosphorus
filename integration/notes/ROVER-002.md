@@ -141,8 +141,18 @@ Neither requirements file declares MuJoCo. Without `PYTHONPATH=.`, even the
 backend-independent metric-contract test cannot import the local `simulators`
 package. The collection boundary therefore remains environment-sensitive.
 
-Destination tests, proof compilation and hosted checks are recorded after the
-integration commit below; no source repository was modified.
+On the integration branch, all **230 Python tests** and the inquiry,
+corroboration-scope and telemetry-bound examples passed. `git diff --check`
+passed. Lean was unavailable in the local runner, so hosted compilation was
+mandatory. Implementation commit
+[`c172a4e`](https://github.com/LadyElinor/Eosphorus/commit/c172a4e238a26771be92950da00b2311850ace47)
+was exactly one commit and the expected eighteen changed files ahead of the
+matching starting SHA. Hosted [run
+303](https://github.com/LadyElinor/Eosphorus/actions/runs/50374810326) passed
+both `examples` and `formal`, including the new receipt-only and
+completion-only counterexamples. This checkpoint-record update is separately
+verified before the branch can fast-forward `main`. No source repository was
+modified.
 
 ## Strongest objections and limits
 
