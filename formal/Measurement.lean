@@ -27,6 +27,11 @@ def invertedGoodScoreRisk (weight : Nat) : Observation → Option Nat
   | .missing => none
   | .observed score => some (weight - min score weight)
 
+/-- Stability is an observed comparison, not a default attached to one run. -/
+def repeatedAgreement {α : Type} [DecidableEq α] (first : α) : Option α → Option Bool
+  | none => none
+  | some repeat => some (decide (repeat = first))
+
 /-- Non-neutral assessments require the supplied warrant bit. -/
 def Valid (report : Report) : Prop :=
   report.assessment ≠ .unknown → report.warrant = true
@@ -98,6 +103,19 @@ theorem full_good_score_has_zero_risk (weight : Nat) :
     invertedGoodScoreRisk weight (.observed weight) = some 0 := by
   simp [invertedGoodScoreRisk]
 
+theorem single_run_has_no_stability_observation {α : Type} [DecidableEq α]
+    (first : α) : repeatedAgreement first none = none := by
+  rfl
+
+theorem equal_repeat_observes_agreement {α : Type} [DecidableEq α]
+    (first : α) : repeatedAgreement first (some first) = some true := by
+  simp [repeatedAgreement]
+
+theorem unequal_repeat_observes_disagreement {α : Type} [DecidableEq α]
+    (first repeat : α) (different : repeat ≠ first) :
+    repeatedAgreement first (some repeat) = some false := by
+  simp [repeatedAgreement, different]
+
 #print axioms revision_preserves_measurement
 #print axioms same_measurement_does_not_fix_assessment
 #print axioms nonneutral_requires_warrant
@@ -107,5 +125,8 @@ theorem full_good_score_has_zero_risk (weight : Nat) :
 #print axioms observed_zero_is_not_missing
 #print axioms zero_good_score_has_full_risk
 #print axioms full_good_score_has_zero_risk
+#print axioms single_run_has_no_stability_observation
+#print axioms equal_repeat_observes_agreement
+#print axioms unequal_repeat_observes_disagreement
 
 end Eosphorus.Measurement

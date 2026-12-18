@@ -23,5 +23,8 @@ example : invertedGoodScoreRisk 20 .missing = none := by decide
 example : invertedGoodScoreRisk 20 (.observed 0) = some 20 := by decide
 example : invertedGoodScoreRisk 20 (.observed 20) = some 0 := by decide
 example : Observation.observed 0 ≠ .missing := by decide
+example : repeatedAgreement Assessment.allow none = none := by decide
+example : repeatedAgreement Assessment.allow (some .allow) = some true := by decide
+example : repeatedAgreement Assessment.allow (some .block) = some false := by decide
 
 end Eosphorus.MeasurementCases

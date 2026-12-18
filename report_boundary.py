@@ -7,6 +7,7 @@ checks does not validate a measurement, establish safety, or authorize action.
 from __future__ import annotations
 
 from collections.abc import Mapping
+from collections.abc import Sequence
 import math
 
 
@@ -110,3 +111,27 @@ def inverted_good_score_risk(
     ):
         raise ValueError("weight must be a finite nonnegative number")
     return (1.0 - score) * weight
+
+
+def observed_stability_rate(
+    observations: Mapping[str, Sequence[str]],
+) -> float | None:
+    """Measure agreement with each case's first observed disposition.
+
+    Every case needs at least one repeat to contribute a comparison.  If no
+    repeat was observed, the result is unknown rather than a perfect score.
+    This is a deterministic agreement calculation, not evidence of field
+    reliability, independence, safety, or invariance under changed inputs.
+    """
+    comparisons = 0
+    agreements = 0
+    for dispositions in observations.values():
+        if not isinstance(dispositions, Sequence) or isinstance(dispositions, (str, bytes)):
+            raise ValueError("each case must contain a sequence of dispositions")
+        if not dispositions:
+            raise ValueError("each case must contain at least one observation")
+        first = dispositions[0]
+        for repeat in dispositions[1:]:
+            comparisons += 1
+            agreements += repeat == first
+    return agreements / comparisons if comparisons else None

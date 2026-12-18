@@ -204,6 +204,28 @@ actually counts. Its [Lean model](../../formal/FAILURE_ACCOUNTING.md) proves
 only that a well-formed set of category totals need not make gate failure and
 instability the same category.
 
+## Stability requires another observation
+
+A program may produce one disposition for each case and still have no observed
+stability rate. Stability compares outcomes across repeated observations under
+a stated repetition rule. Assigning `1.0` after one run does not measure perfect
+agreement; it replaces a missing comparison with the most favorable value.
+
+At minimum, retain the case identity, every observed disposition, the inputs
+held fixed, the environment allowed to vary and the comparison rule. A case
+with one observation contributes no pair. If two observations disagree, report
+the disagreement. If they agree, the result is observed repeat agreement under
+those conditions—not field reliability, safety, independent replication or
+invariance under other inputs.
+
+This boundary matters when a grade requires stability. A grade may call for a
+stability result; it may not manufacture the result needed to earn itself. The
+executable report helper returns `None` when there are no repeats, and the
+[Lean measurement model](../../formal/MEASUREMENT.md) keeps one run distinct
+from equal and unequal repeats.
+
+> Repeating the label in a report is not repeating the trial.
+
 ## A proposed discipline
 
 For every consequential report, preserve four lines:

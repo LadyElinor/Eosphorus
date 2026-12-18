@@ -41,3 +41,60 @@ SOPHRON-CER	cee2249709eb77f591cb0738b16c8b8c606d88dd	lib/utils/logger.js	read	no
 SOPHRON-CER	cee2249709eb77f591cb0738b16c8b8c606d88dd	lib/utils/pii-detector.js	read	notes/SOPH-001.md	same blob at 1daf28f9dbc9abecc532a80bd411fa21e827443d
 SOPHRON-CER	cee2249709eb77f591cb0738b16c8b8c606d88dd	lib/validators/invariant-validator.js	read	notes/SOPH-001.md	same blob at 1daf28f9dbc9abecc532a80bd411fa21e827443d
 SOPHRON-CER	cee2249709eb77f591cb0738b16c8b8c606d88dd	scripts/sweep_tasktracker_layers.ps1	read	notes/SOPH-001.md	same blob at 1daf28f9dbc9abecc532a80bd411fa21e827443d
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	tests/test_translation_mapping.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	examples/ethics_unwrapped_benchmark_template.json	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	examples/eu_disinformation_code_review.json	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	examples/minimal_decision.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	examples/sample_pr_review.json	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	formation/README.md	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	formation/formation_draft.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/.gitignore	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/demo_runtime.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/ethics/__init__.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/ethics/care.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/ethics/kantian.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/ethics/stoic.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/examples/customer_log_processing.json	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/examples/customer_log_processing_missing_provenance.json	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/meaning/__init__.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/meaning/assay.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/__init__.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/dependency_graph.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/gating.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/hashing.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/loader.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/models.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/orchestrator.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/provenance.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/runtime/receipts.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/telemetry/__init__.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/telemetry/checks.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	prototype/telemetry/vector.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	pyproject.toml	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	review/fixture-fix.patch	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	review/outside-review-package-corrected.md	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	review/review_draft_fixtures_fixed.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/__init__.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/authority_store.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/benchmark.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/cli.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/config.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/examples.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/examples/__init__.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/examples_runtime.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/export.py	read	notes/FID-009.md	changed in Fidelis 57c94ff; standalone version inspected
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/l4_status.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/review.py	read	notes/FID-009.md	changed in Fidelis 57c94ff; standalone version inspected
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/shared/__init__.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/shared/credal.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/shared/enums.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/shared/lineage.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustedRuntime	b58677aa1a46ffcaac8c7c4d5c4cd59f557425b2	src/trusted_runtime/shared/receipts.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	examples/minimal_mcp_agent/validate_integrations.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	tests/test_adversarial_matrix.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	tests/test_minimal_stack.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	tests/test_route_task.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	tests/test_vita_m1_1.py	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	.gitignore	read	notes/FID-009.md	same blob in Fidelis 57c94ff
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	README.md	read	notes/FID-009.md	changed in Fidelis 57c94ff; standalone version inspected
+TrustworthyAgentStack	9ff00cbf01dae38cfcfcd4dac9b75d4c16602d48	contracts/canonical_json_vectors_v0_1.json	read	notes/FID-009.md	same blob in Fidelis 57c94ff

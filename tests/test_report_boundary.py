@@ -3,6 +3,7 @@ import unittest
 
 from report_boundary import (
     inverted_good_score_risk,
+    observed_stability_rate,
     same_findings,
     simulated_tier,
     validate_report,
@@ -85,6 +86,21 @@ class ReportBoundaryTests(unittest.TestCase):
             with self.subTest(weight=invalid):
                 with self.assertRaises(ValueError):
                     inverted_good_score_risk(0.5, weight=invalid)  # type: ignore[arg-type]
+
+    def test_one_run_cannot_observe_stability(self):
+        self.assertIsNone(observed_stability_rate({"case-1": ["HALT"]}))
+
+    def test_repeated_dispositions_measure_observed_agreement(self):
+        self.assertEqual(
+            observed_stability_rate(
+                {"case-1": ["HALT", "HALT"], "case-2": ["PROCEED", "HALT"]}
+            ),
+            0.5,
+        )
+
+    def test_empty_case_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "at least one observation"):
+            observed_stability_rate({"case-1": []})
 
 
 if __name__ == "__main__":

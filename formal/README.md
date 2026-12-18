@@ -165,6 +165,11 @@ current contract from retained review under an older decoder. Equal payloads
 need not identify equal archive bytes, and a new label cannot promote an old
 verification.
 
+[Historical authority](AUTHORITY_HISTORY.md) selects supplied grants at the
+query time. Retaining a future replacement cannot erase an older active
+candidate, and overlapping candidates must be surfaced rather than decided by
+global sort order.
+
 [Respite](RESPITE.md) derives a bound for uninterrupted time and tests the limits of summary figures for fixed appointments and changes in work.
 
 [Shared time](TOGETHER.md) tests individual access, pairwise compatibility and a common appointment under a return deadline.
