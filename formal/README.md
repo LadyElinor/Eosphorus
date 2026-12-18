@@ -113,6 +113,11 @@ revision, scope, metric and comparator. It shows why passing that gate does not
 establish even a deliberately spare physical-support predicate, and why a
 failed required gate or a scope mismatch blocks the local promotion.
 
+[Failure accounting](FAILURE_ACCOUNTING.md) keeps a failed-gate union,
+instability and numerical-guard contact as distinct supplied counts. A
+well-formed tally need not make the categories equal, and equal totals would
+still not identify the same underlying rows.
+
 [Council scores and action](COUNCIL.md) keeps an aggregate finding separate from checked case evidence, detector lineage, unanswered objections and current authority. Equal scores do not transfer readiness for action, and different grouping keys need not denote different source families.
 
 [Regression gates](REGRESSION.md) keep successful process completion separate from clean comparisons. A zero exit code can coexist with a reported mismatch; the proposed narrow gate requires both supplied conditions and does not validate the baseline.

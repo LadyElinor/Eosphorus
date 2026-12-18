@@ -79,6 +79,27 @@ tables. The archived phase-two runner is quarantined at the GRQM pin because a
 dependency is absent from the reduced public source surface; the historical
 Bohmian output was inspected but not freshly regenerated.
 
+[PHYS-002](integration/notes/PHYS-002.md) completes the pinned GRQM snapshot
+and inspects all 28 paths in pinned
+[Conformal-Weyl-Gravity](https://github.com/LadyElinor/Conformal-Weyl-Gravity/tree/99b3f77fcd70f56ec9a42677b5d3b6abd4529e24).
+In GRQM's canonical shoulder table, 1,250 of 1,500 rows fail at least one
+recorded gate, while 439 are marked unstable and 996 finish at the numerical
+floor. The summary's name “unstable rate” for the 1,250-row union is therefore
+corrected to *failed-gate rate*. The two retained shoulder bundles are
+byte-identical except for one timestamp and do not provide independent
+replication. The small golden-run artifact also fails its own recorded Q1
+assumption-sensitivity and Q2 replication thresholds; later qualified statuses
+cite historical artifacts that the reduced public tree says it does not ship.
+
+The conformal-gravity code reproduces its exact symbolic checks and negative
+controls at the pin. Eosphorus adopts the methodological distinction between
+an exact identity, a diagnostic, a conditional physical inference and an
+empirical claim. It does not adopt a preferred conformal frame, a galaxy-fit
+claim or a coupled gravity-matter result. The ansatz-preserving map, fixed-
+background scalar equation, finite exact-point samples and curvature estimate
+retain their stated premises and cannot adjudicate the microscopic mass-
+generation dispute.
+
 ## What Book I adds
 
 Book I joins a philosophical argument for reciprocal justification, a distinction among three kinds of relationship, eight proposed articles, sixteen sayings, a historical inquiry, a finite scheduling experiment and a set of formal statements. Its central challenge is the change from a separate promise to each resident to a common plan for everyone. No claim of priority is made for the mathematics.

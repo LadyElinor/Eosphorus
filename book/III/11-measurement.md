@@ -92,6 +92,51 @@ internal promotion is scoped and weaker than a deliberately spare physical-
 support predicate. Even that stronger predicate contains supplied Booleans; it
 is not a machine-checked scientific standard.
 
+## A failed gate is not a diagnosis
+
+The later GRQM shoulder bundle makes a narrower correction possible. Its
+1,500-row table marks 439 rows unstable, 1,249 as failing refinement and 242
+as failing a correction-ratio gate. The union contains 1,250 rows. Yet the
+summary calls 1,250 divided by 1,500 an *unstable rate*. That number is the
+rate of failing at least one recorded gate, not the rate in the table's
+`stable` field.
+
+The distinction does not rescue the run. Indeed, 996 Bohmian rows finish at
+the imposed `a_floor`, all twenty-five cross-lane null comparisons fail, and
+the two timestamped bundles are byte-identical except for the timestamp in
+one summary file. A duplicate execution can be a useful determinism check. It
+is not an independent replication, and a trajectory stopped by a guard is not
+evidence of physical concentration.
+
+The small golden-run artifact supplies another check on status language. Under
+its own declared thresholds, its Q1 assumption-sensitivity value is about
+`0.866`, above the `0.5` maximum, and its Q2 replication-relative-difference
+is about `0.99999`, also above `0.5`. The later claim matrix cites richer
+historical bundles for its qualified promotions and candidly says that many
+are absent from the reduced public tree. A current label that points to
+missing evidence is a locator, not a locally reproducible proof.
+
+Conformal-Weyl-Gravity shows the complementary boundary. Its exact-pin code
+reproduces an exact symbolic result: within the polynomial family
+`B(r) = w + u/r + v*r + s*r^2`, Bach-flatness is governed by
+`3*u*v = w^2 - 1`, and the exact Mannheim–Kazanas parametrization satisfies
+that condition. The common truncation does not, although its residual is
+proportional to a numerically tiny `beta*gamma` for the stated fiducial
+parameters. Exact invalidity and practical materiality are separate questions.
+
+The frame and observable probes retain the harder objections. They establish
+diagnostic frame-dependence under an ansatz-preserving map and a conditional
+scalar-field result on a fixed background. They do not establish a coupled
+metric-plus-matter solution, uniqueness of the scalar profile, a
+source-independent coupling, the correct microscopic mass prescription or a
+fit to observed rotation curves. The rigid-mass calculation shows negligible
+curvature sensitivity; it does not select the frame in which mass is rigid.
+
+[The red-light exercise](../../cases/red-light.md) asks what a red count
+actually counts. Its [Lean model](../../formal/FAILURE_ACCOUNTING.md) proves
+only that a well-formed set of category totals need not make gate failure and
+instability the same category.
+
 ## A proposed discipline
 
 For every consequential report, preserve four lines:
@@ -104,6 +149,10 @@ For every consequential report, preserve four lines:
 For a research promotion, add a fifth line: **Boundary:** the revision, tested
 scope, metric, comparator, failed gates, model-validity conditions and the next
 evidence that could widen or close the claim.
+
+When reporting failures, add a sixth line: **Category:** the exact predicate,
+its denominator, overlapping predicates, guard hits and whether the number is
+a union, intersection or disjoint count.
 
 Changing line two need not alter line one. Equal measurements need not warrant equal assessments. A structurally valid report can still be substantively wrong. Conversely, a missing final verdict must not erase a valid observation.
 

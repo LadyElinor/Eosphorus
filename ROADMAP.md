@@ -10,13 +10,13 @@ Run from the repository root with Python 3.11 or later.
 
 ```sh
 python3 integration/progress.py
-python3 integration/progress.py --repo GRQM --batch 39
-python3 integration/progress.py --repo Conformal-Weyl-Gravity --batch 28
+python3 integration/progress.py --repo CTMU-F --batch 7
+python3 integration/progress.py --repo ERBA --batch 57
 ```
 
 The [inventory](integration/inventory.json) fixes **31 public source repositories and 3,042 tracked file paths** at the default branch revisions available during discovery. Eosphorus is the destination. The inventory excludes private repositories and conversations. A path is a unit of work, with no implication about its length or importance. The starting count of zero reads measures this new systematic pass. [Sources and limits](SOURCES.md) preserves the earlier selective work.
 
-**Next · PHYS-002.** [PHYS-001](integration/notes/PHYS-001.md) reads all nine Bohmian paths and GRQM positions 1–55, preserves failed nulls and negative probes, and separates an internal toy-envelope promotion from physical support. At the same [GRQM `fd98bb9`](https://github.com/LadyElinor/GRQM/tree/fd98bb92c624ad86d2ef0e28ce869c7c2000c35c), read positions 56–94, from `archive/session-notes/2026-03/GR_QM_SYMBOLIC_VALIDATION_NOTE_2026-03-05.md` through `tests/bohmian_probe/test_symbolic_core.py`. Then read all 28 paths in [Conformal-Weyl-Gravity `99b3f77`](https://github.com/LadyElinor/Conformal-Weyl-Gravity/tree/99b3f77fcd70f56ec9a42677b5d3b6abd4529e24), from `README.md` through `tests/test_sampling_semantics.py`. Compare current claim matrices and canonical artifacts with shipped implementations, tests and receipts. Preserve sampling limits, failed probes and dimensional caveats; do not transfer a rigid-frame, Bach-tensor or observable proxy result beyond its declared model and sampling regime.
+**Next · METH-001.** [PHYS-002](integration/notes/PHYS-002.md) closes GRQM and Conformal-Weyl-Gravity, corrects a failed-gate union mislabelled as instability, and separates an exact symbolic identity from its diagnostic, conditional-physics and empirical boundaries. Read all seven paths in [CTMU-F `a049498`](https://github.com/LadyElinor/CTMU-F/tree/a049498c83b0cfe85adb91d19e4c302b5eb03202), from `README.md` through `sources.json`. Then read ERBA's first 57 open paths at [`7a9cd96`](https://github.com/LadyElinor/ERBA/tree/7a9cd9694c67e83fa5c084a1b4bb0a5c8c31d506): positions 1–3, 5–31 and 33–59, from `README.md` through `paper/ERBA_Empirical_Companion_Paper.docx`; positions 4 and 32 remain credited to MAP-001. Compare theory-facing computation with ERBA's benchmark, authority, fault, receipt and release surfaces. Preserve failures, skips, broken schemas, generated data, document-version limits and the difference between a specification, an executed observation and evidence for a wider claim.
 
 ## Accelerated review
 
