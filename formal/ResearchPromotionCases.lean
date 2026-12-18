@@ -23,9 +23,13 @@ example : PhysicalSupport observedRepeat 7 300 1 2 := by decide
 example : InternalPromotion observedRepeat 7 300 1 2 := by
   exact physical_support_requires_internal (by decide)
 example : observedRepeat.empiricalObservation = true := by
-  exact physical_support_requires_empirical_observation (by decide)
+  exact physical_support_requires_empirical_observation
+    (receipt := observedRepeat) (revision := 7) (scope := 300)
+    (metric := 1) (comparator := 2) (by decide)
 example : observedRepeat.independentReplication = true := by
-  exact physical_support_requires_independent_replication (by decide)
+  exact physical_support_requires_independent_replication
+    (receipt := observedRepeat) (revision := 7) (scope := 300)
+    (metric := 1) (comparator := 2) (by decide)
 example : ∃ receipt : ProbeReceipt,
     InternalPromotion receipt 7 300 1 2 ∧
     receipt.modelValidInScope = false := by
