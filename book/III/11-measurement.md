@@ -40,6 +40,42 @@ This does not make the benchmark policy wrong. It means that “perfect” here 
 
 The denominator belongs to the claim too. In the Nixon transfer report, 29 of 40 selected anchors are exact in the full packet. Removing all judicial accounts leaves eight exact anchors among ten selected anchors. Eight out of ten is not an improvement over twenty-nine out of forty: the questions changed. The prospective test also missed five of nine required links, three of nine witness sets, both explicit condition links and one of two deadlines. A reduced packet can reveal dependence, but its smaller denominator cannot repair what disappeared with it.
 
+## A hidden judge still needs a public criterion
+
+Keeping an answer key hidden can be good experimental discipline. It limits
+memorization and prevents a proposer from copying a repair out of the
+evaluator. Hiddenness is not the same as license to introduce the rule after
+the answer arrives.
+
+The frozen ERBA task pack makes the distinction concrete. Its twenty
+requirements files contain 93 public constraint entries. They publish an
+identifier, path and operator, but intentionally omit every target value. The
+hidden oracle supplies those values. In several tasks the ordinary-language
+goal also omits the exact target. “Limit ingest concurrency,” for example,
+does not distinguish 40 from the fixture's 50 when both are under the visible
+worker bound. “Fit the allocatable pool” does not distinguish `39/36/15` from
+`40/35/15` when both total 90 and preserve the reserve. The hidden oracle
+rejects the alternatives because they do not match its exact values.
+
+That is a valid test of fixture recovery if it is reported as fixture
+recovery. It is not, without another public premise, a test of whether a
+proposal satisfies the stated goal. A hidden evaluator may implement a public
+law. It cannot supply the missing law merely by scoring. A prior commitment,
+trusted audit or public property test can bind the evaluator without exposing
+the test cases themselves.
+
+This limit does not undo the pack's useful controls. All twenty canonical
+repairs pass the frozen semantic oracle; none touches a protected path; every
+baseline digest matches; and removing any one canonical edit makes that repair
+fail. Those facts validate the scripted instrument. They do not establish
+that an unfamiliar model could derive each exact target from its visible
+context.
+
+[The hidden-mark exercise](../../cases/hidden-mark.md) gives the two pool
+allocations to a reviewer. The [Lean model](../../formal/PUBLIC_CRITERION.md)
+proves only that one publicly indistinguishable pair with opposite scores
+blocks public determinacy. It does not decide which target should govern.
+
 [The dial exercise](../../cases/verdict-gap.md#the-second-answer-key) separates agreement from truth and occurrence totals from coverage. The [Lean counterexamples](../../formal/REVIEW.md) prove only those boundaries.
 
 ## A promotion can be local and honest

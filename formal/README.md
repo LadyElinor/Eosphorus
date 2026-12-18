@@ -108,6 +108,8 @@ For a stronger challenge, find a result that remains true and a defensible inter
 
 [Measurement and assessment](MEASUREMENT.md) keeps an observed value separate from a neutral, permissive or blocking interpretation. Matching measurements do not transfer a warrant.
 
+[Public criteria and hidden scores](PUBLIC_CRITERION.md) tests whether publicly indistinguishable candidates can receive opposite hidden outcomes. It does not require publication of test cases; it requires the claimed public criterion to determine the score.
+
 [Research promotion](RESEARCH_PROMOTION.md) binds an internal gate to its
 revision, scope, metric and comparator. It shows why passing that gate does not
 establish even a deliberately spare physical-support predicate, and why a

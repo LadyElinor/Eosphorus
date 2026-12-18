@@ -115,6 +115,8 @@ Our work includes learning where our own inquiry should end.
 
 [The dial and the placard](cases/verdict-gap.md) holds a measurement fixed while the assessment changes. [The formal boundary](formal/MEASUREMENT.md) keeps an observation from silently inheriting a verdict or warrant.
 
+[The ruler with the hidden mark](cases/hidden-mark.md) gives two allocations the same public facts and opposite fixture scores. [The formal boundary](formal/PUBLIC_CRITERION.md) shows why evaluator secrecy cannot replace a public criterion that determines what counts as success.
+
 [The three cards with the same number](cases/council-score.md) holds an ethical aggregate fixed while evidence status, an unanswered objection and authority change. [The council boundary](formal/COUNCIL.md) shows why the score alone cannot supply readiness for action.
 
 [The receipt for the missing log](cases/missing-log.md) separates a named artifact, an adequate commitment and evidence from the population named in a conclusion. [The formal boundary](formal/COMMITMENT.md) shows why a shallow receipt and any number of simulation rows cannot silently supply those missing premises.
@@ -183,6 +185,7 @@ The [Python tests](tests/) cover source withdrawal, conflicting reports, time, p
 | Objections at intake | [Record criterion](formal/Intake.lean) | [Limits and holds](formal/IntakeCases.lean) |
 | Question fit | [Basis and value](formal/QuestionFit.lean) | [Coincident answers](formal/QuestionFitCases.lean) |
 | Measurement and assessment | [Separate fields](formal/Measurement.lean) | [Warranted and unwarranted verdicts](formal/MeasurementCases.lean) |
+| Public criteria and hidden scores | [Public determinacy](formal/PublicCriterion.lean) | [Two allocations under one visible rule](formal/PublicCriterionCases.lean) |
 | Research promotion | [Scoped internal and physical-support predicates](formal/ResearchPromotion.lean) | [Failed gates, scope changes and local promotion](formal/ResearchPromotionCases.lean) |
 | Failure accounting | [Distinct supplied category counts](formal/FailureAccounting.lean) | [The pinned tally and category counterexample](formal/FailureAccountingCases.lean) |
 | Artifact admission | [Availability, record admission and vacuous exception checks](formal/ArtifactAdmission.lean) | [Missing payloads and direct failure samples](formal/ArtifactAdmissionCases.lean) |
