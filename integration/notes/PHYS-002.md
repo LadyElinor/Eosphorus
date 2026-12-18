@@ -222,8 +222,12 @@ python -m pytest -q -m slow
 Actions run exists for Conformal-Weyl-Gravity. GRQM's exact-pin Actions run 18
 remains successful, with the log-retention limit recorded in PHYS-001.
 
-Eosphorus tests and the pinned hosted Lean check are recorded after the branch
-candidate is built; local Lean is unavailable.
+In Eosphorus, all 126 Python tests passed, `inquiry.py` completed, and
+`failure_accounting.py` printed the three expected distinct rates. Lean was
+unavailable locally. Hosted [run
+219](https://github.com/LadyElinor/Eosphorus/actions/runs/50195599020) then
+passed both the examples job and the complete pinned Lean 4.19 job, including
+warning-as-error compilation and axiom reports for all 257 named declarations.
 
 ## Separate accounting
 
