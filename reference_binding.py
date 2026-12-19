@@ -39,3 +39,26 @@ def bound_digest(record: Record, sources: Iterable[tuple[str, str]]) -> str:
     if any(key not in index for key in record.sources):
         raise ValueError("unresolved reference")
     return _digest([record_digest(record), [(key, index[key]) for key in record.sources]])
+
+
+def status_index(rows: Iterable[tuple[str, str]]) -> dict[str, str]:
+    """Return explicit statuses by unique identity in one supplied register.
+
+    This is neither a historical transition rule nor proof the register is
+    authoritative or complete. A missing key remains unknown; no status is
+    assigned from row position. Reject duplicates, even agreeing ones.
+    """
+    index: dict[str, str] = {}
+    for key, status in rows:
+        if not isinstance(key, str) or not key.strip() or key in index:
+            raise ValueError("blank or duplicate subject identity")
+        if status not in ("listed", "removed", "context"):
+            raise ValueError("unrecognized status")
+        index[key] = status
+    return index
+
+
+def listed_ids(rows: Iterable[tuple[str, str]]) -> frozenset[str]:
+    """The explicitly listed subjects, not an exhaustive list of all subjects."""
+    return frozenset(key for key, status in status_index(rows).items()
+                     if status == "listed")

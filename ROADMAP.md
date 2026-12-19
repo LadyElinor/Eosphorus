@@ -111,7 +111,11 @@ source registers (548/849 cumulative) and completes one changed
 reflection version (22/24). It binds extract coverage to original
 page coordinates and distinguishes personal forgiveness from release
 of another person's claim.
-**Next · EDITION-026:**
+[EDITION-026](integration/notes/EDITION-026.md) adds five fixed
+site-source reads (553/849 cumulative), advances the unfinished
+reading windows, and distinguishes a subject's recorded status
+from its position in an ordered extract.
+**Next · EDITION-027:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

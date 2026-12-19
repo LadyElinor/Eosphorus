@@ -587,3 +587,30 @@ See [the later ledger](../../cases/two-phase-receipt.md) and the
 [phase-receipt boundary](../../formal/PHASE_RECEIPTS.md). Neither a seal
 nor this finite check establishes that a commitment was independently dated,
 that a withheld original matches, or that the grader understood it.
+
+
+## The first five rows
+
+Imagine a licensing register with two kinds of decision: an office can
+be listed or explicitly removed. The register also includes background
+entries for other offices. A clerk writes a little program to copy the
+first five names into a list of approved offices. On the first day the
+five listed entries happen to come first. The next day's editor sorts
+the same rows by name, changing neither decision nor status. Now the
+program can admit a removed office and overlook an approved one.
+
+Bind each assertion to the exact subject, status, register version and
+applicable rule. Ask whether reordering the same entries changes the
+answer. A missing entry is not necessarily a removal; a record of
+removal is not a finding about every related office. A status in an
+authentic list can still leave its legal or practical significance
+unsettled.
+
+The strongest objection is that some lists genuinely encode rank,
+priority or sequence, and a warranted cutoff can make position itself
+material. Preserve the order and its independently defended meaning
+in that case. Our [finite control](../../formal/REFERENCE_BINDING.md#status-does-not-follow-row-order)
+addresses lists whose statuses are explicit properties of their rows.
+It does not establish the correctness of a real license or register.
+
+> An editor's change of arrangement should not become an officer's new authority.

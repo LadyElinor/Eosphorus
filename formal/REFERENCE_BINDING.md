@@ -27,3 +27,22 @@ materiality tolerance, authority, delivery, or when a provisional
 protection may be lifted.
 
 [Exercise](../cases/two-ledgers.md) · [Book III receipt](../book/III/12-receipt.md) · [Settlement](../book/III/25-settlement.md)
+
+
+## Status does not follow row order
+
+The additional Lean results cover the predicate that a specified subject
+and status occur in a supplied list. An adjacent swap preserves that
+predicate, even for duplicate entries; a first-row selector need not
+survive the same swap. An explicit removal and an absent entry give the
+same negative listed predicate but different removal predicates.
+
+The Python index demands unique nonblank exact identifiers and a status
+from the explicit vocabulary. It rejects duplicate rows, even if their
+statuses agree, and never assigns status by rank. A missing index key is
+not an explicit removal. These models do not verify authority, completeness,
+identity resolution, historical status transitions, or applicability of
+the register to a particular action. Lean does not prove Python refinement.
+Where order is an actual substantive criterion (e.g. a separately warranted
+rank cutoff), bind that ordering rule and version, and test ties and
+revisions rather than imposing order invariance.
