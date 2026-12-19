@@ -10,7 +10,7 @@ for name in Eosphorus Continuity AuthorityHistory AuthorityHistoryCases Statutor
   lean -DwarningAsError=true -o "$build/$name.olean" "$name.lean" | tee "$build/$name.log"
   if grep -w sorryAx "$build/$name.log"; then exit 1; fi
 done
-for name in FrontierWarrant FrontierMediator OutcomeIntegrity ScoreBoundary ScoreBoundaryCases SettlementReporting SettlementReportingCases AnnotationBinding AnnotationBindingCases ReplayScope ReferenceBinding LedgerReconciliation AffiliationProjection PassageAccounting InquiryCoverage RequestOrigin; do
+for name in FrontierWarrant FrontierMediator OutcomeIntegrity ScoreBoundary ScoreBoundaryCases SettlementReporting SettlementReportingCases AnnotationBinding AnnotationBindingCases ReplayScope ReferenceBinding LedgerReconciliation AffiliationProjection PassageAccounting InquiryCoverage RequestOrigin EvidenceAlternatives; do
   lean -DwarningAsError=true -o "$build/$name.olean" "$name.lean" | tee "$build/$name.log"
   if grep -w sorryAx "$build/$name.log"; then exit 1; fi
 done

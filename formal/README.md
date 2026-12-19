@@ -241,3 +241,5 @@ completion and refund guards.
 [Inquiry coverage](INQUIRY_COVERAGE.md) distinguishes an assignment label and an empty return from a bounded negative finding, with a countermodel for identical partial observations.
 
 [Request origin](REQUEST_ORIGIN.md) separates an authentic endpoint from an independently warranted initiation claim.
+
+[Evidence alternatives](EVIDENCE_ALTERNATIVES.md) separates designated retrieval hits from supplied complete evidence routes.

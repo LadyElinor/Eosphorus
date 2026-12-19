@@ -43,7 +43,10 @@ or assignment label as a bounded absence finding.
 [EDITION-008](integration/notes/EDITION-008.md) adds 52 site-source
 reads (288/849 cumulative) and distinguishes a signed request from
 evidence of its independently initiated origin.
-**Next · EDITION-009:**
+[EDITION-009](integration/notes/EDITION-009.md) adds 50 site-source
+reads (338/849 cumulative) and distinguishes designated passage hits
+from supplied alternative evidence routes.
+**Next · EDITION-010:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

@@ -139,3 +139,24 @@ understanding; independent scoring and unfamiliar cases remain useful.
 [Try the partition exercise](../../cases/passage-partition.md).
 [The finite model](../../formal/PASSAGE_ACCOUNTING.md) proves the
 ranking reversal without asserting any real system's performance.
+
+## A missed target and a missing answer
+
+A reader may find the passage the editor designated and still miss
+its limitation. Another may miss that passage and find a different
+complete route to the narrow answer. The two achievements need
+separate receipts.
+
+Try [the other route](../../cases/the-other-route.md). Preserve the
+fixed retrieval score, the evidence actually inspected, the
+predeclared sufficient routes and the independently judged answer.
+Require every component of a conjunctive route. Do not count
+alternative routes as new independent witnesses. A fixed target
+gives a stable and economical comparison; broadening it after
+seeing the results risks rewarding hindsight. Retain the original
+score and separately label any blinded adjudication of unexpected
+evidence. The [finite model](../../formal/EVIDENCE_ALTERNATIVES.md)
+accounts for supplied routes; it cannot decide their adequacy.
+
+*A missed passage is not always a missed truth; a found passage
+is not yet an understood one.*

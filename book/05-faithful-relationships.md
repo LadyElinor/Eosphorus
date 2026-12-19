@@ -59,6 +59,27 @@ make eligibility depend upon supplying measurable improvement in
 another person's life. This leaves room for a life beyond the things
 that would fit into a service report.
 
+## Passing on a gift without its injury
+
+A teacher once made room for a pupil whose questions nobody else took
+seriously. The same teacher sometimes made a beginner afraid to make a
+mistake. Years later, the pupil has a class of her own. She can remember
+the first gift faithfully without repeating the second practice.
+
+Gratitude need not require a favorable verdict upon the whole person.
+Nor does an honest criticism require us to deny what was given.
+Distinguish the particular good received, the particular injury, the
+evidence for each, and the freedom the next person should have. We owe
+our successors neither an idealized portrait nor an inherited quarrel.
+We can give them what helped us and change what we have reason to change.
+
+The opposite danger is retrospective unfairness: a new teacher can
+mistake an unfamiliar discipline for cruelty, or attribute to an
+individual a restriction that the institution imposed. Hear the
+competing account without demanding that the pupil suppress her
+experience. A decision about our own future practice need not await a
+final verdict on every disputed fact of the past.
+
 ## The strongest objection
 
 Promises matter precisely because they persist through difficulty. If the language of gifts is used to excuse a worker, guardian or contractor simply abandoning a freely assumed duty, it harms those relying upon it. The response is to record the actual grounds, term, release and replacement conditions of the undertaking, and independently owed needs. The refusal of a proposed new contribution is separate from the question of what remains owed from an old one. Conversely, recording a person's presence, receipt or family status cannot be a license to demand their next contribution. Gratitude may be a virtue; it does not always create an enforceable debt.
