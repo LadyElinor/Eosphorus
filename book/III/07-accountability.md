@@ -39,7 +39,10 @@ the decisive qualification arrived.
 
 Set out which decisions required notice, which recipients could
 lawfully receive it for each decision, the exact version and
-the time left to use it. Check the matches. A proper joint intake
+the time left to use it. Check the matches. A shared date or
+clock tick does not show which event came first; a disputed receipt
+leaves prior opportunity conditional. A deadline must reflect time
+actually needed to respond. A proper joint intake
 arrangement or accepted delegate may satisfy several duties; it
 need not require a message to every official. Minimize disclosure
 and preserve routes to remedy. Do not turn lack of a receipt into

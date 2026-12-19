@@ -19,19 +19,27 @@ structure Receipt where
   verified : Bool
   deriving DecidableEq, Repr
 
-def matches (q : Requirement) (r : Receipt) : Bool :=
+def receiptMatches (q : Requirement) (r : Receipt) : Bool :=
   decide (q.packet = r.packet ∧ r.recipient ∈ q.recipients ∧
     q.opened ≤ r.arrived ∧ r.arrived ≤ q.deadline ∧ r.verified = true)
 
 def covered (requirements : List Requirement) (mail : List Receipt) : Bool :=
-  requirements.all fun q => mail.any (matches q)
+  requirements.all fun q => mail.any (receiptMatches q)
 
 /-- A matched record supports exactly the supplied packet, recipient and window. -/
 theorem matched_scope (q : Requirement) (r : Receipt)
-    (h : matches q r = true) :
+    (h : receiptMatches q r = true) :
     q.packet = r.packet ∧ r.recipient ∈ q.recipients ∧
     q.opened ≤ r.arrived ∧ r.arrived ≤ q.deadline ∧ r.verified = true := by
   exact of_decide_eq_true h
+
+/-- If the supplied last actionable instant is strictly earlier than the
+    decision, a matching receipt is strictly earlier as well. An equal
+    timestamp cannot establish the order of events within that tick. -/
+theorem matched_strictly_before (q : Requirement) (r : Receipt) (decision : Nat)
+    (h : receiptMatches q r = true) (earlier : q.deadline < decision) :
+    r.arrived < decision :=
+  Nat.lt_of_le_of_lt (matched_scope q r h).2.2.2.1 earlier
 
 /-- For fixed requirements, adding verified records never removes coverage.
     A change to the duty or to validation of an existing record is not an append. -/
@@ -75,6 +83,7 @@ theorem late_or_wrong_packet :
     covered duties [⟨1,10,2,true⟩,⟨2,20,2,true⟩] = false := by decide
 
 #print axioms matched_scope
+#print axioms matched_strictly_before
 #print axioms append_preserves_coverage
 #print axioms same_summary_different_coverage
 #print axioms no_summary_classifier

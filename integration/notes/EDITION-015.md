@@ -26,6 +26,8 @@ authentication of their historical assertions.
 Another 580 lines of Commonplace site source and 700 manuscript lines
 were read from the previous exact locators, together with further
 bounded windows of both spectral inputs and the preserved archive.
+A targeted conversation search returned excerpts on notice disputes
+and same-tick ordering, not complete original turns or threads.
 No partial path or manuscript, whole original conversation, new
 linked path-version or live publication is counted as complete.
 Exact locators, blob identifiers and unresolved questions remain in
@@ -38,12 +40,14 @@ and an [invented case](../../cases/two-desks.md) apply the distinction
 between two checked deliveries and timely receipt by the designated
 recipients for each specified duty. Two record histories with identical
 packet/time/check summaries differ in their required-duty coverage.
-[Six Lean results](../../formal/NOTICE_COVERAGE.md) state matched
-scope, append preservation under fixed requirements, the countermodel
+[Seven Lean results](../../formal/NOTICE_COVERAGE.md) state matched
+scope, strict precedence, append preservation under fixed requirements, the countermodel
 and the consequent failure of any classifier using only that projection,
-plus valid alternate and wrong/late packet cases. Six Python tests
+plus valid alternate and wrong/late packet cases. Seven Python tests
 cover exact packet, eligible recipient, window and verification,
-including 324 append contrasts.
+including 324 append contrasts and equal-tick ambiguity. Disputed
+receipts are not established delivery; the last actionable receipt
+deadline is not the decision timestamp.
 
 Strongest objection: actual rules can permit an authorized common
 intake desk, valid alternative, or imputed legal notice. Model the
@@ -56,7 +60,7 @@ No historical or legal claim promoted; no proof of Python refinement.
 
 ## Checks and next
 
-381 Python tests passed locally; original progress report, inquiry,
+382 Python tests passed locally; original progress report, inquiry,
 corroboration, telemetry and mutation checks passed. Lean unavailable
 locally; exact candidate must pass hosted examples and formal jobs,
 with changed-file comparison and starting-SHA lease before main.

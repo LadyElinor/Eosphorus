@@ -1,7 +1,7 @@
 import unittest
 from itertools import product
 
-from notice_coverage import Requirement, Receipt, matches, uncovered, office_summary
+from notice_coverage import Requirement, Receipt, matches, uncovered, office_summary, strictly_prior
 
 SAFETY = Requirement(1, (10, 11), 0, 4)
 TREASURY = Requirement(1, (20,), 0, 4)
@@ -37,6 +37,14 @@ class NoticeCoverageTests(unittest.TestCase):
         for a, b in product(pool, repeat=2):
             self.assertTrue(set(uncovered(DUTIES, (a, b))) <=
                             set(uncovered(DUTIES, (a,))))
+
+    def test_same_tick_not_evidence_of_prior_notice(self):
+        receipt = Receipt(1, 20, 4, True)
+        self.assertTrue(matches(TREASURY, receipt))
+        self.assertFalse(strictly_prior(TREASURY, receipt, 4))
+        self.assertTrue(strictly_prior(TREASURY, receipt, 5))
+        disputed = Receipt(1, 20, 4, False)
+        self.assertFalse(strictly_prior(TREASURY, disputed, 5))
 
     def test_invalid_input(self):
         for recipients, start, end in (((), 0, 4), ((10,), 4, 0), ((True,), 0, 4)):

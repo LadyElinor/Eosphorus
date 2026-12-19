@@ -46,6 +46,12 @@ def matches(q: Requirement, r: Receipt) -> bool:
             and q.opened <= r.arrived <= q.deadline)
 
 
+def strictly_prior(q: Requirement, r: Receipt, decision: int) -> bool:
+    """Require a distinct earlier recorded tick; not proof of usable time."""
+    _nat(decision)
+    return matches(q, r) and r.arrived < decision
+
+
 def uncovered(requirements, receipts):
     """Return unestablished duties, not findings of non-delivery."""
     mail = tuple(receipts)

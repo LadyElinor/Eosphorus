@@ -5,12 +5,18 @@
 
 A supplied notice duty requires a particular content/version packet
 to be received by any member of its authorized recipient set during
-its effective interval, including both endpoints. A checked receipt
+its effective interval, including both endpoints. The deadline is a
+separately warranted last actionable receipt instant, not a decision
+timestamp. Equal notice and decision ticks do not establish temporal
+order. A verified flag requires resolution of relevant receipt disputes;
+a disputed claim does not qualify as an established delivery. A checked receipt
 matches exactly those four conditions. All declared duties are
 covered iff each has a matching receipt. This is about evidence of
 routing, not proof of subjective knowledge or of an adequate response.
 
 - `matched_scope`: a matching receipt entails all of the specified conditions.
+- `matched_strictly_before`: if the deadline precedes the decision,
+  a matching receipt does too.
 - `append_preserves_coverage`: adding records cannot remove coverage for a fixed
   set of requirements and a fixed assessment of each receipt.
 - `same_summary_different_coverage` and `no_summary_classifier`: two
@@ -21,9 +27,9 @@ routing, not proof of subjective knowledge or of an adequate response.
   at the boundary qualifies; a late or different packet does not.
 
 The Python implementation returns uncovered supplied requirements,
-not findings that delivery did not occur. Six tests include exhaustive
+not findings that delivery did not occur. Seven tests include exhaustive
 small window/content/recipient/verification contrasts and 324 ordered
-two-receipt append comparisons. Empty requirements are vacuously covered
+two-receipt append comparisons, and a same-tick counterexample. Empty requirements are vacuously covered
 in the model; the Python constructor rejects inverted windows and empty
 recipient sets. No proof of Python refinement is claimed.
 

@@ -6,7 +6,8 @@ The county has two duties before closing the depot: a safety
 review and a check that emergency transport can be funded. One of
 two authorized safety officers can receive the notice for the first
 duty. The finance officer is the designated recipient for the second.
-Both may use the warning through day four.
+Day four is the last actionable receipt day, separately established
+for both duties; the decision follows on day five.
 
 The county's report lists two checked deliveries of the exact same
 warning on day two. In one possible record, a safety officer and the
@@ -23,6 +24,8 @@ leaves questions about understanding and a timely response.
 
 Try it again with the finance receipt on day five, or with the
 finance officer receiving an obsolete packet. Which duties are
-supported? Which protective action can still be taken?
+supported? If both timestamps instead show day five for receipt and
+decision, what would establish their order? Which protective action
+can still be taken?
 
 [Formal and executable limits](../formal/NOTICE_COVERAGE.md).
