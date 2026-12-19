@@ -64,8 +64,53 @@ theorem opportunity_without_attendance :
     jointOpportunity s = true ∧ count s = 0 := by
   simp [count, jointOpportunity]
 
+/-- One person and a specified opportunity; grounds are supplied, not
+inferred from dignity, past attendance, or office. A route is independently
+checked for practical access. -/
+structure RoleAccess where
+  independentGround : Bool
+  roleGround : Bool
+  reachable : Bool
+
+def admitted (s : RoleAccess) (active : Bool) : Bool :=
+  s.independentGround || (s.roleGround && active)
+
+def reachableOpportunity (s : RoleAccess) (active : Bool) : Bool :=
+  admitted s active && s.reachable
+
+theorem after_role_access_iff (s : RoleAccess) :
+    reachableOpportunity s false = true ↔
+      s.independentGround = true ∧ s.reachable = true := by
+  simp [reachableOpportunity, admitted]
+
+theorem independent_ground_invariant (s : RoleAccess)
+    (h : s.independentGround = true) :
+    reachableOpportunity s true = reachableOpportunity s false := by
+  simp [reachableOpportunity, admitted, h]
+
+/-- Both active holders have access. Ending the role distinguishes grounds. -/
+theorem role_loss_countermodel :
+    let a : RoleAccess := ⟨true, true, true⟩
+    let b : RoleAccess := ⟨false, true, true⟩
+    reachableOpportunity a true = reachableOpportunity b true ∧
+    reachableOpportunity a true = true ∧
+    reachableOpportunity a false = true ∧
+    reachableOpportunity b false = false := by
+  decide
+
+/-- Keeping eligibility does not establish that the route still exists. -/
+theorem admitted_without_route :
+    let s : RoleAccess := ⟨true, false, false⟩
+    admitted s false = true ∧ reachableOpportunity s false = false := by
+  decide
+
 end Eosphorus.RelationalCare
 #print axioms Eosphorus.RelationalCare.protected_iff_all_renewals
 #print axioms Eosphorus.RelationalCare.equal_delivery_different_floor
 #print axioms Eosphorus.RelationalCare.equal_attendance_different_opportunity
 #print axioms Eosphorus.RelationalCare.opportunity_without_attendance
+
+#print axioms Eosphorus.RelationalCare.after_role_access_iff
+#print axioms Eosphorus.RelationalCare.independent_ground_invariant
+#print axioms Eosphorus.RelationalCare.role_loss_countermodel
+#print axioms Eosphorus.RelationalCare.admitted_without_route

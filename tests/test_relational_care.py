@@ -1,6 +1,6 @@
 from itertools import product
 import unittest
-from relational_care import Provision, Undertaking, Participant, Invitation, examples
+from relational_care import Provision, Undertaking, Participant, Invitation, RoleAccess, examples
 
 class RelationTests(unittest.TestCase):
     def test_same_delivery_different_future_floor(self):
@@ -62,6 +62,35 @@ class RelationTests(unittest.TestCase):
         scene = Invitation(True, a, b)
         self.assertTrue(scene.joint_opportunity)
         self.assertEqual(scene.participation_count, 0)
+
+    def test_role_loss_distinguishes_identical_active_access(self):
+        independent = RoleAccess(True, True, True)
+        commission_only = RoleAccess(False, True, True)
+        self.assertTrue(independent.reachable_opportunity(True))
+        self.assertTrue(commission_only.reachable_opportunity(True))
+        self.assertTrue(independent.reachable_opportunity(False))
+        self.assertFalse(commission_only.reachable_opportunity(False))
+
+    def test_independent_access_when_role_ends_truth_table(self):
+        for independent, role, route in product((False, True), repeat=3):
+            s = RoleAccess(independent, role, route)
+            self.assertEqual(s.reachable_opportunity(False), independent and route)
+            if independent:
+                self.assertEqual(s.reachable_opportunity(True),
+                                 s.reachable_opportunity(False))
+
+    def test_permission_without_reachable_route(self):
+        s = RoleAccess(True, False, False)
+        self.assertTrue(s.admitted(False))
+        self.assertFalse(s.reachable_opportunity(False))
+
+    def test_role_only_permission_withdrawal_is_scoped(self):
+        role_only = RoleAccess(False, True, True)
+        self.assertTrue(role_only.admitted(True))
+        self.assertFalse(role_only.admitted(False))
+        neither = RoleAccess(False, False, True)
+        self.assertFalse(neither.admitted(True))
+        self.assertFalse(neither.admitted(False))
 
 if __name__ == "__main__":
     unittest.main()

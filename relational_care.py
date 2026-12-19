@@ -70,6 +70,23 @@ class Invitation:
         return (self.accessible and self.first.accepts and self.second.accepts
                 and self.first.safe_decline and self.second.safe_decline)
 
+@dataclass(frozen=True)
+class RoleAccess:
+    """Supplied grounds and route for one person and one opportunity.
+
+    No inference of belonging, consent, legitimacy or actual attendance.
+    """
+    independent_ground: bool
+    role_ground: bool
+    reachable: bool
+
+    def admitted(self, active: bool) -> bool:
+        return self.independent_ground or (self.role_ground and active)
+
+    def reachable_opportunity(self, active: bool) -> bool:
+        return self.admitted(active) and self.reachable
+
+
 def examples():
     protected = Provision(2, 2, 1, 1)
     dependent = Provision(2, 1, 1, 1)

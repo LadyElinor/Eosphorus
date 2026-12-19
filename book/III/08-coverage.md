@@ -119,3 +119,20 @@ endpoint choices and uninterrupted, inclusive periods. They do not
 establish the corresponding facts in any real appointment.
 
 > The precision of the drawing must not exceed the precision of its warrant.
+
+## A name in the search results
+
+A search for a public office can return a story about an officeholder
+charged with wrongdoing, another about a person injured while holding
+that office, and another announcing an award. A search for an offense
+can return a prevention campaign, an indictment or a later disposition.
+Two publishers can give different identifiers to the same announcement.
+
+Before using the count, record which unit is being counted: returned
+rows, distinct document identifiers, verified source origins, proceedings,
+persons or acts. A query match is not a classification of the person's
+role. Titles can guide a second search, but the direction of an edge and
+the exact claim need the body and its supporting record. Even a
+deduplicated first page remains a selected page, not a population of
+events. An independently warranted sampling design may support a narrower
+estimate; no such design is supplied merely by a successful query.

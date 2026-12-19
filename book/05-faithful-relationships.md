@@ -59,6 +59,35 @@ make eligibility depend upon supplying measurable improvement in
 another person's life. This leaves room for a life beyond the things
 that would fit into a service report.
 
+## When a duty ends
+
+Imagine a reader who has organized a monthly public discussion for years.
+When she stops organizing it, another volunteer inherits the list of keys,
+booking forms and reminders. The discussion carries on. But the former
+organizer was also one of its readers. If her only ride was arranged from
+the duty list, nobody may think to ask whether she would still like to come.
+
+A successor can take over a commission without replacing the person in
+the fellowship. Distinguish the grounds for holding a particular office,
+the grounds for an independently available opportunity, and the practical
+means of reaching it. The invitation is not effective if a necessary
+accessible route disappears with the assignment. A successful handoff
+of work does not certify continuity of either welcome or access.
+
+There are justified role-specific privileges: the former treasurer need
+not retain the transaction credentials, and a closed personnel meeting
+need not admit every former member. Nor can a public office confer a right
+to another person's company. What we propose is more limited: when an
+independent ground for access has been defended, do not let the end of an
+assignment silently extinguish it. Ask privately whether the person wants
+the independent opportunity and whether its means still exist. No one
+owes attendance or further work in return.
+
+The [finite counterexample](../formal/RELATIONAL_CARE.md#access-after-a-role-ends)
+holds a person's other eligibility grounds and practical route fixed.
+It then distinguishes removal of the role from removal of the independent
+route. The example does not decide which opportunities ought to be open.
+
 ## Passing on a gift without its injury
 
 A teacher once made room for a pupil whose questions nobody else took

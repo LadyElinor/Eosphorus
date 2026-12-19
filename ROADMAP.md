@@ -98,7 +98,11 @@ origins from connected-family sensitivity.
 site-source reads (522/849 cumulative), completes the fixed Commonplace
 reflections, and distinguishes successful flag review from coverage
 of missed cases.
-**Next · EDITION-023:**
+[EDITION-023](integration/notes/EDITION-023.md) adds fourteen fixed
+site-source reads (536/849 cumulative), advances the unfinished reading
+and structured-source windows, and distinguishes an independent
+opportunity from access conditional on a commission.
+**Next · EDITION-024:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

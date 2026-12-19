@@ -22,3 +22,28 @@ lean -DwarningAsError=true formal/RelationalCare.lean
 ```
 
 The chapter interprets Ruth as a narrative of faithful kindness and possible providence through human action. Neither language of grace nor claims about social practice follow as mathematical theorems. Test a rival rule that permits a provider to rely on a genuinely binding, adequately resourced handoff and preserves the responsible owner until it takes effect; compare [Continuity](CONTINUITY.md) and [After refusal](AFTER_REFUSAL.md).
+
+
+## Access after a role ends
+
+`RoleAccess` describes a specified person and occasion, with supplied
+independent and role-specific grounds for admission and a practical route.
+Admission is the disjunction of the independent ground and the role ground
+with an active role. Reachable opportunity additionally requires the route.
+
+- `after_role_access_iff`: after relinquishing the role, reachable opportunity
+  is equivalent to the independent ground and route both being present.
+- `independent_ground_invariant`: with the independent ground true and
+  all other fields fixed, switching role status cannot change the result.
+- `role_loss_countermodel`: identical prior access can conceal opposite
+  grounds and therefore different access after a handoff.
+- `admitted_without_route`: maintained permission need not establish access.
+
+These are consequences of a **proposed policy decomposition**, not a proof
+of the grounds, actual travel, welcome, or freedom to accept. The invariant
+holds only with other inputs fixed. A changed route requires a new check.
+A narrowly warranted role-only privilege can legitimately lapse. The policy
+does not entitle a person to credentials, a private association or affection.
+The Python truth-table and boundary tests exercise the same finite predicate;
+they do not implement a real admission service or establish Lean/Python
+refinement.
