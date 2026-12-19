@@ -237,3 +237,5 @@ completion and refund guards.
 [Affiliation projection](AFFILIATION_PROJECTION.md) distinguishes weighted pair counts from joint group membership and touched links from links with no surviving support.
 
 [Passage accounting](PASSAGE_ACCOUNTING.md) separates charged visits from supplied unit costs and demonstrates partition-dependent target-hit rankings.
+
+[Inquiry coverage](INQUIRY_COVERAGE.md) distinguishes an assignment label and an empty return from a bounded negative finding, with a countermodel for identical partial observations.

@@ -58,6 +58,23 @@ These are implementation questions, but not merely technical ones. A control
 that forgets its own beginning or leaves a reservation without a terminal
 state changes who can act and who must wait.
 
+## When the challenge reader returns nothing
+
+The committee must distinguish the assignment from what was found. A
+challenge-labelled return may repeat the proponent's passage; an empty
+return may leave contrary material unopened. Record distinct inspected
+passages, unread scope, the relation of each finding to the question and
+unresolved interpretation separately. Do not turn a matched quotation, a
+role label or an exhausted budget into evidence that an objection is absent.
+The [empty-return exercise](../../cases/the-empty-return.md) supplies two
+invented packets with identical partial traces and different contents.
+The [small formal model](../../formal/INQUIRY_COVERAGE.md) licenses only
+a negative statement about an exhaustively inspected, supplied packet.
+It does not judge the supplied annotations or authenticate the packet.
+A sound independent index or defended exclusion argument may justify
+less expensive coverage; require that warrant rather than ritual reading.
+When time runs short, keep the objection open and say who bears the risk.
+
 ## A line for the minutes
 
 At the end of the evening the clerk read aloud what he had written.
