@@ -48,11 +48,26 @@ def review(packet):
     claims = packet["claims"]
     if not isinstance(claims, dict) or not claims:
         raise ValueError("Expected a nonempty claim map")
+    # One occasion per packet by default. IDs label claims; they cannot by
+    # themselves establish different events. Repeated episodes require an
+    # explicit complete occasion map, independently checked by the reviewer.
+    occasions = packet.get("occasions", {key: "packet" for key in claims})
+    if (not isinstance(occasions, dict) or set(occasions) != set(claims)
+            or any(not isinstance(v, str) or not v.strip() for v in occasions.values())):
+        raise ValueError("Occasions must name one nonempty occasion per claim")
     groups = {}
+    claim_keys = {}
     for key, triple in claims.items():
-        if (not key.strip() or not isinstance(triple, list) or len(triple) != 3
+        if (not isinstance(key, str) or not key.strip() or not isinstance(triple, list) or len(triple) != 3
                 or any(not isinstance(x, str) or not x.strip() for x in triple)):
             raise ValueError("Each claim needs an ID and actor, action, object")
+        identity = (*[part.strip() for part in triple], occasions[key].strip())
+        if identity in claim_keys:
+            raise ValueError(
+                f"Duplicate scoped proposition under {claim_keys[identity]!r} and {key!r}; "
+                "consolidate reports or distinguish the actual occasions"
+            )
+        claim_keys[identity] = key
         groups[key] = {"supports": {}, "opposes": {}}
     for row in packet["reports"]:
         if not isinstance(row, dict):
@@ -65,7 +80,7 @@ def review(packet):
     findings = {}
     for key, records in groups.items():
         yes, no = set(records["supports"]), set(records["opposes"])
-        findings[key] = dict(proposition=claims[key], reports=records,
+        findings[key] = dict(proposition=claims[key], occasion=occasions[key].strip(), reports=records,
                              origins=len(yes | no), status=label(yes, no),
                              without={x: label(yes - {x}, no - {x})
                                       for x in sorted(yes | no)})

@@ -39,7 +39,7 @@ class CommandTests(unittest.TestCase):
         packet = example()
         packet["reports"].append(dict(claim="observed", origin="other",
                                       position="opposes", locator="minority p2"))
-        claims = {k: Claim(*v, occasion=k) for k, v in packet["claims"].items()}
+        claims = {k: Claim(*v, occasion=packet.get("occasions", {}).get(k, "packet")) for k, v in packet["claims"].items()}
         records = tuple(Report(str(i), row["origin"], claims[row["claim"]],
                                row["position"] == "supports")
                         for i, row in enumerate(packet["reports"]))
@@ -51,3 +51,62 @@ class CommandTests(unittest.TestCase):
             for origin, status in result["without"].items():
                 finding = assess(claims[key], records, frozenset([origin]))
                 self.assertEqual(labels[finding.status.value], status)
+
+
+    def test_duplicate_claim_ids_cannot_split_disagreement(self):
+        packet = example()
+        packet["claims"]["inference"] = list(packet["claims"]["observed"])
+        packet["reports"].append(dict(claim="inference", origin="dissent",
+                                      position="opposes", locator="minute p2"))
+        with self.assertRaisesRegex(ValueError, "Duplicate scoped proposition"):
+            review(packet)
+        result = self.invoke(json.dumps(packet))
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("Duplicate scoped proposition", result.stderr)
+        # Keep contrary testimony visible after one exact event is established.
+        packet["reports"][-1]["claim"] = "observed"
+        del packet["claims"]["inference"]
+        self.assertEqual(review(packet)["findings"]["observed"]["status"], "conflict")
+
+    def test_duplicate_ignores_outer_whitespace(self):
+        packet = example()
+        packet["claims"]["inference"] = [f" {x} " for x in packet["claims"]["observed"]]
+        packet["occasions"] = {"observed": " first ", "inference": "first"}
+        with self.assertRaisesRegex(ValueError, "Duplicate scoped proposition"):
+            review(packet)
+
+    def test_repeated_act_distinct_occasions(self):
+        packet = example()
+        packet["claims"]["inference"] = list(packet["claims"]["observed"])
+        packet["occasions"] = {"observed": "session one", "inference": "session two"}
+        packet["reports"].append(dict(claim="inference", origin="dissent",
+                                      position="opposes", locator="later minute p2"))
+        first, second = (review(packet)["findings"][k] for k in ("observed", "inference"))
+        self.assertEqual((first["status"], second["status"]),
+                         ("support reported", "opposition reported"))
+        self.assertEqual((first["occasion"], second["occasion"]), ("session one", "session two"))
+
+    def test_malformed_occasion_maps_fail_closed(self):
+        for occasions in (None, [], {}, {"observed": "first"},
+                          {"observed": "first", "inference": ""},
+                          {"observed": "first", "inference": "second", "extra": "third"},
+                          {"observed": "first", "inference": 2}):
+            with self.subTest(occasions=occasions):
+                packet = example()
+                packet["occasions"] = occasions
+                with self.assertRaisesRegex(ValueError, "Occasions"):
+                    review(packet)
+
+    def test_exact_key_boundary_exhaustive(self):
+        from itertools import product
+        for same_actor, same_action, same_object, same_occasion in product((False, True), repeat=4):
+            packet = example()
+            a = packet["claims"]["observed"]
+            bits = same_actor, same_action, same_object
+            packet["claims"]["inference"] = [v if same else v + " other" for v, same in zip(a, bits)]
+            packet["occasions"] = {"observed": "one", "inference": "one" if same_occasion else "two"}
+            if all((*bits, same_occasion)):
+                with self.assertRaisesRegex(ValueError, "Duplicate scoped proposition"):
+                    review(packet)
+            else:
+                self.assertEqual(len(review(packet)["findings"]), 2)

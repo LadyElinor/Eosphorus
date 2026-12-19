@@ -81,7 +81,12 @@ site-source reads (483/849 cumulative), documents two typography
 asset exclusions, reviews 18 of 24 separately recovered changed
 path-versions and distinguishes final recorded unanimity from the
 recorder’s conclusion.
-**Next · EDITION-019:**
+[EDITION-019](integration/notes/EDITION-019.md) adds ten fixed
+site-source reads (493/849 cumulative), one separately recovered
+changed-path read (19/24), and repairs a conflict-splitting ambiguity
+in the consequential-decision checker, distinguishing an identifier
+from a verified occasion.
+**Next · EDITION-020:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

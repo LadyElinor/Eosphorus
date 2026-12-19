@@ -113,3 +113,25 @@ He thought back to the afternoon she came in with her work shirt on, and wrote t
 “And the other date,” she said.
 
 [Return to Book III](README.md) · [Check the arguments](../../formal/POWER.md) · [Review a decision](../../REVIEW.md)
+
+## Two numbers for the same question
+
+The clerk has filed two reports. One supports the claim that an appeal
+was kept off Tuesday's agenda. The other opposes the same claim. They
+have different numbers in the register. Shall the chair report that
+neither claim is contested?
+
+The numbering scheme has done something the evidence did not warrant.
+Before counting origins or withdrawing one of them, settle which
+proposition each report concerns: the actor, the act, the thing acted
+upon and the occasion. Thursday's appeal may have been withheld too;
+Thursday may instead have been the day it was heard. Keeping episodes
+distinct can be as important as keeping conflicting testimony together.
+
+Ask the clerk to retain both original locators and the reason for any
+join. Leave a disputed join open. A fresh number is not a fresh event;
+a familiar description is not a proof that two events are one.
+The [two-number exercise](../../cases/claim-occasion.md) and
+[decision review](../../DECISION_REVIEW.md) show how an exact-key
+check can prevent one kind of silent conflict splitting. They cannot
+settle paraphrase, identity, occasion or the truth of the accounts.
