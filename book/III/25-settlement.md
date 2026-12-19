@@ -83,3 +83,35 @@ cases those publications cover.
 
 [Invented case](../../cases/two-recovery-reports.md) ·
 [Sharp bounds and limits](../../formal/OVERLAP_ACCOUNTING.md)
+
+## What did the payment settle?
+
+A foundation's adviser recommends thirty units of support. Its paying
+vehicle later reports a grant of thirty. The two roles are worth recording,
+but when they describe the same grant they do not describe sixty units
+delivered. Nor does an announcement of a commitment establish a completed
+payment. Keep the recommendation, actual payor, ultimate donor if known,
+award, installment, recipient and confirmed receipt distinct. Where the
+identity of the episode is unresolved, preserve that uncertainty instead
+of assuming that equal amounts refer to the same transfer. A portfolio
+total does not reveal the share that reached any particular recipient.
+
+The same distinction has a moral consequence. Imagine an employer who
+gives everyone a hundred units at the end of a difficult season. One
+worker is also owed 140 units for work already performed. If her hundred
+was a separate gift, the debt is not reduced to forty by the mere fact
+that money reached her. If instead it was a warranted credit toward that
+debt, the remaining amount in this simple model is forty. The receipt
+alone does not decide. There can be lawful or voluntary allocations and
+offsets; the applicable terms, grounds and evidence must decide them.
+A missing allocation record by itself proves neither nonpayment nor
+wrongdoing.
+
+**Let generosity be a gift, and let justice be paid.** Do not turn a
+beneficiary's gift into their contribution to an already owed remedy.
+When one receipt supports multiple distinct duties, its credits must
+fit within that receipt; do not spend the same units twice. Keep a
+separate account of any independently established obligations, the
+credits warranted against each, and what remains unreconciled.
+
+[Allocation model and limits](../../formal/SETTLEMENT_REPORTING.md#allocation-to-a-duty)

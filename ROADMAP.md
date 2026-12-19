@@ -102,7 +102,11 @@ of missed cases.
 site-source reads (536/849 cumulative), advances the unfinished reading
 and structured-source windows, and distinguishes an independent
 opportunity from access conditional on a commission.
-**Next · EDITION-024:**
+[EDITION-024](integration/notes/EDITION-024.md) adds eight fixed
+site-source reads (544/849 cumulative), reviews an advocacy register
+and its structural audit, advances the unfinished reading windows,
+and distinguishes a receipt from its warranted allocation to a duty.
+**Next · EDITION-025:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

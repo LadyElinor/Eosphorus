@@ -47,10 +47,35 @@ theorem completion_closes_refund (j : Job) :
 theorem refund_closes_completion (j : Job) :
     canComplete (refund j) = false := by simp [canComplete, refund]
 
+/-- Amount still unreconciled against a specified duty. Credit must be
+    independently allocated to that duty; receipt alone does not select it. -/
+def unreconciled (due credited : Nat) : Nat := due - credited
+
+theorem allocation_bounds (due received credited : Nat)
+    (h : credited ≤ received) :
+    due - received ≤ unreconciled due credited ∧
+      unreconciled due credited ≤ due := by
+  unfold unreconciled
+  omega
+
+/-- The same receipt of 100 is compatible with a gift or a debt payment. -/
+theorem same_receipt_different_credit :
+    (0 ≤ (100 : Nat) ∧ unreconciled 140 0 = 140) ∧
+    (100 ≤ (100 : Nat) ∧ unreconciled 140 100 = 40) := by decide
+
+/-- If credits partition one nonnegative receipt, full allocation to
+    one duty leaves nothing to allocate to another. -/
+theorem one_receipt_no_double_full_credit (received a b : Nat)
+    (budget : a + b ≤ received) (full : received ≤ a) :
+    b = 0 := by omega
+
 #print axioms duplicate_keeps_job_state
 #print axioms duplicate_inflates_report
 #print axioms checked_replay_idempotent
 #print axioms expiry_does_not_select_one_next_act
 #print axioms completion_closes_refund
 #print axioms refund_closes_completion
+#print axioms allocation_bounds
+#print axioms same_receipt_different_credit
+#print axioms one_receipt_no_double_full_credit
 end Eosphorus.SettlementReporting

@@ -14,3 +14,30 @@ refund disables completion. The next accepted transition matters. This is
 not a Solidity verification, assurance of payment, or an argument that a
 particular deadline rule is just. The Python test and [source checkpoint](../integration/notes/ESCROW-001.md)
 distinguish the observed projection from on-chain settlement and real service.
+
+## Allocation to a duty
+
+ALLOC-001 models exact nonnegative integer amounts within one common
+unit, one confirmed receipt, and separately established distinct duties.
+Credit is an input supported by an independent allocation warrant, not
+inferred from the receipt amount.
+
+- `allocation_bounds`: credit not exceeding a receipt leaves an
+  unreconciled amount between truncated due-minus-receipt and due.
+- `same_receipt_different_credit`: a receipt of 100 can be entirely
+  unallocated to the specified duty of 140, or allocated to it in full;
+  the unreconciled amounts are respectively 140 and 40.
+- `one_receipt_no_double_full_credit`: a disjoint allocation fully
+  credited to one duty leaves zero units for another.
+
+The [Python allocation check](../settlement_allocation.py) also rejects
+credit exceeding the stated duty, mismatched duty/credit lists, invalid
+amounts and over-allocation across duties. It does not authenticate
+receipts or allocations or establish that two descriptions of duties
+really are distinct. Its remaining amount is a reconciliation result,
+not an adjudicated legal balance. Partial payments, reversals, multiple
+receipts, interest, lawful offsets, noncommensurable claims and disputed
+duties need their own accounting and review. One verified partition or
+an allocation agreed under applicable terms can be sufficient; this is
+not a demand to repeat an investigation whenever evidence is adequate.
+No proof of Python refinement is claimed.
