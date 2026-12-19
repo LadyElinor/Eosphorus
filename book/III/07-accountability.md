@@ -26,6 +26,29 @@ A subordinate can reasonably rely on an instruction. A chair can reasonably rely
 
 Symmetry here concerns the questions we are willing to ask. Responsibility varies with duty, knowledge, discretion, means and conduct. Being a supervisor supplies a reason to examine the supervision entrusted to that office. It takes more to establish a failure.
 
+## Who could use the warning?
+
+The county reports that the same warning was delivered twice,
+both before the meeting. That can be entirely true while one of
+the two offices that needed it received nothing. Two copies sent
+to the safety team do not establish that the finance desk could
+respond. Nor does a receipt for an earlier draft establish that
+the decisive qualification arrived.
+
+> Count the duties reached, not merely the messages sent.
+
+Set out which decisions required notice, which recipients could
+lawfully receive it for each decision, the exact version and
+the time left to use it. Check the matches. A proper joint intake
+arrangement or accepted delegate may satisfy several duties; it
+need not require a message to every official. Minimize disclosure
+and preserve routes to remedy. Do not turn lack of a receipt into
+a finding of ignorance, or receipt into proof of understanding,
+fault or action. In [Two notices on the same day](../../cases/two-desks.md)
+the delivery summaries coincide while coverage of the specified
+duties does not. The [formal model](../../formal/NOTICE_COVERAGE.md)
+establishes this narrow distinction under a fixed, supplied roster.
+
 ## Try to disprove a favorite explanation
 
 One member suspects the clerk lost his allowance because he objected to the wording. Ask when the rota was drawn up. An earlier, unchanged rota showing the same reduction would weaken that explanation. A dated instruction linking the reduction to his objection would strengthen it. Either way we can still examine the cost to the clerk and whether he was heard.

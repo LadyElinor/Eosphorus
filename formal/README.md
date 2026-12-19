@@ -257,3 +257,5 @@ from a preference profile on an individual component.
 
 [Overlap accounting](OVERLAP_ACCOUNTING.md) gives sharp conditional bounds
 for the union of two additive totals with an unknown common amount.
+
+[Notice coverage](NOTICE_COVERAGE.md) distinguishes reported deliveries from coverage of specified duty, content and time windows.

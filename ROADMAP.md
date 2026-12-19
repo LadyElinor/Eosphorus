@@ -64,7 +64,11 @@ preferences.
 [EDITION-014](integration/notes/EDITION-014.md) adds 21 supplementary
 site-source reads (449/849 cumulative), reviews enforcement and media
 registers and distinguishes marginal totals from their unknown union.
-**Next · EDITION-015:**
+[EDITION-015](integration/notes/EDITION-015.md) adds ten supplementary
+site-source reads (459/849 cumulative), completes reconciliation inputs
+and distinguishes organizational receipt summaries from actual specified
+duty coverage.
+**Next · EDITION-016:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
