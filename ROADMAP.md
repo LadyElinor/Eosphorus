@@ -68,7 +68,11 @@ registers and distinguishes marginal totals from their unknown union.
 site-source reads (459/849 cumulative), completes reconciliation inputs
 and distinguishes organizational receipt summaries from actual specified
 duty coverage.
-**Next · EDITION-016:**
+[EDITION-016](integration/notes/EDITION-016.md) adds eight supplementary
+site-source reads (467/849 cumulative), completes the intelligence
+sharing register and distinguishes scoped disposal from restricted
+preservation.
+**Next · EDITION-017:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

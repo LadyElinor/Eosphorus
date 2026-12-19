@@ -40,6 +40,36 @@ The log includes the name of a passenger who regularly goes to a place she would
 
 Consider preserving the timetable, stop totals, counting instructions, revision record and a restricted means of checking disputed entries. Challenge the need for each identifier. Fix a date for review and lawful disposal. Ask whether a small count could still disclose a person's routine. An independent keeper needs the means to resist both an order to hide an error and a request to expose a passenger.
 
+## What may remain?
+
+Suppose an independent examiner discovers that protected passenger
+records were circulated beyond their permitted use. The working
+copies must be disposed of; assume a lawful order also requires one
+sealed copy to remain with the examiner for an appeal. A report
+showing one remaining copy could describe an effective restriction
+or a continued breach. Destroying every copy could also defeat the
+appeal.
+
+> Preserve the evidence needed to answer a wrong, not the power to repeat it.
+
+First establish the current rule: what must disappear, what may
+remain, what must remain, who may keep it, for which purpose and
+until when. Check its actual application, including recipients beyond
+the office, rather than accepting a total or an instruction to
+destroy. A disputed or incomplete inventory cannot support closure. A
+receipt for disposal need not reproduce the very information being
+protected. Provide a lawful means of checking that receipt; do not
+require the injured person to expose the record again.
+
+This is not a universal prescription to retain one copy. Retention
+can itself cause injury, and a lawful order may require complete
+erasure. Where duties conflict, the authority and the means of review
+are part of the question. The [invented case](../../cases/retention-hold.md)
+and [conditional formal result RETAIN-001](../../formal/RETENTION_SCOPE.md)
+show why a residual count alone cannot settle this question.
+They do not establish that a search is complete, that media have
+been sanitized, or that the original injury has been repaired.
+
 The clerk has one more question. If the driver wrote down everything correctly, where did the sentence on the notice come from?
 
 [Next · Who edits the verdict?](05-verdict.md)
