@@ -13,7 +13,8 @@ class Checkpoint(unittest.TestCase):
         self.assertEqual(set(sources), set(marks))
 
     def test_ranges(self):
-        with tempfile.TemporaryDirectory() as temp, patch.object(progress, 'ROOT', Path(temp)):
+        with tempfile.TemporaryDirectory() as temp, patch.object(progress, 'ROOT', Path(temp) / 'notes' / '..'):
+            # Exercise paths with an unresolved component, like Windows temp aliases.
             root = Path(temp)
             (root / 'notes').mkdir()
             (root / 'notes/test.md').write_text('Test record')

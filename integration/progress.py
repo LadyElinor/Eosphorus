@@ -11,6 +11,7 @@ HEADER = ['repository', 'revision', 'first', 'last', 'status', 'record']
 
 def load():
     sources = json.loads((ROOT / 'inventory.json').read_text(encoding='utf-8'))
+    notes_root = ROOT.resolve() / 'notes'
     marked = {}
     for repo, source in sources.items():
         paths = source['paths']
@@ -28,7 +29,7 @@ def load():
             if (repo not in sources or sources[repo]['revision'] != revision
                     or status not in {'read', 'excluded', 'blocked'}
                     or not 1 <= first <= last <= len(marked[repo])
-                    or not note.is_relative_to(ROOT / 'notes') or note.suffix != '.md'
+                    or not note.is_relative_to(notes_root) or note.suffix != '.md'
                     or not note.is_file() or not note.read_text(encoding='utf-8').strip()):
                 raise ValueError(f'Invalid review or missing note on line {line}')
             for i in range(first - 1, last):

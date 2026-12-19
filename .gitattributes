@@ -1,0 +1,2 @@
+# Keep frozen experiment inputs byte-identical on all runners.
+* text=auto eol=lf
