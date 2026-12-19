@@ -61,3 +61,17 @@ A harder question remains. What do we owe someone whose needs can be met only by
 [Supplement · A gift does not become somebody else's claim](05-faithful-relationships.md) extends this grammar through the Book of Ruth, distinguishing regard, gifts, undertakings, independently owed duties, shared goods and authority.
 
 [Next · The terms of public power](03-government.md)
+
+### Let the repair proceed without an audience
+
+When an obligation survives the end of a relationship, its fulfillment
+should not depend on the injured person offering company, forgiveness or
+another explanation. A committee that owes someone a correction can arrange
+a secure delivery without asking them to return to the room where the
+injury occurred. They may choose to reopen the conversation, or not.
+
+Some remedies do require the recipient's preference or consent. Ask only
+for what the remedy needs, through a channel they can safely decline, and
+offer a lawful alternative where possible. No one must accept an unwanted
+repair; nor should an office confuse respect for distance with permission
+to leave its debt unpaid.

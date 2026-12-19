@@ -46,7 +46,10 @@ evidence of its independently initiated origin.
 [EDITION-009](integration/notes/EDITION-009.md) adds 50 site-source
 reads (338/849 cumulative) and distinguishes designated passage hits
 from supplied alternative evidence routes.
-**Next · EDITION-010:**
+[EDITION-010](integration/notes/EDITION-010.md) adds 50 site-source
+reads (388/849 cumulative) and a counterexample to merging earlier
+and later commitments before verifying them.
+**Next · EDITION-011:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

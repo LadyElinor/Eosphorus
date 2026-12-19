@@ -566,3 +566,24 @@ make two distinct boundaries explicit: stable names do not guarantee
 stable referents, and a discrepancy does not select its own correction.
 
 > A discrepancy is a question, not a verdict; a receipt is as broad as what it binds.
+
+## Two phases, one name
+
+A later statement of the rules cannot establish what the rules were before
+a decision. Even a digest check may lose the difference: if a pre-decision
+and post-decision manifest share an identity, a last-wins merge can quietly
+discard the earlier commitment. Verify each separately, and distinguish
+conflicting values from missing observations. Do not silently interpret
+a skipped check as an agreement.
+
+A legitimate amendment is possible. Give the changed object a new version
+and preserve the old rule, the reason for the change and its authority.
+If both manifests are expected to describe the same immutable identity,
+their disagreement instead calls for reconciliation. Repeated identical
+digests need not require two physical reads, provided each receipt remains
+independently bound to that same observation.
+
+See [the later ledger](../../cases/two-phase-receipt.md) and the
+[phase-receipt boundary](../../formal/PHASE_RECEIPTS.md). Neither a seal
+nor this finite check establishes that a commitment was independently dated,
+that a withheld original matches, or that the grader understood it.

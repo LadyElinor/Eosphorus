@@ -243,3 +243,6 @@ completion and refund guards.
 [Request origin](REQUEST_ORIGIN.md) separates an authentic endpoint from an independently warranted initiation claim.
 
 [Evidence alternatives](EVIDENCE_ALTERNATIVES.md) separates designated retrieval hits from supplied complete evidence routes.
+
+[Phase receipts](PHASE_RECEIPTS.md) distinguish matching a later projected
+digest from preserving and checking each phase-specific commitment.
