@@ -75,6 +75,31 @@ A sound independent index or defended exclusion argument may justify
 less expensive coverage; require that warrant rather than ritual reading.
 When time runs short, keep the objection open and say who bears the risk.
 
+## The extra note in the envelope
+
+Suppose the new worksheet arrives with a helpful note written by someone
+who has read the entire file. An old worksheet arrives alone. Each committee
+has the same four visits. The score may compare the two packages, but it
+does not tell us what the new worksheet contributed. The note may contain
+the essential distinction, take time to prepare, or reveal an answer that
+a reader would otherwise have to discover.
+
+Keep the source packet, scoring rule and allowed expenditure fixed, and
+record the editor's access and work separately. When feasible, cross the
+two methods with the presence and absence of the same aid. Let an
+independent reader judge whether the retrieved material resolves the
+question. A missing comparison is unknown, not a poor result. The
+[extra-note exercise](../../cases/the-extra-note.md) gives two possible
+tables with the same observed diagonal and opposite method comparisons;
+the [formal model](../../formal/COMPARISON_CELLS.md) establishes the
+arithmetic distinction, not an effect in the world.
+
+A town may reasonably want to know whether the entire assisted procedure
+helps, even if it cannot isolate its parts. In that case call it a
+comparison of procedures and include the work of preparing the note.
+Do not credit only the visible committee for work that another person
+performed before the clock began.
+
 ## A line for the minutes
 
 At the end of the evening the clerk read aloud what he had written.

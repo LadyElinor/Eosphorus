@@ -246,3 +246,5 @@ completion and refund guards.
 
 [Phase receipts](PHASE_RECEIPTS.md) distinguish matching a later projected
 digest from preserving and checking each phase-specific commitment.
+
+[Comparison cells](COMPARISON_CELLS.md) separate changes in method from changes in editorial aid, and retain missing contrasts.

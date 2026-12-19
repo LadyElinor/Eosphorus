@@ -32,6 +32,22 @@ The arithmetic assumes the same costs across cases and adds them. A community mi
 
 > Averages are quiet about the last bus.
 
+## Whose hour was saved?
+
+An efficiency project may reduce the time a task requires without giving
+its beneficiary any more freedom. Imagine a clinic that lets a patient
+complete a form at home instead of taking an afternoon away from work.
+If the employer immediately extends the shift by the saved time, the
+clinic has made the employer's schedule easier, but the patient has not
+gained a free afternoon.
+
+Count the saving, then record who may decide how to spend it. The employer
+may have a legitimate claim under a fairly agreed schedule; other workers
+may need the shared time as well. The question is not whether all savings
+must become leisure. It is whether the account of the improvement identifies
+its recipients, the authority for reallocating the saving, and the
+opportunities still available to the people whose lives it was meant to help.
+
 ## What the clerks learn
 
 Imagine a supervisor who praises the desk that closes the most cases by Friday. A clerk spends Thursday finding the office able to restore a missed service. Another clerk forwards the file and closes it. At the end of the week one has earned a commendation and the other has acquired a backlog.

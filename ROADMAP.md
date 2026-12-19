@@ -49,7 +49,11 @@ from supplied alternative evidence routes.
 [EDITION-010](integration/notes/EDITION-010.md) adds 50 site-source
 reads (388/849 cumulative) and a counterexample to merging earlier
 and later commitments before verifying them.
-**Next · EDITION-011:**
+[EDITION-011](integration/notes/EDITION-011.md) adds 18 supplementary
+site-source reads (406/849 cumulative), distinguishes a method contrast
+from a comparison that also changes editorial assistance, and examines
+who controls time saved by an efficiency improvement.
+**Next · EDITION-012:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

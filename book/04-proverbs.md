@@ -101,6 +101,12 @@ Which comparison checked the rank, which checked the value, and which checked
 the door? Who fixed the threshold, and did changing the scale change anyone's
 opportunity?
 
+**21. Count the hand that prepared the envelope.**
+
+When two people have the same hour, did one receive work that someone
+else had already done? Compare the assistance as well as the performance.
+A useful collaboration need not be an isolated individual achievement.
+
 ## Put two sayings in opposition
 
 Take **8** and **4**. Years ago an organization falsely accused a young member. Some readers still rely on the accusation. A public correction today could introduce it to thousands of people who had never heard it.
