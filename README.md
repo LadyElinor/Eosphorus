@@ -246,3 +246,9 @@ The [review sheet](REVIEW.md) is for readers working alone or in company. Our fi
 See [Frontier adversarial rehearsal](cases/FRONTIER_ADVERSARIAL.md) for the authenticated, witnessed, single-use reference mediator and its explicit trust-boundary failures.
 
 See [Outcome integrity adversarial rehearsal](cases/outcome-integrity/README.md) for the pinned receipt layer, matched fictional comparisons, and availability/observability limitations.
+
+## Reconstructing consequential decisions
+
+[Review standard and worked example](DECISION_REVIEW.md) · [Offline evidence check](decision_review.py)
+
+In Book III, separate control of the agenda from the power to issue a ruling. In Book II, keep the right to review alive across succession.
