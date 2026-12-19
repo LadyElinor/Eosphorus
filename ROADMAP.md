@@ -33,7 +33,10 @@ non-unique reconciliation counterexamples.
 [EDITION-005](integration/notes/EDITION-005.md) reviews 51 further
 site-source paths (133/849 cumulative) and adds an affiliation-projection
 counterexample and a question about the material cost of answering.
-The linked Git ledger remains at 152 entries. **Next · EDITION-006:**
+The linked Git ledger remains at 152 entries.
+[EDITION-006](integration/notes/EDITION-006.md) adds 51 site-source
+reads (184/849 cumulative), a passage-accounting counterexample and
+a reading on goods beyond usefulness. **Next · EDITION-007:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

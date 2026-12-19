@@ -231,3 +231,5 @@ completion and refund guards.
 [Reference binding and reconciliation](REFERENCE_BINDING.md) distinguish a record from its supplied referents and arithmetic balance from a uniquely identified repair.
 
 [Affiliation projection](AFFILIATION_PROJECTION.md) distinguishes weighted pair counts from joint group membership and touched links from links with no surviving support.
+
+[Passage accounting](PASSAGE_ACCOUNTING.md) separates charged visits from supplied unit costs and demonstrates partition-dependent target-hit rankings.

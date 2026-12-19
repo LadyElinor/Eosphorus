@@ -41,6 +41,24 @@ Consider a meal among friends. You can supply the room and the food. A friend ca
 
 We propose three boundaries for public action: protect the means of association, keep independent duties answerable, and leave the creation and meaning of a freely shared good to those who participate. A burden of care may be urgent; emergency or other public duties need their own warrant and narrow limits, not an inference from somebody's friendship. The institution can provide an opportunity for communion, but not claim to have produced communion.
 
+## More than somebody's usefulness
+
+A town opens a small hall for music. The person who cannot play any
+instrument is not thereby a failed participant. A friend who comes
+only to listen may delight in a skill that is not their own. Another
+friend may prefer to come on an evening when nobody needs anything
+from them.
+
+We defend time and opportunity for such encounters as goods in their
+own right, not merely investments in future productivity or stronger
+social services. A hall still costs money, and someone cleans it;
+decisions about its use must account for that labor and for competing
+needs. A public body can assess whether people had a real opportunity
+to join or decline. It cannot require a demonstration of delight or
+make eligibility depend upon supplying measurable improvement in
+another person's life. This leaves room for a life beyond the things
+that would fit into a service report.
+
 ## The strongest objection
 
 Promises matter precisely because they persist through difficulty. If the language of gifts is used to excuse a worker, guardian or contractor simply abandoning a freely assumed duty, it harms those relying upon it. The response is to record the actual grounds, term, release and replacement conditions of the undertaking, and independently owed needs. The refusal of a proposed new contribution is separate from the question of what remains owed from an old one. Conversely, recording a person's presence, receipt or family status cannot be a license to demand their next contribution. Gratitude may be a virtue; it does not always create an enforceable debt.

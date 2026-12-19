@@ -107,3 +107,35 @@ cannot show that a replacement has reached a cache; repeated IDs cannot
 establish that different records were actually compared. An older reader
 may legitimately recover less information, but a successful reopen must
 not be promoted into full fidelity. See [the final retrieval review](../../integration/notes/TURBO-003.md).
+
+## Who divided the reading?
+
+Two reviewers can each inspect one designated paragraph and yet read
+different amounts of text. They might spend the same number of charged
+visits, neither the same amount of time nor the same amount of effort.
+Keep this distinction visible when comparing two ways to locate
+evidence. A repeat visit may cost something without supplying another
+item of evidence.
+
+There is also a difficulty with the unit of success. Imagine six
+designated pieces of information. The first reader finds three of
+them; the second finds the other three. Bundle the first three into
+one passage and leave the others as separate passages. The second
+reader now has three target hits to the first reader's one. Exchange
+the segmentation and the ranking reverses without changing the
+information each reader encounters. The two layouts need not have the
+same visit budgets.
+
+This does not discredit passage retrieval as an interface test. A study
+with an announced common corpus, frozen targets and equal charged
+visits can answer a narrow question about that interface. To compare
+answerability across editions or forms of evidence, also report the
+partition, distinct underlying content and origins where relevant,
+realized visits including repeats, length or measured resource costs,
+and which necessary propositions the reader actually supported.
+Do not substitute length for human effort or a target hit for
+understanding; independent scoring and unfamiliar cases remain useful.
+
+[Try the partition exercise](../../cases/passage-partition.md).
+[The finite model](../../formal/PASSAGE_ACCOUNTING.md) proves the
+ranking reversal without asserting any real system's performance.
