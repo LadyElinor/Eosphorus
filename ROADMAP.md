@@ -86,7 +86,11 @@ site-source reads (493/849 cumulative), one separately recovered
 changed-path read (19/24), and repairs a conflict-splitting ambiguity
 in the consequential-decision checker, distinguishing an identifier
 from a verified occasion.
-**Next · EDITION-020:**
+[EDITION-020](integration/notes/EDITION-020.md) adds eight fixed
+site-source reads (501/849 cumulative), completes review of the revised
+Relay origin grouping (20/24 recovered changed versions), and
+distinguishes omission of a report from omission of its entire origin.
+**Next · EDITION-021:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

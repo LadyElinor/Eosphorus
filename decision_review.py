@@ -56,6 +56,7 @@ def review(packet):
             or any(not isinstance(v, str) or not v.strip() for v in occasions.values())):
         raise ValueError("Occasions must name one nonempty occasion per claim")
     groups = {}
+    contributions = {}
     claim_keys = {}
     for key, triple in claims.items():
         if (not isinstance(key, str) or not key.strip() or not isinstance(triple, list) or len(triple) != 3
@@ -69,7 +70,8 @@ def review(packet):
             )
         claim_keys[identity] = key
         groups[key] = {"supports": {}, "opposes": {}}
-    for row in packet["reports"]:
+        contributions[key] = []
+    for number, row in enumerate(packet["reports"], start=1):
         if not isinstance(row, dict):
             raise ValueError("Expected a report object")
         origin, locator = row["origin"], row["locator"]
@@ -77,13 +79,24 @@ def review(packet):
             raise ValueError("Missing source origin or locator")
         bucket = groups[row["claim"]][row["position"]]
         bucket.setdefault(origin.strip(), []).append(locator)
+        contributions[row["claim"]].append(dict(row=number, origin=origin.strip(),
+                                                 locator=locator, position=row["position"]))
     findings = {}
     for key, records in groups.items():
         yes, no = set(records["supports"]), set(records["opposes"])
+        # Omit one supplied contribution, not every occurrence of its locator
+        # or origin. Row numbers refer only to this exact input packet.
+        n_yes = sum(map(len, records["supports"].values()))
+        n_no = sum(map(len, records["opposes"].values()))
+        without_report = [
+            dict(r, status=label(n_yes - (r["position"] == "supports"),
+                                 n_no - (r["position"] == "opposes")))
+            for r in contributions[key]
+        ]
         findings[key] = dict(proposition=claims[key], occasion=occasions[key].strip(), reports=records,
                              origins=len(yes | no), status=label(yes, no),
                              without={x: label(yes - {x}, no - {x})
-                                      for x in sorted(yes | no)})
+                                      for x in sorted(yes | no)}, without_report=without_report)
     return dict(timing=order(packet["receipt"], packet["decision"]), findings=findings)
 
 

@@ -72,6 +72,47 @@ theorem distinct_occasions_distinguish_keys (a v o t u : Nat) (diff : t ≠ u) :
   intro h
   exact diff (congrArg ClaimKey.occasion h)
 
+/-- A contribution is scoped to one supplied claim. Its family need not
+    be a singleton; neither the label nor the omission proves retraction. -/
+structure Contribution where
+  id : Nat
+  family : Nat
+  supports : Bool
+
+def omitReport (id : Nat) (rows : List Contribution) :=
+  rows.filter (fun r => r.id != id)
+
+def omitFamily (family : Nat) (rows : List Contribution) :=
+  rows.filter (fun r => r.family != family)
+
+def reportStatus (rows : List Contribution) : Bool × Bool :=
+  (rows.any (fun r => r.supports), rows.any (fun r => !r.supports))
+
+/-- Under a singleton family on the supplied rows, both filters coincide. -/
+theorem singleton_omissions_agree (rows : List Contribution) (id family : Nat)
+    (singleton : ∀ r ∈ rows, (r.id != id) = (r.family != family)) :
+    omitReport id rows = omitFamily family rows := by
+  unfold omitReport omitFamily
+  induction rows with
+  | nil => rfl
+  | cons r rs ih =>
+    have h := singleton r (by simp)
+    have rest : ∀ x ∈ rs, (x.id != id) = (x.family != family) :=
+      fun x hx => singleton x (by simp [hx])
+    simp only [List.filter_cons, h, ih rest]
+
+/-- Two contradictory contributions in the same declared origin. -/
+def contestedFamily : List Contribution := [⟨1, 7, true⟩, ⟨2, 7, false⟩]
+
+theorem differing_omission_scopes :
+    reportStatus contestedFamily = (true, true) ∧
+    reportStatus (omitReport 1 contestedFamily) = (false, true) ∧
+    reportStatus (omitReport 2 contestedFamily) = (true, false) ∧
+    reportStatus (omitFamily 7 contestedFamily) = (false, false) := by decide
+
+#print axioms singleton_omissions_agree
+#print axioms differing_omission_scopes
+
 #print axioms id_conflict_is_key_conflict
 #print axioms unique_keys_prevent_split
 #print axioms duplicate_key_hides_conflict

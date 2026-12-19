@@ -226,3 +226,31 @@ substitute a suspicion about its origin for an assessment of its reasons.
 
 The [finite model](../../formal/REQUEST_ORIGIN.md) concerns this bounded
 claim, not a rule against consultation.
+
+## Withdraw the evidence you mean to withdraw
+
+A draft says the appeal reached the board. A later review in the
+same file group says it did not. The two reports address the same
+occasion. Removing that entire group leaves the question unresolved.
+Removing just the draft leaves opposition; removing just the review
+leaves support. These are three different experiments.
+
+A grouping of records is a hypothesis about shared dependence, not a
+finding that their passages are interchangeable. A registration, later
+decision and correction may belong to one proceeding without having
+identical evidentiary force. A revision might remove one proposition
+without retracting the rest of a document. Record which contribution,
+version, and claim the correction actually reaches.
+
+The strongest objection is that a defective common origin may invalidate
+every report derived from it. That is precisely why group omission
+remains useful. But its result cannot answer which individual record
+would matter. If the dependence or correction scope is uncertain, show
+both sensitivities; do not delete historical reports or call the
+remaining proposition true. A person relying on the old conclusion
+may still need notice of its revision.
+
+The [decision review exercise](../../DECISION_REVIEW.md) now distinguishes
+both sensitivities. The [finite counterexample](../../formal/DecisionReview.lean)
+assumes a fixed claim and supplied contribution identities and does not
+establish the reality of those relations.

@@ -110,3 +110,52 @@ class CommandTests(unittest.TestCase):
                     review(packet)
             else:
                 self.assertEqual(len(review(packet)["findings"]), 2)
+
+    def test_report_and_origin_omission_are_distinct(self):
+        packet = example()
+        packet["reports"] = [
+            dict(claim="observed", origin="file-family", position=stance,
+                 locator=loc)
+            for stance, loc in (("supports", "draft p1"), ("opposes", "review p2"))
+        ]
+        finding = review(packet)["findings"]["observed"]
+        self.assertEqual(finding["status"], "conflict")
+        self.assertEqual(finding["without"], {"file-family": "unresolved"})
+        self.assertEqual(
+            [(r["row"], r["status"]) for r in finding["without_report"]],
+            [(1, "opposition reported"), (2, "support reported")],
+        )
+        result = self.invoke(json.dumps(packet))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(result.stdout), review(packet))
+
+    def test_report_scope_same_locator_cross_claims(self):
+        packet = example()
+        packet["reports"] = [
+            dict(claim=key, origin="same", position="supports", locator="p1")
+            for key in ("observed", "inference", "observed")
+        ]
+        findings = review(packet)["findings"]
+        self.assertEqual([(r["row"], r["status"]) for r in
+                          findings["observed"]["without_report"]],
+                         [(1, "support reported"), (3, "support reported")])
+        self.assertEqual(findings["inference"]["without_report"][0]["status"],
+                         "unresolved")
+        self.assertEqual(findings["inference"]["without_report"][0]["row"], 2)
+        self.assertEqual(findings["observed"]["without"], {"same": "unresolved"})
+
+    def test_report_omission_matches_replay(self):
+        from itertools import product
+        # All 64 ordered triples of origin/position combinations.
+        for rows in product(product(("A", "B"), ("supports", "opposes")), repeat=3):
+            packet = example()
+            packet["reports"] = [dict(claim="observed", origin=o, position=p,
+                                      locator=f"p{i}") for i, (o, p) in enumerate(rows)]
+            original = review(packet)["findings"]["observed"]
+            for result in original["without_report"]:
+                retained = dict(packet, reports=[r for i, r in enumerate(
+                    packet["reports"], start=1) if i != result["row"]])
+                self.assertEqual(result["status"],
+                                 review(retained)["findings"]["observed"]["status"])
+                if sum(o == result["origin"] for o, _ in rows) == 1:
+                    self.assertEqual(result["status"], original["without"][result["origin"]])
