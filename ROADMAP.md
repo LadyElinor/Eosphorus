@@ -94,7 +94,11 @@ distinguishes omission of a report from omission of its entire origin.
 site-source reads (511/849 cumulative), completes one changed
 Commonplace application (21/24), and distinguishes pairwise shared
 origins from connected-family sensitivity.
-**Next · EDITION-022:**
+[EDITION-022](integration/notes/EDITION-022.md) adds eleven fixed
+site-source reads (522/849 cumulative), completes the fixed Commonplace
+reflections, and distinguishes successful flag review from coverage
+of missed cases.
+**Next · EDITION-023:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

@@ -248,3 +248,39 @@ Changing line two need not alter line one. Equal measurements need not warrant e
 > A dial can show the same number under two different laws. An empty dial is not a perfect score.
 
 The [dial exercise](../../cases/verdict-gap.md) supplies the counterexample. The [Lean measurement model](../../formal/MEASUREMENT.md) proves only that matching measurements do not determine an assessment or transfer its warrant. The [review model](../../formal/REVIEW.md) separately shows that matching assessments need not be sound and that a high occurrence count need not cover every person.
+
+## The cases the alarm did not find
+
+An invented inspector has one hundred applications and an alarm that
+flags eight. A second examiner checks all eight and finds that each
+has the defect the alarm was meant to detect. The report is right about
+the eight; it knows very little yet about the other ninety-two. All
+might be sound, or some might have the defect too. The same successful
+review of every flag is consistent with those different worlds.
+
+There is another way of losing the denominator. Suppose a hundred
+people are selected for a review and twenty-six consent to the necessary
+examination. None of those twenty-six has the defect. The reviewer can
+report zero among the inspected people, while the other seventy-four
+remain unresolved. Random selection of the initial hundred does not
+make the respondents a random subset. Do not compel a response
+merely to improve the estimate.
+
+One objection is that an audit exists to find urgent defects, not to
+estimate their frequency. That is fair: a targeted check may be the
+best use of limited time and can justify proportionate protection for
+a confirmed case. Its success at finding a defect is important. What
+it may not do is imply that an unflagged person received an adequate
+review, or that all missed cases have been counted. If a decision depends
+on the error rate or the completeness of the screen, seek a separately
+designed reference review across both strata, account for nonresponse,
+and preserve the cost and privacy of acquiring that evidence.
+
+A [finite exercise](../../screening_bounds.py) returns sharp count
+intervals under a supplied, exhaustive disjoint partition and correct
+reference labels. The [conditional Lean result](../../formal/TELEMETRY_BOUNDS.md#screening-and-reference-review)
+shows why a perfect review of flags cannot rule out misses. It does not
+establish the denominator, label validity or a sampling estimate.
+
+*An alarm may be excellent at naming what it sees and still know
+nothing of what it never looked for.*

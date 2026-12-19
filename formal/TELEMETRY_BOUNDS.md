@@ -22,3 +22,20 @@ same expression twice.
 The Python companion checks finite step identifiers and field names and rejects
 impossible count classifications. Neither implementation is a telemetry
 collector or an audit of a real institution.
+
+## Screening and reference review
+
+`screening_joint_counts_iff` proves sharp joint count bounds in the
+two-stratum completion model: the number of additional positives among
+unresolved flagged units and the number among unresolved unflagged units
+can vary separately over their entire supplied intervals. Every integer
+pair in the rectangle is attainable **in this count model**. The finite
+examples hold eight confirmed flags fixed while the missed count can be
+zero or 92. This is not an estimate of either world.
+
+The [screening bounds exercise](../screening_bounds.py) also retains the
+complementary counts of non-target units within each stratum; across
+those four counts not every combination of marginal endpoints is
+possible. A valid stratum partition, reference classification and
+denominator are external premises. The theorem neither authenticates
+the underlying labels nor verifies the Python parser or sampling design.

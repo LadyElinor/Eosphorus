@@ -46,6 +46,24 @@ The librarian may become more considerate and still have no key. A key without p
 
 There is a place here for cultivation, another for institutions and a third for what people give one another freely. It matters that we learn to tell them apart. The librarian's work can end at the door. The conversation belongs to the readers.
 
+We should not mistake the ability to notice another person's distress for
+a desire to relieve it. A skilful listener might remember the one subject
+that embarrasses a colleague and mention it later to win a laugh. Better
+attention has supplied knowledge; it has not supplied the good to which
+that knowledge ought to be directed. We need more than an exercise that
+makes the listener perceptive. What protects the colleague from what the
+listener has learned, and who can challenge its use?
+
+There is a question for these pages themselves. Suppose a committee
+adopts every question in this book, and the same conscientious member
+takes home another evening's work every week answering them, while the
+people waiting for help wait just as long. We could say the committee had
+misunderstood the advice. Repeated results of that kind would be reason
+to examine the advice itself. In an independent trial, compare who finds
+a material error and corrects it in time, who now does the work, and who
+is still waiting. The inquiry is not improved merely by becoming more
+demanding of the people who have the least room to refuse it.
+
 *Reading note.* This is a new telling of the borrowed-room problem in *The Commonplace* and a restatement of the seven principles in *First Principles*. The scene is fictional. For a dissenting reader, the most useful starting point may be to name the first sentence above that asks more than you can grant.
 
 [Next · What may we say of one another?](02-relationships.md)
