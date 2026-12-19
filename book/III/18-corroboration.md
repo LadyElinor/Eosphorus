@@ -207,3 +207,22 @@ supply that relation.
 
 The public question is simple: before a conclusion travels, who supplied the
 premise, and what made that premise fit?
+
+## Who asked them to ask?
+
+The board's request reaches the clerk before the vote. It is authentic.
+That settles something important; it does not settle whether someone
+in the office seeking the decision asked the board to issue it.
+
+Try [the request that came back](../../cases/the-request-that-came-back.md).
+Keep the letter, its signature and the order of public events fixed.
+Change the earlier correspondence. The same document now belongs to two
+different histories. If a recommendation invokes the request as
+independent initiation, ask what distinguishes those histories. A
+solicited answer may be sincere, substantive and freely given. Do not
+substitute a suspicion about its origin for an assessment of its reasons.
+
+*The signature tells us who answered; it may not tell us who asked.*
+
+The [finite model](../../formal/REQUEST_ORIGIN.md) concerns this bounded
+claim, not a rule against consultation.

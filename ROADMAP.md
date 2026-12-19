@@ -40,7 +40,10 @@ a reading on goods beyond usefulness.
 [EDITION-007](integration/notes/EDITION-007.md) adds 52 site-source
 reads (236/849 cumulative) and a counterexample to treating a search
 or assignment label as a bounded absence finding.
-**Next · EDITION-008:**
+[EDITION-008](integration/notes/EDITION-008.md) adds 52 site-source
+reads (288/849 cumulative) and distinguishes a signed request from
+evidence of its independently initiated origin.
+**Next · EDITION-009:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

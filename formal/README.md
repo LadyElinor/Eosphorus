@@ -239,3 +239,5 @@ completion and refund guards.
 [Passage accounting](PASSAGE_ACCOUNTING.md) separates charged visits from supplied unit costs and demonstrates partition-dependent target-hit rankings.
 
 [Inquiry coverage](INQUIRY_COVERAGE.md) distinguishes an assignment label and an empty return from a bounded negative finding, with a countermodel for identical partial observations.
+
+[Request origin](REQUEST_ORIGIN.md) separates an authentic endpoint from an independently warranted initiation claim.
