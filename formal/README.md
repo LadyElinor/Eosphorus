@@ -12,6 +12,8 @@ For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each p
 
 [Statutory change](STATUTORY_CHANGE.md) tests continuing responsibility, the limits of a vote and a renumbered repeal range.
 
+[Frontier warrant](FrontierWarrant.lean) tests exact authority, scope, capacity coverage, incident freshness and independent oversight as necessary conditions; it is not an AI safety proof.
+
 ## The problem of the same record
 
 [A receipt after the deadline](UNCERTAIN_EFFECT.md) asks who must continue the inquiry when the first office goes quiet. A new signature can authorize a person to act. What makes it safe to act twice?
