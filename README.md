@@ -244,3 +244,5 @@ The [review sheet](REVIEW.md) is for readers working alone or in company. Our fi
 *Working edition · 18 December 2026*
 
 See [Frontier adversarial rehearsal](cases/FRONTIER_ADVERSARIAL.md) for the authenticated, witnessed, single-use reference mediator and its explicit trust-boundary failures.
+
+See [Outcome integrity adversarial rehearsal](cases/outcome-integrity/README.md) for the pinned receipt layer, matched fictional comparisons, and availability/observability limitations.
