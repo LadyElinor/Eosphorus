@@ -254,3 +254,6 @@ and guaranteed overlap under supplied bounds on effective endpoints.
 
 [Package vote](PACKAGE_VOTE.md) distinguishes a roll call on a bargain
 from a preference profile on an individual component.
+
+[Overlap accounting](OVERLAP_ACCOUNTING.md) gives sharp conditional bounds
+for the union of two additive totals with an unknown common amount.

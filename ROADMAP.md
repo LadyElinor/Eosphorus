@@ -61,7 +61,10 @@ effective endpoint bounds.
 site-source reads (428/849 cumulative), completes related career and
 decision registers and distinguishes package votes from component
 preferences.
-**Next · EDITION-014:**
+[EDITION-014](integration/notes/EDITION-014.md) adds 21 supplementary
+site-source reads (449/849 cumulative), reviews enforcement and media
+registers and distinguishes marginal totals from their unknown union.
+**Next · EDITION-015:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

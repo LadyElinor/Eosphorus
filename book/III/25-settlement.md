@@ -54,3 +54,32 @@ and the person responsible for choosing among them on evidence.
 See the [invented two-ledgers exercise](../../cases/two-ledgers.md).
 The [small formal model](../../formal/REFERENCE_BINDING.md) makes
 non-uniqueness explicit; it does not attribute an error to a person.
+
+## Two accurate reports, one unknown total
+
+One office reports that it returned sixty units to claimants this quarter.
+A second reports fifty. We have checked the two totals, but the offices
+may have counted some of the same transactions. If they measure the same
+kind of completed payment, in the same units and within the same period,
+the distinct total may lie anywhere between sixty and one hundred and ten
+in a model with unrestricted nonnegative overlap. The lower endpoint is
+not the actual amount, nor is the upper endpoint an estimate. Neither
+office need have made an arithmetic error.
+
+A verified disjoint partition of the accounts permits addition without
+reviewing every transaction twice. That is a strong objection to requiring
+transaction-level reconciliation for every public summary. Where the
+partition is unknown, state a bound if the measurements are comparable,
+and seek a crosswalk or independently established common amount. Indivisible
+payments may restrict the possible totals further.
+
+An estimate of future spending prevented, the balance of a referred
+portfolio, a repayment order and money delivered to an injured person are
+different achievements. Do not put them on the same scale merely because
+the figures carry the same currency symbol. A receipt of delivery belongs
+beside the outstanding loss, not in its place. And a publication index
+counts publications, unless another record establishes how many distinct
+cases those publications cover.
+
+[Invented case](../../cases/two-recovery-reports.md) ·
+[Sharp bounds and limits](../../formal/OVERLAP_ACCOUNTING.md)
