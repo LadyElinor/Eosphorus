@@ -76,7 +76,12 @@ preservation.
 site-source reads (479/849 cumulative), completes the Commonplace content
 file and distinguishes replacement signatures from exclusion of barred
 effective controllers.
-**Next · EDITION-018:**
+[EDITION-018](integration/notes/EDITION-018.md) adds four fixed
+site-source reads (483/849 cumulative), documents two typography
+asset exclusions, reviews 18 of 24 separately recovered changed
+path-versions and distinguishes final recorded unanimity from the
+recorder’s conclusion.
+**Next · EDITION-019:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

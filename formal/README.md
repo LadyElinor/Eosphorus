@@ -263,3 +263,5 @@ for the union of two additive totals with an unknown common amount.
 [Retention scope](RETENTION_SCOPE.md) distinguishes an inspected residual-copy inventory from satisfaction of both disposal and restricted-preservation duties.
 
 [Recusal scope](RECUSAL_SCOPE.md) separates replacement signatures from coverage of checked decisive stages and the absence of supplied barred controllers.
+
+[Deliberation assent](DELIBERATION_ASSENT.md) distinguishes initial readings and a recorder's conclusion from checked documented unanimity on the final revision.

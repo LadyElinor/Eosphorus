@@ -187,3 +187,31 @@ private preference. Nor does a common vote alone establish coordination
 or misconduct.
 
 > Ask what was put to the vote before deciding what the vote means.
+
+## Whose conclusion is it?
+
+Two readers separately approve a preliminary proposal. After the
+discussion a secretary publishes a conclusion supporting its amended
+version. Did the second reader endorse it? The original opinion and
+the secretary's conclusion leave that question open. The reader may
+have confirmed the final version, withheld a response or objected
+to it. Keep the first readings, the final decision and each explicit
+current response distinct.
+
+> Do not lend another person your agreement and call it theirs.
+
+A hearing can properly end with disagreement. A council empowered to
+decide by majority need not claim unanimity; a recorded resolution
+may overrule an objection without persuading its author. Preserve the
+objection, reason, disposition and possible grounds for reopening.
+A later correction must not silently rewrite what was first said.
+
+[DELIBERATION-001](../../formal/DELIBERATION_ASSENT.md) gives an
+[exercise](../../cases/deliberation-assent.md) in which identical first
+readings and recorder conclusions coexist with documented unanimity,
+silence or dissent. A strict claim of documented unanimity requires a
+checked nonempty roster and current verified explicit support from each
+person for the precise revision and response window. It establishes
+neither the truth of the proposal nor the legality or freedom of the
+decision. A record of prior exposure and origins can help inquiry; it
+cannot prove that readers worked independently.
