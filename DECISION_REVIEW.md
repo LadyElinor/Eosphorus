@@ -56,3 +56,11 @@ The checker counts declared origins, preserves conflicting reports and tests whe
 ## Historical calibration
 
 In the [Senate hearing of February 7, 2013](https://www.govinfo.gov/content/pkg/CHRG-113shrg80718/html/CHRG-113shrg80718.htm), compare Senator Chambliss’s question about a cable with Brennan’s answer about advice. The answer supports opposition and consultation. It leaves transmission of the alleged cable unverified. Compare [Commission chapter 4](https://www.9-11commission.gov/report/911Report_Ch4.htm) with [notes 29–34](https://www.9-11commission.gov/report/911Report_Notes.htm). A dated field order cannot supply the date of a separate recommendation. These distinctions inform the exercise without deciding historical responsibility.
+
+The checker uses one supplied origin-family identifier per contribution.
+This is a deliberately limited partition for withdrawal sensitivity, not
+an exact representation of every pairwise lineage intersection. The
+[separate overlap exercise](lineage_overlap.py) retains those intersections
+and their connected components for one scoped claim; see
+[the bridge counterexample](formal/WITNESSES.md#a-bridge-is-not-an-identity).
+No grouping scheme supplies missing independent-origin witnesses.

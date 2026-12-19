@@ -32,8 +32,32 @@ theorem common_origin (yes no : List Route) (o : Nat)
   obtain ⟨a, ha, b, hb, sep⟩ := (pair_iff _ _).mp found
   exact sep o (hy a ha) (hn b hb)
 
+-- Shared listed origins need not form an equivalence relation.
+def shared (a b : Route) : Bool := !(apart a b)
+
+def bridgeLineage (r : Nat) : Route :=
+  if r = 0 then [0] else if r = 1 then [0,1] else [1]
+
+theorem bridged_overlap_not_transitive :
+    shared (bridgeLineage 0) (bridgeLineage 1) = true ∧
+    shared (bridgeLineage 1) (bridgeLineage 2) = true ∧
+    shared (bridgeLineage 0) (bridgeLineage 2) = false := by decide
+
+/-- No partition can encode all three literal pairwise observations exactly. -/
+theorem no_exact_bridge_partition (family : Nat → Nat)
+    (exactness : ∀ a b : Nat, shared (bridgeLineage a) (bridgeLineage b) = true ↔
+      family a = family b) : False := by
+  have hab := (exactness 0 1).mp (by decide)
+  have hbc := (exactness 1 2).mp (by decide)
+  have hac := (exactness 0 2).mpr (hab.trans hbc)
+  have no : shared (bridgeLineage 0) (bridgeLineage 2) = false := by decide
+  rw [no] at hac
+  contradiction
+
 end Eosphorus.Witnesses
 #print axioms Eosphorus.Witnesses.pair_iff
 #print axioms Eosphorus.Witnesses.more_routes
 #print axioms Eosphorus.Witnesses.pool_sufficient
 #print axioms Eosphorus.Witnesses.common_origin
+#print axioms Eosphorus.Witnesses.bridged_overlap_not_transitive
+#print axioms Eosphorus.Witnesses.no_exact_bridge_partition

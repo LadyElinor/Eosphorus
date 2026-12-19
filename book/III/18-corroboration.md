@@ -254,3 +254,29 @@ The [decision review exercise](../../DECISION_REVIEW.md) now distinguishes
 both sensitivities. The [finite counterexample](../../formal/DecisionReview.lean)
 assumes a fixed claim and supplied contribution identities and does not
 establish the reality of those relations.
+
+## A bridge is not an identity
+
+Suppose one account draws on register X, a synthesis draws on X and Y,
+and a third account draws on Y. The synthesis overlaps both. The two
+outer accounts have no *listed* origin in common. Assigning all three
+to a single connected family conservatively avoids awarding credit
+twice through the bridge. It does not establish that every pair shares
+a direct origin or that their claims are interchangeable. The number of
+connected families can fall from two to one when the synthesis appears,
+although neither outer account changed.
+
+The strongest objection is that shared control may run through the
+whole chain, or through a common origin that the inquiry did not find.
+Retain connected-family withdrawal for that sensitivity, but preserve
+the pairwise intersections and the uncertainty about unlisted origins.
+Do not use their absence as proof of independent production. A changed
+group count is not by itself a retraction or a refutation.
+
+The [executable exercise](../../lineage_overlap.py) and
+[Lean counterexample](../../formal/WITNESSES.md#a-bridge-is-not-an-identity)
+distinguish these questions on a single scoped claim. They do not
+validate the origin assignments or adjudicate the claim.
+
+*Count the origins of the premise, not the echoes of the report; and
+do not mistake the echo's neighbor for its source.*

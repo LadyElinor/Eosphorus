@@ -12,3 +12,18 @@ A route lists the origins needed for one account to bear on a particular claim. 
 [The examples](WitnessCases.lean) include a second trap. Suppose any two of three records A, B and C can establish a claim. Withdrawing any single record leaves a route. Yet AB, BC and AC overlap in every pairing. Surviving each single withdrawal is weaker than having two disjoint routes.
 
 These are statements about supplied lists. Unknown common control, an omitted witness or a false directory can defeat the interpretation. Disjoint origins imply neither statistical independence nor truth. Run `bash formal/check.sh` from the root. See [the comparison](../integration/notes/GR-002.md) for the difference between this test and the two reports produced by the reasoner.
+
+## A bridge is not an identity
+
+**bridged_overlap_not_transitive** gives three routes with known origins
+X, X+Y, Y. The middle route overlaps both, but the outer routes have no
+listed origin in common. **no_exact_bridge_partition** proves that no
+assignment of one family ID per route can represent all three pairwise
+observations exactly. Equality of family IDs is transitive. Shared
+listed origin is not.
+
+[The overlap exercise](../lineage_overlap.py) therefore preserves each
+pair's listed intersection and separately reports connected families for
+a conservative common-dependence sensitivity. Empty lineages stay marked
+as missing, and even nonempty disjoint lists do not certify independence.
+Neither theorem verifies the provenance input or Python implementation.

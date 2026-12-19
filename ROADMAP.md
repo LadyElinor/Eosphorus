@@ -90,7 +90,11 @@ from a verified occasion.
 site-source reads (501/849 cumulative), completes review of the revised
 Relay origin grouping (20/24 recovered changed versions), and
 distinguishes omission of a report from omission of its entire origin.
-**Next · EDITION-021:**
+[EDITION-021](integration/notes/EDITION-021.md) adds ten fixed
+site-source reads (511/849 cumulative), completes one changed
+Commonplace application (21/24), and distinguishes pairwise shared
+origins from connected-family sensitivity.
+**Next · EDITION-022:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
