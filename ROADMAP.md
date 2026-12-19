@@ -72,7 +72,11 @@ duty coverage.
 site-source reads (467/849 cumulative), completes the intelligence
 sharing register and distinguishes scoped disposal from restricted
 preservation.
-**Next · EDITION-017:**
+[EDITION-017](integration/notes/EDITION-017.md) adds twelve supplementary
+site-source reads (479/849 cumulative), completes the Commonplace content
+file and distinguishes replacement signatures from exclusion of barred
+effective controllers.
+**Next · EDITION-018:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

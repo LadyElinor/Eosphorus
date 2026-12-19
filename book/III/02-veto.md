@@ -40,6 +40,35 @@ The [depot examples](../../formal/Depot.lean) check all four variations. In the 
 
 > One way around a gate is enough to change the map of power.
 
+## When the signer changes
+
+Suppose an officer steps aside from selecting a bidder. A clerk signs
+the criteria and another councillor signs the award. In one possible
+history the clerk independently chose the criteria; in a second,
+the officer retained power to dictate them. The signatures are the
+same. The specified recusal excludes the officer's control over both
+decisive stages, so the second history has not established compliance.
+
+> When someone gives up a signature, ask which decisions they can still make.
+
+Ask who set the criteria, who chose or could replace the decision
+maker, who could withhold records or resources, and who could
+alter the result before the window closed. A genuine recusal may
+leave someone free to supply relevant facts in a form others can
+examine. A lawful rule may be narrower than our example. Mere contact,
+prior employment or friendship establishes neither control nor
+wrongdoing. The opportunity to exert control and its actual exercise
+are different findings.
+
+The [invented contract case](../../cases/recusal.md) and
+[conditional model RECUSAL-001](../../formal/RECUSAL_SCOPE.md)
+make the check precise: specify the barred controllers and required
+decisive stages, verify the actual signer and effective controllers
+of each, and leave missing or disputed stages open. An independent
+assessment must establish the scope and completeness. This does not
+settle appointment authority, the quality of the award or the
+officer's motives.
+
 ## What has been proved?
 
 We can establish dependence on a desk **within a stated set of routes**. To extend that conclusion to the county we owe the reader a serious search for substitutes. Ask the person who got an exception last winter. Ask what it cost and whether someone without their connections could obtain one too.

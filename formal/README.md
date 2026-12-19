@@ -261,3 +261,5 @@ for the union of two additive totals with an unknown common amount.
 [Notice coverage](NOTICE_COVERAGE.md) distinguishes reported deliveries from coverage of specified duty, content and time windows.
 
 [Retention scope](RETENTION_SCOPE.md) distinguishes an inspected residual-copy inventory from satisfaction of both disposal and restricted-preservation duties.
+
+[Recusal scope](RECUSAL_SCOPE.md) separates replacement signatures from coverage of checked decisive stages and the absence of supplied barred controllers.
