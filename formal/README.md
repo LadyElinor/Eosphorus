@@ -227,3 +227,5 @@ aggregate operation cap.
 [Settlement reporting](SETTLEMENT_REPORTING.md) separates the repeatable
 job flag from the non-idempotent aggregate and models competing late
 completion and refund guards.
+
+[Reference binding and reconciliation](REFERENCE_BINDING.md) distinguish a record from its supplied referents and arithmetic balance from a uniquely identified repair.

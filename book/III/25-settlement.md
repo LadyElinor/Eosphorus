@@ -33,3 +33,24 @@ of this one agreement.
 
 [Formal distinction](../../formal/SETTLEMENT_REPORTING.md) ·
 [Source review and limitations](../../integration/notes/ESCROW-001.md)
+
+## Which entry was wrong?
+
+A ledger lists disbursements of 60 and 50 units against a declared
+total of 100. The excess is 10. Even granting a very strong assumption
+that exactly one of the three fields is wrong, the arithmetic does not
+say which: either line could be reduced by 10, or the total could be
+110. A balanced ledger can equally hide compensating errors.
+
+A responsible reconciliation preserves the reported values and the
+calculations, then requests the dated underlying account, payment
+records and relevant delivery evidence. Reconciliation may require
+different evidence from accounting correctness or lawful authorization.
+If the total is independently authenticated, a total-only repair can be
+eliminated, but two plausible row repairs may remain. If a legally
+material decision depends on the amount, record the unresolved alternatives
+and the person responsible for choosing among them on evidence.
+
+See the [invented two-ledgers exercise](../../cases/two-ledgers.md).
+The [small formal model](../../formal/REFERENCE_BINDING.md) makes
+non-uniqueness explicit; it does not attribute an error to a person.

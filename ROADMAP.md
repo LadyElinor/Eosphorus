@@ -25,8 +25,12 @@ two site source snapshots, reviews 50 related supplementary path-versions
 and adds an annotation-binding counterexample. The linked Git ledger now
 has 149 entries at that checkpoint. [EDITION-003](integration/notes/EDITION-003.md)
 reviews 27 further path-versions, bringing the linked Git ledger to 151
-entries, and adds a temporal field-release counterexample. **Next ·
-EDITION-004:** continue the exact site-source and manuscript locators
+entries, and adds a temporal field-release counterexample.
+[EDITION-004](integration/notes/EDITION-004.md) reviews 22 further
+path-versions, bringing the linked Git ledger to 152 and the separately
+pinned site-source reads to 82/849; adds reference binding and
+non-unique reconciliation counterexamples. **Next · EDITION-005:**
+continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
 or represent an unverified archive as fully reviewed.

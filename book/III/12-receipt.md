@@ -541,3 +541,28 @@ specified chronology and rejects two candidates for one short label in
 either order. Its invented counterexample changes the emitted date without
 changing the separate validator. It proves no real appointment, mandate
 or institutional outcome.
+
+## A verified label can name a changed source
+
+A record may retain every byte while the material referred to by its
+labels changes. Imagine a decision register that names a supporting note
+by its short identifier. In one copy that note says the permit was
+approved; in another, it says the permit was rejected. The case itself has
+the same fingerprint in both copies. Verifying the case fingerprint is
+useful, but cannot discriminate between these two supplied source bodies.
+
+Ask what the receipt actually commits to: the record, its direct
+references, the versioned bodies reached through those references, or a
+complete declared dependency graph? A missing or ambiguous reference is
+an unresolved obligation, not permission to choose whichever source is
+convenient. A separately authenticated immutable content-addressed source
+store may already provide the binding and need not be hashed twice.
+Direct reference binding is still not transitive closure, authentication,
+proof that a quote is accurate, or a judgment about the source's truth.
+
+The [two ledgers exercise](../../cases/two-ledgers.md) and
+[reference and reconciliation models](../../formal/REFERENCE_BINDING.md)
+make two distinct boundaries explicit: stable names do not guarantee
+stable referents, and a discrepancy does not select its own correction.
+
+> A discrepancy is a question, not a verdict; a receipt is as broad as what it binds.
