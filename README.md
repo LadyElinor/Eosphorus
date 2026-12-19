@@ -242,3 +242,5 @@ Start with one sentence. Name the source, counterexample, omitted person or riva
 The [review sheet](REVIEW.md) is for readers working alone or in company. Our first unresolved challenge is to give an independent reader an unfamiliar decision and ask whether our method helps someone get a consequential mistake corrected before the last useful hour.
 
 *Working edition · 18 December 2026*
+
+See [Frontier adversarial rehearsal](cases/FRONTIER_ADVERSARIAL.md) for the authenticated, witnessed, single-use reference mediator and its explicit trust-boundary failures.
