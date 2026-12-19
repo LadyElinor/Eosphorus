@@ -14,6 +14,8 @@ For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each p
 
 ## The problem of the same record
 
+[A receipt after the deadline](UNCERTAIN_EFFECT.md) asks who must continue the inquiry when the first office goes quiet. A new signature can authorize a person to act. What makes it safe to act twice?
+
 Let **H** be a set of possible histories, **r(h)** the public record of a history and **y(h)** the fact we want to know. If two histories share a record and differ on that fact, a reader restricted to the record receives the same input twice. Its single answer cannot be right in both histories.
 
 Action poses a different problem. Let **W(h,a)** mean that act **a** meets the defended requirements in history **h**. We can act using the record alone exactly when each record admits an act that works in every history that produces it. We need not work out which history occurred to find such an act.

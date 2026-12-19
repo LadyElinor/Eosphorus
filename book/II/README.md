@@ -16,6 +16,8 @@ Ruth and her town are fictional. We will come back to her coat.
 
 ## A difficulty left over from Book I
 
+[A receipt after the deadline](../../formal/UNCERTAIN_EFFECT.md) asks who must continue the inquiry when the first office goes quiet. A new signature can authorize a person to act. What makes it safe to act twice?
+
 In [the first book](../../README.md#the-first-book) we asked what warrants a belief, a claim on another person and an exercise of public power. Suppose an honest office can give a good account of all three. It sent a qualified person on time, under a legitimate commission, to carry out a public duty. What ground have we for saying that Ruth had an afternoon of her own?
 
 We will try four questions. They describe things worth protecting. They supply neither a complete account of freedom nor a procedure for ranking lives.

@@ -39,6 +39,8 @@ Our work includes learning where our own inquiry should end.
 
 ## The second book
 
+[A receipt after the deadline](formal/UNCERTAIN_EFFECT.md) asks who must continue the inquiry when the first office goes quiet. A new signature can authorize a person to act. What makes it safe to act twice?
+
 [**The Conditions of Freedom**](book/II/README.md) opens with Ruth in her coat. A relief worker has come to give her an afternoon off. When the bell rings upstairs, they both answer it.
 
 | Reading | The question it takes up |
