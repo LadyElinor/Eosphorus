@@ -53,7 +53,11 @@ and later commitments before verifying them.
 site-source reads (406/849 cumulative), distinguishes a method contrast
 from a comparison that also changes editorial assistance, and examines
 who controls time saved by an efficiency improvement.
-**Next · EDITION-012:**
+[EDITION-012](integration/notes/EDITION-012.md) adds nine supplementary
+site-source reads (415/849 cumulative), finishes the affiliation register
+review and distinguishes possible overlap from overlap guaranteed by
+effective endpoint bounds.
+**Next · EDITION-013:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

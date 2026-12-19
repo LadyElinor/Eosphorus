@@ -248,3 +248,6 @@ completion and refund guards.
 digest from preserving and checking each phase-specific commitment.
 
 [Comparison cells](COMPARISON_CELLS.md) separate changes in method from changes in editorial aid, and retain missing contrasts.
+
+[Temporal overlap](TEMPORAL_OVERLAP.md) distinguishes impossible, possible
+and guaranteed overlap under supplied bounds on effective endpoints.

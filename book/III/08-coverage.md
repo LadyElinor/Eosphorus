@@ -90,3 +90,32 @@ and [formal projection boundary](../../formal/AFFILIATION_PROJECTION.md)
 give a precise counterexample without asserting any real relationship.
 
 > Count the witnesses beneath the lines before judging the picture.
+
+## When the dates overlap
+
+Imagine a review of two appointments. The documents establish that the
+first office was held from day zero to some day between two and eight.
+The second began between days three and seven and ended on day nine.
+Both are continuous appointments in this example. The clerk draws them
+as bars across the same page.
+
+There could have been a handoff with an interval between the appointments.
+There could also have been concurrent service. The clerk could choose
+dates in the middle of each range and obtain a picture more precise than
+either document. The picture would be an additional assumption.
+
+Distinguish an impossible overlap, an overlap compatible with the
+evidence, and an overlap that every admissible completion entails.
+Where the question concerns conflict at a particular decision, even
+the last answer may not be enough. Ask who had authority at that
+decision and what the person actually did.
+
+A recorded appearance in a directory or a filing date may not establish
+an effective endpoint at all. And a valid chronology can constrain which
+combinations of dates are jointly possible. The
+[appointment exercise](../../cases/two-appointments.md) and
+[formal boundary](../../formal/TEMPORAL_OVERLAP.md) assume independent
+endpoint choices and uninterrupted, inclusive periods. They do not
+establish the corresponding facts in any real appointment.
+
+> The precision of the drawing must not exceed the precision of its warrant.

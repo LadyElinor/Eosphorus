@@ -107,6 +107,13 @@ When two people have the same hour, did one receive work that someone
 else had already done? Compare the assistance as well as the performance.
 A useful collaboration need not be an isolated individual achievement.
 
+**22. Keep the circumstance with the counsel.**
+
+A correction can be apt for the case that taught it and harmful in the
+next. Before carrying the counsel elsewhere, ask which facts, duties
+and choices made it good advice. Changing circumstances can be a reason
+to revise the counsel without denying what the earlier experience taught.
+
 ## Put two sayings in opposition
 
 Take **8** and **4**. Years ago an organization falsely accused a young member. Some readers still rely on the accusation. A public correction today could introduce it to thousands of people who had never heard it.
