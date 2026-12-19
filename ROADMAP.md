@@ -57,7 +57,11 @@ who controls time saved by an efficiency improvement.
 site-source reads (415/849 cumulative), finishes the affiliation register
 review and distinguishes possible overlap from overlap guaranteed by
 effective endpoint bounds.
-**Next · EDITION-013:**
+[EDITION-013](integration/notes/EDITION-013.md) adds 13 supplementary
+site-source reads (428/849 cumulative), completes related career and
+decision registers and distinguishes package votes from component
+preferences.
+**Next · EDITION-014:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

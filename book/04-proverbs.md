@@ -123,3 +123,9 @@ Try three remedies. Correct the original entry where it stands. Contact those wh
 Which would you choose if the archive were still indexed under the person's name? Which if the original had been circulated only to four employers? Keep the reason your answer changed.
 
 [Follow a real record · A vote in private](../cases/ballot.md)
+
+> Ask what was put to the vote before deciding what the vote means.
+
+A bargain may be worth keeping even when no participant loves every
+term. A recorded undertaking is not a complete account of a person's
+desires.

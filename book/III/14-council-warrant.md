@@ -158,3 +158,32 @@ An urgent provisional act may be necessary before every objection is answered. T
 > A council may count its voices. It must still answer the person who bears the loss.
 
 [Try the three cards](../../cases/council-score.md) · [Measurement is not a verdict](11-measurement.md) · [Formal boundary](../../formal/COUNCIL.md)
+
+## A vote on the bargain
+
+A cooperative council votes for a motion that funds repairs and closes an
+evening meeting room. A member favors the repairs and regrets the closure.
+Another favors the closure and doubts the repair plan. Both vote yes.
+The roll call establishes their recorded votes on the package, not their
+answers to two questions they were never separately asked.
+
+Even in a narrow model in which each vote sincerely reflects the sign of
+a sum of two valuations, any given roll call is compatible with every
+binary preference profile on either component. The same result holds if
+we somehow know each total valuation exactly at +1 or −1.
+See [VOTE-001](../../formal/PACKAGE_VOTE.md) and its
+[invented exercise](../../cases/package-vote.md).
+
+The strongest objection is that separate votes may destroy a workable
+bargain. The parts of an agreement can depend on each other; putting
+each to a separate vote does not necessarily recover a coherent policy.
+Preserve the right to bargain, and preserve the actual proposition
+decided: its version, amendments, recorded vote, applicable decision
+rule and declared reasons where provided. Do not demand a secret motive.
+Adoption, authorship, attributed preference, implementation and subsequent
+responsibility are different questions. A package vote may carry public
+responsibility for the package even when it does not identify every
+private preference. Nor does a common vote alone establish coordination
+or misconduct.
+
+> Ask what was put to the vote before deciding what the vote means.

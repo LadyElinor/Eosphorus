@@ -251,3 +251,6 @@ digest from preserving and checking each phase-specific commitment.
 
 [Temporal overlap](TEMPORAL_OVERLAP.md) distinguishes impossible, possible
 and guaranteed overlap under supplied bounds on effective endpoints.
+
+[Package vote](PACKAGE_VOTE.md) distinguishes a roll call on a bargain
+from a preference profile on an individual component.
