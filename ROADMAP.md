@@ -29,7 +29,11 @@ entries, and adds a temporal field-release counterexample.
 [EDITION-004](integration/notes/EDITION-004.md) reviews 22 further
 path-versions, bringing the linked Git ledger to 152 and the separately
 pinned site-source reads to 82/849; adds reference binding and
-non-unique reconciliation counterexamples. **Next · EDITION-005:**
+non-unique reconciliation counterexamples.
+[EDITION-005](integration/notes/EDITION-005.md) reviews 51 further
+site-source paths (133/849 cumulative) and adds an affiliation-projection
+counterexample and a question about the material cost of answering.
+The linked Git ledger remains at 152 entries. **Next · EDITION-006:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

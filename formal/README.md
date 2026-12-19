@@ -229,3 +229,5 @@ job flag from the non-idempotent aggregate and models competing late
 completion and refund guards.
 
 [Reference binding and reconciliation](REFERENCE_BINDING.md) distinguish a record from its supplied referents and arithmetic balance from a uniquely identified repair.
+
+[Affiliation projection](AFFILIATION_PROJECTION.md) distinguishes weighted pair counts from joint group membership and touched links from links with no surviving support.

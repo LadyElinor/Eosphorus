@@ -40,3 +40,26 @@ The proverb misleads if it is used to freeze awkward wording forever. People do 
 Demanding a perfectly specified question can become a way to avoid helping. A clerk can return every request for another form while the last useful hour passes. Nor does a typed receipt prove that the chosen source is trustworthy, independent or sufficient.
 
 Use the distinction proportionately. Correct the basis when it matters to the conclusion or act. Give a provisional answer when that is safe, label its limits and protect the person against delay. Keep a route to challenge the institution's framing. Precision is answerability only when a person can still use it.
+
+## What does it cost to answer?
+
+Suppose a resident disputes a charge and is asked to produce the
+only original receipt. The office can keep it while investigating.
+Without it, the resident cannot use a separate appeal route that
+closes tomorrow. Producing the requested proof may establish the
+charge was wrong while making the remedy harder to obtain.
+
+The question can be relevant and the answer accurate while the means
+of obtaining it imposes an unwarranted burden. Ask who bears the cost
+of the requested demonstration, what becomes available to the examiner,
+what the respondent gives up by complying, and whether an independently
+verified copy, protected inspection, or narrower proof suffices.
+A refusal to surrender the only record is not by itself an admission.
+
+There are legitimate reasons to require originals or restrict disclosure:
+a copied document may be altered, a record may contain another person's
+private information, and a reviewer may need to test custody. State
+why the requirement is material, maintain a practical alternative
+where possible, and protect the person's opportunity for relief while
+the evidence is checked. We cannot infer what was in someone's mind by
+observing whether they accept a costly test.

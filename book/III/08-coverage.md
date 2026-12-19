@@ -55,3 +55,38 @@ This exercise grew out of a difficulty in the [Relay Atlas itself](../../SOURCES
 Run the test on this book. We have given Mara a name, a job, a voice and a place to stand. We have given the other passengers a few sentences. If the council adopts our preferred arrangement, which of them might have the best reason to challenge us?
 
 [Next · The commonwealth examines itself](09-inquiry.md)
+
+## The triangle and its witnesses
+
+Draw three offices, A, B and C. Join two offices if the supplied register
+lists at least one affiliation shared by both. In one possible register,
+a single affiliation includes all three offices. In another, three
+different affiliations connect AB, AC and BC separately. The two drawings
+are identical even if each line is marked with the count of its supporting
+affiliations: every line has weight one. But only the first register
+contains a single three-office affiliation. Remove the first affiliation
+from each register and all three links disappear in one; only one
+disappears in the other.
+
+Graph projection compresses useful information. A single affiliation of
+five members produces ten pairs; it does not produce ten independent
+observations of cooperation. A line touched by a withdrawn affiliation
+also need not disappear: another recorded affiliation may support it.
+Report separately the number of distinct pairs, the number of supporting
+pair–affiliation incidences, the pairs touched by a withdrawal and the
+pairs left without support.
+
+The strongest objection is that a weighted pair projection can answer a
+properly limited question very well: how many listed affiliations do
+these two offices share? There is no reason to discard such an index.
+Keep the support identifiers available for questions about mechanism,
+common meetings or dependence. Affiliation observations within the same
+reporting window do not even establish that appointments or activities
+overlapped. A joint affiliation, a simultaneous mandate, a conversation,
+a coordinated decision and an unlawful act require different evidence.
+
+The [invented triangle exercise](../../cases/affiliation-triangle.md)
+and [formal projection boundary](../../formal/AFFILIATION_PROJECTION.md)
+give a precise counterexample without asserting any real relationship.
+
+> Count the witnesses beneath the lines before judging the picture.
