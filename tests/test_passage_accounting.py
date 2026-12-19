@@ -1,6 +1,7 @@
 import unittest
+from itertools import product
 
-from passage_accounting import Passage, summarize
+from passage_accounting import Passage, original_page_coverage, summarize
 
 
 def passage(*atoms, units=1):
@@ -43,6 +44,36 @@ class PassageAccountingTests(unittest.TestCase):
         r = summarize(p, ["x", "y"], set(p))
         self.assertEqual(r.distinct_target_passages, 2)
         self.assertEqual(r.covered_atoms, {"a"})
+
+    def test_same_extract_page_different_original(self):
+        self.assertEqual(original_page_coverage(10, [2, 8], [2]), {8})
+        self.assertEqual(original_page_coverage(10, [3, 9], [2]), {9})
+
+    def test_repeat_extract_page_and_duplicate_mapping(self):
+        self.assertEqual(original_page_coverage(10, [8, 8], [1, 2, 1]), {8})
+        self.assertEqual(original_page_coverage(10, [2, 8], []), set())
+        self.assertEqual(original_page_coverage(0, [], []), set())
+
+    def test_invalid_page_coordinates(self):
+        for args in ((-1, [], []), (True, [], []), (2.5, [], []),
+                     (10, [0], []), (10, [11], []), (10, [True], []),
+                     (10, [2, 8], [0]), (10, [2, 8], [3]),
+                     (10, [2, 8], [True]), (10, [2, 8], [1.5]),
+                     (10, [], [1])):
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                original_page_coverage(*args)
+
+    def test_small_page_maps_exhaustive(self):
+        for n in range(4):
+            for length in range(4):
+                for mapping in product(range(1, n + 1), repeat=length):
+                    for visits in product(range(1, length + 1), repeat=2):
+                        result = original_page_coverage(n, list(mapping), list(visits))
+                        expected = {p for i, p in enumerate(mapping, 1) if i in visits}
+                        self.assertEqual(result, expected)
+                        self.assertLessEqual(len(result), len(set(visits)))
+                        self.assertEqual(original_page_coverage(
+                            n, list(mapping), list(visits + visits)), result)
 
     def test_empty(self):
         r = summarize({}, [], set())

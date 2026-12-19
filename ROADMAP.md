@@ -106,7 +106,12 @@ opportunity from access conditional on a commission.
 site-source reads (544/849 cumulative), reviews an advocacy register
 and its structural audit, advances the unfinished reading windows,
 and distinguishes a receipt from its warranted allocation to a duty.
-**Next · EDITION-025:**
+[EDITION-025](integration/notes/EDITION-025.md) inspects four fixed
+source registers (548/849 cumulative) and completes one changed
+reflection version (22/24). It binds extract coverage to original
+page coordinates and distinguishes personal forgiveness from release
+of another person's claim.
+**Next · EDITION-026:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

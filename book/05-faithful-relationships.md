@@ -109,6 +109,26 @@ competing account without demanding that the pupil suppress her
 experience. A decision about our own future practice need not await a
 final verdict on every disputed fact of the past.
 
+## What forgiveness cannot give away
+
+A neighbor forgives a trusted steward for an injury that also cost other
+neighbors their savings. Her forgiveness may be a generous and freely
+chosen act. It does not give her the power to release other people's
+independently grounded claims, or settle whether the steward should
+again hold their funds. Restoration of a relationship, restitution,
+and the appointment of a person to a position of trust answer different
+questions. None requires the public exhibition of remorse or a victim's
+performance of reconciliation.
+
+An actual settlement or a duly authorized representative may bind
+others within a legitimately established mandate. That possibility
+does not follow from one person's act of forgiveness. Nor does a
+requirement for an independent appointment decision entail a demand
+for unanimous personal reconciliation. Ask who may release which
+claim, who may allocate a risk to whom, and what means of challenge
+remain. A person may decline renewed contact without denying the
+possibility of another person's change.
+
 ## The strongest objection
 
 Promises matter precisely because they persist through difficulty. If the language of gifts is used to excuse a worker, guardian or contractor simply abandoning a freely assumed duty, it harms those relying upon it. The response is to record the actual grounds, term, release and replacement conditions of the undertaking, and independently owed needs. The refusal of a proposed new contribution is separate from the question of what remains owed from an old one. Conversely, recording a person's presence, receipt or family status cannot be a license to demand their next contribution. Gratitude may be a virtue; it does not always create an enforceable debt.

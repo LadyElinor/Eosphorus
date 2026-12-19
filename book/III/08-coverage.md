@@ -136,3 +136,29 @@ the exact claim need the body and its supporting record. Even a
 deduplicated first page remains a selected page, not a population of
 events. An independently warranted sampling design may support a narrower
 estimate; no such design is supplied merely by a successful query.
+
+
+## Which page did the reader see?
+
+Two clerks each inspect page two of a two-page extract from a ten-page
+report. The first extract contains original pages two and eight. The
+second contains original pages three and nine. Both inspection logs say
+“page two read.” Only the first log, with its mapping and evidence of a
+whole-page reproduction, can account for the original page eight.
+
+Keep the original revision, the extract revision and the correspondence
+between their coordinates. Charge repeat visits when measuring effort;
+do not count them as additional original coverage. A catalog entry
+listing a report is not an inspection of its pages. A text transcription
+may omit diagrams, annotations or the position of a signature. If those
+features matter, record which representation was seen and what remains.
+
+The strongest objection is that exact original-page coverage is not
+necessary for every question. A verified extract of the relevant clause
+may settle a narrowly specified question even with the rest unexamined.
+And a verified mapping of full pages cannot establish whether a reader
+understood their meaning. The [finite controls](../../formal/PASSAGE_ACCOUNTING.md#original-and-extract-coordinates)
+account for coordinates under supplied maps, not the authenticity of
+documents or the truth of their contents.
+
+> A page number is an address in an edition, not a witness by itself.
