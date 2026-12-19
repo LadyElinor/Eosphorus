@@ -2,12 +2,12 @@ namespace Eosphorus.PhaseReceipts
 
 /-- A single immutable artifact, with optional commitments at each phase.
 Natural numbers represent digest identities, not cryptographic operations. -/
-def matches (declared observed : Option Nat) : Prop :=
+def digestMatches (declared observed : Option Nat) : Prop :=
   ∀ d, declared = some d → observed = some d
 
 def bound (pre post obs : Option Nat) : Prop :=
   (pre.isSome = true ∨ post.isSome = true) ∧
-    matches pre obs ∧ matches post obs
+    digestMatches pre obs ∧ digestMatches post obs
 
 /-- A right-biased projection keeps the later value when supplied. -/
 def merged (pre post : Option Nat) : Option Nat :=
@@ -16,7 +16,7 @@ def merged (pre post : Option Nat) : Option Nat :=
   | none => pre
 
 theorem later_projection_hides_conflict :
-    matches (merged (some 1) (some 2)) (some 2) ∧
+    digestMatches (merged (some 1) (some 2)) (some 2) ∧
     ¬ bound (some 1) (some 2) (some 2) := by
   constructor
   · intro d h
@@ -26,7 +26,7 @@ theorem later_projection_hides_conflict :
     cases impossible
 
 theorem both_phases_bind {pre post obs : Option Nat}
-    (h : bound pre post obs) : matches pre obs ∧ matches post obs :=
+    (h : bound pre post obs) : digestMatches pre obs ∧ digestMatches post obs :=
   h.2
 
 theorem conflicting_declarations_cannot_bind {a b : Nat} {obs : Option Nat}
@@ -40,10 +40,14 @@ theorem absent_observation_cannot_bind {pre post : Option Nat}
   rcases h.1 with hp | hp
   · cases pre with
     | none => cases hp
-    | some a => have impossible := h.2.1 a rfl; cases impossible
+    | some a =>
+      have impossible : none = some a := h.2.1 a rfl
+      cases impossible
   · cases post with
     | none => cases hp
-    | some a => have impossible := h.2.2 a rfl; cases impossible
+    | some a =>
+      have impossible : none = some a := h.2.2 a rfl
+      cases impossible
 
 theorem matching_phases_bind (a : Nat) :
     bound (some a) (some a) (some a) := by
