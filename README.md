@@ -249,6 +249,11 @@ See [Outcome integrity adversarial rehearsal](cases/outcome-integrity/README.md)
 
 ## Reconstructing consequential decisions
 
-[Review standard and worked example](DECISION_REVIEW.md) · [Offline evidence check](decision_review.py)
+[Review standard and worked example](DECISION_REVIEW.md) · [Evidence check](decision_review.py)
+
+Run `python3 inquiry.py --review packet.json` to inspect a case without executing it. Generate a sample with `python3 decision_review.py --example > packet.json`. See the guide for limits.
+
+[Lean model](formal/DecisionReview.lean) — Strict order holds for every pair of permitted timestamps exactly when the receipt ends before the decision starts. Prior access alone admits both use and nonuse. These theorems concern the model. They do not verify the Python parser.
+
 
 In Book III, separate control of the agenda from the power to issue a ruling. In Book II, keep the right to review alive across succession.

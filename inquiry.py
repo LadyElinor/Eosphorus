@@ -155,6 +155,19 @@ def hearing(*, ask: bool, silence: bool, reports: tuple[Report, ...],
 
 
 def main() -> None:
+    import argparse
+    import json
+    from decision_review import read_review
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--review", metavar="PACKET", help="review evidence and exit")
+    args = parser.parse_args()
+    if args.review is not None:
+        try:
+            print(json.dumps(read_review(args.review), indent=2, sort_keys=True))
+        except (OSError, ValueError) as exc:
+            parser.error(str(exc))
+        return
     print("The last useful hour | a fictional hearing")
     for title, records in (("Roster and copy", RECORDS[:2]), ("With correction", RECORDS)):
         f = assess(BACKUP, records)
