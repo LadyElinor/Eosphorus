@@ -389,3 +389,14 @@ order identifiers and mismatched subject/scope, and reports both union
 and uninterrupted duration. The applicable cap, scope equivalence,
 complete intervals, effectiveness, time units, legality and proportionality
 remain external. No Python-to-Lean refinement is asserted.
+
+
+[Pooled origin](PooledOrigin.lean) characterizes every possible
+two-category allocation of one withdrawal, proves the endpoints attainable
+for a sufficient balance, rules out overdraw, and exhibits non-unique and
+unique cases. The [Python exercise](../pooled_origin.py) returns the
+inclusive interval and rejects invalid or insufficient balances. The
+supplied categories must be exact, disjoint and exhaustive immediately
+before the withdrawal; restrictions, other transactions, legal tracing
+rules, source authenticity, purpose and recipient knowledge are external.
+No Python-to-Lean refinement is asserted.

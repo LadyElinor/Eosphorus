@@ -159,3 +159,33 @@ independent claim.
 
 [Finite accounting exercise](../../cumulative_relief.py) ·
 [Conditional formal results](../../formal/CumulativeRelief.lean)
+
+## The origin of money and the purpose of payment
+
+A cooperative has a balance of eighty units received under a particular
+grant and twenty units from other revenue. It withdraws fifty units.
+Assume these are the complete, nonoverlapping balances immediately
+before that withdrawal, and that either category can fund it. At least
+thirty and at most fifty units can be attributed to the grant by a
+possible allocation. Both endpoints are possible. If the grant legally
+restricts how its funds may be spent, those restrictions require a
+separate accounting and may rule out some or all of these allocations.
+
+The arithmetic does not identify which money moved, in a physical or
+legal sense. A partial ledger, an intervening deposit, an overdraft,
+multiple withdrawals or a distinct legally earmarked balance defeats
+the stipulated model. A tracing convention is an additional premise,
+not something recovered from the amounts alone.
+
+Nor does the origin answer why the payment was made. The fifty units
+might discharge a genuine earlier debt; the origin of the funds might
+still be disputed. A receipt, a contract, and a bank record answer
+different questions. Examine both the asserted origin and the asserted
+purpose, their contrary evidence, and what the recipient knew. Neither
+an innocent purpose nor an identified origin alone warrants a judgment
+of lawfulness, personal benefit, knowledge or liability.
+
+**Follow the funds without pretending their path tells the whole story.**
+
+[Accounting exercise](../../pooled_origin.py) ·
+[Sharp conditional bounds](../../formal/PooledOrigin.lean)
