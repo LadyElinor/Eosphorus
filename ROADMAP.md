@@ -146,7 +146,11 @@ commission.
 Relay paths (577/849 fixed site-source reads cumulative), continues
 the partial private manuscript and large data archives, and distinguishes
 affirmative grant from explicit non-objection and silence.
-**Next · EDITION-034:**
+[EDITION-034](integration/notes/EDITION-034.md) reviews five further
+fixed Relay paths (582/849 fixed site-source reads cumulative),
+advances the partial manuscript and source archives, and binds
+reader agreement to the exact question, cutoff, packet and rubric.
+**Next · EDITION-035:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

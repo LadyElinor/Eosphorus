@@ -334,3 +334,15 @@ kind, preserving the effect of outstanding checked objections. Other
 authorization regimes, grant validity, withdrawals, evidence
 authentication and execution duties remain external; no refinement
 or real-world clearance is proved.
+
+
+[Question agreement](QuestionAgreement.lean) compares two supplied
+readings only at the specified assignment and reader pair. The same
+old agreement is consistent with agreement or disagreement on a
+revised question; a missing pair is distinct from two unresolved
+answers. The [Python exercise](../question_agreement.py) retains
+missing pairs in a frozen nonempty roster and rejects duplicate target
+returns. Correct question identity, semantic equivalence, actual
+packet and rubric binding, independence and label validity remain
+external. The model does not establish accuracy or a Python-to-Lean
+refinement.

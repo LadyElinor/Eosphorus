@@ -135,3 +135,43 @@ The [two-number exercise](../../cases/claim-occasion.md) and
 [decision review](../../DECISION_REVIEW.md) show how an exact-key
 check can prevent one kind of silent conflict splitting. They cannot
 settle paraphrase, identity, occasion or the truth of the accounts.
+
+
+## The question revised after the answer
+
+Imagine a town has agreed to appoint an independent appeals examiner.
+Two readers agree that the examiner could not decide a particular
+appeal on the day the agreement was signed, because no examiner
+had yet been appointed. A later reader discovers that the actual
+question should concern the first public hearing, ten days later.
+The original answers have not changed, but the question has.
+
+It is possible that by the hearing both readers would find the
+examiner able to decide. It is also possible that one would find
+the necessary receipt unestablished. The earlier agreement does
+not tell us which pair of answers we would obtain. Nor does being
+able to decide by the hearing establish the ability to decide on
+the signing day.
+
+Keep the original question, evidence cutoff and rubric beside the
+original returns. Publish the corrected question and reason for
+the correction separately. Reuse an answer only with a defended
+equivalence argument or a fresh adjudication at the revised scope;
+do not silently relabel a previous answer. This also matters when
+new documents are admitted or the definition of a successful
+answer changes. A reader may legitimately reconsider without
+having been mistaken on the earlier question.
+
+> Give an answer its own question before you count it as agreement.
+
+The [paired exercise](../../question_agreement.py) retains missing
+pairs in a specified roster rather than counting them as either
+agreement or disagreement. Two actual unresolved answers can agree;
+two absent answers cannot. The [Lean model](../../formal/QuestionAgreement.lean)
+checks exact assignment and reader binding and the counterexample.
+One objection is that correcting a typo need not change the
+meaning of a question. That is a reason to record verified semantic
+equivalence, not to infer it from an unchanged case number. Neither
+the pairing nor a high agreement count supplies a favorable
+substantive finding, independent reader calibration, or permission
+to act.
