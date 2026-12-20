@@ -13,3 +13,25 @@ In [Names.lean](Names.lean), let a assign the actual person to each mention and 
 ## Where the inference stops
 
 The check on coverage ranges over **actual people**. Sampling one record per proposed group could miss an entire person inside a mistaken merger. The theorem cannot establish that the sample is adequate. The [historical scorer](../integration/notes/GR-001.md) compares selected cross-document pairs, allows spelling matches for review and can miss occurrences. Its score cannot supply the theorem’s hypotheses. Nor does correct identification establish consent, the truth of a report or authority to act.
+
+### Counting labels and represented persons
+
+[LabelCounts.lean](LabelCounts.lean) complements the grouping and
+anchor results. Its finite two-record count is one precisely when
+the two supplied values agree, and two otherwise. Identical printed
+labels can represent different canonical persons; different labels
+can represent the same person. A three-record counterexample also
+shows that equal totals need not establish equal groupings.
+
+The [Python exercise](../label_counts.py) counts rows and exact
+nonblank labels and only returns a count of represented entities
+for a nonempty supplied roster when every exact row has one checked
+assignment and the canonical scheme is checked. An empty supplied
+roster has zero represented entities, not necessarily zero persons
+in the world. It rejects repeated keys and out-of-scope assignments.
+A missing or unchecked resolution leaves the represented count
+unknown. These are conditional authorization-independent arithmetic
+results: the code does not authenticate records, prove a canonical
+scheme sound, establish population coverage, or justify collecting
+identities. The Lean model is a two-/three-record abstraction, not
+a proof of refinement of the Python implementation.

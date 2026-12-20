@@ -350,3 +350,47 @@ lawfulness, or actual use.
 
 *Tomorrow's capacity must not be spent twice: once in the promise
 and once in today's accounts.*
+
+## A name total is not a population total
+
+An invented public office publishes two payment records, both carrying
+the label A. In one possible history they concern the same person; in
+another they concern two different people who share the label. Two
+different labels, A and B, could also refer to one person whose name
+changed. Counting the rows or the distinct labels faithfully does not
+settle this difference. Even agreement between the two totals can
+conceal offsetting mistakes: three records with labels A, A, B might
+refer to persons X, Y, Y. Both schemes count two groups, but they group
+different records together.
+
+Do not demand a list of personal identities in order to measure a
+mere textual property. The number of names under a stated comparison
+rule is a useful number in its own right. For a person-level count,
+however, establish which exact records are in scope, whether each
+identity assignment is justified, and whether one canonical identity
+means one entity throughout the same period and scope. Distinguish
+unresolved identity from a count of zero, and directory-only coverage
+from the absence of staff. Summing distinct-name counts from several
+offices is not deduplication across offices. Even a correct count of
+represented persons is not a count of all persons employed at any
+given date, or a count of actual positions, conduct or responsibility.
+
+The strongest objection to fuller resolution is that it can create
+new risk to the people represented. A verified aggregate from an
+authorized custodian, with a contestable method and disclosure
+controls, may settle the question without disclosing individual
+identities. Where the issue can be resolved without identity data,
+do not collect it. Where it cannot, report the smaller warranted
+claim instead of treating an unresolved record as a known person or
+forcing a merger.
+
+The [finite checker](../../label_counts.py) reports literal label
+counts and separately a conditional represented-entity count.
+[Lean](../../formal/LabelCounts.lean) proves the two-record boundary
+and gives counterexamples, including equal group counts with unequal
+groupings. The supplied identity checks are premises, not an
+identification method or a warrant to seek private information.
+See also [the checked-name argument](../../formal/NAMES.md).
+
+*Count the inscription as an inscription, the person as a person,
+and only what your evidence permits.*

@@ -211,7 +211,11 @@ movements and their distribution.
 paths (688/849 fixed site-source reads cumulative), advances the
 partial archive, and distinguishes an observed operation description
 from a witnessed request and retry.
-**Next · EDITION-050:**
+[EDITION-050](integration/notes/EDITION-050.md) completes five large
+retained paths (693/849 fixed site-source reads cumulative), advances
+the partial archive, and distinguishes distinct recorded labels from
+verified represented entities.
+**Next · EDITION-051:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
