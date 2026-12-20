@@ -65,7 +65,11 @@ is asserted.
 
 Local progress, 530 Python tests (ten new), inquiry, corroboration,
 telemetry and whitespace checks passed. Lean unavailable locally;
-exact-candidate hosted checks required before advancing main.
+exact-candidate hosted checks required before advancing main. The first
+branch run accepted six arithmetic proofs but failed to synthesize a
+decision instance for the closed mixed-pool example. Unfolded the
+feasibility predicate and used arithmetic directly; rerun the full
+check on the corrective descendant before advancing main.
 
 Next EDITION-040: continue 234 open fixed Relay paths and the
 unfinished manuscript, source-register and compressed archive windows

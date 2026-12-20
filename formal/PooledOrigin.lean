@@ -40,7 +40,8 @@ theorem overdraw_impossible (traced other paid q : Nat) (h : traced + other < pa
 /-- The same observed balances and withdrawal admit two different splits. -/
 theorem mixed_pool_not_unique :
     feasible 80 20 50 30 ∧ feasible 80 20 50 50 := by
-  decide
+  unfold feasible
+  omega
 
 theorem full_withdrawal_unique (traced other q : Nat) :
     feasible traced other (traced + other) q ↔ q = traced := by
