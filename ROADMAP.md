@@ -195,7 +195,11 @@ conditional release from payment.
 paths including 105 PDF pages (668/849 fixed site-source reads
 cumulative), and distinguishes individually feasible review duties
 from joint allocations under shared qualified capacity.
-**Next · EDITION-046:**
+[EDITION-046](integration/notes/EDITION-046.md) completes three retained
+paths including 141 supplied PDF pages (671/849 fixed site-source reads
+cumulative), advances the partial judgment appendices and archive, and
+distinguishes a narrowed denial from the original broader question.
+**Next · EDITION-047:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

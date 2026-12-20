@@ -488,3 +488,21 @@ refinement or scheduling theorem is asserted. Real capacity needs
 verified people, qualifications, units, availability and costs,
 including other workload, interruptions, independence and time for
 appeal. Feasible assigned work does not establish adequate review.
+
+### Broad and narrowed negative claims
+
+[ScopedDenial.lean](ScopedDenial.lean) combines the occurrence statuses
+of a retained category and its complementary category in a stipulated
+bounded scope. Broad absence requires both to be established absent;
+a verified counterexample in either suffices for broad presence.
+The same retained absence is compatible with each broad outcome,
+so a classifier from only the narrow assessment cannot settle the
+broad question. [The Python exercise](../scoped_denial.py) retains
+both assessments, distinguishes unresolved from established absence,
+and rejects untyped implicit statuses. All nine combinations are
+regression-tested. Scope, membership, evidentiary completeness and
+conflict resolution are externally supplied; this is neither a test
+of honesty nor a rule for construing testimony or legal denials.
+It does not infer occurrence from a label, a lack of search hits,
+or the fact of a later clarification. No Python-to-Lean refinement
+is claimed.

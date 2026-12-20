@@ -158,3 +158,54 @@ that survive even a justified choice.
 defensibly have done.**
 
 [Next · Who bears the consequences?](06-consequences.md)
+
+## A smaller denial
+
+Suppose the chair tells the county that no meeting took place with
+an interested party during the award review. Later she explains that
+she meant no meeting attended by her alone. The clerk keeps the two
+sentences, their dates, and the different questions they answer.
+He looks for evidence about meetings attended alone and meetings
+attended with others. This is an invented case.
+
+If the first category is established empty and the second contains
+an independently verified meeting, the narrower denial can be right
+while the broader denial, read literally, is wrong. If the second
+category has not been adequately checked, the broader question is
+unresolved. Only established absence in both categories could clear
+that question within the specified period and population.
+
+The chair's explanation may be an honest clarification of what she
+and her audience understood. It may also differ from how another
+reader reasonably understood the earlier words. Neither the change
+of wording nor a contradiction under one interpretation proves an
+intention to deceive. Keep the original claim, its context, the
+explanation, and the evidence separate; give the speaker a chance
+to answer the actual remaining question. Do not let a new question
+quietly replace the old one.
+
+Try the [three-status exercise](../../scoped_denial.py) and its
+[formal results](../../formal/ScopedDenial.lean). Even a verified
+narrow absence leaves three possible broader outcomes. This is a
+conditional result about a stipulated partition, not a procedure
+for discovering events, resolving ambiguity, or assessing guilt.
+
+> A smaller denial does not clear the larger question.
+
+## Disclosure after abstention
+
+In a separate invented grant decision, a member abstains from the
+vote and has no decisive control of the remaining stages. Suppose
+she also holds material nonprivileged information about a bidder's
+obligations that the independent reviewers lack. The recusal can be
+effective and the reviewers can still be deprived of material facts.
+A disclosure can likewise be complete while decision-making remains
+conflicted. Test the sufficiency of both safeguards under the actual
+rules, as well as the route to independent advice and adjudication.
+
+Not all information can be lawfully disclosed to everyone. A protected
+confidence may require a restricted review or withdrawal, with an
+appropriately recorded reason, rather than public exposure. A disputed
+obligation, a reasonable limit on disclosure, or a restriction on future
+service each needs its own warrant and challenge route. No particular
+legal duty is asserted by this example.

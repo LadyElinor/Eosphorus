@@ -55,6 +55,21 @@ See the [invented two-ledgers exercise](../../cases/two-ledgers.md).
 The [small formal model](../../formal/REFERENCE_BINDING.md) makes
 non-uniqueness explicit; it does not attribute an error to a person.
 
+Suppose both an original award and a later amended award list the
+same erroneous subtotal. Repeated printing does not independently
+validate it. Compare each component, the sum calculated from those
+components, the operative directions, and the actual change between
+versions. Keep every discrepant reported value visible. An arithmetic
+correction can improve our account without constituting authority to
+change the obligation; if the instruction itself is ambiguous, refer
+the unresolved question to the responsible decision-maker.
+
+Likewise a single loss may be covered by a judgment against more than
+one obligor. Two entries for the same jointly owed amount are not
+necessarily two disjoint losses, and neither is a payment. The remedy's
+terms and actual credited receipts determine the remaining obligation,
+not the number of named obligors or the number of copies of the order.
+
 ## Two accurate reports, one unknown total
 
 One office reports that it returned sixty units to claimants this quarter.
