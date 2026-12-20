@@ -70,6 +70,31 @@ necessarily two disjoint losses, and neither is a payment. The remedy's
 terms and actual credited receipts determine the remaining obligation,
 not the number of named obligors or the number of copies of the order.
 
+## When zero means not yet known
+
+Imagine a relief office whose summary table displays zero for all
+awards not yet assessed. One claimant's amount has actually been
+determined as zero; another has not been determined at all. The
+numerical display is identical, but the second claimant still needs
+an assessment. Keep the displayed amount and its determination status
+separate. If the two disagree, preserve the conflict and seek the
+applicable decision rather than choosing whichever number is convenient.
+
+A zero on a complete, authenticated account can be meaningful; it is
+not inherently suspect. Nor is an empty roster necessarily incomplete.
+But a total made from an incomplete roster, or a roster containing
+unresolved amounts, does not establish that all obligations were zero.
+Even an agreed amount may be a budget, assessed loss, award or actual
+receipt, and these quantities must not be conflated. Contradictory
+form fields and later amendments require interpretation under the
+applicable authority, not a general rule that one printed field
+always prevails.
+
+**A blank judgment is not a judgment of nothing.**
+
+[Assessment exercise](../../assessment_amount.py) ·
+[Conditional implications](../../formal/AssessmentAmount.lean)
+
 ## Two accurate reports, one unknown total
 
 One office reports that it returned sixty units to claimants this quarter.

@@ -83,6 +83,15 @@ approved a hundred units, payable in five days. The corrected grant
 is still approved, but for seventy units payable in eight days.
 If someone reports that the decision did not change, ask what they
 compared. The disposition, amount and time are distinct findings.
+
+Two versions may even have the same disposition, amount and time
+but different reasons. A reviewing body might replace a categorical
+finding with an assumption made solely for the purpose of deciding
+whether the error affected the outcome. A reader may not promote
+that assumption into a finding merely because the result is unchanged.
+Compare the reasoning, the applicable review standard, the scope of
+each assertion and the questions expressly left undecided. Preserve
+the earlier version as history, not as an alternative current warrant.
 A reason can also have changed even when these three fields agree.
 
 Suppose instead that either of two separately established grounds

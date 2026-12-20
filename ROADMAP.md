@@ -199,7 +199,11 @@ from joint allocations under shared qualified capacity.
 paths including 141 supplied PDF pages (671/849 fixed site-source reads
 cumulative), advances the partial judgment appendices and archive, and
 distinguishes a narrowed denial from the original broader question.
-**Next · EDITION-047:**
+[EDITION-047](integration/notes/EDITION-047.md) completes four retained
+paths (675/849 fixed site-source reads cumulative), advances the
+partial archive, and distinguishes a displayed zero from a determined
+amount, and unchanged disposition from unchanged reasoning.
+**Next · EDITION-048:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

@@ -506,3 +506,14 @@ of honesty nor a rule for construing testimony or legal denials.
 It does not infer occurrence from a label, a lack of search hits,
 or the fact of a later clarification. No Python-to-Lean refinement
 is claimed.
+
+[AssessmentAmount.lean](AssessmentAmount.lean) distinguishes the displayed
+natural number from a supplied determination. Pending and determined-zero
+can display the same number; a discrepant row is not silently repaired.
+An exact total requires a stipulated complete roster and every row to
+resolve. An empty complete roster differs from an empty incomplete one.
+The [Python exercise](../assessment_amount.py) keeps the original fields
+and an explicit completeness flag. Both require externally warranted
+determinations, matching units and scope, and disjoint comparable items.
+Neither determines the applicable instrument, verifies its amounts,
+or proves receipt or liability.
