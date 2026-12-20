@@ -295,3 +295,13 @@ for the union of two additive totals with an unknown common amount.
 [Recusal scope](RECUSAL_SCOPE.md) separates replacement signatures from coverage of checked decisive stages and the absence of supplied barred controllers.
 
 [Deliberation assent](DELIBERATION_ASSENT.md) distinguishes initial readings and a recorder's conclusion from checked documented unanimity on the final revision.
+
+[Evidence-class coverage](EvidenceClassCoverage.lean) distinguishes
+each entity having some qualifying record from there being one class
+qualifying for every entity. Equal represented identities and equal
+distinct cell counts cannot certify uniform coverage. The
+[Python exercise](../evidence_class_coverage.py) preserves missing cells
+by predeclared class and rejects empty rosters. Its qualification
+labels are externally supplied; neither source comparability nor
+the Python-to-Lean refinement is established. Empty quantified
+rosters are logically vacuous in Lean, not a positive audit in Python.

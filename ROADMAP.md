@@ -127,7 +127,11 @@ from subgroup rates and common care from metaphysical assent.
 site-source reads (563/849 cumulative), completes another private
 textual work, and distinguishes a minimum message vocabulary from
 privacy and permission to inquire.
-**Next · EDITION-030:**
+[EDITION-030](integration/notes/EDITION-030.md) adds three fixed
+site-source reads (566/849 cumulative), extends the partial manuscript
+and reading-edition review, and distinguishes entity representation
+from coverage by a common qualifying evidence class.
+**Next · EDITION-031:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

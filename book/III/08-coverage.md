@@ -162,3 +162,39 @@ account for coordinates under supplied maps, not the authenticity of
 documents or the truth of their contents.
 
 > A page number is an address in an edition, not a witness by itself.
+
+## Every office represented, but by what?
+
+An invented municipal review has two offices. The first has a dated
+ledger for the accounting period. The second has a present-day directory
+entry. Both offices appear in the register. Neither office's presence
+makes the directory an accounting record.
+
+In another register, both offices have one qualifying dated ledger.
+The same two offices appear and the same number of distinct
+office–evidence-class cells are filled. Only this second register
+has a common qualifying class across both offices. A retrospective
+record of a post, a contemporary report of payment and a current
+directory entry may answer three different questions.
+
+The relevant distinction is between each office having *some*
+qualifying evidence, and a specified class of evidence being available
+for every office. Keep the roster, period, class definitions, missing
+cells and exclusions visible. Ask separately whether a record was
+inapplicable, unavailable, unexamined or searched without a match.
+
+The strongest objection is that different classes can sometimes
+establish the same proposition: two offices may record the same
+event by different reliable means. A common source class is neither
+necessary nor sufficient for substantive comparability. Admit the
+alternative only with an explicit warrant for the inference, not
+because the office appears in both tables. Nor do matched class
+labels authenticate dates, completeness, identity or independence.
+
+The [formal boundary](../../formal/EvidenceClassCoverage.lean) and
+[finite accounting exercise](../../evidence_class_coverage.py) distinguish
+coverage of people or offices from coverage by a common supplied
+evidence class. No historical finding or equivalence of record types
+follows from this distinction.
+
+> A name in every row does not put the same witness in every row.
