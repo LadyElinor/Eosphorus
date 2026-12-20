@@ -25,3 +25,19 @@ boundary, not an oracle.
 formalizes only the refusal to infer execution from a terminal Boolean. It
 does not identify an engine, validate a trace or establish that an observed
 effect came from the named operation.
+
+## Occurrence boundary (ATTEMPT-BINDING-001)
+
+The description-level warrant does not encode the occurrence of an
+operation. `Attempt` names a request and retry within a stipulated
+canonical scope. `WarrantsAttempt` requires the exact occurrence,
+verified receipt-to-occurrence binding and the existing description
+warrant. The six additional results show projection to the description
+warrant, rejection of unverified binding and distinct request/attempt
+identities, a positive exact witness, and the same-description retry
+counterexample. `warrants_attempt` in Python mirrors the distinction,
+rejecting an unchecked relabeling and still requiring observed effect.
+
+Neither model establishes that IDs were unique or honestly assigned,
+authenticates an actual receipt, decides whether a fresh action is
+required, or grants authority to execute again. No refinement claim.

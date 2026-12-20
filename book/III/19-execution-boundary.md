@@ -168,3 +168,41 @@ comparative report preserves the placeholder label and does not pass its
 evidence gate. That honesty is valuable. The counterexample concerns any
 reader who lifts the completion field out of that context and reports an
 executed simulation.
+
+## Which occasion did the receipt witness?
+
+Imagine that the very same notice is requested a second time.
+The destination, payload, connector, policy revision and capability
+description have not changed. There is an authenticated success receipt
+from the first request. The second attempt may never have run.
+
+The earlier operation-description checker answers a narrower question
+than its name might suggest. It binds the description and observed
+effect, not the particular occurrence of that description. A copied
+success receipt can pass it for an identical retry. The additional
+attempt-bound checker therefore requires the exact request and attempt
+identities, with independently verified receipt-to-occurrence binding.
+Do not let a new label supplied by the recorder turn an old receipt
+into a new observation.
+
+The same distinction matters in care and in ordinary paper records.
+An earlier arrival described in a quoted thread does not prove that
+a later proposed journey took place. An order that another office
+perform a new act is not evidence that the office has done so.
+
+There is an important objection. Some requests renew the inquiry into
+one enduring state, or are deliberately idempotent. Evidence of that
+state may answer the renewed question without another operation. Do
+not require a costly or dangerous repetition merely to obtain a new
+receipt. Specify whether the duty is a fresh action or a currently
+warranted state, and verify the temporal scope of the observation.
+For a fresh action, distinct requests and retries need distinct,
+non-reused identities; a trusted binding to the actual occasion is
+a premise, not something established by the identifier alone.
+The model does not authenticate logs, grant authority for a retry,
+or ensure exactly-once execution.
+
+**The same instruction is not the same occasion.**
+
+[Executable boundary](../../execution_boundary.py) ·
+[Conditional implications](../../formal/ExecutionBoundary.lean)

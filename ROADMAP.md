@@ -207,7 +207,11 @@ amount, and unchanged disposition from unchanged reasoning.
 paths (682/849 fixed site-source reads cumulative), advances the
 partial archive, and distinguishes net change from opposing gross
 movements and their distribution.
-**Next · EDITION-049:**
+[EDITION-049](integration/notes/EDITION-049.md) completes six retained
+paths (688/849 fixed site-source reads cumulative), advances the
+partial archive, and distinguishes an observed operation description
+from a witnessed request and retry.
+**Next · EDITION-050:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

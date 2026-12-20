@@ -46,7 +46,11 @@ class ExecutionReceipt:
 
 
 def warrants_execution(receipt: ExecutionReceipt, proposal: Operation) -> bool:
-    """Whether this receipt warrants that the exact proposed operation occurred."""
+    """Warrant an observed operation with this exact description.
+
+    The description does not identify a particular request or retry. Use
+    warrants_attempt for attribution to a particular occurrence.
+    """
 
     return (
         receipt.proposal_digest == operation_digest(proposal)
@@ -102,3 +106,41 @@ def persisted_trust_class(original: str, copies: int) -> str:
     if copies < 0:
         raise ValueError("copies must be nonnegative")
     return original
+
+
+@dataclass(frozen=True)
+class Attempt:
+    """Canonical request and retry identifiers supplied by the caller."""
+
+    request_id: str
+    attempt_id: str
+    operation: Operation
+
+    def __post_init__(self) -> None:
+        if any(not isinstance(s, str) or not s.strip()
+               for s in (self.request_id, self.attempt_id)):
+            raise ValueError("request and attempt identities must be supplied")
+        if not isinstance(self.operation, Operation):
+            raise ValueError("operation description required")
+
+
+@dataclass(frozen=True)
+class AttemptReceipt:
+    observed: Attempt
+    execution: ExecutionReceipt
+    binding_verified: bool
+
+
+def warrants_attempt(receipt: AttemptReceipt, target: Attempt) -> bool:
+    """Require externally verified receipt-to-occurrence binding.
+
+    IDs must name actual non-reused occasions within the stipulated scope,
+    not arbitrary labels added by a recorder. Verification is a premise;
+    this check does not authenticate a log, issue a fresh authorization,
+    prove uniqueness across restarts or determine real-world delivery.
+    """
+    return (
+        receipt.binding_verified is True
+        and receipt.observed == target
+        and warrants_execution(receipt.execution, target.operation)
+    )
