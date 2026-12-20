@@ -46,3 +46,26 @@ the register to a particular action. Lean does not prove Python refinement.
 Where order is an actual substantive criterion (e.g. a separately warranted
 rank cutoff), bind that ordering rule and version, and test ties and
 revisions rather than imposing order invariance.
+
+## A reported disposition and its instrument
+
+The proceeding key has four supplied canonical coordinates: deciding
+authority, affected entity, exact docket/order identifier, and conduct
+scope. The two predicates accept an independently classified observation
+of a terminal disposition only if that key matches and the observation
+was available by the cutoff; instrument evidence additionally requires
+that the operative instrument, not merely a report of it, was observed.
+The Lean results show mismatch and late observation exclusion, the report
+boundary, and a concrete two-order counterexample. The Python helper
+retains deduplicated source IDs in two separate categories, without
+converting an empty category into a finding of nontermination. Its five
+new tests include a change in every key coordinate.
+
+This is evidence accounting, not a test of current legal effect. The
+input classification must be independently warranted; authentication,
+canonical resolution, exact legal effect, supersession, appeal, scope
+and any remaining obligations are outside the proof. Some jurisdictions
+give an authorized notice operative effect, and a controlling order may
+not be public. If so, use the appropriate independently justified
+classification and preserve the limitation; do not demand an irrelevant
+form. No claim of Python refinement or independence among reports.

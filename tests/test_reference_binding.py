@@ -1,7 +1,8 @@
 import unittest
 from itertools import permutations
 
-from reference_binding import Record, bound_digest, record_digest, status_index, listed_ids
+from reference_binding import (Record, bound_digest, record_digest, status_index, listed_ids,
+                               ProceedingKey, TerminationObservation, termination_evidence)
 
 
 class ReferenceBindingTests(unittest.TestCase):
@@ -61,3 +62,44 @@ class ReferenceBindingTests(unittest.TestCase):
         self.assertEqual(listed_ids([("A", "listed")]), {"A"})
         self.assertEqual(listed_ids([("A", "removed")]), set())
         self.assertEqual(status_index([("A", "context")]), {"A": "context"})
+
+class DispositionEvidenceTests(unittest.TestCase):
+    def setUp(self):
+        self.a = ProceedingKey("board", "office", "17", "access")
+        self.b = ProceedingKey("board", "office", "18", "accounts")
+        self.report = TerminationObservation(self.a, 4, "report", "report-1")
+        self.order = TerminationObservation(self.a, 5, "instrument", "order-1")
+
+    def test_report_is_not_instrument(self):
+        self.assertEqual(termination_evidence(self.a, 4, [self.report]),
+                         (("report-1",), ()))
+        self.assertEqual(termination_evidence(self.a, 5, [self.report, self.order]),
+                         (("report-1",), ("order-1",)))
+
+    def test_no_cross_proceeding_transfer(self):
+        for key in (self.b, ProceedingKey("board", "office", "17", "accounts"),
+                    ProceedingKey("tribunal", "office", "17", "access"),
+                    ProceedingKey("board", "other", "17", "access")):
+            with self.subTest(key=key):
+                self.assertEqual(termination_evidence(key, 5, [self.order]), ((), ()))
+
+    def test_cutoff_and_missing_not_a_disposition(self):
+        self.assertEqual(termination_evidence(self.a, 4, [self.order]), ((), ()))
+        self.assertEqual(termination_evidence(self.a, 5, []), ((), ()))
+        self.assertEqual(termination_evidence(self.a, 5, [self.order]), ((), ("order-1",)))
+
+    def test_repeated_sources_and_order_do_not_create_more_evidence(self):
+        rows = [self.report, self.order, self.report]
+        for order in permutations(rows):
+            self.assertEqual(termination_evidence(self.a, 5, order),
+                             (("report-1",), ("order-1",)))
+
+    def test_malformed_metadata_rejected(self):
+        with self.assertRaises(ValueError):
+            ProceedingKey("board", "office", "", "access")
+        for row in (TerminationObservation(self.a, True, "report", "r"),
+                    TerminationObservation(self.a, -1, "instrument", "s"),
+                    TerminationObservation(self.a, 0, "unknown", "s"),
+                    TerminationObservation(self.a, 0, "instrument", " ")):
+            with self.subTest(row=row), self.assertRaises(ValueError):
+                termination_evidence(self.a, 5, [row])

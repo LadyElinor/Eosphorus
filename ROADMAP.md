@@ -115,7 +115,11 @@ of another person's claim.
 site-source reads (553/849 cumulative), advances the unfinished
 reading windows, and distinguishes a subject's recorded status
 from its position in an ordered extract.
-**Next · EDITION-027:**
+[EDITION-027](integration/notes/EDITION-027.md) adds three fixed
+site-source reads (556/849 cumulative), advances the unfinished
+reading windows, and distinguishes a report of termination
+from its instrument and from closure of a different proceeding.
+**Next · EDITION-028:**
 continue the exact site-source and manuscript locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

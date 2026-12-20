@@ -74,6 +74,62 @@ theorem absence_is_not_removal :
     marked [] "B" .removed = false ∧
     marked [exampleRemoved] "B" .removed = true := by decide
 
+
+/-- Canonical labels are supplied, not inferred from names or amounts. -/
+structure ProceedingKey where
+  authority : String
+  entity : String
+  instrument : String
+  scope : String
+deriving DecidableEq, Repr
+
+/-- A supplied, independently classified terminal-disposition observation.
+    The kind flag distinguishes a report from the terminating instrument. -/
+structure TerminationObservation where
+  key : ProceedingKey
+  available : Nat
+  instrumentObserved : Bool
+deriving Repr
+
+def terminationEvidence (key : ProceedingKey) (cutoff : Nat)
+    (r : TerminationObservation) : Bool :=
+  decide (r.key = key) && decide (r.available ≤ cutoff)
+
+def instrumentEvidence (key : ProceedingKey) (cutoff : Nat)
+    (r : TerminationObservation) : Bool :=
+  terminationEvidence key cutoff r && r.instrumentObserved
+
+theorem instrument_evidence_is_scoped (k : ProceedingKey) (t : Nat)
+    (r : TerminationObservation) (h : r.key ≠ k) :
+    instrumentEvidence k t r = false := by
+  simp [instrumentEvidence, terminationEvidence, h]
+
+theorem late_instrument_not_yet_evidence (k : ProceedingKey) (t : Nat)
+    (r : TerminationObservation) (h : ¬ r.available ≤ t) :
+    instrumentEvidence k t r = false := by
+  simp [instrumentEvidence, terminationEvidence, h]
+
+theorem report_not_instrument (k : ProceedingKey) (t : Nat)
+    (r : TerminationObservation) (h : r.instrumentObserved = false) :
+    instrumentEvidence k t r = false := by
+  simp [instrumentEvidence, h]
+
+def orderA : ProceedingKey := ⟨"board", "office", "17", "access"⟩
+def orderB : ProceedingKey := ⟨"board", "office", "18", "accounts"⟩
+
+/-- Same organization and authority; the reported disposition of A
+    does not establish the instrument for A or the termination of B. -/
+theorem report_and_scope_counterexample :
+    terminationEvidence orderA 5 ⟨orderA, 4, false⟩ = true ∧
+    instrumentEvidence orderA 5 ⟨orderA, 4, false⟩ = false ∧
+    instrumentEvidence orderA 5 ⟨orderA, 5, true⟩ = true ∧
+    terminationEvidence orderB 5 ⟨orderA, 5, true⟩ = false := by decide
+
+#print axioms instrument_evidence_is_scoped
+#print axioms late_instrument_not_yet_evidence
+#print axioms report_not_instrument
+#print axioms report_and_scope_counterexample
+
 #print axioms status_survives_adjacent_swap
 #print axioms same_rows_different_first
 #print axioms absence_is_not_removal

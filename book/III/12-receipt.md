@@ -614,3 +614,34 @@ addresses lists whose statuses are explicit properties of their rows.
 It does not establish the correctness of a real license or register.
 
 > An editor's change of arrangement should not become an officer's new authority.
+
+## Which order ended?
+
+Imagine a supervisory board issues two orders to the same office: one
+about access and another about accounts. The office publishes an annual
+report saying that the first order ended. The original terminating
+instrument has not been obtained. The earlier inquiry, which marked
+the first disposition unverified, and the later report are not
+necessarily inconsistent. The report changes what can responsibly be
+said; it does not supply the missing instrument. If the board's
+terminating record later arrives, it still does not resolve the second
+order merely by naming the same office.
+
+Preserve the authority, affected entity, exact proceeding or order
+identifier, conduct scope, effective date and date of observation.
+Record the reported outcome beside the evidence still needed for a
+stronger claim. Do not replace that distinction with one organization-
+wide label. Completion of an order may leave injuries, further
+proceedings or duties of repair unresolved. Conversely, it would be
+unfair to keep describing a resolved requirement as active merely
+because another requirement remains.
+
+The strongest objection is that the authoritative act may be an
+official notice rather than a separately retrievable order, and a
+reliable report can justify provisional action. Ask what the applicable
+rule makes operative and how much evidence the particular action needs.
+Our [limited model](../../formal/REFERENCE_BINDING.md#a-reported-disposition-and-its-instrument)
+separates two kinds of observation; it does not adjudicate any real case,
+recognize every valid form of notice or establish current legal effect.
+
+> The end of one proceeding is not the end of another; the statement of an ending is not always its instrument.

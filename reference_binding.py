@@ -62,3 +62,48 @@ def listed_ids(rows: Iterable[tuple[str, str]]) -> frozenset[str]:
     """The explicitly listed subjects, not an exhaustive list of all subjects."""
     return frozenset(key for key, status in status_index(rows).items()
                      if status == "listed")
+
+
+@dataclass(frozen=True)
+class ProceedingKey:
+    authority: str
+    entity: str
+    instrument: str
+    scope: str
+
+    def __post_init__(self) -> None:
+        if any(not isinstance(s, str) or not s.strip()
+               for s in (self.authority, self.entity, self.instrument, self.scope)):
+            raise ValueError("each canonical proceeding coordinate must be supplied")
+
+
+@dataclass(frozen=True)
+class TerminationObservation:
+    key: ProceedingKey
+    available: int
+    kind: str
+    source: str
+
+
+def termination_evidence(
+    key: ProceedingKey, cutoff: int, observations: Iterable[TerminationObservation]
+) -> tuple[tuple[str, ...], tuple[str, ...]]:
+    """Return separate supplied report and instrument source IDs as of cutoff.
+
+    Only observations independently classified as terminal-disposition
+    evidence belong here. An empty result is not evidence of continuation,
+    and a nonempty result is not a finding of current legal effect.
+    """
+    if not isinstance(key, ProceedingKey) or type(cutoff) is not int or cutoff < 0:
+        raise ValueError("expected canonical key and nonnegative exact cutoff")
+    reports: set[str] = set()
+    instruments: set[str] = set()
+    for row in observations:
+        if (not isinstance(row.key, ProceedingKey)
+                or type(row.available) is not int or row.available < 0
+                or row.kind not in ("report", "instrument")
+                or not isinstance(row.source, str) or not row.source.strip()):
+            raise ValueError("invalid observation")
+        if row.key == key and row.available <= cutoff:
+            (reports if row.kind == "report" else instruments).add(row.source)
+    return tuple(sorted(reports)), tuple(sorted(instruments))
