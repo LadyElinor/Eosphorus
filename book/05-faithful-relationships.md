@@ -136,3 +136,26 @@ Promises matter precisely because they persist through difficulty. If the langua
 There is also a rival political account: communities may reasonably expect reciprocal help from members. We do not deny communal obligations, legal duties or just compensation. The proposition denied is their automatic inference from the receipt or history of a discretionary gift alone. Name the independently defended ground and allow the person to challenge it.
 
 [Try the evening-table case](../cases/faithful-relationships.md) · [Finite controls and their limits](../formal/RELATIONAL_CARE.md)
+
+## What fellowship need not settle
+
+Two friends may both care for a dying neighbor and disagree about what
+becomes of the person after death. Their common act does not settle
+whether consciousness survives, whether unity preserves the particular
+person or whether love depends upon enduring differences. Nor does
+their disagreement establish that either one's care was insincere.
+
+First ask whether their words mean the same thing. Distinct descriptions
+may name different questions; on other occasions the claims really
+contradict one another. Let the reasons and rival accounts remain visible.
+The absence of a public test is not by itself a refutation of a
+metaphysical claim; neither does a sincere conviction establish it for
+everyone.
+
+One objection is that a community must not postpone its common duties
+until its members resolve these questions. Precisely: agreement about a
+particular duty can be sufficient for acting together. A just institution
+need not decide the ultimate meaning of life or demand doctrinal assent.
+What goods do we seek for their own sake, once the conditions for a free
+and responsible life have been secured? That remains an inquiry for
+persons, not a result certified by our administrative procedures.

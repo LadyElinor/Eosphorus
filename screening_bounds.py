@@ -6,6 +6,7 @@ be correct, mutually exclusive and bound to distinct units in those strata.
 Uninspected units remain unresolved. No missing-at-random assumption is made.
 """
 from dataclasses import dataclass
+from fractions import Fraction
 
 Bounds = tuple[int, int]
 
@@ -57,3 +58,39 @@ def screening_bounds(flagged: Stratum, unflagged: Stratum) -> ScreeningBounds:
     fn = unflagged.target_bounds
     return ScreeningBounds(tp, flagged.other_bounds, fn, unflagged.other_bounds,
                            (tp[0] + fn[0], tp[1] + fn[1]))
+
+
+@dataclass(frozen=True)
+class GroupOutcome:
+    """Complete binary outcomes for one nonempty subgroup."""
+    total: int
+    affected: int
+
+    def __post_init__(self):
+        if (type(self.total) is not int or type(self.affected) is not int
+                or self.total <= 0 or not 0 <= self.affected <= self.total):
+            raise ValueError("require positive integer population and bounded count")
+
+
+@dataclass(frozen=True)
+class CompositionRates:
+    case_share_a: Fraction | None
+    population_share_a: Fraction
+    rate_a: Fraction
+    rate_b: Fraction
+    overall_rate: Fraction
+
+
+def composition_rates(a: GroupOutcome, b: GroupOutcome) -> CompositionRates:
+    """Separate affected-case composition from subgroup-specific rates.
+
+    Assumes a complete, disjoint binary population partition, common period,
+    eligibility and outcome definition. Does not infer exposure or causation.
+    """
+    if not isinstance(a, GroupOutcome) or not isinstance(b, GroupOutcome):
+        raise ValueError("both subgroup populations must be supplied")
+    total, affected = a.total + b.total, a.affected + b.affected
+    return CompositionRates(
+        Fraction(a.affected, affected) if affected else None,
+        Fraction(a.total, total), Fraction(a.affected, a.total),
+        Fraction(b.affected, b.total), Fraction(affected, total))

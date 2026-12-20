@@ -284,3 +284,36 @@ establish the denominator, label validity or a sampling estimate.
 
 *An alarm may be excellent at naming what it sees and still know
 nothing of what it never looked for.*
+
+## A share of cases is not a rate among people
+
+Suppose an invented office receives 200 eligible applications, one per
+person, and delays 100 of them. Forty delayed applications belong to
+group A and sixty to group B. We know A's share of the delays and the
+overall delay rate. We do not yet know which group faced the higher
+rate of delay.
+
+| Possible population | A delayed / eligible | B delayed / eligible |
+| --- | --- | --- |
+| First | 40 / 50 (80%) | 60 / 150 (40%) |
+| Second | 40 / 140 (about 29%) | 60 / 60 (100%) |
+
+Both worlds have exactly the same complete count of delays, 40% of
+delayed applications from A, and an overall delay rate of 50%.
+The direction of the comparison reverses. An exhaustive numerator
+is not a substitute for the populations from which it arose.
+
+An office allocating staff to clear the backlog may reasonably use
+the absolute counts. It need not estimate subgroup rates for that
+purpose. But if it is evaluating unequal risk of delay, it needs the
+eligible population for each group, measured over a common period
+with the same outcome definition. Even the correct difference in
+rates does not by itself establish discriminatory intent or cause.
+Protect confidential information, and do not collect identities
+merely to make an otherwise unnecessary comparison possible.
+
+The [conditional arithmetic results](../../formal/TELEMETRY_BOUNDS.md#composition-is-not-a-subgroup-rate)
+and [exact rational exercise](../../screening_bounds.py) distinguish
+case composition, population composition and rates. They assume
+complete outcomes and a disjoint partition; they do not remedy missing
+cases or unequal exposure.

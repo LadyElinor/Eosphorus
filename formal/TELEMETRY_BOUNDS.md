@@ -39,3 +39,22 @@ those four counts not every combination of marginal endpoints is
 possible. A valid stratum partition, reference classification and
 denominator are external premises. The theorem neither authenticates
 the underlying labels nor verifies the Python parser or sampling design.
+
+## Composition is not a subgroup rate
+
+Even when every case and the total eligible population are known, the
+subgroup populations may remain unknown. `same_composition_opposite_rates`
+constructs two such populations with identical complete affected counts and
+overall population but opposite subgroup rate orderings.
+`subgroup_rate_comparison` proves the cross-multiplied equivalence between
+a higher rate in A than in B and a greater share of affected cases in A than
+A's share of the population. For the ratio interpretation, both subgroup
+populations and the total affected count must be positive. Zero affected
+cases have no meaningful case share.
+
+The Python `composition_rates` exercise uses exact rational arithmetic
+and rejects absent or invalid subgroup populations. These are arithmetic
+results, not evidence of discrimination or of causal exposure. The
+population partition, period, eligibility and outcome classification must
+be independently warranted. Repeated events per person require a
+different denominator. No Python-to-Lean refinement is proved.

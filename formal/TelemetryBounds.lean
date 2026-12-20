@@ -53,6 +53,27 @@ example : ∃ a b : Nat, a ≤ 0 ∧ b ≤ 92 ∧ 8 = 8 + a ∧ 0 = 0 + b := by
 example : ∃ a b : Nat, a ≤ 0 ∧ b ≤ 92 ∧ 8 = 8 + a ∧ 92 = 0 + b := by
   exact ⟨0, 92, by decide, by decide, by decide, by decide⟩
 
+/-- For positive subgroup populations p and q and positive case count a+b,
+    cross multiplication compares subgroup rates on the left and case share
+    against population share on the right. The arithmetic identity itself
+    also holds at zero; the ratio interpretation then need not be defined. -/
+theorem subgroup_rate_comparison (a b p q : Nat) :
+    (b * p < a * q) ↔ ((a + b) * p < a * (p + q)) := by
+  simp only [Nat.add_mul, Nat.mul_add]
+  omega
+
+/-- With the same total population and complete affected counts (40,60),
+    opposite subgroup rate comparisons are consistent with the summary. -/
+theorem same_composition_opposite_rates :
+    ∃ p₁ q₁ p₂ q₂ : Nat,
+      p₁ + q₁ = 200 ∧ p₂ + q₂ = 200 ∧
+      40 ≤ p₁ ∧ 60 ≤ q₁ ∧ 40 ≤ p₂ ∧ 60 ≤ q₂ ∧
+      60 * p₁ < 40 * q₁ ∧ 40 * q₂ < 60 * p₂ := by
+  exact ⟨50, 150, 140, 60, by decide, by decide, by decide,
+    by decide, by decide, by decide, by decide, by decide⟩
+
+#print axioms subgroup_rate_comparison
+#print axioms same_composition_opposite_rates
 #print axioms screening_joint_counts_iff
 #print axioms observed_rows_alone_are_insufficient
 #print axioms declared_counts_alone_are_insufficient

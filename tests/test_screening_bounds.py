@@ -1,7 +1,8 @@
 import itertools
 import unittest
+from fractions import Fraction
 
-from screening_bounds import Stratum, screening_bounds
+from screening_bounds import GroupOutcome, Stratum, composition_rates, screening_bounds
 
 
 class ScreeningBoundsTests(unittest.TestCase):
@@ -49,3 +50,40 @@ class ScreeningBoundsTests(unittest.TestCase):
                                           result.false_negative, result.true_negative,
                                           result.total_target), zip(*actual)):
                 self.assertEqual(set(values), set(range(interval[0], interval[1] + 1)))
+
+
+class CompositionTests(unittest.TestCase):
+    def test_same_case_share_and_overall_rate_opposite_subgroup_rates(self):
+        x = composition_rates(GroupOutcome(50, 40), GroupOutcome(150, 60))
+        y = composition_rates(GroupOutcome(140, 40), GroupOutcome(60, 60))
+        self.assertEqual(x.case_share_a, y.case_share_a)
+        self.assertEqual(x.case_share_a, Fraction(2, 5))
+        self.assertEqual(x.overall_rate, y.overall_rate)
+        self.assertEqual(x.overall_rate, Fraction(1, 2))
+        self.assertGreater(x.rate_a, x.rate_b)
+        self.assertLess(y.rate_a, y.rate_b)
+
+    def test_no_affected_cases_has_no_case_share(self):
+        x = composition_rates(GroupOutcome(3, 0), GroupOutcome(1, 0))
+        self.assertIsNone(x.case_share_a)
+        self.assertEqual(x.population_share_a, Fraction(3, 4))
+        self.assertEqual((x.rate_a, x.rate_b, x.overall_rate), (0, 0, 0))
+
+    def test_invalid_or_absent_population(self):
+        for counts in ((0, 0), (True, 1), (1, False), (2, 3),
+                       (1, -1), (1.0, 1), (None, 0)):
+            with self.subTest(counts=counts), self.assertRaises(ValueError):
+                GroupOutcome(*counts)
+        with self.assertRaises(ValueError):
+            composition_rates(GroupOutcome(1, 1), None)
+
+    def test_rate_and_share_comparisons_agree_for_small_partitions(self):
+        groups = [GroupOutcome(n, k) for n in range(1, 8)
+                  for k in range(n + 1)]
+        for a, b in itertools.product(groups, repeat=2):
+            rates = composition_rates(a, b)
+            if rates.case_share_a is not None:
+                self.assertEqual(rates.rate_a > rates.rate_b,
+                                 rates.case_share_a > rates.population_share_a)
+                self.assertEqual(rates.rate_a == rates.rate_b,
+                                 rates.case_share_a == rates.population_share_a)

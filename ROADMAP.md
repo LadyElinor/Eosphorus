@@ -119,8 +119,12 @@ from its position in an ordered extract.
 site-source reads (556/849 cumulative), advances the unfinished
 reading windows, and distinguishes a report of termination
 from its instrument and from closure of a different proceeding.
-**Next · EDITION-028:**
-continue the exact site-source and manuscript locators
+[EDITION-028](integration/notes/EDITION-028.md) adds three fixed
+site-source reads (559/849 cumulative), completes one private
+textual manuscript version, and distinguishes case composition
+from subgroup rates and common care from metaphysical assent.
+**Next · EDITION-029:**
+continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
 or represent an unverified archive as fully reviewed.
