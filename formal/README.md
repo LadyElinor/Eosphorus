@@ -413,3 +413,16 @@ stability credit for incomplete scenario coverage, and retains observed
 differences. Scenario validity, independence, complete material fields,
 units, real counterfactuals and correction or review duties remain
 external. No Python-to-Lean refinement is asserted.
+
+### Two-trigger stop clauses
+
+[StopConditions.lean](StopConditions.lean) compares two stipulated Boolean
+rules: stop when either predicate holds versus stop only when both hold.
+The latter implies the former; their differences occur precisely on mixed
+inputs, despite agreement at the two uniform endpoints. With an unknown
+observation, each completion is admitted; the remaining known input can
+force a result in some cases, but not in others. The
+[Python truth-table exercise](../stop_conditions.py) keeps compatible
+differences and unresolved observations visible. It does not interpret
+an actual instrument, justify its scope, establish predicate truth or
+independence, confer authority, or prove implementation refinement.

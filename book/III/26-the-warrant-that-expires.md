@@ -15,3 +15,41 @@ The [finite advisory screen](../../frontier_warrant.py) binds a review to the pr
 The [Lean boundary](../../formal/FrontierWarrant.lean) proves necessary conditions from supplied premises; the Python module independently illustrates them. Neither authenticates the receipt, demonstrates true independence, estimates alignment, controls a live laboratory, or decides what level of risk is morally acceptable. The ledger must advance monotonically on material incidents or near misses and the action boundary must reread authoritative state atomically. A false or incomplete inventory remains a failure outside the model. The assessor's independence and the lawful authority's own accountability need separate review.
 
 The ability to increase power must never outrun the ability to make that power answerable. A reasonable decision may still leave suffering and a duty of repair; safety review does not exhaust care.
+
+## What makes the stop condition take effect?
+
+An invented town has two warnings about its new water pump: a failed
+pressure check and a confirmed defect identified in a separate report. The review committee
+recommends stopping the pump if either warning holds. The operative
+commission instead says to stop only if both hold. If neither warning
+holds, the two clauses agree. If both hold, they agree again. Test one
+warning at a time before treating the commission as equivalent to the
+recommendation.
+
+Set the observable predicates and scope side by side with the signed
+instrument, including any expressly incorporated terms. A statement of
+purpose, a recommendation, an approval and an instruction to halt are
+not interchangeable. Keep the dates, omitted attachments, conditions,
+exceptions and objections visible. Whether an instrument is legally
+effective or follows a recommendation is itself a question to examine.
+
+Suppose the report has not been examined and its status is unknown.
+The missing observation is not a favorable reading. In the
+[two-trigger exercise](../../stop_conditions.py), a known pressure
+failure forces the result under the either-warning clause even if the
+other observation is unknown. Under the both-warning clause an unknown
+second trigger can leave the result unresolved. A result that neither
+specified trigger requires a stop does not establish authority to run
+the pump. Other duties, applicable rules and observed hazards remain.
+
+The [formal results](../../formal/StopConditions.lean) compare the
+two deliberately stipulated rules, not the meaning of an actual
+document. There is a serious objection: if the warnings necessarily
+occur together, or the weaker clause is subject to another binding stop,
+the operational difference may vanish. Establish that constraint
+independently; do not assume it because a few observations coincide.
+Suspension can also impose harm of its own. The choice of trigger,
+safe interim arrangements and the authority to settle uncertainty
+require public justification, not just a truth table.
+
+**Test the condition on the case where its words disagree.**
