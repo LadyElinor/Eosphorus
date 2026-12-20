@@ -29,3 +29,42 @@ Ask the office for one joint schedule naming the resources, people, time, fallba
 **Common purpose need not require sameness of persons. Even honest agreement can leave a common promise unfulfilled.**
 
 [Formal statements and limits](../../formal/TYPED_COHERENCE.md) · [Catholic Catechism, §§253–255](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html) · [Stanford Encyclopedia of Philosophy, Trinity, relative identity](https://plato.stanford.edu/archives/fall2024/entries/trinity/)
+
+## The name on the letter
+
+A visitor presents a signed letter saying she represents the library and
+asks to use the county's meeting room. Suppose we have verified that she
+sent the letter. Has the library commissioned her to make this booking?
+
+In one invented history, the library's officer confirms the commission
+for that meeting. In another, the library has never issued it and
+provides a checked denial. In a third we have heard only from the
+visitor. The letter is the same in each history. It may matter greatly
+to the room attendant that it says what it says. It is still evidence
+of the visitor's assertion, not by itself evidence of the named
+institution's grant of authority.
+
+Keep the actor, named principal, represented role, act and occasion
+together. A genuine commission to reserve a room does not establish
+a commission to commit the library's funds; an earlier commission
+need not survive its expiry. Distinguish absence of a verified grant
+from a verified denial. Preserve contradictory checked records instead
+of resolving them by counting copies of the letter.
+
+The strongest objection is that agency need not begin with a formal
+letter: conduct, custom, applicable law and apparent authority can matter.
+The question is what evidence warrants the particular asserted relationship,
+not whether every organization uses the same paperwork. A verified grant
+of a limited commission is not proof of lawful conduct, institutional
+knowledge of every action, or culpability. A false representation may
+still exercise real power over someone who believes it; do not erase
+that evidence of influence while declining the unsupported attribution.
+
+The [finite model](../../formal/RepresentationScope.lean) distinguishes
+the four dispositions and gives a counterexample to a classifier that
+sees only the asserted relationship. Its
+[executable exercise](../../representation_scope.py) treats a checked,
+matching positive and negative receipt as a conflict, not a majority
+vote. It does not authenticate evidence or decide agency law.
+
+> Ask who lent the name, and what they lent it for.

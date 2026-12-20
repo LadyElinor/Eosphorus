@@ -137,7 +137,12 @@ reading-edition path-versions, reviews one further fixed Relay
 register (568/849 fixed site-source paths cumulative), and adds a
 counterexample to aggregate rework counts as evidence of a
 per-case burden limit.
-**Next · EDITION-032:**
+[EDITION-032](integration/notes/EDITION-032.md) reviews six further
+fixed Relay paths (574/849 fixed site-source reads cumulative), including
+one exact source/render-data duplicate, and distinguishes the asserted
+representation of a principal from checked evidence of the scoped
+commission.
+**Next · EDITION-033:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

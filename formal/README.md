@@ -314,3 +314,12 @@ and duplicate or out-of-roster event identifiers and preserves zero
 counts. Case identity, rework necessity, window, record completeness
 and the justification of any cap are external questions. Neither
 the fairness of equal counts nor a Python-to-Lean refinement is proved.
+
+[Representation scope](RepresentationScope.lean) separates a presented
+claim of representation from a supplied independently checked grant or
+denial for its exact actor, principal, role, act and occasion. Neither a
+duplicate confirmation nor an unchecked or different-scope receipt
+resolves contrary evidence. The [Python exercise](../representation_scope.py)
+preserves unresolved and conflicting cases. The authority, check,
+evidence completeness and applicable law remain external; the model
+does not establish a real-world relationship or prove a refinement.
