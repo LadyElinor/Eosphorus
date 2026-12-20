@@ -470,3 +470,21 @@ makes a release into a payment. It models neither legal enforceability
 nor every possible route to discharge: automatic expiry, other authority,
 partial releases, disputes, other remedies and duties require separate
 judgment. No formal refinement from Python to Lean is asserted.
+
+### Joint review capacity
+
+[ReviewCapacity.lean](ReviewCapacity.lean) proves total and shared-worker
+capacity bounds for two duties and two workers in a fixed window; it
+constructs allocations for a shared eligible worker with sufficient
+budget or two separately eligible workers. Both duties may fit
+separately while no joint allocation fits; identical budgets and
+demands can admit different allocations under different eligibility.
+[The Python exercise](../review_capacity.py) checks the two individual
+bounds and the union bound (allocate exclusive resources first and
+then draw remaining requirements from shared resources). Its tests
+compare with exhaustive allocation on small integer instances. The
+Lean results are narrower than the Python criterion; no general
+refinement or scheduling theorem is asserted. Real capacity needs
+verified people, qualifications, units, availability and costs,
+including other workload, interruptions, independence and time for
+appeal. Feasible assigned work does not establish adequate review.

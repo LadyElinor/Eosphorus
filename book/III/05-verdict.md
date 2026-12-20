@@ -100,6 +100,16 @@ missing. The [formal results](../../formal/CorrectionStability.lean)
 show why a stable full value entails a stable projection but not the
 reverse, and why individual sensitivity checks can miss joint effects.
 
+An appeal may also leave a decision standing while identifying a
+real error in the proceedings. Record the error, the standard of
+review, the reasons the reviewer did not change the disposition,
+and any distinct duty to correct the record. An unsuccessful challenge
+may instead reflect its timing, the evidence available to the
+reviewer, or the absence of an available remedy. None of these is
+a finding that every disputed assertion was true. Conversely, finding
+a defect does not establish that it changed the outcome. Distinguish
+the actual adjudication from the independent question of what happened.
+
 There is a serious objection: an independently sufficient ground may
 permit the same decision, and exhaustive counterfactual simulation may
 be impossible or waste scarce time. The reviewer can give a bounded

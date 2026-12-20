@@ -191,7 +191,11 @@ aggregate resource loss from newly unmet individual floors.
 PDFs and nine retained images (662/849 fixed site-source reads
 cumulative), advances ordered manuscript collation and distinguishes
 conditional release from payment.
-**Next · EDITION-045:**
+[EDITION-045](integration/notes/EDITION-045.md) completes six retained
+paths including 105 PDF pages (668/849 fixed site-source reads
+cumulative), and distinguishes individually feasible review duties
+from joint allocations under shared qualified capacity.
+**Next · EDITION-046:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

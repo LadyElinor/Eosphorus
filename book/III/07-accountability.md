@@ -52,6 +52,35 @@ the delivery summaries coincide while coverage of the specified
 duties does not. The [formal model](../../formal/NOTICE_COVERAGE.md)
 establishes this narrow distinction under a fixed, supplied roster.
 
+## Who has time to act on it?
+
+The county has two reviewers with one available unit of time each.
+Two duties each require one unit within the same window. Both duties
+can be done by the first reviewer, neither by the second. If asked
+separately whether each duty can be done, the county can answer yes
+twice. Yet the required work cannot all be done. If each reviewer
+can perform a different duty, the same budget and workload suffice.
+
+> Do not spend the same hour twice on paper.
+
+Before accepting a review plan, identify the work, its deadline,
+eligible reviewers and the time actually available after other
+commitments. Seek a joint allocation, not separate promises. In
+[the capacity exercise](../../review_capacity.py), the two individual
+bounds and the bound over their combined eligible resources distinguish
+these cases. [The formal results](../../formal/ReviewCapacity.lean)
+establish necessary bounds and the counterexample.
+
+A shared reviewer may legitimately combine compatible work, or a
+second reviewer may need only a short consultation. Account for
+those changes to the demands rather than assuming every duty costs
+the same. Qualification, access, independence, interruptions, review
+quality and the actual deadlines are substantive judgments. A feasible
+allocation is not evidence of completed or competent review. Nor
+does a bottleneck establish deliberate obstruction. Preserve the
+unserved duty and arrange an authorized remedy rather than quietly
+counting it as finished.
+
 ## Try to disprove a favorite explanation
 
 One member suspects the clerk lost his allowance because he objected to the wording. Ask when the rota was drawn up. An earlier, unchanged rota showing the same reduction would weaken that explanation. A dated instruction linking the reduction to his objection would strengthen it. Either way we can still examine the cost to the clerk and whether he was heard.
