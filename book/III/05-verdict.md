@@ -111,4 +111,40 @@ offer a remedy, or hear an objection.
 
 **Preserving a disposition is not the same as clearing the reasons.**
 
+## A permissible choice is not the only choice
+
+In another invented county decision, a footbridge needs urgent repairs.
+An authorized office chooses to close it entirely. A reviewer agrees
+that the closure falls within the office's discretion. A second reviewer
+also agrees, but has evidence that a partial closure with supervised
+access would satisfy the same safety requirements.
+
+Their agreement about the full closure does not settle whether it was
+the only defensible option. The second reviewer may have overlooked
+a constraint; ask for the evidence, the applicable criteria and the
+time at which the proposed alternative would actually have been available.
+A lawful possibility may be impracticable; a practicable possibility
+may be forbidden. Neither one answers whether it would be better, or
+whether a particular office had authority to order it.
+
+In the [small exercise](../../permitted_choice.py), supply a judgment
+on the chosen option, separate judgments on distinct alternatives,
+and whether the alternative scope has been checked. One established
+permitted alternative defeats uniqueness even if other possibilities
+remain unexamined. An unresolved alternative is not barred. Even an
+empty list yields no uniqueness finding unless its completeness is
+separately warranted. The [formal implications](../../formal/PermittedChoice.lean)
+make these limits explicit.
+
+In an emergency an office may have to act before such a comparison
+is complete. Insisting on exhaustiveness could itself harm people.
+A bounded permission judgment can suffice for some urgent decisions;
+that is not a warrant to announce that nothing else could have been
+done. Give reasons for the scope, record what was not determined,
+leave a route to challenge the assessments and account for losses
+that survive even a justified choice.
+
+**Permission answers whether we may; necessity asks what else we could
+defensibly have done.**
+
 [Next · Who bears the consequences?](06-consequences.md)

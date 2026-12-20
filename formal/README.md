@@ -426,3 +426,17 @@ force a result in some cases, but not in others. The
 differences and unresolved observations visible. It does not interpret
 an actual instrument, justify its scope, establish predicate truth or
 independence, confer authority, or prove implementation refinement.
+
+### Permission and uniqueness
+
+[PermittedChoice.lean](PermittedChoice.lean) distinguishes a supplied
+permission judgment from being the only permitted option in a checked
+scope. A known distinct permitted alternative defeats uniqueness
+regardless of completeness; the positive uniqueness result requires
+checked scope and all supplied alternatives barred. An empty list is
+not proof of complete scope. The [Python exercise](../permitted_choice.py)
+uses a finite list with explicit unresolved verdicts. The criteria, their
+authority, the distinction and feasibility of options, completeness,
+assessment correctness and duties of comparative judgment are external.
+Neither permission nor uniqueness proves optimality or authorizes action.
+No Python-to-Lean refinement is asserted.

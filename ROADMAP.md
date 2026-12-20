@@ -179,7 +179,11 @@ from full, scoped stability under combined corrections.
 fixed Relay paths (625/849 fixed site-source reads cumulative),
 advances unfinished windows, and distinguishes alternative stop
 conditions from conjunctive stop conditions and missing observations.
-**Next · EDITION-042:**
+[EDITION-042](integration/notes/EDITION-042.md) completes seven further
+fixed Relay paths (632/849 fixed site-source reads cumulative), completes
+a third bounded private textual version, and distinguishes permission
+from uniqueness within a checked normative scope.
+**Next · EDITION-043:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
