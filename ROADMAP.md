@@ -131,7 +131,13 @@ privacy and permission to inquire.
 site-source reads (566/849 cumulative), extends the partial manuscript
 and reading-edition review, and distinguishes entity representation
 from coverage by a common qualifying evidence class.
-**Next · EDITION-031:**
+[EDITION-031](integration/notes/EDITION-031.md) completes the
+remaining fixed Commonplace reading edition and both changed
+reading-edition path-versions, reviews one further fixed Relay
+register (568/849 fixed site-source paths cumulative), and adds a
+counterexample to aggregate rework counts as evidence of a
+per-case burden limit.
+**Next · EDITION-032:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

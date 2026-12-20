@@ -305,3 +305,12 @@ by predeclared class and rejects empty rosters. Its qualification
 labels are externally supplied; neither source comparability nor
 the Python-to-Lean refinement is established. Empty quantified
 rosters are logically vacuous in Lean, not a positive audit in Python.
+
+[Rework accounting](ReworkAccounting.lean) shows that an aggregate count
+and roster size do not determine whether all case counts meet a cap.
+The per-entry bound implies the aggregate bound but not conversely.
+The [Python exercise](../rework_accounting.py) rejects empty rosters
+and duplicate or out-of-roster event identifiers and preserves zero
+counts. Case identity, rework necessity, window, record completeness
+and the justification of any cap are external questions. Neither
+the fairness of equal counts nor a Python-to-Lean refinement is proved.

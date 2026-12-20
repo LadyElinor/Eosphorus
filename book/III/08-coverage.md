@@ -198,3 +198,37 @@ evidence class. No historical finding or equivalence of record types
 follows from this distinction.
 
 > A name in every row does not put the same witness in every row.
+
+## Who had to come back?
+
+Suppose a public office serves three applicants. It reports six additional
+requests for documents and three completed applications. In one invented
+record the three applicants had to respond four, one and one times;
+in another they each had to respond twice. Even the same completed
+applications and total recorded work leave open who had to keep coming
+back.
+
+If the office has adopted a review trigger of more than three requests
+per case, the first distribution triggers a review and the second does
+not. Even though both totals are less than the aggregate ceiling of
+nine, only the second meets the per-case ceiling. Do not infer that
+the first process was unjust, or the second fair: a complex request
+may legitimately need more evidence. Equally spaced demands can still
+be excessive, and one demand can cost more than four others.
+
+Keep a stable, privacy-protecting case roster, distinguish distinct
+requests from repeat copies of a receipt, and inspect the reason for
+each return and its cost to the applicant. A missing case must not
+vanish from the denominator; nor may a cap be used to refuse a
+needed correction or discourage an appeal. Review unresolved or
+abandoned applications as well as completed ones. A count of requests
+is not evidence of complete service; a count of case identifiers is
+not necessarily a count of distinct people.
+
+The [finite model](../../formal/ReworkAccounting.lean) proves the
+summary limitation and a [small exercise](../../rework_accounting.py)
+keeps counts by declared case. The cap is a proposed review trigger,
+not a finding of unfairness, a service prohibition or a legal standard.
+The model assumes accurate event records and a correctly bounded roster.
+
+> The office may count six requests while one person counts four journeys.
