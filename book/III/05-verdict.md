@@ -76,4 +76,39 @@ That call tests a power the distribution list cannot show. Can anyone still stop
 
 Try [giving the last turn](../../cases/dispatch.md) first to the reviewer and then to the sender. Keep the evidence, the signature and the time available the same. If the result changes, ask who sets the order of work. Put that office on the map of power.
 
+## When a correction leaves the decision in place
+
+The county reviews an invented transport grant. Before correction it
+approved a hundred units, payable in five days. The corrected grant
+is still approved, but for seventy units payable in eight days.
+If someone reports that the decision did not change, ask what they
+compared. The disposition, amount and time are distinct findings.
+A reason can also have changed even when these three fields agree.
+
+Suppose instead that either of two separately established grounds
+is sufficient for the approval. Removing the first ground leaves
+the second; removing the second leaves the first. Neither individual
+replay changes the disposition. Correct both at once and the outcome
+may change. Keep the combined scenario open if it is admissible;
+do not equate two individual replays with a test of all corrections.
+
+Compare the same specified decision and units against each required
+scenario, including interacting corrections when warranted. The
+[exercise](../../correction_stability.py) preserves observed component
+changes but withholds stability credit while any declared replay is
+missing. The [formal results](../../formal/CorrectionStability.lean)
+show why a stable full value entails a stable projection but not the
+reverse, and why individual sensitivity checks can miss joint effects.
+
+There is a serious objection: an independently sufficient ground may
+permit the same decision, and exhaustive counterfactual simulation may
+be impossible or waste scarce time. The reviewer can give a bounded
+finding rather than pretend every scenario was necessary or feasible.
+Explain the grounds for excluding combinations. A replay also does
+not show what an actual decision maker would have done, validate the
+rule itself, or discharge any independent duty to correct the record,
+offer a remedy, or hear an objection.
+
+**Preserving a disposition is not the same as clearing the reasons.**
+
 [Next · Who bears the consequences?](06-consequences.md)

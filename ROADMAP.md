@@ -171,7 +171,11 @@ from cumulative duration over one specified scope and window.
 fixed Relay paths (613/849 fixed site-source reads cumulative),
 advances unfinished source and manuscript windows, and distinguishes
 possible pooled origins from the purpose of a payment.
-**Next · EDITION-040:**
+[EDITION-040](integration/notes/EDITION-040.md) completes six further
+fixed Relay paths (619/849 fixed site-source reads cumulative),
+advances unfinished windows, and distinguishes unchanged dispositions
+from full, scoped stability under combined corrections.
+**Next · EDITION-041:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

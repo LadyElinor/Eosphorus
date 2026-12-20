@@ -400,3 +400,16 @@ supplied categories must be exact, disjoint and exhaustive immediately
 before the withdrawal; restrictions, other transactions, legal tracing
 rules, source authenticity, purpose and recipient knowledge are external.
 No Python-to-Lean refinement is asserted.
+
+
+[Correction stability](CorrectionStability.lean) restricts any claim
+of invariance to a nonempty supplied scenario list, rejects missing
+or changed required replays, and proves that stability of a full
+specified value entails stability of a projection (not conversely).
+An elementary disjunctive rule is stable under either individual
+ground's loss, not their joint loss. The [Python exercise](../correction_stability.py)
+tracks supplied disposition, amount and delay separately, withholds
+stability credit for incomplete scenario coverage, and retains observed
+differences. Scenario validity, independence, complete material fields,
+units, real counterfactuals and correction or review duties remain
+external. No Python-to-Lean refinement is asserted.
