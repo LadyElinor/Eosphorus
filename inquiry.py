@@ -6,6 +6,7 @@ return descriptions of possibilities. They cannot authorize or perform an act.
 
 from dataclasses import dataclass
 from enum import Enum
+from itertools import combinations
 from typing import Callable
 
 
@@ -106,6 +107,29 @@ def options(histories: tuple[History, ...], acts: tuple[str, ...],
                 allowed.append(a)
         result[q] = tuple(allowed)
     return result
+
+
+def minimum_message_menu(acts: tuple[str, ...],
+                         rows: tuple[tuple[bool, ...], ...]) -> tuple[str, ...] | None:
+    """Find a smallest cover of a finite, explicitly supplied feasibility table.
+
+    One row per possible history; one column per distinct act. The idealized
+    sender knows a workable act and can reliably select it before the deadline.
+    None means no cover exists. The search is exponential in the menu size;
+    this teaching exercise is not a production optimizer or privacy metric.
+    """
+    if not acts or not all(map(named, acts)) or len(set(acts)) != len(acts):
+        raise ValueError("Supply distinct named acts.")
+    if not rows or any(len(row) != len(acts) or any(type(x) is not bool for x in row)
+                       for row in rows):
+        raise ValueError("Supply a nonempty, complete Boolean feasibility table.")
+    if any(not any(row) for row in rows):
+        return None
+    for size in range(1, len(acts) + 1):
+        for indices in combinations(range(len(acts)), size):
+            if all(any(row[i] for i in indices) for row in rows):
+                return tuple(acts[i] for i in indices)
+    return None
 
 
 # These are public descriptions of fictional office resources.

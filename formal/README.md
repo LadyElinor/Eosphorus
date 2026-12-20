@@ -53,6 +53,36 @@ $$
 
 The test says nothing by itself about whether asking is permissible, how likely silence is or which risk to take if no guarantee exists. Failure of a guarantee need not justify refusing service.
 
+## Minimum message vocabulary
+
+For a fixed set of admissible acts, a menu covers the possible histories
+when each history has at least one workable act in the menu. Assume a
+nonempty set of histories, a finite menu, a respondent who knows a workable
+act, a freely chosen reliable message vocabulary, and no delay, refusal,
+capacity competition or other cost caused by the message. A message is
+decoded to one act.
+
+`message_image_covers` proves that a successful vocabulary's decoded
+image covers the histories, and conversely. `message_budget_lower_bound`
+shows that a lower bound on cover-list length is also a lower bound on
+vocabulary-list length (use distinct labels for the latter). Since
+`cover_is_own_vocabulary` realizes any menu using its acts as labels,
+an attained minimum cover size is exactly the minimum vocabulary size
+under these assumptions. For a fixed finite catalogue, restrict acts
+to that catalogue. Coverage is of supplied histories, not discovered ones.
+
+The Python `minimum_message_menu` enumerates subsets of named acts in
+increasing size, returns one minimum cover or `None` if a history has
+no workable act, and rejects vacuous or non-Boolean inputs. Exhaustive
+three-by-three tests compare it with decoder enumeration. No efficiency
+or refinement theorem is asserted.
+
+Message count is not entropy, sensitivity, practical privacy, question
+count, or admissibility of collecting a response. Silence, delay,
+respondent uncertainty, changing feasibility and shared resources can
+invalidate the construction. The more general inquiry test above
+remains appropriate when replies may be uncertain or unavailable.
+
 ## From a report to public power
 
 A claim fixes subject, verb, object and occasion. The ledger is a relation between that claim, an origin and a side. A clear claim has at least one supporting origin and no opposing origin in this ledger. This deliberately simple rule does not check the truth of any witness. Neither repeated spelling nor a new document ID establishes an independent source.

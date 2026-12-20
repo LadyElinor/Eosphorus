@@ -3,7 +3,7 @@ from itertools import product
 from unittest import TestCase
 
 from inquiry import (
-    BACKUP, BOTH, EARLY, LATE, QUIET, RECORDS, History, Status, assess, hearing, options,
+    BACKUP, BOTH, EARLY, LATE, QUIET, RECORDS, History, Status, assess, hearing, minimum_message_menu, options,
 )
 
 
@@ -120,3 +120,39 @@ class SharedCapacity(TestCase):
             self.assertTrue(any(all(b[p, w[p]] for p in residents) for b in books))
         self.assertFalse(any(all(b[p, w[p]] for p in residents for w in schedules)
                              for b in books))
+
+
+class MessageMenu(TestCase):
+    def test_pairwise_overlap_still_needs_two_messages(self):
+        acts = ("library", "market", "school")
+        rows = ((True, True, False), (False, True, True), (True, False, True))
+        self.assertEqual(minimum_message_menu(acts, rows), ("library", "market"))
+
+    def test_improved_offer_can_remove_the_need_to_distinguish(self):
+        rows = ((True, False, True), (False, True, True))
+        self.assertEqual(minimum_message_menu(("east", "west", "either"), rows),
+                         ("either",))
+
+    def test_uncovered_history_and_empty_case(self):
+        self.assertIsNone(minimum_message_menu(("a", "b"), ((True, False), (False, False))))
+        for acts, rows in (((), ((True,),)), (("a",), ()), (("a", "a"), ((True, True),)),
+                           (("a",), ((True, False),)), (("a",), ((1,),)), ((" ",), ((True,),))):
+            with self.subTest(acts=acts, rows=rows):
+                with self.assertRaises(ValueError):
+                    minimum_message_menu(acts, rows)
+
+    def test_exhaustive_three_by_three_against_decoder_enumeration(self):
+        acts = ("a", "b", "c")
+        for bits in product((False, True), repeat=9):
+            rows = tuple(bits[i:i+3] for i in range(0, 9, 3))
+            # Enumerate arbitrary decoders with k labels, even repeated images.
+            feasible = [k for k in range(1, 4)
+                        if any(all(any(row[a] for a in decoder) for row in rows)
+                               for decoder in product(range(3), repeat=k))]
+            menu = minimum_message_menu(acts, rows)
+            if not feasible:
+                self.assertIsNone(menu)
+            else:
+                self.assertIsNotNone(menu)
+                self.assertEqual(len(menu), min(feasible))
+                self.assertTrue(all(any(row[acts.index(a)] for a in menu) for row in rows))

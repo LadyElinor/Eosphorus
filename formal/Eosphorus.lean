@@ -71,6 +71,44 @@ theorem fewer_histories (works : H → A → Prop) (small large : H → Prop)
   obtain ⟨a, ok⟩ := witness
   exact ⟨a, fun h hs => ok h (included h hs)⟩
 
+/-- Idealized menu problem: a fully informed respondent can send a reliable
+message selecting a workable act. No cost, delay or refusal is modeled here. -/
+def MenuCovers (works : H → A → Prop) (menu : List A) : Prop :=
+  ∀ h, ∃ a ∈ menu, works h a
+
+def MessageCovers (works : H → A → Prop) (messages : List Q)
+    (decode : Q → A) : Prop :=
+  ∀ h, ∃ q ∈ messages, works h (decode q)
+
+/-- The image of a successful message vocabulary covers the histories. -/
+theorem message_image_covers (works : H → A → Prop) (messages : List Q)
+    (decode : Q → A) :
+    MessageCovers works messages decode ↔ MenuCovers works (messages.map decode) := by
+  constructor
+  · intro good h
+    obtain ⟨q, hq, hw⟩ := good h
+    exact ⟨decode q, List.mem_map.mpr ⟨q, hq, rfl⟩, hw⟩
+  · intro good h
+    obtain ⟨a, ha, hw⟩ := good h
+    obtain ⟨q, hq, eq⟩ := List.mem_map.mp ha
+    exact ⟨q, hq, eq.symm ▸ hw⟩
+
+/-- Any lower bound on cover size bounds the number of available messages.
+Use a list of distinct message labels when interpreting length as cardinality. -/
+theorem message_budget_lower_bound (works : H → A → Prop) (k : Nat)
+    (lower : ∀ menu, MenuCovers works menu → k ≤ menu.length)
+    (messages : List Q) (decode : Q → A)
+    (good : MessageCovers works messages decode) : k ≤ messages.length := by
+  have bound := lower (messages.map decode) ((message_image_covers works messages decode).mp good)
+  simpa using bound
+
+/-- If the vocabulary can be freely chosen, the menu itself can serve as
+the vocabulary. Together with the lower bound this makes it attainable. -/
+theorem cover_is_own_vocabulary (works : H → A → Prop) (menu : List A)
+    (good : MenuCovers works menu) :
+    MessageCovers works menu (fun a : A => a) := by
+  exact good
+
 end Inquiry
 
 namespace Room
@@ -158,6 +196,9 @@ theorem revoked_blocks (m : Mandate) (a : Act) (now t : Nat)
 end Office
 end Eosphorus
 
+#print axioms Eosphorus.message_image_covers
+#print axioms Eosphorus.message_budget_lower_bound
+#print axioms Eosphorus.cover_is_own_vocabulary
 #print axioms Eosphorus.no_decoder
 #print axioms Eosphorus.act_from_record_iff
 #print axioms Eosphorus.inquiry_iff

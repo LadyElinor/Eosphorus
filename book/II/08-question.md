@@ -63,3 +63,41 @@ why the requirement is material, maintain a practical alternative
 where possible, and protect the person's opportunity for relief while
 the evidence is checked. We cannot infer what was in someone's mind by
 observing whether they accept a costly test.
+
+## How many answers must the office distinguish?
+
+An invented distribution service offers three collection points. Each
+person knows which points they can use, but the clerk has no reason to ask
+why another is unsuitable. In this small example, exactly two points are
+usable in every possible situation.
+
+| Situation | North | Center | South |
+| --- | --- | --- | --- |
+| First | Yes | Yes | No |
+| Second | No | Yes | Yes |
+| Third | Yes | No | Yes |
+
+No single point works in every row. But the clerk can offer a choice of
+North or Center: together they cover every row. Two distinct messages
+are sufficient, and one cannot give the same guarantee if the clerk must
+use the message to reserve a single point. If funded capacity permits an
+open reservation usable at any of the three, the fixed response can be
+the open reservation; no advance distinction is necessary.
+
+The [idealized finite result](../../formal/README.md#minimum-message-vocabulary)
+says that the smallest number of possible messages equals the smallest
+number of acts that together cover every situation. This is a different
+question from the number of questions asked, the amount of personal
+information disclosed or the cost of acquiring an answer.
+
+The important objection is that one short reply can disclose a highly
+sensitive fact, and a longer vocabulary can allow a less revealing choice.
+A person may not know which route will be usable, may decline to reply,
+or may encounter a different obstacle after the reservation. Multiple
+people may compete for the same capacity. Do not treat this idealized
+bound as a privacy score or as a mandate to collect a reply.
+The [more general inquiry test](../../formal/README.md#what-does-another-question-buy)
+handles possible replies and changes in feasibility; no guarantee follows
+unless the actual obligations, costs, timing and capacity have been
+defended. Leave the reason for the preference private when it serves no
+independently warranted purpose.

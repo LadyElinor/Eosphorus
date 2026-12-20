@@ -123,7 +123,11 @@ from its instrument and from closure of a different proceeding.
 site-source reads (559/849 cumulative), completes one private
 textual manuscript version, and distinguishes case composition
 from subgroup rates and common care from metaphysical assent.
-**Next · EDITION-029:**
+[EDITION-029](integration/notes/EDITION-029.md) adds four fixed
+site-source reads (563/849 cumulative), completes another private
+textual work, and distinguishes a minimum message vocabulary from
+privacy and permission to inquire.
+**Next · EDITION-030:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
