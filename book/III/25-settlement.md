@@ -109,9 +109,53 @@ wrongdoing.
 
 **Let generosity be a gift, and let justice be paid.** Do not turn a
 beneficiary's gift into their contribution to an already owed remedy.
-When one receipt supports multiple distinct duties, its credits must
-fit within that receipt; do not spend the same units twice. Keep a
+When one receipt is partitioned among genuinely disjoint economic
+claims, its allocated credits must fit within that receipt; do not
+spend the same units twice. Keep a
 separate account of any independently established obligations, the
 credits warranted against each, and what remains unreconciled.
 
 [Allocation model and limits](../../formal/SETTLEMENT_REPORTING.md#allocation-to-a-duty)
+
+## Equal relief may require unequal installments
+
+Imagine two residents with recognized losses of a hundred units each.
+The first received fifty units in an earlier round, the second none.
+The reviewing office sets the next cumulative milestone at ninety
+units for each. Giving both the same check now preserves the gap.
+Under the stated target, the first needs forty more and the second
+ninety. If the recognized losses differ, the cumulative targets may
+also differ. The relevant comparison is what each has received
+against the justified measure of their loss, not the equality of this
+morning's checks.
+
+A different rule might properly prioritize immediate need, compensate
+delay or treat an earlier payment as a separate gift. A common
+proportion is not the only theory of fair relief. Establish the
+targets, the credited prior receipts and their time and scope before
+comparing. If someone has already received more than their revised
+target, the excess is a separate question; it is not permission to
+take money back. A planned top-up also does not establish that the
+fund has the money or that the claimant received it.
+
+**Measure the repair from where the injured person stands today.**
+
+## Two authorities may recognize one transfer
+
+Suppose two reviewing offices agree in writing that payment of one
+hundred units into the same specified account will satisfy the
+monetary requirement of both orders. There are two dispositions,
+but not two hundred units transferred. Conversely, two orders for
+the same amount do not establish that either recognizes payment
+under the other. The actual scope and terms of the instruments matter.
+
+This qualifies the partition rule above: its no-double-allocation
+bound concerns disjoint economic credits against one receipt.
+Overlapping descriptions or expressly authorized cross-credit need
+a separate ledger of which requirements the receipt satisfies. A
+warrant for recognition does not duplicate resources, establish
+actual payment, extend to other duties or settle an injured person's
+independent claim.
+
+[Finite accounting exercise](../../cumulative_relief.py) ·
+[Conditional formal results](../../formal/CumulativeRelief.lean)

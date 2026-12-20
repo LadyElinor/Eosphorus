@@ -1,5 +1,8 @@
 """One confirmed receipt; allocate only independently warranted credits.
 
+Credits are a disjoint partition, not overlapping recognition of the
+same receipt under distinct instruments.
+
 The result is the amount not reconciled by the supplied allocations, not
 a legal finding that the amount remains due. All units must be comparable.
 """

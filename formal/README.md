@@ -367,3 +367,13 @@ counts. The [Python exercise](../availability_window.py) rejects
 duplicate unit identifiers and partitions a fixed roster by cutoff.
 Neither establishes activation, expiry, cancellation, legal power,
 liquidity or a Python-to-Lean refinement.
+
+
+[Cumulative relief](CumulativeRelief.lean) separates the current
+installment from the supplied cumulative target and earlier credits,
+and one transfer from multiple warranted recognitions of the whole
+receipt. The [Python exercise](../cumulative_relief.py) preserves an
+excess rather than inventing a negative payment, and rejects repeated
+identifiers. Targets, recognition warrants, receipt authenticity,
+rounding, resource availability, lawfulness and refinement remain
+external.

@@ -159,7 +159,11 @@ the practical availability of a different choice.
 fixed Relay paths (591/849 fixed site-source reads cumulative),
 advances the unfinished windows and distinguishes horizon counts
 from current availability.
-**Next · EDITION-037:**
+[EDITION-037](integration/notes/EDITION-037.md) inspects eleven further
+fixed Relay documents (602/849 fixed site-source reads cumulative),
+advances unfinished reading windows, and distinguishes cumulative
+targets from installments and shared recognition from disjoint allocation.
+**Next · EDITION-038:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
