@@ -189,3 +189,39 @@ of lawfulness, personal benefit, knowledge or liability.
 
 [Accounting exercise](../../pooled_origin.py) ·
 [Sharp conditional bounds](../../formal/PooledOrigin.lean)
+
+## Exhaustion is not payment
+
+Imagine a civic project with a stipulated repayment amount of one
+hundred units. Its agreement limits repayment to a designated stream
+of receipts and permits release of the remainder after a specified
+date, provided all available collections have been applied, a
+required written request has been made, and an effective release
+has been verified. Sixty units have been credited.
+
+Two accounts show the same collections and the same passage of time.
+In one the required release has been verified. In the other it has
+not. The two cases may warrant different dispositions under this
+particular rule even though neither received the remaining forty
+units. An empty designated account alone proves neither that all
+available collections were properly credited nor that the remainder
+was forgiven. A signed request is not an executed release.
+
+Keep the original stipulated amount, the credited payment, the
+conditions for recognition, the authority of the release and its
+effective record distinct. Even a valid release does not turn the
+unreceived cash into a receipt, or itself settle other people's
+claims, the service owed, or the reason the original estimate failed.
+
+An objection matters: an agreement might make expiry automatic;
+law may discharge an obligation independently of a written request.
+There may also be other remedies, partial releases or genuine
+disputes over the accounts. Those are different rules and facts.
+The invented rule illustrates a distinction, not a universal legal
+test. Failure to verify this route is not proof that the balance
+remains legally enforceable.
+
+**The end of a duty is not evidence that its object was delivered.**
+
+[Recognition exercise](../../conditional_release.py) ·
+[Conditional implications](../../formal/ConditionalRelease.lean)

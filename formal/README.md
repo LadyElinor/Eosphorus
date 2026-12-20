@@ -456,3 +456,17 @@ claim. A stipulated floor is not a universal measure of human need.
 Choice of resource, units, time, identities, floor, other constraints,
 indirect harms and access to private evidence need independent warrant.
 No legal test or Python-to-Lean refinement is asserted.
+
+### Conditional release and receipt
+
+[ConditionalRelease.lean](ConditionalRelease.lean) proves that recognition
+under the stipulated residual-release rule requires each of four
+observations and a positive original payment gap. Full payment and
+residual-release recognition are distinct; an identical pair of cash
+amounts can have different recognition outcomes. The
+[Python exercise](../conditional_release.py) distinguishes verified false
+from missing observations, records credited cash separately, and never
+makes a release into a payment. It models neither legal enforceability
+nor every possible route to discharge: automatic expiry, other authority,
+partial releases, disputes, other remedies and duties require separate
+judgment. No formal refinement from Python to Lean is asserted.

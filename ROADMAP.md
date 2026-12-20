@@ -187,7 +187,11 @@ from uniqueness within a checked normative scope.
 PDFs and two long fixed Relay registers (646/849 fixed site-source
 reads cumulative), advances manuscript collation and distinguishes
 aggregate resource loss from newly unmet individual floors.
-**Next · EDITION-044:**
+[EDITION-044](integration/notes/EDITION-044.md) completes seven retained
+PDFs and nine retained images (662/849 fixed site-source reads
+cumulative), advances ordered manuscript collation and distinguishes
+conditional release from payment.
+**Next · EDITION-045:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
