@@ -51,6 +51,39 @@ The board reports that fewer people waited past the promised hour. Ask for the j
 
 In [the neighbor’s warning](../../cases/delay.md), fewer jobs finish late and the total lateness stays exactly the same. On a fixed list of obligations, that combination tells us someone gained time and someone else lost it. It leaves the council with a question only the passengers can help answer. What became impossible during the extra wait?
 
+## The same loss, a different consequence
+
+Imagine two households in the invented county. At the end of the week
+each needs five units of readily available money for necessities.
+One has six units; the other has ten. An interruption costs two units.
+
+If the first household bears the cost, it has four units left and falls
+below the stipulated floor. If the second bears it, that household has
+eight left. The total initial balance, total loss and total remaining
+money are the same in both accounts. The number newly unable to meet
+the stated floor is not.
+
+The [exercise](../../hardship_scope.py) records total losses separately
+from newly unmet floors, already unmet floors and unresolved assessments.
+The [formal counterexamples](../../formal/HardshipScope.lean) show that
+even fixed initial balances and a common floor cannot make total loss
+alone identify which households cross it. An unknown balance is not
+evidence that the floor was retained. Someone already below it may be
+hurt further without crossing it anew.
+
+There is a serious objection. A single figure cannot tell us what a
+household needs, what it is committed to paying, its ability to borrow,
+or who in it actually controls the resources. A loss that does not
+cross this floor may still matter profoundly. A very large aggregate
+loss may warrant action for reasons of justice or public trust even
+if no such crossing is established. The model decides none of these
+questions. Nor should a person have to disclose an entire family's
+finances publicly to request a remedy. Ask what the minimum appropriate
+evidence is, who may examine it under privacy safeguards, and which
+parts of the finding can be challenged without exposing the person.
+
+**The sum of the losses does not tell us what a life can still bear.**
+
 [Next · The symmetry of accountability](07-accountability.md)
 
 [Further reading · The other forty](../../cases/credit.md) asks what the county should do when the two desks holding a receipt and the person awaiting the money disagree.

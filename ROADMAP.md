@@ -183,7 +183,11 @@ conditions from conjunctive stop conditions and missing observations.
 fixed Relay paths (632/849 fixed site-source reads cumulative), completes
 a third bounded private textual version, and distinguishes permission
 from uniqueness within a checked normative scope.
-**Next · EDITION-043:**
+[EDITION-043](integration/notes/EDITION-043.md) completes twelve retained
+PDFs and two long fixed Relay registers (646/849 fixed site-source
+reads cumulative), advances manuscript collation and distinguishes
+aggregate resource loss from newly unmet individual floors.
+**Next · EDITION-044:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

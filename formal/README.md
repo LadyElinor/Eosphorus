@@ -440,3 +440,19 @@ authority, the distinction and feasibility of options, completeness,
 assessment correctness and duties of comparative judgment are external.
 Neither permission nor uniqueness proves optimality or authorizes action.
 No Python-to-Lean refinement is asserted.
+
+### Resource floor and individual consequences
+
+[HardshipScope.lean](HardshipScope.lean) proves a crossing criterion
+for a supplied nonnegative balance, floor and loss, with no debt or
+other concurrent resource change. An already unmet floor is not a
+new crossing; a loss leaving the balance exactly at the floor is not
+a crossing either. Two fixed balances can incur equal aggregate loss
+but different numbers of new shortfalls under distinct allocations.
+The [Python exercise](../hardship_scope.py) separates preexisting,
+new, retained and unresolved cases; it reports a conservative count
+interval for unresolved cases, not a distribution or joint feasibility
+claim. A stipulated floor is not a universal measure of human need.
+Choice of resource, units, time, identities, floor, other constraints,
+indirect harms and access to private evidence need independent warrant.
+No legal test or Python-to-Lean refinement is asserted.
