@@ -357,3 +357,13 @@ checks all sixteen families over two outcomes. Menu completeness,
 semantic and occasion alignment, practical feasibility, lawfulness,
 responsibility and probability are not established, and no refinement
 is asserted.
+
+
+[Availability windows](AvailabilityWindow.lean) count distinct supplied
+units by inclusive activation dates (distinctness is a roster
+assumption, not encoded in the list of dates). The count is monotone
+in the cutoff; identical horizon counts can conceal different present
+counts. The [Python exercise](../availability_window.py) rejects
+duplicate unit identifiers and partitions a fixed roster by cutoff.
+Neither establishes activation, expiry, cancellation, legal power,
+liquidity or a Python-to-Lean refinement.

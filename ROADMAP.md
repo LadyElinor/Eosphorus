@@ -155,7 +155,11 @@ opportunity-pilot archive and two fixed Relay registers (585/849
 fixed site-source reads cumulative), advances the unfinished
 reading windows, and distinguishes a witnessed disposition from
 the practical availability of a different choice.
-**Next · EDITION-036:**
+[EDITION-036](integration/notes/EDITION-036.md) completes six further
+fixed Relay paths (591/849 fixed site-source reads cumulative),
+advances the unfinished windows and distinguishes horizon counts
+from current availability.
+**Next · EDITION-037:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

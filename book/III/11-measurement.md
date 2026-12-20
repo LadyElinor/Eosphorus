@@ -317,3 +317,36 @@ and [exact rational exercise](../../screening_bounds.py) distinguish
 case composition, population composition and rates. They assume
 complete outcomes and a disjoint partition; they do not remedy missing
 cases or unequal exposure.
+
+## An available-later amount is not a current balance
+
+An invented relief office reports six vouchers available by day ten.
+In one possible schedule, two are available today and four become
+available on day ten. In another, all six are available today.
+Both reports are correct for the same ten-day horizon; only the
+second permits six immediate expenditures under the schedule.
+
+Ask what is being counted, as of which date, over which window, and
+subject to which conditions. A grant valuation is not a cash payment;
+eligibility for later exercise is not actual exercise; authority
+scheduled to begin is not authority already in force. Even an accurate
+schedule does not guarantee that the anticipated capacity will exist.
+If a report's field is missing, distinguish an unknown value from a
+field that does not apply.
+
+A verified effective-date breakdown can settle the present count, and
+a binding reporting rule might include only currently usable units.
+These are real discriminators, not objections to be dismissed. A
+forward window remains useful for planning. But do not silently
+substitute its total for a current balance. Preserve contingencies,
+revocations, restrictions, and the distinction between availability
+and authorization before committing the resources.
+
+The [finite exercise](../../availability_window.py) and
+[Lean results](../../formal/AvailabilityWindow.lean) show the
+non-identification in a simpler world of distinct units with fixed
+activation dates and no expiry. They do not verify dates, value,
+lawfulness, or actual use.
+
+*Tomorrow's capacity must not be spent twice: once in the promise
+and once in today's accounts.*
