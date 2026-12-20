@@ -150,7 +150,12 @@ affirmative grant from explicit non-objection and silence.
 fixed Relay paths (582/849 fixed site-source reads cumulative),
 advances the partial manuscript and source archives, and binds
 reader agreement to the exact question, cutoff, packet and rubric.
-**Next · EDITION-035:**
+[EDITION-035](integration/notes/EDITION-035.md) completes the
+opportunity-pilot archive and two fixed Relay registers (585/849
+fixed site-source reads cumulative), advances the unfinished
+reading windows, and distinguishes a witnessed disposition from
+the practical availability of a different choice.
+**Next · EDITION-036:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

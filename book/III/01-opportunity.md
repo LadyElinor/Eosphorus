@@ -44,4 +44,40 @@ If an office was supposed to record calls and failed to do so, treating Monday a
 
 The [formal search](../../formal/POWER.md#the-first-opportunity) returns the earliest qualifying tick in the supplied history, or shows that no tick in the interval qualifies. An office unable to help on any listed day might still owe an account of why it had no staff, why its powers had lapsed or why the only working desk was closed.
 
+## The choice that was not made
+
+An invented licensing office issues a denial on Tuesday. One account
+of its powers says the clerk could have granted the licence on that
+same occasion. Another says the clerk could only deny it or refer the
+application to a different officer. Both accounts accommodate the
+observed denial. The existence of a decision is not evidence of every
+possible disposition. The actual act may have been unauthorized;
+practical ability and lawful authority need separate warrants.
+
+For a claim about a missed opportunity, name the alternative outcome
+and keep the actor, object, occasion and constraints fixed. Examine
+rules in force, exceptions, usable staff, functioning systems and the
+means of invoking another decision-maker. An observed exception or a
+successful lawful grant in genuinely equivalent circumstances can
+supply further evidence; the generic name of the procedure cannot.
+
+The [finite exercise](../../option_menu.py) conditions a supplied
+family of feasible-outcome menus on a witnessed act. It distinguishes
+an alternative in every compatible menu, an alternative in only some,
+an alternative in none, and no compatible menu at all. The
+[Lean counterexample](../../formal/OptionMenu.lean) has the same
+observed denial with and without a practically feasible grant.
+An empty compatible family is grounds to reconsider the constraints,
+not proof of an impossibility or a universal entitlement. The menu
+must be justified independently; these are conditional conclusions,
+not findings about an actual office or probabilities of its decisions.
+
+> Before blaming a choice, find out which choices were really open.
+
+A mandatory rule might make the alternative unlawful while leaving it
+physically possible; an emergency bypass might make it possible while
+violating a safeguard. Neither observation decides what was owed.
+A clerk who could not grant might still owe a timely referral or a
+warning, and the office may owe an account of why the route was closed.
+
 [Next · Who could have stopped it?](02-veto.md)

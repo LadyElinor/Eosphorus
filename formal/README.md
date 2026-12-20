@@ -346,3 +346,14 @@ returns. Correct question identity, semantic equivalence, actual
 packet and rubric binding, independence and label validity remain
 external. The model does not establish accuracy or a Python-to-Lean
 refinement.
+
+
+[Option menus](OptionMenu.lean) fix one occasion and condition supplied
+feasible-outcome menus on a witnessed outcome. Identical observations
+can coexist with necessary or excluded alternatives; a mixed family
+leaves the alternative merely possible. An inconsistent family is
+separate from exclusion. The [Python exercise](../option_menu.py)
+checks all sixteen families over two outcomes. Menu completeness,
+semantic and occasion alignment, practical feasibility, lawfulness,
+responsibility and probability are not established, and no refinement
+is asserted.
