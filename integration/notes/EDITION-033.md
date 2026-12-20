@@ -73,3 +73,8 @@ partial source windows and recovered private manuscript.
 Separately account for published views and unknown original
 conversation denominator. Independent human validation remains
 necessary; the bounded review is not complete.
+
+Hosted verification of the first branch candidate rejected a Lean
+reserved identifier. Renamed that predicate, preserved the rule and
+all tests, and required fresh checks on the corrected descendant.
+No failed candidate was advanced to main.

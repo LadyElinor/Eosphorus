@@ -18,11 +18,11 @@ structure Receipt where
   kind : Kind
   checked : Bool
 
-def matches (s : Scope) (o : Nat) (k : Kind) (r : Receipt) : Bool :=
+def qualifies (s : Scope) (o : Nat) (k : Kind) (r : Receipt) : Bool :=
   r.checked && decide (r.scope = s) && decide (r.office = o) && decide (r.kind = k)
 
 def seen (s : Scope) (o : Nat) (k : Kind) (rs : List Receipt) : Bool :=
-  rs.any (matches s o k)
+  rs.any (qualifies s o k)
 
 def ready (s : Scope) (grantor reviewer : Nat) (standing : Bool)
     (rs : List Receipt) : Bool :=
@@ -66,10 +66,10 @@ theorem conflict_example :
     ready scope 4 5 false [grant, clearance, clearance, objection] = false := by decide
 
 theorem scope_mismatch (s : Scope) (o : Nat) (k : Kind) (r : Receipt)
-    (h : r.scope ≠ s) : matches s o k r = false := by simp [matches, h]
+    (h : r.scope ≠ s) : qualifies s o k r = false := by simp [qualifies, h]
 
 theorem unchecked (s : Scope) (o : Nat) (k : Kind) (r : Receipt)
-    (h : r.checked = false) : matches s o k r = false := by simp [matches, h]
+    (h : r.checked = false) : qualifies s o k r = false := by simp [qualifies, h]
 
 #print axioms no_objection_not_grant
 #print axioms reviewer_message_not_classifier
