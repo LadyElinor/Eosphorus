@@ -163,7 +163,11 @@ from current availability.
 fixed Relay documents (602/849 fixed site-source reads cumulative),
 advances unfinished reading windows, and distinguishes cumulative
 targets from installments and shared recognition from disjoint allocation.
-**Next · EDITION-038:**
+[EDITION-038](integration/notes/EDITION-038.md) completes seven further
+fixed Relay paths (609/849 fixed site-source reads cumulative),
+advances unfinished windows, and distinguishes per-order limits
+from cumulative duration over one specified scope and window.
+**Next · EDITION-039:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

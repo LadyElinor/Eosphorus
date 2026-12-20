@@ -24,3 +24,36 @@ promise: what came later does not erase what was in force earlier.
 selection boundary over supplied records.
 
 > A later key may open the next door. It does not lock yesterday's door before it existed.
+
+## The clock that does not restart
+
+Imagine a committee that bars a member from the municipal meeting hall
+for three days, then issues a new three-day order for the same exclusion.
+Every order meets a three-day per-order limit. The person has nevertheless
+been excluded for six days. A separate cumulative three-day limit for
+the same subject, activity and window would have been crossed.
+
+The second order may be legitimate on fresh evidence; that possibility
+does not change how long access has been denied. An independently adopted
+cumulative rule must specify its window, scope, exceptions and route of
+review. A per-order rule alone does not imply that such a rule exists.
+
+Count elapsed time once when two orders prohibit the same activity at the
+same time. Keep gaps visible: two separated two-day restrictions may
+burden four days without four uninterrupted days of exclusion. Preserve
+separate orders and their individual authorities even when the durations
+overlap. Conversely, restrictions affecting genuinely different activities
+or people cannot simply be collapsed into one measure.
+
+Ask whether the acts remain functionally equivalent when the descriptions
+change, whether the person could actually exercise the right during a
+nominal gap, and whether an emergency extension was independently
+authorized and promptly reviewable. A time account does not supply facts
+about actual access, necessity, disability accommodation, legality or
+the harm suffered; nor does it warrant publishing sensitive identities.
+A longer restriction can be warranted, and a shorter one can be unjust.
+
+> A new order may change the reason. It does not give back the days.
+
+[Accounting exercise](../../restriction_duration.py) ·
+[Finite Lean counterexamples](../../formal/RestrictionDuration.lean)

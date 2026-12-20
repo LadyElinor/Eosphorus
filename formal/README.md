@@ -377,3 +377,15 @@ excess rather than inventing a negative payment, and rejects repeated
 identifiers. Targets, recognition warrants, receipt authenticity,
 rounding, resource availability, lawfulness and refinement remain
 external.
+
+
+[Restriction duration](RestrictionDuration.lean) counts covered ticks in a
+supplied window with no duplicate ticks. Five finite examples distinguish
+a per-order limit from a cumulative one, splitting from interruption,
+overlap from addition, and clipping from whole-order duration; the empty
+window has zero burden. The [Python exercise](../restriction_duration.py)
+merges clipped intervals without enumerating ticks, rejects duplicated
+order identifiers and mismatched subject/scope, and reports both union
+and uninterrupted duration. The applicable cap, scope equivalence,
+complete intervals, effectiveness, time units, legality and proportionality
+remain external. No Python-to-Lean refinement is asserted.
