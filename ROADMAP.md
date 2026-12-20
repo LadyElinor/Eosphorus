@@ -203,7 +203,11 @@ distinguishes a narrowed denial from the original broader question.
 paths (675/849 fixed site-source reads cumulative), advances the
 partial archive, and distinguishes a displayed zero from a determined
 amount, and unchanged disposition from unchanged reasoning.
-**Next · EDITION-048:**
+[EDITION-048](integration/notes/EDITION-048.md) completes seven retained
+paths (682/849 fixed site-source reads cumulative), advances the
+partial archive, and distinguishes net change from opposing gross
+movements and their distribution.
+**Next · EDITION-049:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

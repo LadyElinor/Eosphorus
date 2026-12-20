@@ -517,3 +517,14 @@ and an explicit completeness flag. Both require externally warranted
 determinations, matching units and scope, and disjoint comparable items.
 Neither determines the applicable instrument, verifies its amounts,
 or proves receipt or liability.
+
+[NetMovement.lean](NetMovement.lean) separates additions, releases, net
+and gross. A common offset preserves net while increasing gross;
+zero net admits arbitrarily large gross movement. Swapping named
+recipients leaves the combined magnitudes unchanged. The [Python
+exercise](../net_movement.py) also rejects repeated row identities,
+withholds unresolved totals and retains zero-valued row counts.
+Unique identities alone do not establish a valid version roster.
+These statements concern same-measure signed changes, not cash,
+legal disposition or authority; the two implementations are not
+claimed to refine one another.

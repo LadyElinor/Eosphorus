@@ -265,3 +265,35 @@ remains legally enforceable.
 
 [Recognition exercise](../../conditional_release.py) ·
 [Conditional implications](../../formal/ConditionalRelease.lean)
+
+## When the balance stands still
+
+Two invented grant ledgers finish the month with no net change. In
+one, no amendment has been recorded. In the other, one neighborhood
+receives an additional hundred units of commitment while another
+loses a hundred. The net change is the same. The promise to each
+neighborhood is not.
+
+For an exact, comparable roster of signed changes, retain additions
+and releases separately, along with the net and the sum of their
+magnitudes. Increasing both magnitudes by the same amount leaves the
+net unchanged. Even those two magnitudes together cannot establish
+which recipients gained and lost. And a recorded amendment of zero
+monetary value can change a deadline, an obligation or an authorized
+use. Keep the operative terms and the identities of the decisions.
+
+The strongest objection is that net change is precisely the right
+answer to a question about the change in total commitments. Gross
+movement can exaggerate new activity if corrections, duplicated
+versions or circular reversals are mistaken for independent actions.
+Neither total establishes actual cash delivery, opening or closing
+balances, changed legal rights, legitimate authority or motive.
+A complete current roster, comparable measures and units, effective
+versions, action definitions, and relevant underlying records are
+premises rather than discoveries of the arithmetic. Separate
+unresolved amounts from known zeros.
+
+**A balance can stand still while the burdens change hands.**
+
+[Accounting exercise](../../net_movement.py) ·
+[Conditional arithmetic](../../formal/NetMovement.lean)
