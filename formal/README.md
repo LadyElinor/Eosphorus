@@ -323,3 +323,14 @@ resolves contrary evidence. The [Python exercise](../representation_scope.py)
 preserves unresolved and conflicting cases. The authority, check,
 evidence completeness and applicable law remain external; the model
 does not establish a real-world relationship or prove a refinement.
+
+[Non-objection](NonObjection.lean) distinguishes affirmative grants
+from a checked reviewer non-objection and from silence under a chosen
+two-office rule. The same reviewer message can accompany readiness or
+lack of readiness. Verified standing authority can replace a new grant,
+but does not replace explicit clearance in this particular rule. The
+[Python exercise](../nonobjection.py) checks scope, office and receipt
+kind, preserving the effect of outstanding checked objections. Other
+authorization regimes, grant validity, withdrawals, evidence
+authentication and execution duties remain external; no refinement
+or real-world clearance is proved.

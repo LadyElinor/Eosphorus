@@ -69,6 +69,36 @@ assessment must establish the scope and completeness. This does not
 settle appointment authority, the quality of the award or the
 officer's motives.
 
+## A gate that did not close
+
+Imagine a new hall reservation. The commission must authorize the
+coordinator, and an independent reviewer must explicitly clear the
+particular reservation. The reviewer's note says there is no objection.
+It is exactly the same in two files. In one the commission has granted
+the reservation; in the other, it has not. Only the first meets this
+two-office rule.
+
+Now give the coordinator a valid standing commission for this kind of
+reservation at this time. A new grant may be unnecessary. Here the
+reviewer's note can complete the specified checks. If the reviewer has
+not answered, the note is missing, not affirmative clearance. A live
+objection is not resolved by counting more copies of a clearance.
+
+> The person who can stop a decision is not necessarily the person who can make it.
+
+Find the actual rule: which act, by whom, for which occasion, requires
+whose permission or non-objection? Some rules permit action after a
+specified notice period without a reply. Others require express assent,
+and personal consent is a separate matter. Neither legal regime can be
+inferred from the mere existence of an unsigned or silent file.
+
+The [conditional formal exercise REPLY-001](../../formal/NonObjection.lean)
+and [testable rule](../../nonobjection.py) assume already verified,
+currently effective grants, standing authority and reviewer responses;
+they do not authenticate them or authorize execution. Conflicting
+effective responses require resolution, and other duties may still
+prevent action.
+
 ## What has been proved?
 
 We can establish dependence on a desk **within a stated set of routes**. To extend that conclusion to the county we owe the reader a serious search for substitutes. Ask the person who got an exception last winter. Ask what it cost and whether someone without their connections could obtain one too.

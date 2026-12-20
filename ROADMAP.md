@@ -142,7 +142,11 @@ fixed Relay paths (574/849 fixed site-source reads cumulative), including
 one exact source/render-data duplicate, and distinguishes the asserted
 representation of a principal from checked evidence of the scoped
 commission.
-**Next · EDITION-033:**
+[EDITION-033](integration/notes/EDITION-033.md) reviews three further fixed
+Relay paths (577/849 fixed site-source reads cumulative), continues
+the partial private manuscript and large data archives, and distinguishes
+affirmative grant from explicit non-objection and silence.
+**Next · EDITION-034:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
