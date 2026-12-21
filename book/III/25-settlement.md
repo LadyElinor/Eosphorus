@@ -444,3 +444,40 @@ and compatible scope; neither equal numbers nor matching labels
 prove those premises.
 
 **Count the claim once; account for every person who answers for it.**
+
+## Who received the payment? (COUNTERPARTY-MARGINS-001)
+
+Imagine a relief exchange with two suppliers and two households.
+Each supplier sends ten units of the same kind of goods; each
+household receives ten. The clerk knows these four totals with
+certainty. They fit a history in which the first supplier serves
+the first household and the second serves the second. They also
+fit the crossed history, and every intermediate division.
+
+Even a closed and balanced account with known gross totals for
+each party does not necessarily identify a transaction between
+two named parties. For this two-by-two case, if suppliers send
+a and b and households receive c and d (with equal grand totals),
+the possible amount from the first supplier to the first household
+lies between the greater of zero and c minus b, and the lesser of
+a and c. Every whole-unit amount in that interval is feasible.
+When the endpoints coincide, the amount is determined under those
+assumptions, even if the individual deliveries are not yet witnessed.
+
+A serious objection is that a closed settlement system may actually
+preserve matched transaction identifiers or independently witnessed
+pairs, making inference from marginal totals unnecessary. Use that
+evidence where available. Even a uniquely determined allocation in
+the small model does not certify the particular dates, prices,
+voluntary participation, knowledge, or lawful authority. A real
+market may have other parties, internal turnover, issuance,
+redemption, custody changes, reporting thresholds or missing
+records. A disappearance from a reported position is not necessarily
+a sale, and a simultaneous increase elsewhere does not identify its
+counterparty. A suspected link must remain a question until the
+appropriate evidence distinguishes the alternatives.
+
+**Balance the account; do not invent the path of the payment.**
+
+[Scope and proofs](../../formal/COUNTERPARTY_MARGINS.md) ·
+[Executable exercise](../../counterparty_margins.py).

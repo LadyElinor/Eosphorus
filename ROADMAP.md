@@ -260,7 +260,12 @@ retained paths (741/849 fixed site-source reads cumulative), advances
 the partial archive, and distinguishes a known date from the later-of-two
 trigger for an elapsed-time threshold.
 
-**Next · EDITION-060:**
+[EDITION-060](integration/notes/EDITION-060.md) completes five large
+retained paths (746/849 fixed site-source reads cumulative), advances
+the partial archive, and distinguishes exact per-party transaction
+margins from a determined counterparty allocation.
+
+**Next · EDITION-061:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
