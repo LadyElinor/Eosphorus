@@ -297,3 +297,43 @@ unresolved amounts from known zeros.
 
 [Accounting exercise](../../net_movement.py) ·
 [Conditional arithmetic](../../formal/NetMovement.lean)
+
+## The sum of the worst cases (SCENARIO-EXPOSURE-001)
+
+A council is asked to approve a long-lived service arrangement. In
+an invented two-scenario account, continuing the agreement requires
+sixty units of further rent and no exit payment; ending it requires
+fifty units of exit compensation and no further rent. The sum of
+the two individual peaks is one hundred and ten. Among these two
+supplied scenarios, however, the highest total is sixty. In another
+contract both payments can coexist; the same individual peaks can
+then occur together. The arithmetic cannot choose between contracts.
+
+A conservative reserve may properly use a sum of upper bounds.
+Do not call that reserve the expected loss, a realized payment, a
+proved joint worst case or a finding about the legal liability of a
+party. An exposure measure may mix already committed amounts and
+conditional amounts for a different purpose; it must state the
+definition. Keep the obligations, triggers, horizon, valuation,
+distinct payers, recoveries and enforcement terms in view. Compare
+changes on a like-for-like basis, and do not add a later announcement
+to a snapshot that already includes it. The power to transfer a
+burden and its eventual incidence are different questions.
+
+The serious objection to a narrower joint peak is omitted scenarios:
+termination may still leave rent arrears, other liabilities, or a
+new obligation that can coexist with the exit claim. An assumed
+exclusion is not a legal finding, and a convenient scenario set is
+not the universe of possible outcomes. If exact exhaustive joint
+coverage cannot be justified, preserve the broader bound where its
+premises hold and publish the narrower value only as the maximum
+of the supplied table. Do not disguise missing components as zero,
+and do not attach probabilities without evidence. A reserve
+protects against an uncertain future; it does not itself authorize
+the underlying action or decide whose losses are acceptable.
+
+**Two dangers may each be possible without being possible together.**
+
+[Finite scenario checker](../../scenario_exposure.py) ·
+[Conditional Lean argument](../../formal/ScenarioExposure.lean) ·
+[Scope and tests](../../formal/SCENARIO_EXPOSURE.md).
