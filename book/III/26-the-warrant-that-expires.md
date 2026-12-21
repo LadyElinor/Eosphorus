@@ -53,3 +53,45 @@ safe interim arrangements and the authority to settle uncertainty
 require public justification, not just a truth table.
 
 **Test the condition on the case where its words disagree.**
+
+### Which event starts the clock? (LATER-TRIGGER-001)
+
+Imagine a town's remediation agreement requiring a public review
+thirty days after the later of two events: filing the agreement and
+engaging an independent reviewer. The first happens on day zero.
+On day forty the engagement date has not been established. If the
+reviewer was engaged on day five, the threshold has been reached;
+if on day twenty, it has not. Both histories fit the known filing,
+the stated duration and the date of today's inquiry.
+
+The two dates may be bound to different records and different duties.
+A public announcement need not constitute an engagement, and a
+scheduled appointment need not have occurred. Check which event the
+instrument names, the actual dates, the time convention, extensions,
+suspensions and amendments. Do not count a fixed number of days from
+the most accessible record merely because that date is certain.
+
+A checked date can nevertheless settle a narrower question. If even
+that date plus the stated duration is still ahead, the later-of-two
+threshold cannot yet have been reached. Once that lower bound passes,
+one date alone does not settle maturity. If a checked ordering or
+upper bound shows the other event occurred sufficiently early, exact
+knowledge of both dates may be unnecessary; use that evidence rather
+than insisting on an unavailable original.
+
+A term keyed to a later event can itself be abused if the institution
+responsible for initiating the event can delay it indefinitely.
+A missing or delayed appointment should prompt its own accountable
+review, with an escalation date and a safe interim arrangement.
+A fixed outside limit, when justified, may protect affected people
+from indefinite control. Conversely, do not terminate an outstanding
+safeguard merely to satisfy an apparent calendar deadline.
+Neither elapsed time nor uncertainty alone establishes compliance,
+continuing authority or a lawful discharge of duties.
+
+The [finite clock](../../later_trigger.py) and
+[conditional Lean results](../../formal/LATER_TRIGGER.md) describe
+only an unamended two-event threshold with a fixed integer duration.
+They do not adjudicate any actual instrument.
+
+*The date you can find is not necessarily the date that governs.*
