@@ -646,3 +646,22 @@ can proceed in time. Verify feasibility and responsibility separately.
 **A checked doorway does not certify the rooms behind it.**
 
 [Conditional model and counterexamples](../../formal/DEPENDENCY_CLOSURE.md).
+
+## The question within the case (LEAD-DISPOSITION-001)
+
+A report can advance a case by discovering a valuable record while
+leaving its questions about motive, authority or consequence unanswered.
+A finding associated with the case does not thereby answer each question
+within it. Keep the exact question and revision beside the checked
+disposition; mark missing, open and conflicting judgments separately.
+
+The objection is that one finding can answer several questions, and that
+a case can lawfully end while some questions remain. Both are true.
+Require a reason for each claimed answer, not a different document for
+each question. Respect bounded jurisdiction and reasonable closure;
+preserve unanswered questions without implying an endless duty to inquire.
+The checked receipt is not itself evidence of truth or authority.
+
+**Progress in the inquiry is not an answer to every question.**
+
+[Conditional model and counterexample](../../formal/LEAD_DISPOSITION.md).

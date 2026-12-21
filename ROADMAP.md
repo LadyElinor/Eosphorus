@@ -300,11 +300,13 @@ runtime dependency manifest (764/849 fixed site-source reads cumulative),
 advances the archive and issuer registers, and distinguishes direct
 dependency checks from mandatory transitive closure.
 
-**Next · EDITION-068:**
-continue the exact site-source and remaining version locators
-in the private register; keep published views and original conversations
-separate from source trees. Do not re-count the completed Git inventory
-or represent an unverified archive as fully reviewed.
+[EDITION-068](integration/notes/EDITION-068.md) completes two retained
+site-source paths (766/849 cumulative), advances the partial archive
+and distinguishes parent-case progress from exact question disposition.
+
+**Next · EDITION-069:** resume the retained archive edge and catalog
+sections and remaining site-source paths using the private register.
+Keep live views, changed versions and accessible conversations separate.
 
 
 ## Accelerated review
