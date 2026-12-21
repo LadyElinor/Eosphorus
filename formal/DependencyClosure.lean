@@ -42,10 +42,11 @@ def ready (n : Nat) : Prop := n ≠ 2
 
 theorem direct_counterexample :
     ready 0 ∧ (∀ n, chain 0 n → ready n) ∧ ¬ Complete chain ready 0 := by
-  refine ⟨by decide, ?_, ?_⟩
+  refine ⟨by unfold ready; decide, ?_, ?_⟩
   · intro n edge
     rcases edge with ⟨_, hn⟩ | ⟨h, _⟩
     · subst n
+      unfold ready
       decide
     · contradiction
   · intro h

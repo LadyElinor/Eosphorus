@@ -59,3 +59,8 @@ archive sections and whole retained paths. Continue accounting for
 live views and accessible original conversations separately. Independent
 runtime/performance, identity, legal/factual and unfamiliar-reader
 validation remain outstanding.
+
+The first branch candidate passed Python checks but failed Lean's
+decidability synthesis for the concrete readiness predicate. Unfold
+that predicate explicitly before deciding the concrete inequalities.
+No main advancement on the failed candidate; rerun the entire gate.
