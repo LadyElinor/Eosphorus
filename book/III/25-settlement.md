@@ -556,3 +556,24 @@ records; a justified provisional action must retain its limits.
 **Do not let the order of a list decide whom you mean.**
 
 [Conditional results and counterexamples](../../formal/ALIAS_CANDIDATES.md).
+
+## The address and the record (RETRIEVAL-ROUTE-001)
+
+An investigator asks for a particular decision and receives a response
+under a promising address. The body may instead contain a different
+decision, a cover page, an incomplete extract or a later version. The
+address is evidence of a route, not of the destination achieved. Keep
+the request, returned record and revision, route, identity check and
+reading scope distinct. A verified alternate copy can answer the request;
+a genuinely related record can illuminate it without answering it.
+
+Do not insist on one host when a verified equivalent is available.
+Neither should the person controlling access be allowed to turn an
+unread record into a completed inquiry by presenting a successful
+response. A mirror is not thereby an independent witness. A later
+retrieval failure does not erase a witnessed earlier review; it limits
+what we can claim to have checked anew.
+
+**A found address is not the requested record.**
+
+[Conditional model and counterexamples](../../formal/RETRIEVAL_RECEIPT.md).
