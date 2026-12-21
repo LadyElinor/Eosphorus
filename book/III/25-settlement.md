@@ -623,3 +623,26 @@ Present-day reference boundaries do not decide historical jurisdiction.
 **What you left outside the map must not become a zero within it.**
 
 [Conditional model and counterexamples](../../formal/SCOPED_DISPLAY.md).
+
+## The obligations behind the obligation (DEPENDENCY-CLOSURE-001)
+
+A commission receives proof that a contractor holds the necessary
+approval and that its immediate supplier meets a requirement. But
+suppose the supplier's own mandatory obligation remains unmet.
+Checking the two nearest parties does not establish that every
+condition necessary for delivery is satisfied. Name the dependencies,
+distinguish an expressly documented end from an unknown continuation,
+and preserve the missing receipts. A complete list of declared
+dependencies is not yet a complete account of what delivery requires.
+
+The objection is that institutions often have legitimate alternative
+suppliers or substitute safeguards. Do not convert a permitted
+alternative into another compulsory barrier. The proposed distinction
+applies to mutually required conditions under the selected warrant;
+an independently justified substituted route may change that scope.
+Even a complete circle of paper approvals is not evidence that work
+can proceed in time. Verify feasibility and responsibility separately.
+
+**A checked doorway does not certify the rooms behind it.**
+
+[Conditional model and counterexamples](../../formal/DEPENDENCY_CLOSURE.md).
