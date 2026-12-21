@@ -70,3 +70,7 @@ read isolated ranges. Continue remaining fixed site-source paths,
 private text windows, public live views and original accessible
 conversations separately. Independent identity, factual/legal and
 unfamiliar-reader validation remain necessary.
+
+Initial candidate's Lean job rejected the multiline record-update
+syntax. Corrected the construction and used explicit list equalities;
+the successor must independently pass the same complete checks.

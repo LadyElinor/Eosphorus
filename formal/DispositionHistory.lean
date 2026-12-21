@@ -18,10 +18,8 @@ def step (s : State) : Action → State
   | .close => { s with procedureOpen := false }
   | .reopen => { s with procedureOpen := true }
   | .setAside => { s with standingFinding := none }
-  | .support => { s with history := s.history ++ [.supports],
-                        standingFinding := some .supports }
-  | .reject => { s with history := s.history ++ [.rejects],
-                       standingFinding := some .rejects }
+  | .support => ⟨s.procedureOpen, s.history ++ [.supports], some .supports⟩
+  | .reject => ⟨s.procedureOpen, s.history ++ [.rejects], some .rejects⟩
 
 theorem close_preserves_merits (s : State) :
     (step s .close).standingFinding = s.standingFinding ∧
@@ -40,15 +38,16 @@ theorem reopen_after_set_aside (s : State) :
 theorem review_history_preserved (s : State) (a : Action) :
     ∃ suffix, (step s a).history = s.history ++ suffix := by
   cases a with
-  | close => exact ⟨[], by simp [step]⟩
-  | reopen => exact ⟨[], by simp [step]⟩
+  | close => exact ⟨[], (List.append_nil s.history).symm⟩
+  | reopen => exact ⟨[], (List.append_nil s.history).symm⟩
   | support => exact ⟨[.supports], rfl⟩
   | reject => exact ⟨[.rejects], rfl⟩
-  | setAside => exact ⟨[], by simp [step]⟩
+  | setAside => exact ⟨[], (List.append_nil s.history).symm⟩
 
 theorem prior_support_later_rejection (s : State) :
     (step (step s .support) .reject).history = s.history ++ [.supports, .rejects] := by
-  simp [step, List.append_assoc]
+  change (s.history ++ [.supports]) ++ [.rejects] = s.history ++ [.supports, .rejects]
+  exact List.append_assoc s.history [.supports] [.rejects]
 
 theorem closure_does_not_determine_merits :
     let a : State := ⟨true, [.supports], some .supports⟩
