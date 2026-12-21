@@ -309,9 +309,14 @@ global graph path (767/849 fixed site-source reads cumulative),
 advances archive edge and catalog inspection, and separates rank
 changes from changes in a subject's measured score.
 
-**Next · EDITION-070:** resume the retained archive edge and catalog
-sections and remaining site-source paths using the private register.
-Keep live views, changed versions and accessible conversations separate.
+[EDITION-070](integration/notes/EDITION-070.md) completes all 2,024
+retained archive edge records, without whole-path credit for the
+unfinished catalog, and distinguishes collective action from personal
+performance. Fixed site-source reads remain 767/849.
+
+**Next · EDITION-071:** resume the catalog topics and records and
+remaining site-source paths using the private register. Keep live
+views, changed versions and accessible conversations separate.
 
 
 ## Accelerated review

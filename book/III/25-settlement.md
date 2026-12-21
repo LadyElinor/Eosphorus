@@ -687,3 +687,27 @@ or that it ought to receive greater authority.
 **A higher place in a diminished company need not be a greater power.**
 
 [Conditional model and counterexamples](../../formal/RANK_CHANGE.md).
+
+## The deed and the roster (COLLECTIVE-ATTRIBUTION-001)
+
+A report tells us that the water commission visited the damaged works.
+It gives the names of its three members. We have a report of the
+commission's action, but not yet a report that each of the three
+visited. The commission might have acted through a representative.
+A prosecution against a company is not a judgment against its staff;
+a firm's engagement report need not identify each person's contact.
+
+The objection is that this distinction might allow an institution's
+members to hide behind an anonymous collective. Do not erase the
+collective finding or the duty of an officeholder to account for it.
+A member may owe explanation, prevention or repair without having
+personally performed the act. Conversely, genuine evidence of a
+particular member's action must not be lost in the institution's name.
+A checked record may itself identify every actual performer, and
+exclusion of all but one can sometimes suffice if personal performance
+by a listed member was independently necessary. Mere absence from
+an incomplete record excludes nobody.
+
+**Name the deed before distributing it among the people.**
+
+[Conditional model and counterexamples](../../formal/COLLECTIVE_ATTRIBUTION.md).
