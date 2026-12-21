@@ -250,7 +250,12 @@ retained paths (731/849 fixed site-source reads cumulative), advances
 the partial archive, and distinguishes summed obligor rows from distinct
 shared obligations.
 
-**Next · EDITION-058:**
+[EDITION-058](integration/notes/EDITION-058.md) completes five large
+retained paths (736/849 fixed site-source reads cumulative), advances
+the partial archive, and distinguishes report revisions from checked
+changes in conditions.
+
+**Next · EDITION-059:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

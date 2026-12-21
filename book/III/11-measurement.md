@@ -429,3 +429,38 @@ real-world identities. The [scope note](../../formal/NAMES.md)
 states the limits.
 
 *Absence may invite another witness; contradiction deserves an answer.*
+
+### When the report changes (REPORT-CHANGE-001)
+
+Imagine an office that first reports forty unresolved requests and later
+reports thirty. An independent check confirms thirty at the later date.
+One possible history is that thirty were unresolved all along and the
+initial count was wrong. Another is that forty were unresolved at the
+first date and thirty at the second. Both fit the same reports and the
+same verified later observation. The revision may be valuable in either
+history; it does not settle which history occurred.
+
+Distinguish a corrected description, an observed change in conditions,
+and the effect of a proposed remedy. For the endpoint comparison, check
+both counts against their respective dates, definitions, units and
+populations. Even a verified change between those dates does not identify
+its cause, prove that a particular intervention helped, or exclude
+intermediate reversals. Neither should a stable report be taken as proof
+that the underlying conditions remained stable.
+
+A correction can itself be a legitimate accountability achievement.
+Do not make the person who corrects a mistake prove an unrelated
+improvement before that correction is acknowledged. But if a budget,
+reward or claim of public benefit depends on reducing unresolved requests,
+require evidence of that reduction, and for a causal claim require a
+credible comparison of what would have happened without the remedy.
+Record both the cost of finding out and the cost of being mistaken.
+Avoid disclosing individual requests where a verified aggregate suffices.
+
+The [finite exercise](../../report_change.py) and
+[conditional Lean results](../../formal/REPORT_CHANGE.md) distinguish
+literal report differences from checked endpoint differences. Unknown
+or incomparable endpoints leave the latter question open. They do not
+validate counts or identify causes.
+
+*The correction of an account is not yet the correction of a condition.*
