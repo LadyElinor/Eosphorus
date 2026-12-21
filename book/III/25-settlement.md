@@ -665,3 +665,25 @@ The checked receipt is not itself evidence of truth or authority.
 **Progress in the inquiry is not an answer to every question.**
 
 [Conditional model and counterexample](../../formal/LEAD_DISPOSITION.md).
+
+## Position and magnitude (RANK-CHANGE-001)
+
+Suppose an emergency commission falls from eight units of measured
+capacity to seven, while the commission ahead of it falls from nine
+to six. It has moved into first place without gaining capacity. If the
+other commission disappears from the comparison, position may improve
+without even a change in the first commission's measurement.
+
+The objection is that rank can be the relevant question: a reserve
+provider may become more important relative to other available
+providers, even as everyone's capacity declines. Report that relative
+position honestly. Show the scores, the method and the comparison
+rosters. When the scenario both removes capacities and activates
+backstops, separate the interventions before crediting either with
+the observed change. A graph ranking alone does not establish that
+an institution can deliver relief, that it controls another institution
+or that it ought to receive greater authority.
+
+**A higher place in a diminished company need not be a greater power.**
+
+[Conditional model and counterexamples](../../formal/RANK_CHANGE.md).

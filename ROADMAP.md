@@ -304,7 +304,12 @@ dependency checks from mandatory transitive closure.
 site-source paths (766/849 cumulative), advances the partial archive
 and distinguishes parent-case progress from exact question disposition.
 
-**Next · EDITION-069:** resume the retained archive edge and catalog
+[EDITION-069](integration/notes/EDITION-069.md) completes the retained
+global graph path (767/849 fixed site-source reads cumulative),
+advances archive edge and catalog inspection, and separates rank
+changes from changes in a subject's measured score.
+
+**Next · EDITION-070:** resume the retained archive edge and catalog
 sections and remaining site-source paths using the private register.
 Keep live views, changed versions and accessible conversations separate.
 
