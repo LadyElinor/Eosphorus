@@ -711,3 +711,23 @@ an incomplete record excludes nobody.
 **Name the deed before distributing it among the people.**
 
 [Conditional model and counterexamples](../../formal/COLLECTIVE_ATTRIBUTION.md).
+
+## The carrier and its contents (ARTIFACT-FORM-001)
+
+The title of a record may speak of an order that the record only
+requests, or of a receipt that acknowledges a handbook rather than
+money. A cover letter can carry an order, or merely refer to one.
+Conversely, a packet classified as correspondence may contain a legal
+instrument. Inspect the component to which the claimed form belongs;
+do not let a word used for discovery supply the legal weight of a deed.
+
+The objection is that a trustworthy official index may itself warrant
+a finding about a packet's contents, and a packet may combine several
+forms. Preserve checked index evidence at its actual scope, allow
+multiple component forms, and distinguish confirmed containment from
+authenticity, legal force and execution. An incomplete inspection
+does not establish absence.
+
+**Do not mistake the name on the envelope for the deed within.**
+
+[Conditional model and counterexamples](../../formal/ARTIFACT_FORM.md).
