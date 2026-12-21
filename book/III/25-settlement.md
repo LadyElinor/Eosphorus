@@ -577,3 +577,28 @@ what we can claim to have checked anew.
 **A found address is not the requested record.**
 
 [Conditional model and counterexamples](../../formal/RETRIEVAL_RECEIPT.md).
+
+## The closed question and the closed file (DISPOSITION-HISTORY-001)
+
+Suppose a review of a disputed grant stops because its lawful period
+has expired. A second review stops after a determination that the
+grant was correctly made. A third ends after an adverse finding.
+The same administrative label, "closed," cannot describe what each
+review established. Keep the procedural disposition, the specific
+question answered, its merits history and any continuing legal
+effect separate. A finding that is later set aside is still part of
+the history of the institution; setting it aside need not establish
+the opposite finding. A reopened file does not automatically restore
+a superseded determination.
+
+The objection is serious: a termination can carry binding consequences,
+and some closure instruments expressly decide the merits. Our
+distinction neither denies those consequences nor empowers anyone to
+circumvent a lawful finality rule. Read the actual instrument, authority,
+scope, reasons and subsequent disposition. Do not continue to impose
+a penalty merely because a historical finding remains in an archive.
+The record of a decision and the authority to act on it are distinct.
+
+**Closing the file does not, by itself, answer the question.**
+
+[Conditional state model and counterexamples](../../formal/DISPOSITION_HISTORY.md).

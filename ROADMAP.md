@@ -285,7 +285,12 @@ retained paths (757/849 fixed site-source reads cumulative), advances
 partial archive and issuer reviews, and distinguishes retrieval routes
 from review of the requested record and revision.
 
-**Next · EDITION-065:**
+[EDITION-065](integration/notes/EDITION-065.md) completes four large
+retained paths (761/849 fixed site-source reads cumulative), advances
+the partial archive and issuer register, and separates procedural
+closure from a determination on the merits.
+
+**Next · EDITION-066:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
