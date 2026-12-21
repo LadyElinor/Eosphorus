@@ -265,7 +265,12 @@ retained paths (746/849 fixed site-source reads cumulative), advances
 the partial archive, and distinguishes exact per-party transaction
 margins from a determined counterparty allocation.
 
-**Next · EDITION-061:**
+[EDITION-061](integration/notes/EDITION-061.md) completes three large
+retained paths (749/849 fixed site-source reads cumulative), advances
+the partial archive and validator, and distinguishes no detected
+disagreement from full agreement on the required comparison roster.
+
+**Next · EDITION-062:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

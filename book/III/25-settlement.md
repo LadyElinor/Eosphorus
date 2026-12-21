@@ -481,3 +481,30 @@ appropriate evidence distinguishes the alternatives.
 
 [Scope and proofs](../../formal/COUNTERPARTY_MARGINS.md) ·
 [Executable exercise](../../counterparty_margins.py).
+
+## When no discrepancy is not a complete audit (COMPARISON-COVERAGE-001)
+
+Imagine a treasury that has matched forty payments to the detailed
+register. Each matches its printed subtotal. The independent summary,
+however, has only thirty-nine corresponding entries. It would be
+accurate to report thirty-nine agreements and no detected disagreement
+in that comparison; it would not be accurate to claim forty agreements.
+
+Keep a separate count of required comparisons, compared entries,
+disagreements and missing comparisons, bound to the actual account,
+period, unit and amount kind. If a historic account does not belong in
+the current summary's scope, record the justified exclusion; do not
+call its blank reference an agreement or a zero. Ask who can supply
+the missing reference, and who bears the cost of delaying a decision
+that depends on it.
+
+Even complete arithmetic agreement may reflect a shared erroneous
+origin or an omission from both registers. Independent evidence of
+the payments, their authority and their recipients remains necessary
+when those questions matter. The point is not to prohibit decisions
+under incomplete information, but to name the uncertainty and retain
+responsibility for resolving it.
+
+**No detected discrepancy is not the same as nothing left to check.**
+
+[Formal distinction and counterexample](../../formal/COMPARISON_COVERAGE.md)
