@@ -69,3 +69,33 @@ give an authorized notice operative effect, and a controlling order may
 not be public. If so, use the appropriate independently justified
 classification and preserve the limitation; do not demand an irrelevant
 form. No claim of Python refinement or independence among reports.
+
+## Binding audit rows to the frozen input
+
+[AuditBinding.lean](AuditBinding.lean) models an occurrence key with
+snapshot, occurrence and body, plus a supplied audit-rule identifier.
+Nine results establish body/snapshot/rule binding, non-reuse across
+distinct occurrences, invariance of the *presence* predicate under
+adjacent swaps, and concrete counterexamples involving a reversed
+positional attachment, stale body, wrong rule and equal output with
+different declared input coverage. The presence predicate does not
+establish unique or exhaustive audit coverage.
+
+[Python](../audit_binding.py) checks the stricter one-to-one contract:
+each declared input occurrence must have exactly one supplied audit
+row with matching key and rule; no extra rows, duplicates, or bad
+flag types. It reorders the result by input, not audit, order. Ten
+tests include 36 permutations of three unique occurrences, and cases
+with identical bodies under distinct occurrence keys, stale body,
+missing and surplus rows, duplicate replacements and an empty input.
+
+Both models rely on independently resolved immutable keys and the
+properly classified rule. A digest is a practical fingerprint, not
+an injectivity guarantee. A digest of shared fields alone covers only
+those fields; substantive correctness, the authenticity of the
+inputs, decisions about including or filing records, and validity of
+the rule are unproved. An empty declared packet may close
+structurally without settling anything about the world. In another
+workflow an authenticated ordering contract, explicitly reasoned
+exclusions or a checked many-to-one crosswalk may be appropriate.
+There is no Python-to-Lean refinement claim.

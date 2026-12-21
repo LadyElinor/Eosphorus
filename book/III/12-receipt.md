@@ -645,3 +645,52 @@ separates two kinds of observation; it does not adjudicate any real case,
 recognize every valid form of notice or establish current legal effect.
 
 > The end of one proceeding is not the end of another; the statement of an ending is not always its instrument.
+
+## The right warning on the wrong file (AUDIT-BINDING-001)
+
+Imagine a council that keeps a register of applications and a separate
+audit of its supporting documents. Both tables contain two rows. The
+first application's supporting record is missing, while the second
+has a record but an unresolved conflict. A clerk sorts the audit by
+the date it was performed, then attaches its warnings to applications
+by position. The number of applications, findings and warnings is
+unchanged. Yet the applicant asked to supply a missing document may
+already have supplied it; the actual gap may go unaddressed.
+
+This is not merely a wrong verdict. The receipt has lost the object
+to which the verdict belonged. The same defect can follow an audit
+of transfers, a graph of institutions, a court index or a log of
+reviewable decisions.
+
+Keep a distinct occurrence identifier inside the frozen input
+snapshot, the content to which the audit applied, and the audit
+rule. For a claimed one-to-one review, reconcile each input against
+exactly one audit row. Reject duplicate, missing and out-of-scope
+rows. A new body under the same identifier or new rule under the same
+description needs a new check. Equal totals, equal lists of warnings
+and a successful render do not show that the attachment survived.
+Counting only the displayed records cannot detect a dropped input
+that never reached the display.
+
+A retained pair of 1,452-row registers illustrated the distinction:
+all seven shared identifying fields aligned in their supplied order.
+An offline reversal of the audit preserved every row and flag total
+but changed 922 positions' flag pairs. Matching the shared coordinates
+and occurrence restored all supplied attachments. This is a
+structural comparison, not a finding that the original published
+audit was misaligned or its flags were substantively correct.
+
+The objection is important. In an immutable export with a verified
+ordering contract, a positional join can be sound. For a many-to-one
+audit, a duplicate-detection study or a deliberately restricted view,
+the right contract may not be a one-to-one join. Preserve explicit
+dispositions, transformations and checked crosswalks rather than
+manufacturing unique identifiers or withholding useful partial
+findings. The rule is to test the actual contract. A body fingerprint
+does not authenticate the record, and the seven shared fields of a
+comparison do not bind fields absent from that comparison.
+
+[The limited formal model and checker](../../formal/REFERENCE_BINDING.md#binding-audit-rows-to-the-frozen-input)
+distinguish structural attachment from substantive audit and completeness.
+
+> A true warning attached to the wrong person can become an injustice.
