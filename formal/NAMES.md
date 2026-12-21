@@ -35,3 +35,27 @@ results: the code does not authenticate records, prove a canonical
 scheme sound, establish population coverage, or justify collecting
 identities. The Lean model is a two-/three-record abstraction, not
 a proof of refinement of the Python implementation.
+
+### Missing and conflicting primary identifiers
+
+[IdentityEvidence.lean](IdentityEvidence.lean) formalizes an explicit,
+conservative admission policy. Its scope check includes identifier
+namespace, role and relevant time. A checked primary match plus a
+compatible checked label permits primary admission. A verified missing
+primary permits alternate admission only with checked exact alternate
+evidence and compatible label. A checked conflict in scope remains a
+conflict even if both secondary checks succeed; an unchecked identifier
+does not become missing. The finite boundary theorem characterizes
+admission in every Boolean/status combination. A counterexample shows
+that a gate which has discarded the primary status cannot distinguish
+two otherwise identical inputs.
+
+The [Python gate](../identity_evidence.py) exercises those same
+distinctions, including invalid inputs. This is not a refinement proof,
+a claim that an identifier scheme is sound, an identity discovery method,
+or a rule requiring any particular identifier in every domain. The
+status of a field is itself an evidence question. A later authenticated
+correction can change the input classification; preserve the history.
+A disputed assignment is neither a finding of culpability nor grounds
+alone to deny necessary care. Privacy and authorization govern whether
+any identity inquiry is appropriate.

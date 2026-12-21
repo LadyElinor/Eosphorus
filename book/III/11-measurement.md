@@ -394,3 +394,38 @@ See also [the checked-name argument](../../formal/NAMES.md).
 
 *Count the inscription as an inscription, the person as a person,
 and only what your evidence permits.*
+
+### A missing identifier is not a contradictory identifier (IDENTITY-EVIDENCE-001)
+
+Suppose a public procurement record names a supplier. The company's
+registered identifier is absent in one version of the record; in another,
+a checked identifier points to a different legal entity. In both versions
+the name is compatible and a separate, checked contract reference points
+to the proposed supplier. A rule that merely asks whether the primary
+identifier matches will treat both versions alike.
+
+The missing value permits a bounded alternative route, if the contract
+reference actually binds this record to the proposed legal entity in the
+same role, namespace and period. The conflicting value calls for
+reconciliation. An unchecked value is not a verified absence. A parent,
+subsidiary, branch, guarantor and contracting party are not interchangeable
+merely because their names or ownership overlap. Do not silently replace
+a conflict with a successful name search.
+
+The strongest objection is that identifiers themselves can be stale,
+misrecorded or assigned under a different scheme. A conflict may reflect
+poor records rather than different entities. Preserve it, seek an
+authorized correction, reassess the scope, and distinguish the disputed
+assignment from a finding of falsehood or wrongdoing. Do not make a
+person's access to an urgent service depend on an unrelated matching
+problem; use a separate warranted interim arrangement. Nor does a
+sufficient identifier warrant exposing a protected person's identity.
+
+The [finite gate](../../identity_evidence.py) and
+[Lean model](../../formal/IdentityEvidence.lean) distinguish a checked
+match, checked conflict, verified missing value and unchecked value.
+They condition admission on supplied checks rather than establishing
+real-world identities. The [scope note](../../formal/NAMES.md)
+states the limits.
+
+*Absence may invite another witness; contradiction deserves an answer.*

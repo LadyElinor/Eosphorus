@@ -215,7 +215,12 @@ from a witnessed request and retry.
 retained paths (693/849 fixed site-source reads cumulative), advances
 the partial archive, and distinguishes distinct recorded labels from
 verified represented entities.
-**Next · EDITION-051:**
+[EDITION-051](integration/notes/EDITION-051.md) completes six large
+retained paths (699/849 fixed site-source reads cumulative), advances
+the partial archive, and separates missing primary identifiers from
+checked contradictions.
+
+**Next · EDITION-052:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
