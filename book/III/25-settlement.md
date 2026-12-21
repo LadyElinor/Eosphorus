@@ -409,3 +409,38 @@ conditional remainder or the monitoring condition. They model an
 invented credit rule, not the law of any actual permit or release.
 
 *Ask what the door costs to open, and what stays attached to the key.*
+
+## How many debts are there? (SHARED-OBLIGATION-001)
+
+Two contractors each appear in an invented ledger beside sixty units
+owed to a household. In one agreement each answers for the same
+sixty-unit obligation. In another each owes a separate sixty units.
+The two figures and the two names are unchanged. The distinct
+amounts due under the stated agreements are sixty and one hundred
+and twenty, respectively.
+
+Before adding rows, ask whose claim it is, which instrument created
+it, what date and measure the amount refers to, and whether the
+amounts are separate, shared in full, or partly overlapping. A
+recovery fund can also receive money that is later distributed to
+the same household. Its receipt and the household's receipt need
+not represent two independent recoveries.
+
+A serious objection is that an individual contractor's exposure
+may be sixty even if the household can be made whole only once.
+The sum of individually assessed exposures can answer a different
+question. Do not erase either person's responsibility by counting
+the common claim once. If shares are capped, credits disputed,
+interest changing, or separate recovery channels partly overlap,
+the present model is not sufficient. Nor does a shared debt imply
+that the people committed the same wrong or that payment has
+occurred.
+
+The [checker](../../shared_obligation.py) and [conditional formal
+results](../../formal/SHARED_OBLIGATION.md) distinguish a raw row
+sum from the supplied distinct obligations without reconciling a
+conflict in their amounts. They require checked obligation identity
+and compatible scope; neither equal numbers nor matching labels
+prove those premises.
+
+**Count the claim once; account for every person who answers for it.**
