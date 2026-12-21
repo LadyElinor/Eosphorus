@@ -324,9 +324,14 @@ and preserved archive plus five historical baselines and an acquisition
 register (775/849 fixed site-source reads cumulative), and distinguishes
 connectivity within a surviving roster from absolute path retention.
 
-**Next · EDITION-073:** resume the combined graph export and remaining
-site-source paths using the private register. Keep live views, changed
-versions and accessible conversations separate.
+[EDITION-073](integration/notes/EDITION-073.md) completes four retained
+paths (779/849 fixed site-source reads cumulative), advances the combined
+graph export, and distinguishes person-level display categories from
+source-scoped role records.
+
+**Next · EDITION-074:** resume the combined graph export core lists and
+remaining site-source paths using the private register. Keep live views,
+changed versions and accessible conversations separate.
 
 
 ## Accelerated review

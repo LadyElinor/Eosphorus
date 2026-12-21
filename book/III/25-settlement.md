@@ -750,3 +750,24 @@ network does not establish a common intention or the authority to act.
 **When the circle shrinks, measure what was lost as well as what remains.**
 
 [Conditional model and counterexamples](../../formal/CONNECTIVITY_WITHDRAWAL.md).
+
+## The directory and the dated record (ROLE-FILTER-001)
+
+A commission publishes a directory of people found in its released
+records. One person is placed under staff because a separate dated
+directory identifies her role. Another who appears as staff in the
+release is placed under partner because a different record identifies
+a partnership. The categories can be entirely appropriate for
+navigation. Neither category answers which role appears in the release.
+
+The objection is that independently checked supplementary records may
+be precisely what makes a directory useful. Preserve those records and
+their contributions, but mark the boundaries between them. A question
+about a given release, effective date or appointment must be answered
+from evidence within that scope. Counts of persons, recorded roles and
+display categories are distinct. None is a finding of personal conduct
+or a current payroll.
+
+**A place in the directory is not a deed in the record.**
+
+[Conditional model and counterexamples](../../formal/ROLE_FILTER.md).
