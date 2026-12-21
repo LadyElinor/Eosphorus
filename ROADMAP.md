@@ -220,7 +220,12 @@ retained paths (699/849 fixed site-source reads cumulative), advances
 the partial archive, and separates missing primary identifiers from
 checked contradictions.
 
-**Next · EDITION-052:**
+[EDITION-052](integration/notes/EDITION-052.md) completes six large
+retained paths (705/849 fixed site-source reads cumulative), advances
+the partial archive, and distinguishes an office projection from
+a scoped, evidence-bound sequence of transfers.
+
+**Next · EDITION-053:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

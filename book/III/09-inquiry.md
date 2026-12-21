@@ -175,3 +175,43 @@ equivalence, not to infer it from an unchanged case number. Neither
 the pairing nor a high agreement count supplies a favorable
 substantive finding, independent reader calibration, or permission
 to act.
+
+## The same offices, a different appeal (ROUTE-BINDING-001)
+
+Consider an invented town with an intake office, an examiner and a
+review board. The intake office referred a resident's complaint about
+a water bill to the examiner. The examiner later sent an appeal about
+a different resident's housing benefit to the board. Both transfers
+are documented. The diagram showing intake → examiner → board is
+accurate as a diagram of two transfers. It does not establish a route
+taken by either complaint all the way to the board.
+
+Even a common file number is not enough. The first referral may refer
+to the calculation of a fee, while the second concerns a deadline.
+The record accepted at the second desk may be a different revision
+from the one transmitted by the first. A general appellate hierarchy
+does not determine which review is available for a particular issue.
+Ask for the case, exact issue, relevant scope, record or state handed
+over, governing authority and dated receipt on both sides. Preserve
+the actual route attempted and any unresolved transfer.
+
+The [finite checker](../../route_binding.py) compares a supplied
+nonempty chain for consecutive offices, identical case and issue,
+exact intermediate states, compatible times and supplied checks.
+The [Lean counterexample](../../formal/RouteBinding.lean) shows that
+even a diagram with identical offices, case and issue can conceal
+an incompatible state. This does not authenticate the records or
+determine jurisdiction, legal merits, successful transmission or
+actual influence; even a compatible sequence can omit an important
+intervening act.
+
+Different offices can legitimately rename or transform a record, and
+an appeal may split or join issues. A verified crosswalk or separately
+warranted transition can explain the difference; do not simply equate
+the two states because the titles resemble each other. A missing link
+is a reason to seek an authorized verification or make a narrower
+claim, not to declare no route exists. In urgent matters, preserve
+a safe opportunity to seek review rather than deny help because
+the registry is incomplete.
+
+*The road on a map is not yet the journey of this appeal.*

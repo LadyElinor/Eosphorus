@@ -83,3 +83,24 @@ The concrete counterexample `Eosphorus.Depot.one_review_short` has a corrected s
 **Limit.** `pending` detects a gap **after delivery**. A false result may mean the evidence of receipt or reliance is missing. Read `relies`, `delivered` and `reconsidered` separately. A correction in this model must arrive strictly after the decision. Use finer ticks if order within a day matters. A review on the arrival tick is allowed. Version numbers, identities, receipt and the asserted connection between a decision and its basis are supplied. No result establishes reversal, reimbursement, the restoration of a lost opportunity or a person's state of mind.
 
 [Try the hearing](../book/III/09-inquiry.md) · [Sources and limits](../SOURCES.md#book-iii)
+
+## Composing recorded transfer claims
+
+[RouteBinding.lean](RouteBinding.lean) separates an office-level
+connection from a two-leg scoped sequence. Each leg has an exact
+case and issue, input/output state identities, a start and finish
+on one supplied clock, and an external checked flag. The finite
+examples preserve the same office projection but change case,
+issue, intermediate state or chronological compatibility. In the
+state example even the same case and issue do not determine
+the result. A projection-only classifier cannot get both cases right.
+
+The [Python exercise](../route_binding.py) extends the adjacent
+comparisons to a supplied nonempty sequence. The Boolean result
+is a conditional join of evidence, not proof of causation,
+jurisdiction, delivery, completeness or real-world state identity.
+Equal timestamps show compatibility, not exact order; legitimate
+renaming or transformation requires a verified binding or additional
+transition, not literal equality imposed upon unrelated schemas.
+A failed join withholds a specific chain claim without proving
+there was no route. No Python-to-Lean refinement proof is claimed.
