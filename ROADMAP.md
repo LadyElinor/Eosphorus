@@ -275,7 +275,12 @@ validator (750/849 fixed site-source reads cumulative), advances the
 corporate register, recomputes retained-file digests on five manifest
 rosters, and distinguishes shape checks from actual payload comparison.
 
-**Next · EDITION-063:**
+[EDITION-063](integration/notes/EDITION-063.md) completes five large
+retained paths (755/849 fixed site-source reads cumulative), advances
+the partial archive and issuer register, and distinguishes a sole
+indexed candidate from uniqueness within a checked roster.
+
+**Next · EDITION-064:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

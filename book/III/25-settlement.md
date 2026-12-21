@@ -533,3 +533,26 @@ different questions, and reading remains a separate undertaking.
 **Compare the seal with the thing sealed; then ask who may vouch for it.**
 
 [Formal distinction and executable checks](../../formal/MANIFEST_INTEGRITY.md).
+
+## A name received twice (ALIAS-CANDIDATES-001)
+
+A registrar may retain one short label for two different keys, or
+several labels for one key. When we reduce the register to a dictionary
+that remembers only the last matching entry, we may erase the very
+ambiguity the inquiry ought to confront. Keep the candidate keys, the
+period and the scope of the comparison. Repeated entries for the same
+key do not create a rival; a distinct key does. A sole visible match
+in an incomplete register is not yet a unique match in a checked
+scope.
+
+Even two keys may refer to successive forms of one institution,
+different classes of an instrument or inconsistent records. Do not
+infer either independence or identity from the keys alone. In a
+consequential decision ask who can distinguish the candidates, what
+records would decide between them, and who would bear the cost of
+a mistaken attribution. Preserve the ambiguity while seeking those
+records; a justified provisional action must retain its limits.
+
+**Do not let the order of a list decide whom you mean.**
+
+[Conditional results and counterexamples](../../formal/ALIAS_CANDIDATES.md).
