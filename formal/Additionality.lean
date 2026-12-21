@@ -17,7 +17,7 @@ theorem bounds (observed baseline low high : Int)
 theorem endpoint_exact (observed low high : Int) (h : low ≤ high) :
     (∃ b, low ≤ b ∧ b ≤ high ∧ effect observed b = effect observed high) ∧
     (∃ b, low ≤ b ∧ b ≤ high ∧ effect observed b = effect observed low) :=
-  ⟨⟨high, h, le_rfl, rfl⟩, ⟨low, le_rfl, h, rfl⟩⟩
+  ⟨⟨high, h, by omega, rfl⟩, ⟨low, by omega, h, rfl⟩⟩
 
 theorem positive_iff (observed baseline : Int) :
     0 < effect observed baseline ↔ baseline < observed := by

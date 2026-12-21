@@ -65,9 +65,11 @@ a measure of net social benefit, legal authority or financial return.
 
 ## Checks and next
 
-Run local progress, unit tests, inquiry, corroboration, telemetry,
-and hosted Lean verification; require matching starting SHA and
-successful exact candidate checks before advancing main.
+Local progress, 676 unit tests, inquiry, corroboration and telemetry
+passed; local Lean was unavailable. Initial hosted proof compilation
+rejected an unavailable reflexivity lemma name under Lean 4.19.0.
+Replaced it with the arithmetic tactic and require fresh successful
+exact candidate checks and matching starting SHA before advancing main.
 Next EDITION-056: 126 open fixed site paths; advance the archive,
 resume unfinished appendix and manuscript collation and recover other
 versions. Underlying factual/legal validation, independent unfamiliar
