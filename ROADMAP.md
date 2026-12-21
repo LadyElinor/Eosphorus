@@ -319,7 +319,12 @@ catalog topic entries and advances catalog record review to 320/655,
 without whole-path credit; it distinguishes catalog labels from
 checked component forms. Fixed reads remain 767/849.
 
-**Next · EDITION-072:** resume catalog records 321–655 and remaining
+[EDITION-072](integration/notes/EDITION-072.md) completes the catalog
+and preserved archive plus five historical baselines and an acquisition
+register (775/849 fixed site-source reads cumulative), and distinguishes
+connectivity within a surviving roster from absolute path retention.
+
+**Next · EDITION-073:** resume the combined graph export and remaining
 site-source paths using the private register. Keep live views, changed
 versions and accessible conversations separate.
 

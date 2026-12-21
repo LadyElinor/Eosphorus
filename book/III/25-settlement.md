@@ -731,3 +731,22 @@ does not establish absence.
 **Do not mistake the name on the envelope for the deed within.**
 
 [Conditional model and counterexamples](../../formal/ARTIFACT_FORM.md).
+
+## The shrinking company (CONNECTIVITY-WITHDRAWAL-001)
+
+Four offices appear on a map. Three are connected by two recorded
+relationships; the fourth stands alone. After two offices and a link
+are removed from the view, the two survivors occupy the whole remaining
+component. The share has risen from three quarters to the whole, while
+the largest component and the number of connected pairs have fallen.
+
+The objection is that the surviving community is a real subject of
+inquiry. Report its fraction, but also the original roster and the
+absolute extent of the remaining ties. Mere deletion cannot create a
+path that was not available before; a reconstructed relationship or
+changed capacity requires a different comparison. Even a connected
+network does not establish a common intention or the authority to act.
+
+**When the circle shrinks, measure what was lost as well as what remains.**
+
+[Conditional model and counterexamples](../../formal/CONNECTIVITY_WITHDRAWAL.md).
