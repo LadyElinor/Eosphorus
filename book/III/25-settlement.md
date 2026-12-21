@@ -337,3 +337,42 @@ the underlying action or decide whose losses are acceptable.
 [Finite scenario checker](../../scenario_exposure.py) ·
 [Conditional Lean argument](../../formal/ScenarioExposure.lean) ·
 [Scope and tests](../../formal/SCENARIO_EXPOSURE.md).
+
+## What did the grant bring into being? (ADDITIONALITY-001)
+
+A town spends ten units to support a workshop, and private sponsors
+supply one hundred. It is accurate, on that accounting basis, to
+report ten private units alongside each public unit. It is not yet
+accurate to say the town caused a hundred private units to be spent.
+
+Imagine three otherwise comparable accounts. Without the grant the
+other sponsors would have spent nothing, one hundred, or one hundred
+and thirty. The observed ratio is identical, but the difference in
+private spending is respectively one hundred, zero, or minus thirty.
+Even a grant that displaces other funding could improve the workshop,
+change who participates, or secure its survival. The causal question
+must specify which outcome is being compared.
+
+An auditor who can warrant a baseline range of eighty to one hundred
+and thirty can conditionally report an additional private amount
+between minus thirty and twenty. An unknown baseline is not zero.
+Earlier commitments, withdrawal conditions, alternative recipients,
+selection of already attractive projects, timing, and comparable
+unfunded proposals are worth examining. Before-and-after funding
+alone does not establish what would have happened without the grant.
+
+The serious objection is that a descriptive co-financing ratio can
+answer a legitimate reporting question even if no credible
+counterfactual can be constructed. A funding intervention may also
+affect the comparison group, change the project or replace an
+earlier commitment; a single comparable outcome may not exist.
+Do not require a fictional precision. Report the observed ratio for
+what it measures, disclose the missing or conditional baseline, and
+ask whose opportunities and obligations changed. Neither ratio is
+the financial return on the grant or a warrant to spend public money.
+
+**Money present beside a decision is not necessarily money produced by it.**
+
+[Conditional accounting](../../additionality.py) ·
+[Lean argument](../../formal/Additionality.lean) ·
+[Scope and tests](../../formal/ADDITIONALITY.md).

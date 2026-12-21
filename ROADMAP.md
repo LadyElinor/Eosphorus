@@ -235,7 +235,12 @@ retained paths (717/849 fixed site-source reads cumulative), advances
 the partial archive, preserves the newer staged-agent review commit,
 and distinguishes separate exposure peaks from a joint scenario maximum.
 
-**Next · EDITION-055:**
+[EDITION-055](integration/notes/EDITION-055.md) completes four large
+retained paths (721/849 fixed site-source reads cumulative), advances
+the partial archive, and distinguishes observed co-financing from
+conditional additional private funding.
+
+**Next · EDITION-056:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory
