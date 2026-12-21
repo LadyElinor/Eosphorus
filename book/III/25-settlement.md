@@ -508,3 +508,28 @@ responsibility for resolving it.
 **No detected discrepancy is not the same as nothing left to check.**
 
 [Formal distinction and counterexample](../../formal/COMPARISON_COVERAGE.md)
+
+## A seal that has not been compared (MANIFEST-INTEGRITY-001)
+
+A custodian presents an inventory of retained records. Each file
+exists and each row carries a correctly sized digest. This establishes
+neither that the file is the one described nor that the custodian
+has examined its contents. A different file of the same length could
+pass both of those tests. Compute the digest from the actual retained
+bytes and compare it with the expectation bound to the specified
+version. Account for missing files, missing or ambiguous declarations
+and mismatches, rather than counting those rows as successful checks.
+
+A source may reasonably withhold or omit some artifacts because of
+access, privacy, copyright or storage constraints. That is not itself
+evidence of misconduct. The retained excerpts may suffice for a
+narrow question; they do not establish the integrity of the omitted
+whole. Nor does a matching digest authenticate the origin or establish
+the record's content as true. If the same person can change the
+document and the expectation, the match may persist through
+substitution. Independent version anchors and custody evidence answer
+different questions, and reading remains a separate undertaking.
+
+**Compare the seal with the thing sealed; then ask who may vouch for it.**
+
+[Formal distinction and executable checks](../../formal/MANIFEST_INTEGRITY.md).
