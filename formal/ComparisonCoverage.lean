@@ -78,6 +78,7 @@ theorem no_difference_not_complete :
       ¬ allAgree [0] (fun _ => some 0) (fun _ => none) := by
   constructor
   · intro k hk
+    change Outcome.missing ≠ Outcome.disagree
     decide
   · intro h
     have h0 := h 0 (by simp)

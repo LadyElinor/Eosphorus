@@ -95,8 +95,11 @@ Python tests including 4,096 three-key assignments.
 ## Checks and next
 
 Local progress, 718 unit tests, inquiry, corroboration, telemetry and
-staged whitespace checks passed. Lean not installed locally; require
-completed pinned compiler CI on exact candidate before publication.
+staged whitespace checks passed. Lean not installed locally. Initial branch candidate failed the pinned
+compiler because a concrete counterexample used `decide` with a free
+key variable; the proof now reduces the constant comparison explicitly.
+Require successful pinned compiler CI on the corrected exact candidate
+before publication.
 Next EDITION-062: 98 open fixed site-source paths; resume validator
 and archive, outstanding registers, appendices/scans, manuscript
 collation and version recovery using the exact private locators.
