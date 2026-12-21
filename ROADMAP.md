@@ -290,7 +290,12 @@ retained paths (761/849 fixed site-source reads cumulative), advances
 the partial archive and issuer register, and separates procedural
 closure from a determination on the merits.
 
-**Next · EDITION-066:**
+[EDITION-066](integration/notes/EDITION-066.md) completes two retained
+site-source paths (763/849 cumulative), closes the archive case and
+source-metadata sections, advances the issuer and node/edge registers,
+and distinguishes outside-selection, missing and observed zero.
+
+**Next · EDITION-067:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

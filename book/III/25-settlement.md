@@ -602,3 +602,24 @@ The record of a decision and the authority to act on it are distinct.
 **Closing the file does not, by itself, answer the question.**
 
 [Conditional state model and counterexamples](../../formal/DISPOSITION_HISTORY.md).
+
+## The map and the territory examined (SCOPED-DISPLAY-001)
+
+Imagine a register in which one district has no recorded matching
+complaints, a second has not supplied its return, and a third was never
+included in the inquiry. Giving all three the same zero conceals three
+different states of knowledge. A map can accurately render its entire
+chosen index without representing all places, events or affected people.
+A complaint counted in two districts may still be one complaint.
+
+The objection matters: a properly exhaustive and independently checked
+census can support an absence claim inside its declared domain. Do not
+undermine its warranted result merely because all knowledge is limited.
+But make clear what was counted, the period, how cases were assigned,
+who was left outside and which returns were missing. A map of evidence
+is not a measure of innocence, guilt, need or the reach of an office.
+Present-day reference boundaries do not decide historical jurisdiction.
+
+**What you left outside the map must not become a zero within it.**
+
+[Conditional model and counterexamples](../../formal/SCOPED_DISPLAY.md).
