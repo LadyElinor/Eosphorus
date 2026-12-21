@@ -240,7 +240,12 @@ retained paths (721/849 fixed site-source reads cumulative), advances
 the partial archive, and distinguishes observed co-financing from
 conditional additional private funding.
 
-**Next · EDITION-056:**
+[EDITION-056](integration/notes/EDITION-056.md) completes five large
+retained paths (726/849 fixed site-source reads cumulative), advances
+the partial archive, and distinguishes an immediate cash requirement
+from the conditional remainder and continuing conditions.
+
+**Next · EDITION-057:**
 continue the exact site-source and remaining version locators
 in the private register; keep published views and original conversations
 separate from source trees. Do not re-count the completed Git inventory

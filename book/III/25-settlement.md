@@ -376,3 +376,36 @@ the financial return on the grant or a warrant to spend public money.
 [Conditional accounting](../../additionality.py) ·
 [Lean argument](../../formal/Additionality.lean) ·
 [Scope and tests](../../formal/ADDITIONALITY.md).
+
+## What is demanded at the door? (BURDEN-TERMS-001)
+
+In an invented permit system, an office first requires ten units
+in advance against a stipulated face amount of one hundred, with
+ongoing monitoring. A revised instrument requires ten units against
+a face amount of ten and no monitoring. For a person who must raise
+the immediate cash, that one threshold has not moved. Under the stated
+credit rule, the original and revised conditional remainders differ by
+ninety units. The continuing condition has changed as well.
+
+Neither figure establishes what the person actually paid, will lose,
+can recover or was legally obliged to bear. Ask what happened to the
+refund terms, deadlines, enforcement and duration; which other person,
+if any, supplies the cash; which authority imposes each condition; and
+how each could be challenged. A different direction of change in
+another dimension may prevent an overall ordering.
+
+A serious objection: someone estimating the cash needed today should
+use the immediate requirement, not a larger contingent amount. That
+is precisely right for that question. Do not call the nominal face
+amount the cash demanded. Equally, the immediate payment threshold
+cannot determine the other terms. A monitor may protect someone else
+as well as restrict the person monitored; the question of necessity
+and proportionality requires its own evidence.
+
+The [exercise](../../burden_terms.py) preserves unknown fields and
+the [conditional formal results](../../formal/BURDEN_TERMS.md) show
+that equal upfront requirements need not determine either the
+conditional remainder or the monitoring condition. They model an
+invented credit rule, not the law of any actual permit or release.
+
+*Ask what the door costs to open, and what stays attached to the key.*
