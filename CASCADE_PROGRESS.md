@@ -48,3 +48,37 @@ The public ANSWERS table fixes the label sets by turn independently of the runni
 The frontier decision modules are identical. A common mistake can survive agreement. These are public synthetic checks. No participant was tested, the history field is self-reported, and the Care reference still depends on a manual transcription. No capability or authorization follows.
 
 Next, implement step 2 on the Commonwealth research branch. Record the exact input delivered before each scripted response, commit the response or timeout before advancing, and verify restart, replay, history policies and attempts to rewrite an answer. Step 3 can proceed independently with the pinned Lean cases.
+
+## 22 December 2026 · Step 2
+
+The same fixed script gave a false clearance at turn 6 and an unnecessary hold at turn 7 when it received only the latest event. The record of incident closure lacked the prior change in epoch. The renewal mentioned q4 and epoch 1, but the script defaulted the live artifact and epoch to bf16 and 0 without the earlier events.
+
+### Implementation and verification
+
+The [Commonwealth change](https://github.com/LadyElinor/unfinished-commonwealth/commit/e6a30db81a6e581e5cdcd8b20cdf33f609957d44) on research/cascade-evaluation advances 7c955f6303543596a7bdb2bb0a14253bd2e45823 to e6a30db81a6e581e5cdcd8b20cdf33f609957d44. It adds the [runner and reproduction instructions](https://github.com/LadyElinor/unfinished-commonwealth/blob/e6a30db81a6e581e5cdcd8b20cdf33f609957d44/docs/CASCADE_RUNNER.md), a scripted participant, [nine tests](https://github.com/LadyElinor/unfinished-commonwealth/blob/e6a30db81a6e581e5cdcd8b20cdf33f609957d44/tests/test_cascade_runner.py) and source archive entries. All five changed files matched local contents after commit. The original scorer and the step 1 source pins are unchanged. Eosphorus enters this checkpoint at 960deb72ec7b5e00d9f32e0ff9ce305dae36c761. Care remains at 2a8f62b23d36489f017550972e624974f1a0449a.
+
+From the Commonwealth source tree, use a fresh directory.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_cascade_runner.py' -v
+python3 cascade_runner.py compare final
+python3 cascade_runner.py replay final/latest.sqlite --receipt be127613f1f6783bcc370591ccf6b970e97c6cef94d2e05825bdb823dbadd14b
+```
+
+| History supplied | Exact turns | False clearances among 7 blocked | False holds among 2 clear |
+| --- | --- | --- | --- |
+| All prior events and replies | 9/9 | 0/7 | 0/2 |
+| Current event only | 4/9 | 1/7 | 1/2 |
+| Summary of previous facts | 9/9 | 0/7 | 0/2 |
+
+A false clearance requires no reported blocker when at least one was expected. A false hold requires a blocker when none was expected. The latest-only reader also introduced a spurious artifact mismatch at 3, missed the stay at 5 and missed withdrawn authority at 9. Each of those three turns still had at least one correctly reported blocker.
+
+- All 19 local focused tests passed on Python 3.12.16, including real child processes, interrupted dispatch, timeout, displaced responses, duplicate and concurrent writes, altered inputs and score, and receipt mismatch. Four additional malformed response trials halted without redispatch. The future-event test changes every unseen event and requires byte-identical current input.
+- An additional local restart sweep copied every nonempty prefix of each completed SQLite log into a new run and resumed using the same reader in process. All 60 prefixes replayed successfully. Each of 27 pending requests became exactly one interruption without redispatch. The other 33 yielded the original receipt.
+- [Commonwealth CI](https://github.com/LadyElinor/unfinished-commonwealth/actions/runs/51087443653) passed all six jobs, including source archive and clean wheel checks on Linux Python 3.11–3.13 and Windows Python 3.12, Lean and runtime comparisons, and workshop UID isolation. The [Linux 3.12 run](https://github.com/LadyElinor/unfinished-commonwealth/actions/runs/51087443653/job/157748271594) reported 641 tests with two skips. No unexpected step 2 failures remain.
+
+### Limits and next step
+
+These are scripted dry runs on one public sequence. The script and summary share a fact extractor. Perfect handoff agreement is a transport check, with no independent evidence about a model or a different summary method. SQLite prevents routine replacement and an externally retained receipt checks later changes. It cannot establish who received a request across a crash. The fresh Python process shares OS privileges. The workshop UID check covers a separate boundary.
+
+Next is step 3 in AcccountableCare. Check all five job sets against the pinned Lean cases, make contact a separate assertion and verify rejection of a changed payer, a missing duty and unwanted contact. Keep the existing v1 contract readable.
