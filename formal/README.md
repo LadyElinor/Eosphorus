@@ -532,3 +532,7 @@ claimed to refine one another.
 ## Responsible urgency
 
 [ReformReview.lean](ReformReview.lean) and [ReformReviewCases.lean](ReformReviewCases.lean) keep ordinary reform, bounded delay and a separately justified preservation measure independent. Equal aggregate service does not imply continuity across two windows. [Scope and tests](REFORM_REVIEW.md).
+
+## Long-duration concession review
+
+[ConcessionReview.lean](ConcessionReview.lean) and [ConcessionReviewCases.lean](ConcessionReviewCases.lean) separate the eight-dimensional ordinal band from positive comparative value, independent safeguards, current authority and revision-specific audit. Cash received, promised payments, gross tolls, tariff floors and funding allocation have distinct meanings. [Rubric, scope and amendment tests](CONCESSION_REVIEW.md).

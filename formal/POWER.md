@@ -108,3 +108,7 @@ there was no route. No Python-to-Lean refinement proof is claimed.
 ## Reform and bounded delay
 
 [Responsible urgency](REFORM_REVIEW.md) applies the preceding distinction between authority, possible routes and actual effects to the distinct ordinary reform, bounded delay and temporary preservation proposals. A failed wait screen cannot promote a reform, and a failed reform cannot justify indefinite delay. Service totals do not identify continuity.
+
+## Concessions and the public alternative
+
+The [concession review](CONCESSION_REVIEW.md) keeps a plausible modern public alternative and privately financed concession comparable, buyer distress distinct from public value, grades separate from authority, and amendments subject to fresh review. It treats tariff rights and exit conditions as consequential public power rather than merely immediate cash.

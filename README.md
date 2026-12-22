@@ -81,6 +81,8 @@ Our work includes learning where our own inquiry should end.
 
 A later reading, [The price of haste and of waiting](book/III/27-the-price-of-haste.md), examines independent warrants for reform, bounded delay and temporary preservation, and why equal service totals need not preserve continuity.
 
+[The road we might have kept](book/III/28-the-road-we-might-have-kept.md) develops an eight-dimension concession review against a feasible public revenue-bond alternative, with noncompensatory evidence gates and revision-aware amendment audits.
+
 ## Cases across the books
 
 [The repeal with no matching range](cases/county-number.md) connects [a surviving duty](book/II/10-changed-number.md) to [the limits of a vote](book/III/21-closed-door.md). [Run the statutory change examples](formal/STATUTORY_CHANGE.md).
