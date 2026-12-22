@@ -334,10 +334,15 @@ graph export and two retained financial forms (782/849 fixed
 site-source reads cumulative); distinguishes written policy from
 reported monitoring and verified operation.
 
-**Next · EDITION-075:** reconcile the remaining fixed directory
-registers with their retained inputs, then continue outstanding
-documents by exact page ranges using the private register. Keep live
-views, changed versions and accessible conversations separate.
+[EDITION-075](integration/notes/EDITION-075.md) adds seven fixed directory
+paths (789/849 cumulative), reconciles reporting and staff observations
+with their outputs, and distinguishes reporting scope from appointment
+scope and effective service.
+
+**Next · EDITION-076:** review the remaining judicial inputs and related
+office and historical output sections, then continue outstanding
+documents and archives by exact ranges in the private register. Keep
+live views, changed versions and accessible conversations separate.
 
 
 ## Accelerated review

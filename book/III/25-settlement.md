@@ -789,3 +789,24 @@ recorded negative and a recorded negative distinct from an accusation.
 **Ask not only whether the rule was written, but how its use was tested.**
 
 [Conditional model and counterexamples](../../formal/CONTROL_OPERATION.md).
+
+## The district and the appointment (REPORTING-APPOINTMENT-001)
+
+A court's reporting register names a visiting officer in the district
+where work is recorded. Another office publishes a directory of staff
+whose reported service belongs to an earlier period. A place in either
+register may be entirely accurate without establishing where a person
+was appointed or whether the appointment is in effect today. Repeated
+names may describe multiple assignments; they are not a count of
+independently resolved persons.
+
+The objection is that an official report may itself give explicit
+appointment dates and territorial authority. Preserve that evidence,
+then test its scope, provenance and later changes. Neither missing
+appointment detail nor an expired stated interval establishes absence.
+A publication date is also distinct from the time at which a record
+was available to a particular decision-maker.
+
+**The date of the report is not the term of the office.**
+
+[Conditional model and counterexamples](../../formal/REPORTING_APPOINTMENT.md).
