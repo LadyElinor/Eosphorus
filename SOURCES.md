@@ -671,3 +671,5 @@ are Eosphorus additions; no real access-control incident is established.
 [DANIELS-001](integration/notes/DANIELS-001.md) records the public-record basis, conflicts, qualifications and unanswered comparisons motivating Book III XXVII. The full memoir was not examined. These sources inspire a proposed article and fictional logical controls; they do not establish personal misconduct or identify omissions from the memoir.
 
 [DANIELS-002](integration/notes/DANIELS-002.md) records claims from the supplied memoir pages 272–273, dated public records and the user-proposed eight-dimensional review rubric. It deliberately withholds a final Indiana score or comparative NPV until common-scope fiscal, operational and distributional inputs are documented.
+
+[RAIL-001](integration/notes/RAIL-001.md) records the California high-speed rail public case, including dated financial and independent oversight records, competing accounts, and remaining empirical questions. The conditional models and fictional examples make no finding of intent or definitive recommendation.

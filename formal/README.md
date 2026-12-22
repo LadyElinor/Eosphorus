@@ -536,3 +536,7 @@ claimed to refine one another.
 ## Long-duration concession review
 
 [ConcessionReview.lean](ConcessionReview.lean) and [ConcessionReviewCases.lean](ConcessionReviewCases.lean) separate the eight-dimensional ordinal band from positive comparative value, independent safeguards, current authority and revision-specific audit. Cash received, promised payments, gross tolls, tariff floors and funding allocation have distinct meanings. [Rubric, scope and amendment tests](CONCESSION_REVIEW.md).
+
+## Public works review
+
+[PublicWorksReview.lean](PublicWorksReview.lean) separates the headline cost change from a checked common-scope bridge and horizon funding from payment-cutoff coverage. [Scope, counterexamples and tests](PUBLIC_WORKS_REVIEW.md).
