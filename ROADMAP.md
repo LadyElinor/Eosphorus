@@ -329,9 +329,15 @@ paths (779/849 fixed site-source reads cumulative), advances the combined
 graph export, and distinguishes person-level display categories from
 source-scoped role records.
 
-**Next · EDITION-074:** resume the combined graph export core lists and
-remaining site-source paths using the private register. Keep live views,
-changed versions and accessible conversations separate.
+[EDITION-074](integration/notes/EDITION-074.md) completes the combined
+graph export and two retained financial forms (782/849 fixed
+site-source reads cumulative); distinguishes written policy from
+reported monitoring and verified operation.
+
+**Next · EDITION-075:** reconcile the remaining fixed directory
+registers with their retained inputs, then continue outstanding
+documents by exact page ranges using the private register. Keep live
+views, changed versions and accessible conversations separate.
 
 
 ## Accelerated review

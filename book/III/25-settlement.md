@@ -771,3 +771,21 @@ or a current payroll.
 **A place in the directory is not a deed in the record.**
 
 [Conditional model and counterexamples](../../formal/ROLE_FILTER.md).
+
+## The policy and its operation (CONTROL-OPERATION-001)
+
+Two institutions declare a written conflict policy, annual disclosures
+and a financial audit. One reports that it regularly monitors its
+policy; the other reports that it does not. The three shared answers do
+not settle the fourth. Even a positive answer to the monitoring
+question is a reported statement rather than demonstrated performance.
+
+The strongest objection is that an audit can test whether a safeguard
+operates. It can, if its remit, period, tests and results actually bear
+on that safeguard. Read those findings; do not mistake the existence
+of the audit for them. Keep an unanswered question distinct from a
+recorded negative and a recorded negative distinct from an accusation.
+
+**Ask not only whether the rule was written, but how its use was tested.**
+
+[Conditional model and counterexamples](../../formal/CONTROL_OPERATION.md).
