@@ -540,3 +540,7 @@ claimed to refine one another.
 ## Public works review
 
 [PublicWorksReview.lean](PublicWorksReview.lean) separates the headline cost change from a checked common-scope bridge and horizon funding from payment-cutoff coverage. [Scope, counterexamples and tests](PUBLIC_WORKS_REVIEW.md).
+
+## Phase-specific readiness
+
+[StageReadiness.lean](StageReadiness.lean) shows why equal aggregate land readiness, forecast and funding deadline do not identify an immediate workfront's readiness. It distinguishes negative from unresolved findings, verifies the stipulated three conditions and roster, and binds receipts to condition, revision and decision-time availability. [Scope and tests](STAGE_READINESS.md).

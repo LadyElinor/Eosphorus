@@ -673,3 +673,5 @@ are Eosphorus additions; no real access-control incident is established.
 [DANIELS-002](integration/notes/DANIELS-002.md) records claims from the supplied memoir pages 272–273, dated public records and the user-proposed eight-dimensional review rubric. It deliberately withholds a final Indiana score or comparative NPV until common-scope fiscal, operational and distributional inputs are documented.
 
 [RAIL-001](integration/notes/RAIL-001.md) records the California high-speed rail public case, including dated financial and independent oversight records, competing accounts, and remaining empirical questions. The conditional models and fictional examples make no finding of intent or definitive recommendation.
+
+[RAIL-002](integration/notes/RAIL-002.md) adds the original 2008 statutory conditions, 2018 audit findings, favorable 2020 implementation follow-up, later trainset award, revised scope comparison and December 2026 inspector-general findings. The [stage-readiness exercise](formal/STAGE_READINESS.md) is a stipulated counterexample, not a determination of real-world compliance or a construction authorization.
