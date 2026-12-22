@@ -667,3 +667,5 @@ The [Book of Ruth](https://bible.usccb.org/bible/ruth/0), in particular [1:8–1
 format and binding discrepancies, and the distinction between an effective
 selection and an intended restriction. The containment argument and controls
 are Eosphorus additions; no real access-control incident is established.
+
+[DANIELS-001](integration/notes/DANIELS-001.md) records the public-record basis, conflicts, qualifications and unanswered comparisons motivating Book III XXVII. The full memoir was not examined. These sources inspire a proposed article and fictional logical controls; they do not establish personal misconduct or identify omissions from the memoir.

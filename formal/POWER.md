@@ -104,3 +104,7 @@ renaming or transformation requires a verified binding or additional
 transition, not literal equality imposed upon unrelated schemas.
 A failed join withholds a specific chain claim without proving
 there was no route. No Python-to-Lean refinement proof is claimed.
+
+## Reform and bounded delay
+
+[Responsible urgency](REFORM_REVIEW.md) applies the preceding distinction between authority, possible routes and actual effects to the distinct ordinary reform, bounded delay and temporary preservation proposals. A failed wait screen cannot promote a reform, and a failed reform cannot justify indefinite delay. Service totals do not identify continuity.
