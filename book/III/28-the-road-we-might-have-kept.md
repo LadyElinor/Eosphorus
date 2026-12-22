@@ -60,6 +60,53 @@ A successful project may deserve credit without every contractual term
 being vindicated. Its merits also do not warrant a different contract
 with a different service obligation.
 
+## Who is protected from the loss?
+
+Two operators can choose a more cautious or a more hazardous way of
+fulfilling a public commission. Suppose the cautious choice yields
+eight in either of two equally likely states, while the other yields
+twenty in one and loses ten in the other. On the stipulated private
+account the first is preferable.
+
+The council promises to cover the second operator's loss. Now the
+hazardous choice yields twenty or zero. It has the greater average
+private return. If the good year comes, the council may report that
+the guarantee cost nothing in payments. The report does not tell
+us what the promise made attractive before the year began.
+
+A fee of five on the guaranteed choice restores its initial mean
+in this simple example. A common fee on both choices changes neither
+their supported ranking nor the difference between their returns.
+This is a conditional illustration, not a calculation of the proper
+price of an actual guarantee. Ask separately who can control the
+risk, who benefits, who has the means to carry it and what would
+be lost if the protection were withheld.
+
+**A loss not yet paid can already be governing a choice.**
+
+The strongest objection is that some protections are good: a shared
+insurance pool can protect people against dangers they could not
+reasonably bear alone, a public guarantee can unlock valuable service,
+and the sudden failure of a business can injure people who did not
+choose its risks. Do not confuse the service with its owners. Consider
+an orderly transfer, temporary liquidity, direct relief or a priced
+guarantee before concluding either that every incumbent must be
+rescued or that every form of public help is an injustice.
+
+Keep the original risk, guarantee, beneficiary, premium, contingent
+liability, actual payment, repayment and remaining obligation distinct.
+Compare outcomes including the costs to workers, users, future
+taxpayers and other claimants. Where support is justified, preserve
+lawful loss allocation, appropriate conditions, independent challenge
+and a credible exit. A transfer to protect an innocent person need
+not extinguish a responsible party's outstanding duty.
+
+**Keep the service alive without making its owners immune to loss.**
+
+The [loss-allocation argument](../../formal/LOSS_ALLOCATION.md) isolates
+one incentive mechanism. The [source review](../../integration/notes/LOSS-001.md)
+distinguishes gross assistance from reported lifetime program cost.
+
 ## The money received and the promise sold
 
 At year twenty the operator asks for permission to increase rates
@@ -112,7 +159,10 @@ independent public comparator and dated sensitivity analysis before
 making a recommendation. Record the source and beneficiary of payments,
 distributional burdens, financing risks, required service, retained
 public powers, and the cost and authority to revise or end the agreement.
-Reopen the comparison after every material revision and at periodically
+Publish contingent and implicit public exposure separately from cash
+paid, including what changes the actor’s incentives before failure.
+Compare justified continuity protection with alternatives that preserve
+incumbent ownership. Reopen the comparison after every material revision and at periodically
 scheduled review. Preserve independent challenge and continuity of service.
 Do not make a finding for one transaction a general license to privatize.
 Do not treat a person's political disagreement or attendance at a

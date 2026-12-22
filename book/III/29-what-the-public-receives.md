@@ -127,3 +127,6 @@ and monetary examples here are invented. See also [the price of haste
 and of waiting](27-the-price-of-haste.md), [the road we might have kept](28-the-road-we-might-have-kept.md),
 [review capacity](../../formal/ReviewCapacity.lean), and
 [the operation of a safeguard](../../formal/CONTROL_OPERATION.md).
+
+For contingent support and the distinction between preserving a service
+and protecting its owners, see [Who is protected from the loss?](28-the-road-we-might-have-kept.md#who-is-protected-from-the-loss).

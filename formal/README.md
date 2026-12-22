@@ -544,3 +544,7 @@ claimed to refine one another.
 ## Phase-specific readiness
 
 [StageReadiness.lean](StageReadiness.lean) shows why equal aggregate land readiness, forecast and funding deadline do not identify an immediate workfront's readiness. It distinguishes negative from unresolved findings, verifies the stipulated three conditions and roster, and binds receipts to condition, revision and decision-time availability. [Scope and tests](STAGE_READINESS.md).
+
+## Loss allocation and incentives
+
+[LossAllocation.lean](LossAllocation.lean) proves a strict preference-reversal threshold under a stipulated risk-neutral two-state comparison. Equal or zero good-state receipts can conceal different contingent incentives. Common fees preserve the supported ranking, while a differentiated fee can remove the illustrative reversal. [Model, scope and tests](LOSS_ALLOCATION.md).
