@@ -79,6 +79,8 @@ Our work includes learning where our own inquiry should end.
 | Admission exercise · [The manifest with no boxes](cases/manifest-without-boxes.md) | Is a named payload available, and did a success-only run exercise the failure record? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
 
+A later reading, [The price of haste and of waiting](book/III/27-the-price-of-haste.md), examines independent warrants for reform, bounded delay and temporary preservation, and why equal service totals need not preserve continuity.
+
 ## Cases across the books
 
 [The repeal with no matching range](cases/county-number.md) connects [a surviving duty](book/II/10-changed-number.md) to [the limits of a vote](book/III/21-closed-door.md). [Run the statutory change examples](formal/STATUTORY_CHANGE.md).

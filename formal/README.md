@@ -528,3 +528,7 @@ Unique identities alone do not establish a valid version roster.
 These statements concern same-measure signed changes, not cash,
 legal disposition or authority; the two implementations are not
 claimed to refine one another.
+
+## Responsible urgency
+
+[ReformReview.lean](ReformReview.lean) and [ReformReviewCases.lean](ReformReviewCases.lean) keep ordinary reform, bounded delay and a separately justified preservation measure independent. Equal aggregate service does not imply continuity across two windows. [Scope and tests](REFORM_REVIEW.md).
