@@ -96,4 +96,6 @@ comfort me, or explain herself to me, before she can get to the clinic?
 That small interval between the two questions is a place to practice
 attention. What did she ask me to do? What am I asking her to do for me?
 
+[The Poverty of the Open Hand · A Commonplace companion](../commonplace/the-poverty-of-the-open-hand.md)
+
 [Next · What may we say of one another?](02-relationships.md)
