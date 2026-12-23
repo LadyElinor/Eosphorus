@@ -25,6 +25,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s tests -v
+      - run: python3 safeguards_mutations.py
       - run: python3 inquiry.py
       - run: python3 corroboration_scope.py
       - run: python3 telemetry_bounds.py

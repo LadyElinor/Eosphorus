@@ -122,3 +122,17 @@ Let the lamp light both the way in and the way out.
 the supplied synopsis of Shraddha-devi Dasi's 19 December 2026 Gita lecture,
 and The Commonplace's new reading, “The living shrine.” No new Lean theorem
 or empirical finding is claimed by this supplement.*
+
+## Who keeps the other lamp?
+
+A person can say yes because the room is warm, or because someone has threatened to make it cold. The same word may reach our register. We cannot discover which by counting signatures.
+
+If a community asks someone to undertake a discipline, let there be a way to speak to someone who does not depend on the teacher for their place in the community. Let the person choose whether to speak at all. An unanswered question is not proof of consent. Neither is a person who declines to answer therefore suspect.
+
+The same difficulty appears in other forms. An examiner may bear an independent title while owing their appointment to the person examined. Two reports may descend from the same story. A gift may be made of the money another person needs for supper. A debt may be recorded as paid when nothing has arrived.
+
+In each case, it matters who kept the second account, what exactly it concerned, and whether the first keeper could alter it. Where a public decision depends on such an account, we should ask for a second path to the evidence, not merely a second name. Contradictory accounts must remain visible until they are answered. We should ask whose needs were counted and whether resources set aside for one person were promised again to another. A receipt should record what the other party actually received, not merely what we intended to send.
+
+There will still be events that escape both accounts. The best register cannot make the world transparent. Our work is to make correction possible without compelling people to surrender the privacy that makes a life their own. A lack of evidence may prevent an institution from relying on a claim; it need not prevent a person from praying, leaving, eating, or living as they choose.
+
+[The technical safeguards and their limits](../formal/INDEPENDENT_SAFEGUARDS.md).

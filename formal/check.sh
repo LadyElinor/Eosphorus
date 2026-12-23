@@ -20,3 +20,7 @@ python3 check_reservation.py
 
 python3 ../exit_compare.py > "$build/ExitComparison.lean"
 lean -DwarningAsError=true "$build/ExitComparison.lean"
+
+lean -DwarningAsError=true -o "$build/IndependentSafeguards.olean" IndependentSafeguards.lean
+python3 ../safeguards_compare.py > "$build/SafeguardsComparison.lean"
+lean -DwarningAsError=true "$build/SafeguardsComparison.lean"
