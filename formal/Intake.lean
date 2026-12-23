@@ -1,4 +1,5 @@
 import Dispatch
+import Eosphorus
 
 set_option autoImplicit false
 namespace Eosphorus.Intake
@@ -65,3 +66,20 @@ end Eosphorus.Intake
 #print axioms Eosphorus.Intake.finite_limit
 #print axioms Eosphorus.Intake.receipt_suffices
 #print axioms Eosphorus.Intake.delivered_hold
+
+namespace Eosphorus.Intake
+open Eosphorus.Dispatch Eosphorus.Relations
+
+/-- The caller binds the ledger and the single-claim dispatch history. -/
+def UnopposedAfterOpportunity (l : Ledger) (c : Claim) (s : State) : Prop :=
+  Unopposed l c ∧ ∃ o, s.opportunity = some o ∧ completed o s.version s.minimum s.now = true
+
+theorem unopposed_send (l : Ledger) (c : Claim) (s : State)
+    (quiet : Unopposed l c) (before : s.sent = false)
+    (sent : (step s .dispatch).sent = true) : UnopposedAfterOpportunity l c s :=
+  ⟨quiet, dispatch_requires_opportunity s before sent⟩
+
+theorem quiet_without_notice (s : State) (absent : s.opportunity = none)
+    (l : Ledger) (c : Claim) : ¬ UnopposedAfterOpportunity l c s := by
+  simp [UnopposedAfterOpportunity, absent]
+end Eosphorus.Intake

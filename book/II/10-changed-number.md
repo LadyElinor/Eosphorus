@@ -24,4 +24,18 @@ Utah gives us a concrete reason to look for surviving rights and duties. Its con
 
 **Keep the first letter. Record the change beside it. Give the person a name to call before the opportunity passes.**
 
+## The afternoon that belonged to Ruth
+
+Suppose the new clerk also finds a notice cancelling Ruth’s return rides because she missed a pickup. It allows two working days for a reply. The old office sent it on Monday. Ruth first heard of it on Wednesday when she called about tomorrow’s car.
+
+“Your two days are up,” he begins. Then he asks himself which two days she had.
+
+He reads her the proposed decision and the reason for it. She asks him to read the street name again. The driver had waited outside the old entrance. The clerk can check the route sheet without asking her for a medical history. He records her correction, gives her a receipt and arranges for someone who can keep the ride in place to consider it.
+
+Suppose instead that she wants to look up the dates at home. The time to answer begins when she has the particulars in a form she can use. A telephone line staffed only while she is travelling to treatment may leave her no time at all. If the line fails, restore the lost interval or offer another workable way to reply. Ask whether she can use it without depending on the person whose conduct she disputes.
+
+When the clerk changes shifts, the next clerk inherits the time still owed and every unsettled objection. The signature authorizing an act belongs to the officer who gave it. The afternoon belongs to Ruth.
+
+An office can do all this and hear nothing back. It may then consider the evidence it has. It should leave the reason for her silence blank.
+
 [The earlier grant](09-authority-time.md) · [A disputed repeal](../../cases/county-number.md) · [Sources and limits](../../SOURCES.md#statutory-change)

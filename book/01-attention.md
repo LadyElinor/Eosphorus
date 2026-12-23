@@ -64,6 +64,22 @@ a material error and corrects it in time, who now does the work, and who
 is still waiting. The inquiry is not improved merely by becoming more
 demanding of the people who have the least room to refuse it.
 
+## The duty to hear
+
+Imagine that the librarian has found the downstairs room. In the register she sees a reader’s name beside three empty squares. By the rules of the reading group she may offer his place to someone on the waiting list. She has written to him twice. Both letters went to the house he left in April.
+
+Perhaps the register is entirely accurate. He missed three Thursdays. How far can she travel on that fact? As far as “he was absent.” She has a little more work to do before writing “he has given up his place.”
+
+A reader might grant everything we have said about the limits of a record and still prefer a rule that saves the library a great deal of time at the cost of an occasional mistake. The person waiting for a place has a claim on our attention too. No proof about missing information can decide how much we owe either reader.
+
+Here is the moral premise I bring to that choice. **When my mistake about you can become a loss for you through the power I exercise, I owe you a real chance to contest it before the loss falls.**
+
+Why should the work begin with me? We have equal standing to give an account of what happened. Yet I can make my account effective by crossing out your name. You cannot restore it by crossing out mine. I keep the address, choose the means of reaching you and hold the pencil. If I make you bear the whole risk of my mistake, I give my convenience a privilege I could scarcely defend to you if we exchanged chairs.
+
+The duty has limits. I may set a reasonable date and make a temporary place for the waiting reader. You may choose to say nothing. I owe you no demand for private reasons when checking the address will do. If a ceiling gives way I must get everyone out at once. Afterwards I still owe an explanation, a hearing and whatever repair the loss calls for.
+
+The [argument about records](../formal/Eosphorus.lean) leaves that premise open to disagreement. A reader who accepts it can ask a further question. What would count as giving someone a chance?
+
 *Reading note.* This is a new telling of the borrowed-room problem in *The Commonplace* and a restatement of the seven principles in *First Principles*. The scene is fictional. For a dissenting reader, the most useful starting point may be to name the first sentence above that asks more than you can grant.
 
 [Next · What may we say of one another?](02-relationships.md)

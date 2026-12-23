@@ -226,8 +226,13 @@ structure Claim where
 Different publications may have the same origin. -/
 abbrev Ledger := Claim → Nat → Bool → Prop
 
-def Clear (l : Ledger) (c : Claim) : Prop :=
-  (∃ root, l c root true) ∧ ¬ ∃ root, l c root false
+def Unopposed (l : Ledger) (c : Claim) : Prop := ¬ ∃ root, l c root false
+
+def SupportedUnopposed (l : Ledger) (c : Claim) : Prop :=
+  (∃ root, l c root true) ∧ Unopposed l c
+
+/-- Compatibility name. This says nothing about opportunity, truth or authority. -/
+abbrev Clear := SupportedUnopposed
 
 def TwoOrigins (l : Ledger) (c : Claim) : Prop :=
   ∃ i j, l c i true ∧ l c j true ∧ i ≠ j

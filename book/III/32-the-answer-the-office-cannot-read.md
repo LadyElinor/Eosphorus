@@ -41,3 +41,19 @@ The [formal boundary](../../formal/EFFECTIVE_ANSWERABILITY.md) distinguishes
 capacity, the record that remains open, scope of authority, and the roots
 behind repeated claims. Its examples model an advisory decision, never
 authorization or actual repair.
+
+## The administration of silence
+
+The county tried a new arrangement for complaints about the crossing. Residents had to enter the number on a notice before the form would open. People who had never received the notice could no longer report that very fact. At the next meeting the clerk announced that complaints had fallen by half.
+
+*An imagined test of the county’s procedure.*
+
+Ask the clerk to bring three lists. Who would lose access when the crossing closed? Who could actually use the notice and the reply channel throughout the allotted time? Whose answers reached a reviewer with power to halt the work? Begin with the first list. Starting with the third makes everyone turned away at the door disappear twice.
+
+An **unopposed** claim has no contrary entry. An empty file can satisfy that description. A supporting origin adds evidence. **Open to answer** concerns a different fact, the affected person’s practical freedom to contest this particular decision. **Unopposed after opportunity** requires the whole usable interval to have passed and a reliable account of what came in. Even then the resident may simply have had more urgent business. An objection that was heard and resolved deserves its own entry. It was never silence.
+
+Try the clerk’s experiment in reverse. Hold the evidence and authority fixed. Disconnect the telephone, remove the translation or let the first ten replies fill the queue. Can any of these changes make an adverse decision easier to carry out? If so, the office can improve its apparent performance by making people harder to hear.
+
+There are days when the engineer must close the crossing immediately. Record the danger, the authority, the narrowest effective measure, its expiry and the earlier time for independent review. Name the person who will notify residents, arrange a safe alternative and examine losses. At the review deadline the temporary permission lapses. The work of repair can outlast it.
+
+The [dispatch model](../../formal/DISPATCH.md) takes a usable opportunity as evidence supplied to it. Someone outside the office must still be able to challenge the clerk’s lists.
