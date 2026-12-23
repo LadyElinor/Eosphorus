@@ -278,3 +278,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The person the system misses](book/III/30-the-person-the-system-misses.md) distinguishes essential-service modernization, displaced burdens and unresolved obligations. [The assumption no one owned](book/III/31-the-assumption-no-one-owned.md) binds estimates to scope and tests independent adverse-scenario review before consequential commitments. These are advisory evidence checks, not authorization.
 
 [The answer the office cannot read](book/III/32-the-answer-the-office-cannot-read.md) introduces effective answerability, bounded oversight and protected intake. [Formal model and experiment](formal/EFFECTIVE_ANSWERABILITY.md) · `python answerability_experiment.py`.
+
+[The door that must remain open](book/III/34-the-door-that-must-remain-open.md) · [Lean model](formal/EffectiveExit.lean) · `python exit_experiment.py`.

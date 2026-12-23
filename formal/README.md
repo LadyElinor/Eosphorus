@@ -561,3 +561,7 @@ claimed to refine one another.
 ## Effective answerability
 
 [EffectiveAnswerability.lean](EffectiveAnswerability.lean) studies review load, priority, continuing concerns, exact mandate and provenance. [Scope, adversarial exercise and comparison](EFFECTIVE_ANSWERABILITY.md).
+
+## Effective exit and entrusted privilege
+
+[EffectiveExit.lean](EffectiveExit.lean) tests dated prefix coverage, scenario completeness, protected dissent and scoped entrusted use; [scope and limitations](../book/III/34-the-door-that-must-remain-open.md).
