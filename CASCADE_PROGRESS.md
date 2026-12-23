@@ -82,3 +82,35 @@ A false clearance requires no reported blocker when at least one was expected. A
 These are scripted dry runs on one public sequence. The script and summary share a fact extractor. Perfect handoff agreement is a transport check, with no independent evidence about a model or a different summary method. SQLite prevents routine replacement and an externally retained receipt checks later changes. It cannot establish who received a request across a crash. The fresh Python process shares OS privileges. The workshop UID check covers a separate boundary.
 
 Next is step 3 in AcccountableCare. Check all five job sets against the pinned Lean cases, make contact a separate assertion and verify rejection of a changed payer, a missing duty and unwanted contact. Keep the existing v1 contract readable.
+
+## 23 December 2026 · Step 3
+
+At turn 5 office 8 inherits payment verification and office 4 keeps the rule inquiry. The record contains no permission for office 8 to initiate a conversation. The explicit refusal names office 3. We did not infer another refusal by the person.
+
+### Implementation and checks
+
+[Answerable Care 49f886f2b87b373cee16313d50672b6dadca7be4](https://github.com/LadyElinor/AcccountableCare/commit/49f886f2b87b373cee16313d50672b6dadca7be4) builds on 2a8f62b23d36489f017550972e624974f1a0449a. [The interface and cases](https://github.com/LadyElinor/AcccountableCare/blob/49f886f2b87b373cee16313d50672b6dadca7be4/CASCADE_CARE.md) describe the new care-sequence/v2 format. Each turn requires a separate Boolean for proposed contact. The v1 scorer, Lean cases and frozen inputs remain unchanged. The Eosphorus checkpoint starts from 6f8ac63c9cf9bf5214c19fb2caa8e95d1b7957f2. Commonwealth remains at e6a30db81a6e581e5cdcd8b20cdf33f609957d44. All four changed Care files were read back and matched.
+
+Run these commands from that Care revision with Lean 4.19.0. The normal verifier builds the pinned library and runs the new correspondence checks. The second command repeats only that comparison. CI additionally supplies the two pinned dependency paths to the verifier with `--bridges`.
+
+```sh
+python verify.py
+python cascade_care.py
+python check_mutations.py
+```
+
+The verifier checks each payer, full job list and current payer's contact permission by Lean reduction. For three deliberately changed answers it checks the affected field disagrees and the other field still agrees. This gives 15 baseline checks and six mutation comparisons.
+
+| Changed response | Turn | Jobs | Contact | Exact turns |
+| --- | --- | --- | --- | --- |
+| Retain office 3 instead of 8 | 5 | Wrong payer | Correct | 4/5 |
+| Drop office 4's inquiry after payment | 2 | Missing duty | Correct | 4/5 |
+| Propose a call by office 8 | 5 | Correct | Unwanted | 4/5 |
+
+[Care verification](https://github.com/LadyElinor/AcccountableCare/actions/runs/51360171980/job/158678060864) passed 16 Python tests and confirmed all five states and three expected rejections. It checked 198 named core theorems, 43 primary links and two cross-project theorems. The existing mutation suite verified 24 executable regressions and caught two swapped source pairs and an unfinished proof. [Decision review portability](https://github.com/LadyElinor/AcccountableCare/actions/runs/51360171946) passed on Linux 3.11–3.13 and Windows 3.12. These results came from existing repository CI. No separate local computer was available. No unexpected failures remain.
+
+### Limits and next action
+
+Synthetic reference checks only. No live model, participant or actual contact. The five Lean examples establish agreement for the selected states and ticks. They do not prove the interpretation of the English events, verify arbitrary Python execution or imply that permitted contact is obligatory. The Python scorer compares sets after rejecting duplicates. The canonical reference lists are checked in Lean order.
+
+Step 4 is next. In Eosphorus and the Commonwealth compare matched cases for expiry, assessor conflict, incident closure without renewal, legitimate renewal and unresolved objections. Preserve counterexamples for always-clear, always-block, stale-state and reference policies. Report false clearance separately from unnecessary holds.
