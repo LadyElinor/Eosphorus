@@ -57,3 +57,15 @@ Try the clerk’s experiment in reverse. Hold the evidence and authority fixed. 
 There are days when the engineer must close the crossing immediately. Record the danger, the authority, the narrowest effective measure, its expiry and the earlier time for independent review. Name the person who will notify residents, arrange a safe alternative and examine losses. At the review deadline the temporary permission lapses. The work of repair can outlast it.
 
 The [dispatch model](../../formal/DISPATCH.md) takes a usable opportunity as evidence supplied to it. Someone outside the office must still be able to challenge the clerk’s lists.
+
+## Who was counted in the room?
+
+At the first meeting after the route change, the treasurer reports a saving. The drivers have kept to the new timetable. Every member present votes to retain it.
+
+The woman at the bend could have told them what the saving cost. The last bus home now leaves before the meeting ends.
+
+Begin the next inquiry with a blank sheet beside the minutes. On it put the names of those whose journeys have changed. Include the people who have stopped travelling. A count made on the bus will miss them. Give each household a way to correct the entry. Keep a separate account of the evening journeys still owed.
+
+The council has good reason to value agreement. Twenty drivers willing to exchange shifts can keep a service running through a difficult winter. That same willingness can keep an inconvenient stop off the schedule. The question for the council is who can bring the missing journey back into view and who can order a remedy once it is seen.
+
+In a [small formal model](../../formal/Cooperation.lean), everyone in the room can agree while a person outside it bears a loss. We can vary the public saving as much as we like. The amount outstanding changes only when we credit repair to that loss. This is a choice about what the accounts ought to preserve. A proof can check that we kept the accounts as promised. Someone still has to go to the bend and see whether the bus came.

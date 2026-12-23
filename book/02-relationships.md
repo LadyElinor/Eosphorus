@@ -75,3 +75,17 @@ for what the remedy needs, through a channel they can safely decline, and
 offer a lawful alternative where possible. No one must accept an unwanted
 repair; nor should an office confuse respect for distance with permission
 to leave its debt unpaid.
+
+## The Thursday she keeps
+
+The daughter has kept Thursday free for her mother. At breakfast her mother says, “I’d like to go by myself today.”
+
+It is possible to be hurt by an answer like that. There was a shift to exchange and a long telephone call before the supervisor agreed. There was also the pleasure of an afternoon together.
+
+“What would you like me to do with the car?”
+
+“Leave it here. I’ll take the bus.”
+
+The daughter can ask whether the stop has reopened. She can tell her mother what the change of shift cost her. Both women have a life to arrange. The trouble begins when the daughter takes the work she has done as evidence that she knows what her mother ought to want.
+
+Here is one reason I hesitate to measure love by the amount of cooperation I receive. In a relationship where it has become safe to speak, I may hear “no” for the first time in years. By the measure of agreement we have just grown further apart. By another measure I have finally met the person for whom I was making all those plans.

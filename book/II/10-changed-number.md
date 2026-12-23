@@ -39,3 +39,15 @@ When the clerk changes shifts, the next clerk inherits the time still owed and e
 An office can do all this and hear nothing back. It may then consider the evidence it has. It should leave the reason for her silence blank.
 
 [The earlier grant](09-authority-time.md) · [A disputed repeal](../../cases/county-number.md) · [Sources and limits](../../SOURCES.md#statutory-change)
+
+## The price of disagreeing
+
+At the end of the month the drivers are asked to sign a statement that the new route serves every household on the old one. A driver named Helen leaves the paper on the desk. She remembers a woman walking up from the bend with a folding stool.
+
+The route manager has a fair question. “Do you know she still lives there?”
+
+Helen doesn’t. She knows enough to doubt the statement and too little to sign a statement of her own about the woman’s circumstances. The two of them can settle part of the question by walking the route. They will have to ask the woman about the rest.
+
+What would it cost Helen to suggest that walk? The manager assigns next week’s shifts. A promise to welcome criticism is easy to make on Friday afternoon. Look at Monday’s roster. Look again a month later. Give Helen somewhere to take a disputed change of hours beyond the office that drew it up.
+
+Helen owes her colleagues an honest account of what she saw and what she has yet to learn. They owe her the freedom to give it. If the stop has already been restored, she should be free to change her mind too.
