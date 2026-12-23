@@ -548,3 +548,12 @@ claimed to refine one another.
 ## Loss allocation and incentives
 
 [LossAllocation.lean](LossAllocation.lean) proves a strict preference-reversal threshold under a stipulated risk-neutral two-state comparison. Equal or zero good-state receipts can conceal different contingent incentives. Common fees preserve the supported ranking, while a differentiated fee can remove the illustrative reversal. [Model, scope and tests](LOSS_ALLOCATION.md).
+
+
+## Essential-service reform and residual duties
+
+[ServiceReform.lean](ServiceReform.lean) and [ServiceReformCases.lean](ServiceReformCases.lean) check cohort/window coverage, symmetric audits, human review, non-delegation and closure distinct from operational recovery. [Scope and tests](SERVICE_REFORM.md).
+
+## Forecast scope and commitment review
+
+[ForecastWarrant.lean](ForecastWarrant.lean) and [ForecastWarrantCases.lean](ForecastWarrantCases.lean) distinguish appropriation and lifecycle claims, current revision and evidence window, independent adverse-scenario review and an exposure limit. [Scope and tests](FORECAST_WARRANT.md).
