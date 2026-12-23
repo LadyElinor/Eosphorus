@@ -557,3 +557,7 @@ claimed to refine one another.
 ## Forecast scope and commitment review
 
 [ForecastWarrant.lean](ForecastWarrant.lean) and [ForecastWarrantCases.lean](ForecastWarrantCases.lean) distinguish appropriation and lifecycle claims, current revision and evidence window, independent adverse-scenario review and an exposure limit. [Scope and tests](FORECAST_WARRANT.md).
+
+## Effective answerability
+
+[EffectiveAnswerability.lean](EffectiveAnswerability.lean) studies review load, priority, continuing concerns, exact mandate and provenance. [Scope, adversarial exercise and comparison](EFFECTIVE_ANSWERABILITY.md).
