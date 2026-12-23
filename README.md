@@ -31,6 +31,7 @@ Our work includes learning where our own inquiry should end.
 | I · [The room before the question](book/01-attention.md) | What does attention disclose? Where do our moral commitments enter the argument? |
 | II · [What may we say of one another?](book/02-relationships.md) | What warrants belief in a relationship, a claim upon a person or the exercise of power? |
 | Supplement · [A gift does not become somebody else's claim](book/05-faithful-relationships.md) | What distinguishes belonging, gifts, commitments, duties, joint goods and authority? |
+| Supplement · [The lamp by the door](book/06-the-lamp-by-the-door.md) | What distinguishes cultivation, spiritual testimony, freedom of conscience and legitimate authority? |
 | III · [The terms of public power](book/03-government.md) | Who wrote the terms, who supplies the time and who can still change the outcome? |
 | IV · [Proverbs for the council table](book/04-proverbs.md) | Which saying would change our next question? When would it mislead us? |
 | Case I · [A vote in private](cases/ballot.md) | What does a public count leave out? What should an audit leave private? |
