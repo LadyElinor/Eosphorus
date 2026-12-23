@@ -21,7 +21,7 @@ known as shaktipāta are claims within the tantric account; this introduction
 is evidence of the teaching, not independent verification of its extraordinary
 claims.
 
-In the [Bhagavad Gita 2.48–50](https://vedabase.io/en/library/bg/2/50/),
+In the Bhagavad Gita [2.48](https://vedabase.io/en/library/bg/2/48/) and [2.50](https://vedabase.io/en/library/bg/2/50/),
 the devotional reading studied in *The Commonplace* attends to equanimity,
 action offered to Krishna and liberation from karmic bondage. Personalist
 devotion and the nondual realization described by Swami Rama do not have to
