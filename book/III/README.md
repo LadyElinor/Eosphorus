@@ -78,6 +78,7 @@ A clerk may have the best account of how the trouble arose, very little power to
 31. [The assumption no one owned](31-the-assumption-no-one-owned.md) · When does a bounded estimate fail to support a consequential commitment?
 
 32. [The answer the office cannot read](32-the-answer-the-office-cannot-read.md) · What does disclosure owe the recipient when oversight is saturated?
+33. [The institution that never makes a mistake](33-the-institution-that-never-makes-a-mistake.md) · Where could a passenger left at the stop complain?
 
 [Try the file that closed exactly](../../cases/closed-file.md) · [Try the last checked window](../../cases/last-window.md) · [Try the unopened corpus](../../cases/unopened-corpus.md) · [Try the manifest with no boxes](../../cases/manifest-without-boxes.md) · [Try the crate with the newer label](../../cases/labeled-crate.md) · [Try the envelope marked ready](../../cases/sealed-tomorrow.md) · [Try the notice approved but not sent](../../cases/approved-but-not-done.md) · [Try the tool that moved unchanged](../../cases/relocated-entrypoint.md) · [Try the twelve green squares](../../cases/rubric-conformance.md)
 

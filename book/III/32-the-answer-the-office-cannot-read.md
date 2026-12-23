@@ -69,3 +69,5 @@ Begin the next inquiry with a blank sheet beside the minutes. On it put the name
 The council has good reason to value agreement. Twenty drivers willing to exchange shifts can keep a service running through a difficult winter. That same willingness can keep an inconvenient stop off the schedule. The question for the council is who can bring the missing journey back into view and who can order a remedy once it is seen.
 
 In a [small formal model](../../formal/Cooperation.lean), everyone in the room can agree while a person outside it bears a loss. We can vary the public saving as much as we like. The amount outstanding changes only when we credit repair to that loss. This is a choice about what the accounts ought to preserve. A proof can check that we kept the accounts as promised. Someone still has to go to the bend and see whether the bus came.
+
+[Next · The institution that never makes a mistake](33-the-institution-that-never-makes-a-mistake.md)
