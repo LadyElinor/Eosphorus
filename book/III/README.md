@@ -83,4 +83,28 @@ A clerk may have the best account of how the trouble arose, very little power to
 
 [The Lean arguments and their limits](../../formal/POWER.md) · [Measurement boundary](../../formal/MEASUREMENT.md) · [Public-criterion boundary](../../formal/PUBLIC_CRITERION.md) · [Research-promotion boundary](../../formal/RESEARCH_PROMOTION.md) · [Bounded-claim boundary](../../formal/BOUNDED_CLAIM.md) · [Input-and-observation boundary](../../formal/OBSERVATION_BINDING.md) · [Parameter-binding boundary](../../formal/PARAMETER_BINDING.md) · [Failure-accounting boundary](../../formal/FAILURE_ACCOUNTING.md) · [Artifact-admission boundary](../../formal/ARTIFACT_ADMISSION.md) · [Artifact-identity boundary](../../formal/ARTIFACT_BINDING.md) · [Study-registration boundary](../../formal/STUDY_REGISTRATION.md) · [Council boundary](../../formal/COUNCIL.md) · [Regression-gate boundary](../../formal/REGRESSION.md) · [Validation-warrant boundary](../../formal/VALIDATION_WARRANT.md) · [Verification-scope boundary](../../formal/VERIFICATION_SCOPE.md) · [Attested-state boundary](../../formal/ATTESTED_STATE.md) · [Corroboration-scope boundary](../../formal/CORROBORATION_SCOPE.md) · [Execution boundary](../../formal/EXECUTION_BOUNDARY.md) · [Telemetry bounds](../../formal/TELEMETRY_BOUNDS.md) · [Review boundary](../../formal/REVIEW.md) · [Receipt commitments](../../formal/COMMITMENT.md) · [Recovery horizon](../../formal/RECOVERY.md) · [Sources and public records](../../SOURCES.md#book-iii) · [Review sheet](../../REVIEW.md) · [Return to Eosphorus](../../README.md)
 
+## When the director gives back the keys
+
+At noon the director leaves office. At two a resident is due at the clinic.
+The former director can no longer authorize a trip. Who will check that
+the replacement driver came?
+
+Record the end of the mandate separately from fulfillment of the promise.
+Name the person covering the interval, release the fare and give the
+resident a way to report a missed ride outside the director’s chain of
+command. A successor needs authority of their own. A signature on the
+handover sheet cannot establish that the resident arrived.
+
+Francis of Assisi asks how readily a superior would give up authority
+compared with the work of washing feet ([Admonition IV](https://www.capdox.capuchin.org.au/francescanea/writings-of-francis-of-assisi/)).
+The institutional question follows. Can the office change hands without
+leaving the resident stranded?
+
+The [Lean model](../../formal/NonAppropriation.lean) separates eligibility
+for one action from a duty still owed. Even urgent protection requires a
+current, limited mandate, freedom of conscience and safe exit. In the
+absence of consent it also requires necessity, urgency and independent
+review. These are supplied judgments. The proofs cannot determine whether
+a particular intervention is justified.
+
 [Who carries the extra afternoon?](hindrance.md) examines a disputed requirement, the person who absorbs the work and the difference between dispatch and receipt.

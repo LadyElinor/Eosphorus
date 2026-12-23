@@ -82,4 +82,18 @@ The [argument about records](../formal/Eosphorus.lean) leaves that premise open 
 
 *Reading note.* This is a new telling of the borrowed-room problem in *The Commonplace* and a restatement of the seven principles in *First Principles*. The scene is fictional. For a dissenting reader, the most useful starting point may be to name the first sentence above that asks more than you can grant.
 
+## The second driver
+
+“I’d still like the ride,” she said. “Could somebody else take me?”
+
+I had driven her every Thursday for two years. I heard the second sentence
+so loudly that for a moment I missed the first. Before I could ask who was
+free on Thursday, I wanted to know what I had done wrong.
+
+There might be something I ought to learn. But why should she have to
+comfort me, or explain herself to me, before she can get to the clinic?
+
+That small interval between the two questions is a place to practice
+attention. What did she ask me to do? What am I asking her to do for me?
+
 [Next · What may we say of one another?](02-relationships.md)

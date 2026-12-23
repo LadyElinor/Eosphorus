@@ -50,4 +50,19 @@ These examples make a case for asking the questions separately. They leave open 
 
 For a group reading, keep an empty space on the page for the question nobody in the room thought to ask.
 
+## A refusal with somewhere to go
+
+A resident can decline the director’s offer to drive. The director also
+keeps the only key to the van, approves fares and decides who may stay
+in the house. What will it cost her to ask for another driver?
+
+Give her a way to book independently, a fare she can actually use and
+assurance that asking will leave her room secure. Then ask her privately
+whether the arrangement works. She may prefer a friend, a taxi or a
+different appointment. Leave her room to change her mind.
+
+**Non-appropriation.** Dependence, affection and gratitude give no one a
+claim to another person’s conscience, labor or future. When I freely give
+up something of my own, the person who receives it acquires no right to me.
+
 [Sources and limits](../../SOURCES.md#book-ii) · [Continue to Book III](../III/README.md) · [Return to Eosphorus](../../README.md)
