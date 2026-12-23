@@ -1,13 +1,14 @@
 # Eosphorus
 
-**The Great Work · Books I, II and III**  
+**The Great Work · Books I–IV · Book IV in progress**
+
 *What may we ask of one another?*
 
 A town has two appointments and two people who need them. One needs the early hour, the other the late one. The town has enough time to serve both. It can also, with perfect sincerity, make two promises it cannot keep.
 
 The trouble begins when the town has to put a name against each hour before it knows who can come when.
 
-[Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Book III · The Anatomy of Power](book/III/README.md) · [Examine the proofs](formal/README.md)
+[Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Book III · The Anatomy of Power](book/III/README.md) · [Book IV · The Conditions of Correction](book/IV/README.md) · [Examine the proofs](formal/README.md)
 
 [Integration roadmap](ROADMAP.md) · [Review record template](integration/TEMPLATE.md)
 
