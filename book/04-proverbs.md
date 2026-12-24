@@ -1,6 +1,6 @@
 # IV · Proverbs for the council table
 
-*A first gathering of twenty new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
+*A first gathering of twenty-two new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
 
 Read one aloud. Let the person who bears the cost answer first if they wish to speak. Give another reader the task of finding where the saying would mislead. A proverb earns its place here by improving the next question.
 

@@ -339,6 +339,8 @@ paths (789/849 cumulative), reconciles reporting and staff observations
 with their outputs, and distinguishes reporting scope from appointment
 scope and effective service.
 
+Parallel [CORRECTION-001](integration/notes/CORRECTION-001.md) drafts Book IV chapters II–IV, prepares independent evaluation and a reader’s edition, and selectively consolidates compatibility proofs. No new inventory credit.
+
 **Next · EDITION-076:** review the remaining judicial inputs and related
 office and historical output sections, then continue outstanding
 documents and archives by exact ranges in the private register. Keep

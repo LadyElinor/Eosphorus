@@ -8,7 +8,7 @@ A town has two appointments and two people who need them. One needs the early ho
 
 The trouble begins when the town has to put a name against each hour before it knows who can come when.
 
-[Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Book III · The Anatomy of Power](book/III/README.md) · [Book IV · The Conditions of Correction](book/IV/README.md) · [Examine the proofs](formal/README.md)
+[Start with the reader’s edition](READER.md) · [Read the argument](cases/hearing.md#the-promise-made-twice) · [Book I · Attention](book/01-attention.md) · [Book II · The Conditions of Freedom](book/II/README.md) · [Book III · The Anatomy of Power](book/III/README.md) · [Book IV · The Conditions of Correction](book/IV/README.md) · [Examine the proofs](formal/README.md)
 
 [Integration roadmap](ROADMAP.md) · [Review record template](integration/TEMPLATE.md)
 
@@ -55,6 +55,8 @@ Our work includes learning where our own inquiry should end.
 | VI · [The sealed drawer](book/II/06-recovery.md) | What can a successor recover after revocation? Which acts still need fresh authority? |
 | VII · [No closes one door](book/II/07-after-refusal.md) | Which act does refusal end? Which duty remains independently due? |
 | VIII · [The question travels with the answer](book/II/08-question.md) | Can the value be right while its citation answers the wrong question? |
+| IX · [The grant that came later](book/II/09-authority-time.md) | Can a future grant erase an earlier decision’s record? |
+| X · [The number on the letter](book/II/10-changed-number.md) | Who can still act when the service changes hands? |
 | [Continuity of responsibility](formal/CONTINUITY.md) | What survives a chain of transfers? Why can every desk agree to help and no hour work? |
 | [Recovery without promotion](formal/RECOVERY.md) | Why can a record survive while an old grant remains unusable after restart? |
 | [After refusal](formal/AFTER_REFUSAL.md) | Why is a refusal neither a receipt nor a warrant? |
@@ -80,6 +82,8 @@ Our work includes learning where our own inquiry should end.
 | Counting exercise · [The red light that changed its name](cases/red-light.md) | Does a failed-gate union measure instability, guard contact, or something else? |
 | Admission exercise · [The manifest with no boxes](cases/manifest-without-boxes.md) | Is a named payload available, and did a success-only run exercise the failure record? |
 | [The proofs and their limits](formal/POWER.md) | What can a map of power establish? How can a correction reach every desk and still leave work undone? |
+
+[Full Book III contents through reading XXXIV](book/III/README.md).
 
 A later reading, [The price of haste and of waiting](book/III/27-the-price-of-haste.md), examines independent warrants for reform, bounded delay and temporary preservation, and why equal service totals need not preserve continuity.
 

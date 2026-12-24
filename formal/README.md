@@ -10,6 +10,8 @@ For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each p
 
 [Typed relational coherence](TYPED_COHERENCE.md) distinguishes relation semantics, finite joint feasibility and ordinary identity.
 
+[Compatibility and amalgamation](COMPATIBILITY.md) proves exact finite joint-table incompatibility and separates literal overlap gluing, uniform thresholds and preservation from normative authority.
+
 [Statutory change](STATUTORY_CHANGE.md) tests continuing responsibility, the limits of a vote and a renumbered repeal range.
 
 [Frontier warrant](FrontierWarrant.lean) tests exact authority, scope, capacity coverage, incident freshness and independent oversight as necessary conditions; it is not an AI safety proof.
