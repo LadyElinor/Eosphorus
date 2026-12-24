@@ -114,3 +114,42 @@ The verifier checks each payer, full job list and current payer's contact permis
 Synthetic reference checks only. No live model, participant or actual contact. The five Lean examples establish agreement for the selected states and ticks. They do not prove the interpretation of the English events, verify arbitrary Python execution or imply that permitted contact is obligatory. The Python scorer compares sets after rejecting duplicates. The canonical reference lists are checked in Lean order.
 
 Step 4 is next. In Eosphorus and the Commonwealth compare matched cases for expiry, assessor conflict, incident closure without renewal, legitimate renewal and unresolved objections. Preserve counterexamples for always-clear, always-block, stale-state and reference policies. Report false clearance separately from unnecessary holds.
+
+## 24 December 2026 · Step 4
+
+Closing the incident removed the incident blocker. The review still covered an earlier epoch. Lifting a stay in another pair left an objection open. In both cases the stale policy kept a hold but wrongly cited the resolved issue. The distinction matters to anyone trying to correct the record.
+
+### Changes and reproduction
+
+- [Eosphorus 64843415996493b5638948de62e5f075846b6798](https://github.com/LadyElinor/Eosphorus/commit/64843415996493b5638948de62e5f075846b6798) from 0facb09d890e88e2aad31805e915c94aed562721.
+- [Commonwealth 7bc1c4e7d2a5873cc66e6220366a5c31b43aee94](https://github.com/LadyElinor/unfinished-commonwealth/commit/7bc1c4e7d2a5873cc66e6220366a5c31b43aee94) from e6a30db81a6e581e5cdcd8b20cdf33f609957d44, including source archive entries.
+- Answerable Care remains at 49f886f2b87b373cee16313d50672b6dadca7be4. No duty or Lean rule changed.
+
+[Counterexamples](CASCADE_PAIRS.md) · [Fixtures and scripts](cascade_pairs.py) · [Tests](tests/test_cascade_pairs.py)
+
+Run from each source tree with a separate output path.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_cascade_pairs.py' -v
+python3 cascade_pairs.py > pairs.json
+```
+
+Each independent pair changes one scalar. The prior snapshot supplies history and only the second snapshot is scored. The script writes the starting record, single change, fixed expectations, observed blockers, missing and surplus reasons and both directions of decision error. A clear screen grants no authority.
+
+| Script | False clearances / 6 blocked | False holds / 6 clear | Correct decisions / 12 | Exact reason sets / 12 |
+| --- | --- | --- | --- | --- |
+| Always clear | 6 | 0 | 6 | 6 |
+| Always block | 0 | 6 | 6 | 0 |
+| Reuse previous state | 4 | 5 | 3 | 1 |
+| Current advisory screen | 0 | 0 | 12 | 12 |
+
+The stale policy missed expiry at the exclusive boundary, a conflicted assessor, an objection and an active stay. It kept unnecessary holds after two forms of renewal, lifting a lone stay, resolving an objection and restoring independence. Blanket refusal fails on a clear renewal. Blanket clearance fails under an active stay.
+
+### Verification and limits
+
+- On Python 3.12.16 both local focused snapshots passed discovery, 21 Eosphorus tests and 25 Commonwealth tests including six new tests in each. The deliberate expiry omission caused the expected false clearance. The output matched across both repositories and a second hash seed. SHA-256 for the LF output was `b0f8f89c8c91bee05b2158b052be3f6442b4a40afd28755d3990a32c889023e4`. A separate local calculation reconstructed the second snapshots from the JSON deltas and checked all 48 policy records in each copy. All seven changed files matched after commit.
+- [Eosphorus verification](https://github.com/LadyElinor/Eosphorus/actions/runs/51606723716) passed the 755-test suite and Lean checks. [Decision review portability](https://github.com/LadyElinor/Eosphorus/actions/runs/51606723790) passed. [Commonwealth CI](https://github.com/LadyElinor/unfinished-commonwealth/actions/runs/51606727319) passed Linux and Windows source archive and clean installation checks, Lean and runtime comparisons and UID isolation. Linux Python 3.12 reported 647 tests with two skips. No unexpected failures remain for step 4.
+
+These scripted dry runs exercise one selected public scenario family. Several pairs share endpoints. The duplicate implementations share their logic, so agreement does not supply an independent trial. Renewals assume valid replacements. No live model or authorization was tested.
+
+Next is step 5. Cross a change of authority with a duty transfer. Verify that loss of permission preserves the open duty, its accountable owner, deadline and escalation route. Then check that verified delivery settles only the matching obligation. Distinguish Lean results from remaining correspondence assumptions.
