@@ -16,3 +16,6 @@ The central question is whether discovery and repair can remain worthwhile to an
 Before inferring a hidden population, investigate dependence among sources, selective inclusion, identity collisions and differences in the population each list covers. Start with a synthetic census hidden from the checker. Compare traceable omissions with those missed by every source. Do not infer a finite upper limit merely from overlap.
 
 For the incentive experiment, independently vary the benefit from hiding, probability of discovery, costs of prompt admission and consequences for verified concealment. Measure restored service and retaliation alongside disclosure. A policy that increases disclosures by encouraging trivial duplicate reports fails this test.
+
+
+The [independent comparison and voluntary pilot protocol](evaluation/INDEPENDENT_TRIAL.md) defines two separately gated stages. Book IV chapters 2–4 now develop the questions of structural ignorance, reporting burdens and independent witnesses. The [exposed cost comparison](disclosure_incentives.py) is only a one-period synthetic control; it does not estimate incentives or efficacy in an actual institution.

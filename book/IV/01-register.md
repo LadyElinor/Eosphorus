@@ -36,4 +36,4 @@ At the next meeting he reported more refusals than the county had ever recorded.
 
 That was a good beginning. There was still a question against Friday’s entry. Who had agreed to call the woman back?
 
-[Formal limits](../../formal/Roster.lean) · [Book IV](README.md)
+[Formal limits](../../formal/Roster.lean) · [Book IV](README.md) · [Continue to chapter II](02-the-things-we-arrange-not-to-know.md)

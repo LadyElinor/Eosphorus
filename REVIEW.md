@@ -65,7 +65,7 @@ Try [the second reading](cases/second-reading.md). Name the proposition changed 
 
 **A reason to revise the method.** If the extra procedure consumes the last useful hour or extracts personal information that changes no defensible decision, shorten or remove the offending step. If the familiar process performs better, keep it as the reference.
 
-This is a proposal for evaluation. No result of such a trial is claimed here.
+This is a proposal for evaluation. No result of such a trial is claimed here. The [prospective independent trial protocol](evaluation/INDEPENDENT_TRIAL.md) specifies assignment, custody, scoring, deviations and the separate authorization for a voluntary service pilot.
 
 ## When a payment is disputed
 
