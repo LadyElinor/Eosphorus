@@ -111,3 +111,5 @@ a particular intervention is justified.
 [Who carries the extra afternoon?](hindrance.md) examines a disputed requirement, the person who absorbs the work and the difference between dispatch and receipt.
 
 [XXXIV · The door that must remain open](34-the-door-that-must-remain-open.md)
+
+[XXXV · What the commission does not give](35-authority-and-care.md) separates care, creative exploration, continuing duties and safety authority.

@@ -14,6 +14,8 @@ For Book I alone, run `lean -DwarningAsError=true formal/Eosphorus.lean`. Each p
 
 [Frontier warrant](FrontierWarrant.lean) tests exact authority, scope, capacity coverage, incident freshness and independent oversight as necessary conditions; it is not an AI safety proof.
 
+[Emerging agency](AGENCY_ETHICS.md) separates creative latitude, continuity, non-appropriation, voluntary relationship and precautionary review without conferring authority or machine moral status.
+
 ## The problem of the same record
 
 [A receipt after the deadline](UNCERTAIN_EFFECT.md) asks who must continue the inquiry when the first office goes quiet. A new signature can authorize a person to act. What makes it safe to act twice?

@@ -45,6 +45,7 @@ These examples make a case for asking the questions separately. They leave open 
 8. [The question travels with the answer](08-question.md) asks why acquiring a record and matching a value do not establish that the record answers the question asked.
 9. [The grant that came later](09-authority-time.md) asks why a future replacement cannot erase the record active at an earlier query time.
 10. [The number on the letter](10-changed-number.md) asks who can still act on a promise after the service changes hands.
+11. [Room for creation](11-room-for-creation.md) separates creative latitude, continuing responsibility, care, voluntary association and moral uncertainty.
 
 [What the courier could bring](../../cases/thursday.md) tests the fourth condition. Give three people three possible meeting times and let every pair find an hour. Can the three of them meet?
 

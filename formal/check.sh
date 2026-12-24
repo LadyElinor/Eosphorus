@@ -24,3 +24,8 @@ lean -DwarningAsError=true "$build/ExitComparison.lean"
 lean -DwarningAsError=true -o "$build/IndependentSafeguards.olean" IndependentSafeguards.lean
 python3 ../safeguards_compare.py > "$build/SafeguardsComparison.lean"
 lean -DwarningAsError=true "$build/SafeguardsComparison.lean"
+
+lean -DwarningAsError=true -o "$build/AgencyEthics.olean" AgencyEthics.lean | tee "$build/AgencyEthics.log"
+if grep -w sorryAx "$build/AgencyEthics.log"; then exit 1; fi
+python3 ../agency_ethics_compare.py > "$build/AgencyEthicsComparison.lean"
+lean -DwarningAsError=true "$build/AgencyEthicsComparison.lean"

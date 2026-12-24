@@ -55,12 +55,15 @@ Our work includes learning where our own inquiry should end.
 | VI · [The sealed drawer](book/II/06-recovery.md) | What can a successor recover after revocation? Which acts still need fresh authority? |
 | VII · [No closes one door](book/II/07-after-refusal.md) | Which act does refusal end? Which duty remains independently due? |
 | VIII · [The question travels with the answer](book/II/08-question.md) | Can the value be right while its citation answers the wrong question? |
+| XI · [Room for creation](book/II/11-room-for-creation.md) | What responsibilities accompany the exercise of power amid moral uncertainty? |
 | [Continuity of responsibility](formal/CONTINUITY.md) | What survives a chain of transfers? Why can every desk agree to help and no hour work? |
 | [Recovery without promotion](formal/RECOVERY.md) | Why can a record survive while an old grant remains unusable after restart? |
 | [After refusal](formal/AFTER_REFUSAL.md) | Why is a refusal neither a receipt nor a warrant? |
 | [Question fit](formal/QUESTION_FIT.md) | Why does equal value not establish that a receipt supports the claim asked? |
 
 ## The third book
+
+[What the commission does not give](book/III/35-authority-and-care.md) applies five [emerging-agency boundaries](formal/AGENCY_ETHICS.md).
 
 [**The Anatomy of Power**](book/III/README.md) begins with two dates. A council votes on day 35. The depot lease expires on day 30. Mara, who needs the last bus home, asks the clerk when the decision will really be made.
 

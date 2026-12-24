@@ -680,3 +680,7 @@ are Eosphorus additions; no real access-control incident is established.
 
 
 [DANIELS-003](integration/notes/DANIELS-003.md) reconciles the supplied IBM welfare pages with Indiana court decisions and the phased-rollout enrollment study. It distinguishes material breach, gross and net damages, actual receipts, system recovery and residual duties. [DANIELS-004](integration/notes/DANIELS-004.md) separates the prewar cost discussion, fiscal-year supplemental, contemporaneous adverse scenarios and differently scoped later accounts. No conclusion about personal intent or final comprehensive savings is asserted.
+
+## Emerging agency (Book II and III)
+
+OpenAI, [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/), December 23, 2026, §§0, 1.2–1.8, 2.1, 2.5 and 3.4. Institutional retrospective: observations and proposed explanations are distinguished from the moral commitments and synthetic tests developed in [Room for creation](book/II/11-room-for-creation.md) and [five advisory boundaries](formal/AGENCY_ETHICS.md). Neither the report nor the model settles subjective experience.
