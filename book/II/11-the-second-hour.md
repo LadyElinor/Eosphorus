@@ -15,3 +15,5 @@ Suppose a child slips out while the others vote to stay. There is a way of lovin
 The institution owes a similar courtesy to those who ask it for more time. Give them a hearing without making an exhibition of their affection a condition of success. If a bare request would fail, a declaration of love should buy no extra hour. If a bare request would succeed, the declaration should cost them nothing.
 
 [The key and the register](../III/35-the-key-and-the-register.md) asks who may change the rules.
+
+[Continue to The Causes of Our Desires](12-the-causes-of-our-desires.md)
