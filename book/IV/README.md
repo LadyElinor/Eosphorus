@@ -6,6 +6,8 @@
 
 [The second key](second-key.md) asks who must notice when a power has become unnecessary while the duty continues.
 
+[Who tested the bell?](bell.md) examines who gets to rule out a less intrusive alternative.
+
 ## Research plan
 
 The following chapters are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
