@@ -4,6 +4,8 @@
 
 [The Person Outside the Register](01-register.md) opens the inquiry. How could a person whom the office has never counted obtain a hearing there?
 
+[The second key](second-key.md) asks who must notice when a power has become unnecessary while the duty continues.
+
 ## Research plan
 
 The following chapters are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
