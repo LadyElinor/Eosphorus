@@ -8,6 +8,8 @@
 
 [Who tested the bell?](bell.md) examines who gets to rule out a less intrusive alternative.
 
+[The caretaker’s copy](caretaker.md) follows evidence from someone outside the register and a challenge to the independence of the examiners.
+
 ## Research plan
 
 The following chapters are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

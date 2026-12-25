@@ -288,3 +288,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The Causes of Our Desires](book/II/12-the-causes-of-our-desires.md) follows a pupil who wants the music. Does she want the concert?
 
 [The third voice](book/07-the-third-voice.md) considers uncertainty about experience. [The second hour](book/II/11-the-second-hour.md) follows an unexpected purpose into a dispute over a room. [The key and the register](book/III/35-the-key-and-the-register.md) examines the EIM-1 incident and the limits of delegation.
+
+[The caretaker’s copy](book/IV/caretaker.md) asks how someone outside the hearing can introduce evidence about the people conducting it.

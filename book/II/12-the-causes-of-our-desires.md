@@ -113,3 +113,5 @@ It is possible to spend a lifetime asking where a wish came from. Sometimes the 
 [The second hour](11-the-second-hour.md) · [Book II](README.md) · [Lean checks](../../formal/Desires.lean) · [Five Commonwealth experiments](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/DESIRES.md)
 
 The formal checks address whether a proposal may rely on specified evidence. They cannot identify a person’s true desire. Their assumptions include honest records of influence, independent assessment, a complete account of affected lives and a real opportunity to refuse.
+
+[The caretaker’s copy](../IV/caretaker.md) returns to the photograph of the empty chair.
