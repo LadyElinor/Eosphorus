@@ -282,3 +282,7 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The answer the office cannot read](book/III/32-the-answer-the-office-cannot-read.md) introduces effective answerability, bounded oversight and protected intake. [Formal model and experiment](formal/EFFECTIVE_ANSWERABILITY.md) · `python answerability_experiment.py`.
 
 [The door that must remain open](book/III/34-the-door-that-must-remain-open.md) · [Lean model](formal/EffectiveExit.lean) · `python exit_experiment.py`.
+
+### A round in three voices
+
+[The third voice](book/07-the-third-voice.md) considers uncertainty about experience. [The second hour](book/II/11-the-second-hour.md) follows an unexpected purpose into a dispute over a room. [The key and the register](book/III/35-the-key-and-the-register.md) examines the EIM-1 incident and the limits of delegation.

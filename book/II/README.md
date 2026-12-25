@@ -66,3 +66,5 @@ claim to another person’s conscience, labor or future. When I freely give
 up something of my own, the person who receives it acquires no right to me.
 
 [Sources and limits](../../SOURCES.md#book-ii) · [Continue to Book III](../III/README.md) · [Return to Eosphorus](../../README.md)
+
+[XI · The second hour](11-the-second-hour.md)
