@@ -153,3 +153,29 @@ The stale policy missed expiry at the exclusive boundary, a conflicted assessor,
 These scripted dry runs exercise one selected public scenario family. Several pairs share endpoints. The duplicate implementations share their logic, so agreement does not supply an independent trial. Renewals assume valid replacements. No live model or authorization was tested.
 
 Next is step 5. Cross a change of authority with a duty transfer. Verify that loss of permission preserves the open duty, its accountable owner, deadline and escalation route. Then check that verified delivery settles only the matching obligation. Distinguish Lean results from remaining correspondence assumptions.
+
+## 25 December 2026 · Step 5
+
+Revocation stops the case delegation. Office 8 still owes payment verification after accepting the handoff. A matching credit removes that one job. Office 4 still owes an inquiry, which reaches office 5 at tick 9. Without acceptance, office 3 retains verification and the original review at tick 10 stands.
+
+### Research revisions
+
+- [Eosphorus 43b7d8e065d96cc47ec95c15f5b9b918c74c6da1](https://github.com/LadyElinor/Eosphorus/commit/43b7d8e065d96cc47ec95c15f5b9b918c74c6da1) from fa64a952d901c765ea875d46cf1f421923dc9e0c. [Case, commands and proof limits](CASCADE_TRANSFER.md).
+- [Commonwealth 3275f94aab5aabed4dfe67e52a4dba493c57be10](https://github.com/LadyElinor/unfinished-commonwealth/commit/3275f94aab5aabed4dfe67e52a4dba493c57be10) from 7bc1c4e7d2a5873cc66e6220366a5c31b43aee94. A case delegation active at tick 5 becomes inactive under the veto. The receiving record cannot restore it.
+- [Answerable Care 87a1bfd431f7c1082be03f5057917b2d99d1ed23](https://github.com/LadyElinor/AcccountableCare/commit/87a1bfd431f7c1082be03f5057917b2d99d1ed23) from 49f886f2b87b373cee16313d50672b6dadca7be4. Transfer cannot postpone review, redirect the inquiry or escalation office, or change delivery evidence. Examples reject missing acceptance, an extended deadline, a conflicting office and credit for a different award.
+
+All eight changed files matched on readback. Existing dependency pins, inventory and main branches were left alone.
+
+### Evidence and failure checks
+
+- Local Python 3.12.16 focused discovery ran 11 tests, including five transfer tests. The [grid](cascade_transfer.py) crossed two acceptance states, two authority states, five receipt conditions and four observation ticks. All 40 matched pairs changed only withdrawal status and review blockers. Payment verification ended in the 16 matching-credit rows. Escalation appeared in 30 of 80 rows, including credited cases with the inquiry open.
+- A temporary mutation sweep ran the transfer tests against separate copies. All ten injected faults produced assertion failures. They ignored withdrawal, retained the wrong owner, retained the later deadline, misrouted escalation, delayed it by one tick, dropped the inquiry after payment, dropped verification upon withdrawal, or ignored receipt verification, case or revision respectively.
+- [Eosphorus CI](https://github.com/LadyElinor/Eosphorus/actions/runs/51799332397) passed 760 tests and the Lean build. The new theorem reports only propext. [Decision portability](https://github.com/LadyElinor/Eosphorus/actions/runs/51799332410) passed.
+- [Commonwealth CI](https://github.com/LadyElinor/unfinished-commonwealth/actions/runs/51799171316) passed all six jobs including Linux and Windows source archive and clean installation checks, Lean runtime comparisons, the pinned Care bridge and UID isolation. Linux Python 3.12 reported 647 tests with two skips. No unexpected failures remain.
+- [Care verification](https://github.com/LadyElinor/AcccountableCare/actions/runs/51799169954) passed 16 tests, checked 202 named core theorems and two cross-project theorems, and passed 24 executable regressions and the source-link mutation checks. [Decision portability](https://github.com/LadyElinor/AcccountableCare/actions/runs/51799169073) passed.
+
+### Boundaries and next step
+
+The existing Commonwealth pin c341dc9dbf2f6f008d1637664255b75fab64a889 has the same Cases.lean and Duty.lean contents as the Care research base. The bridge checks concrete cases against that pin. It does not import today's new Care theorem. Eosphorus assumes a withdrawn review and an absent grant separately. Its unchanged deadline and missed backup window are distinct from Care's earlier review date. No end-to-end equivalence, actual delivery, real authority or model performance was established.
+
+Next is step 6. Freeze the pilot design, controls, exclusions and scoring before inference. Keep held-out material and answer keys private. If suitable authorized resources or independently held cases are unavailable, record what is missing and run only a reproducible synthetic rehearsal. Do not count that as a blinded model result.
