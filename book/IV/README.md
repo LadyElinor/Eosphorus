@@ -12,10 +12,10 @@
 
 ## Research plan
 
-The following chapters are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
+Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
 
 2. **The Things We Arrange Not to Know.** Who decides where a record begins?
-3. **The Cost of Telling the Truth.** What happens to the next witness?
+3. [The Cost of Telling the Truth](03-the-cost-of-telling-the-truth.md). What happens to the next witness?
 4. **The Independence of the Witness.** How many accounts depend on the same employer or source?
 5. **The Keeper of the Evidence.** Who can preserve an earlier version when the custodian revises it?
 6. **The Duty to Discover.** When should an office go looking for people who have fallen out of view?

@@ -69,3 +69,5 @@ The person whose choice is in question has already been asked what she wants. It
 [Formal argument](../../formal/Desires.lean) · [Commonwealth exercise](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/HEARING.md)
 
 The story is fictional. The formal checks limit reliance on an affirmative answer. They assume that the supplied facts about access, control and history are accurate. The final theorem states what identical observations cannot distinguish. It leaves open what happened in either week.
+
+[Continue to The Cost of Telling the Truth](03-the-cost-of-telling-the-truth.md)
