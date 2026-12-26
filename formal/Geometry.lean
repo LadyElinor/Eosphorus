@@ -59,9 +59,9 @@ theorem IV1 (s l f : Nat) (shortfall : s < f + l) : ¬ free True s l f := by
   exact (Nat.not_le_of_lt shortfall) h.2
 
 theorem IV2 {p : Prop} {s l f : Nat} (permission : p) (base : f ≤ s)
-    (unsafe : ¬ free p s l f) :
+    (blocked : ¬ free p s l f) :
     free p s 0 f ∧ ¬ free p s l f :=
-  ⟨⟨permission,base⟩,unsafe⟩
+  ⟨⟨permission,base⟩,blocked⟩
 
 -- V. One proposed use, authority for a specific purpose.
 def useOK (grantFor task : Nat) (live : Prop) := live ∧ grantFor = task
