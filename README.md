@@ -12,6 +12,8 @@ The trouble begins when the town has to put a name against each hour before it k
 
 [Integration roadmap](ROADMAP.md) · [Review record template](integration/TEMPLATE.md)
 
+**Geometrical companion** · [The Principles of Freedom, Demonstrated in Geometrical Order](book/geometry/README.md) · Nine parts, eighteen [Lean demonstrations](formal/Geometry.lean) and [adversarial cases](tests/test_geometry.py).
+
 ## Preamble
 
 We begin with the fact that there is something it is like to be here. I know this of my own life from within. Much of yours reaches me through what you choose to share, what we do together and what I am able to notice. I can be wrong about you. I can also be given power to make my mistake consequential for you.
