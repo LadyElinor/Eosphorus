@@ -12,6 +12,8 @@
 
 [The next witness](next-witness.md) asks what makes it safe to speak after someone else has paid a price.
 
+[The letter that arrived on time](letter-on-time.md) follows a concern through three offices until the last hour a correction can help.
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

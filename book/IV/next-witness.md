@@ -70,3 +70,5 @@ The school is fictional. These U.S. decisions concern distinct questions. The pr
 * [Gonzalez v. Trevino (2024)](https://www.supremecourt.gov/opinions/23pdf/602us1r42_l5gm.pdf) addressed objective evidence under the narrow Nieves exception in retaliatory-arrest litigation. The Court rejected a demand for virtually identical identifiable comparators. It did not decide that the arrest was retaliatory or supply a test for every workplace.
 
 [The Cost of Telling the Truth](03-the-cost-of-telling-the-truth.md) · [Book IV](README.md) · [Lean proofs](../../formal/Chilling.lean) · [Commonwealth exercise and evidence](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/CHILLING.md)
+
+[Continue to The letter that arrived on time](letter-on-time.md)
