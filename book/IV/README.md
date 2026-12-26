@@ -16,6 +16,8 @@
 
 [The price of being right](price-of-being-right.md) asks who keeps the difference when correction costs too much. [Research and contrary evidence](obstruction-evidence.md) tests the explanation against alternatives.
 
+[Who keeps the difference?](who-keeps-the-difference.md) follows the money and the commendation. [Accounts and evidence](incidence-evidence.md) traces three different destinations.
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

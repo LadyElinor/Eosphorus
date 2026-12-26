@@ -71,3 +71,5 @@ This time we have something besides an empty waiting room. We have the route she
 [The letter that arrived on time](letter-on-time.md) · [Research and contrary evidence](obstruction-evidence.md) · [Lean checks](../../formal/Obstruction.lean) · [The Commonwealth exercise](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/OBSTRUCTION.md)
 
 The town and its accounts are fictional. The case asks what would distinguish a costly procedure, a private incentive to retain it and a deliberate decision to discourage correction.
+
+[Continue to Who keeps the difference?](who-keeps-the-difference.md)
