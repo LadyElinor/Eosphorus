@@ -18,6 +18,8 @@
 
 [Who keeps the difference?](who-keeps-the-difference.md) follows the money and the commendation. [Accounts and evidence](incidence-evidence.md) traces three different destinations.
 
+[Can we afford to succeed?](can-we-afford-to-succeed.md) asks what happens to the night shelter when families find homes. [Evidence and contracts](dependence-evidence.md).
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

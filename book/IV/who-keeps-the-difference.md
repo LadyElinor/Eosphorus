@@ -59,3 +59,5 @@ This time the letter went to the woman who had changed the order of the stops on
 ---
 
 The town is fictional. [The price of being right](price-of-being-right.md) · [Accounts and evidence](incidence-evidence.md) · [Lean](../../formal/Incidence.lean) · [Commonwealth exercise](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/INCIDENCE.md)
+
+[Continue to Can we afford to succeed?](can-we-afford-to-succeed.md)
