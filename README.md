@@ -296,3 +296,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The next witness](book/IV/next-witness.md) follows the boy who saw the caretaker lose her shift.
 
 [The letter that arrived on time](book/IV/letter-on-time.md) asks who makes the next call when a referral leaves a concern unanswered.
+
+[The price of being right](book/IV/price-of-being-right.md) examines the economics of obstruction and the evidence needed to distinguish capture from a costly mistake.

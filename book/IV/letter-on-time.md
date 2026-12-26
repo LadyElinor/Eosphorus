@@ -73,3 +73,5 @@ The librarian returned the form about the clerk. Under *What could we have done 
 [The next witness](next-witness.md) · [The Conditions of Correction](README.md) · [Lean checks](../../formal/Futility.lean) · [Commonwealth exercise](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/FUTILITY.md)
 
 This is a fictional exercise. The checks can identify a lost opportunity, an unaccepted referral or an excessive demand under supplied assumptions. They cannot establish an intention to suppress evidence. The remedy for an urgent hazard may have to begin while that question remains open.
+
+[Continue to The price of being right](price-of-being-right.md)

@@ -14,6 +14,8 @@
 
 [The letter that arrived on time](letter-on-time.md) follows a concern through three offices until the last hour a correction can help.
 
+[The price of being right](price-of-being-right.md) asks who keeps the difference when correction costs too much. [Research and contrary evidence](obstruction-evidence.md) tests the explanation against alternatives.
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
