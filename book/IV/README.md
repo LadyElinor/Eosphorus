@@ -10,6 +10,8 @@
 
 [The caretaker’s copy](caretaker.md) follows evidence from someone outside the register and a challenge to the independence of the examiners.
 
+[The next witness](next-witness.md) asks what makes it safe to speak after someone else has paid a price.
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

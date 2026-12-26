@@ -292,3 +292,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The caretaker’s copy](book/IV/caretaker.md) asks how someone outside the hearing can introduce evidence about the people conducting it.
 
 [The Cost of Telling the Truth](book/IV/03-the-cost-of-telling-the-truth.md) follows the caretaker back to work after the hearing.
+
+[The next witness](book/IV/next-witness.md) follows the boy who saw the caretaker lose her shift.

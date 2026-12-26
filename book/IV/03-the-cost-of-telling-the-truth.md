@@ -65,3 +65,5 @@ When we ask whether the school protects witnesses, we are asking in part what th
 [The caretaker’s copy](caretaker.md) · [The Conditions of Correction](README.md) · [Lean safeguards](../../formal/Witness.lean) · [The missing shift](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/WITNESS.md)
 
 The school is fictional. These are proposed obligations. The model distinguishes a reason to protect, permission to rely on an earlier decision and a deadline already missed. It makes no finding of intent. It cannot recover evidence of an event that left no accessible trace.
+
+[Continue to The next witness](next-witness.md)
