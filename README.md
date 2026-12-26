@@ -304,3 +304,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Who keeps the difference?](book/IV/who-keeps-the-difference.md) follows the rewards for undelivered obligations and tests claimed economies.
 
 [Can we afford to succeed?](book/IV/can-we-afford-to-succeed.md) examines financial dependence on the problem a service exists to solve.
+
+[The woman who came on Thursdays](book/IV/the-woman-who-came-on-thursdays.md) examines the freedom to change providers and the freedom to stay.

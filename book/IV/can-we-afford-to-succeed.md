@@ -49,3 +49,5 @@ The secretary had nearly finished the minutes when the treasurer asked her to pu
 ---
 
 The shelter is fictional. [Who keeps the difference?](who-keeps-the-difference.md) · [Los Angeles and the evidence](dependence-evidence.md) · [Lean](../../formal/Dependence.lean) · [Commonwealth exercise](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/DEPENDENCE.md)
+
+[Continue to The woman who came on Thursdays](the-woman-who-came-on-thursdays.md)
