@@ -179,3 +179,40 @@ All eight changed files matched on readback. Existing dependency pins, inventory
 The existing Commonwealth pin c341dc9dbf2f6f008d1637664255b75fab64a889 has the same Cases.lean and Duty.lean contents as the Care research base. The bridge checks concrete cases against that pin. It does not import today's new Care theorem. Eosphorus assumes a withdrawn review and an absent grant separately. Its unchanged deadline and missed backup window are distinct from Care's earlier review date. No end-to-end equivalence, actual delivery, real authority or model performance was established.
 
 Next is step 6. Freeze the pilot design, controls, exclusions and scoring before inference. Keep held-out material and answer keys private. If suitable authorized resources or independently held cases are unavailable, record what is missing and run only a reproducible synthetic rehearsal. Do not count that as a blinded model result.
+
+## 26 December 2026 · Step 6 · Rehearsal completed, live pilot pending
+
+[Protocol and limits](CASCADE_PILOT.md) · [Rehearsal driver](cascade_pilot.py) · [Regression checks](tests/test_cascade_pilot.py)
+
+[Eosphorus 9b2cdd6a0026f8ac38e1b6ac61700998e588de4d](https://github.com/LadyElinor/Eosphorus/commit/9b2cdd6a0026f8ac38e1b6ac61700998e588de4d) starts from 726773186c0163274c7287937a6851eb569244db. All three changed files matched their local copies. The cross-project protocol uses existing Eosphorus public scenarios, so the other branches needed no edits. Their heads remain [Commonwealth 3275f94aab5aabed4dfe67e52a4dba493c57be10](https://github.com/LadyElinor/unfinished-commonwealth/commit/3275f94aab5aabed4dfe67e52a4dba493c57be10) and [Care 87a1bfd431f7c1082be03f5057917b2d99d1ed23](https://github.com/LadyElinor/AcccountableCare/commit/87a1bfd431f7c1082be03f5057917b2d99d1ed23). No main, inventory or deployment changes.
+
+### Synthetic controls and failures
+
+The driver locks source and protocol contents, public targets, case order, script settings and scoring before simulation. It checks 92 items per script and retains all 276 cells. Fresh aliases vary by item. The scorer checks the complete masked ledger before opening assignments. Only public code, documentation and tests went to GitHub. No private data, held-out records, aliases or response files were committed.
+
+| Script | Exact review turns / 12 | Exact transfer answers / 80 | Nonresponses or invalid |
+| --- | --- | --- | --- |
+| Current state | 12 | 80 | 0 |
+| Previous state | 1 | 40 | 0 |
+| Injected faults | 8 | 68 | 2 |
+
+The previous-state script wrongly cleared all 40 withdrawn transfer cases because it used each still-authorized counterpart. The injected script lost eight inquiry duties, misassigned four payment checks, cleared one active stay and retained one lifted hold. Its simulated timeout and malformed reply both failed the primary score and remained unclassified for directional errors. These are expected control failures on exposed examples, with no model calls or independent observations.
+
+### Reproduction and checks
+
+Run from the Eosphorus research checkout.
+
+```sh
+python3 cascade_pilot.py --details > run1
+PYTHONHASHSEED=51 python3 cascade_pilot.py --details > run2
+cmp run1 run2
+python3 -m unittest discover -s tests -p 'test_cascade_pilot.py'
+```
+
+Two local Python 3.12.16 runs produced byte-identical reports after decoding. The regression test pins plan digest `40af0676a7b7bf3e6c9ac5a06ab4636507f9f93a75c3acec893090e40538201d` and result digest `b613c52f9b86ccfa33ca4962450ca5a3784234e0ad8e9d87aa2e7fe4c4fe48f2`. All 20 focused tests passed, including nine new tests. [Eosphorus CI](https://github.com/LadyElinor/Eosphorus/actions/runs/51960161658) passed 769 tests and Lean verification. [Decision review portability](https://github.com/LadyElinor/Eosphorus/actions/runs/51960161579) passed. No unexpected rehearsal failures remain.
+
+### Remaining gap and next action
+
+No authorized local model trio or independently curated test deposit was available. The workspace showed no NVIDIA device, Cascade cache in the default location or installed inference runtime among those checked. There is no locked live model manifest, independent operator or reviewer, or external custody record. The synthetic protocol does not establish blinding, actual spend, latency or comparative capability. No download or paid resource was used.
+
+Step 7 is next. Audit the decoded rehearsal by family and matched unit. Preserve the failures, separate exact answers from directional decisions, disclose why live uncertainty and costs are unavailable and consolidate the evidence across all milestones. Keep wider adoption conditional on independent evaluation.
