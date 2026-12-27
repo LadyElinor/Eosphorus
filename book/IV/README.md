@@ -22,6 +22,8 @@
 
 [The woman who came on Thursdays](the-woman-who-came-on-thursdays.md) asks whether the help can travel with the person. [Research and counterexamples](agency-evidence.md).
 
+[The freedom to begin again](the-freedom-to-begin-again.md) asks what remains owed when the injured person chooses forgiveness, or chooses not to forgive.
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

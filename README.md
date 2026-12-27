@@ -306,3 +306,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [Can we afford to succeed?](book/IV/can-we-afford-to-succeed.md) examines financial dependence on the problem a service exists to solve.
 
 [The woman who came on Thursdays](book/IV/the-woman-who-came-on-thursdays.md) examines the freedom to change providers and the freedom to stay.
+
+[The freedom to begin again](book/IV/the-freedom-to-begin-again.md) preserves the right to forgive or decline forgiveness without surrendering truth, support or independent claims.

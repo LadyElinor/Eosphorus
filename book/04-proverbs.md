@@ -1,6 +1,6 @@
 # IV · Proverbs for the council table
 
-*A first gathering of twenty new sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
+*A growing collection of sayings, written for Eosphorus in conversation with [The Commonplace](../SOURCES.md).*
 
 Read one aloud. Let the person who bears the cost answer first if they wish to speak. Give another reader the task of finding where the saying would mislead. A proverb earns its place here by improving the next question.
 
@@ -113,6 +113,20 @@ A correction can be apt for the case that taught it and harmful in the
 next. Before carrying the counsel elsewhere, ask which facts, duties
 and choices made it good advice. Changing circumstances can be a reason
 to revise the counsel without denying what the earlier experience taught.
+
+**23. Forgiveness releases the person; it need not release the obligation.**
+
+Which account has the person chosen to settle? What is still owed, and to whom?
+
+**24. No one may demand another person's peace as payment for their own wrongdoing.**
+
+Would the same help arrive tomorrow if the person declined reconciliation?
+
+**25. The freedom to forgive is sacred because the forgiveness itself is free.**
+
+Can the person remain safe, heard and supported without disclosing their choice?
+
+[The freedom to begin again](IV/the-freedom-to-begin-again.md).
 
 ## Put two sayings in opposition
 

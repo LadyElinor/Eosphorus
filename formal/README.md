@@ -565,3 +565,5 @@ claimed to refine one another.
 ## Effective exit and entrusted privilege
 
 [EffectiveExit.lean](EffectiveExit.lean) tests dated prefix coverage, scenario completeness, protected dissent and scoped entrusted use; [scope and limitations](../book/III/34-the-door-that-must-remain-open.md).
+
+[Forgiveness and independent responsibility](FORGIVENESS.md) distinguishes voluntary personal statements, independent dispositions, authority and continued assistance.
