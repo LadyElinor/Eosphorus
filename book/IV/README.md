@@ -24,6 +24,10 @@
 
 [The freedom to begin again](the-freedom-to-begin-again.md) asks what remains owed when the injured person chooses forgiveness, or chooses not to forgive.
 
+[The keeper of names](the-keeper-of-names.md) asks whether a corrected credential has reached everyone who received its earlier version.
+
+[The arithmetic of power](the-arithmetic-of-power.md) asks whose loss is hidden in a favorable prediction. [Evidence and actuarial methods](risk-verification-evidence.md).
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
