@@ -240,3 +240,5 @@ A reader may remove a premise without abandoning the whole work. The following p
 **Revision practice.** Preserve the disputed wording, exhibit the smallest case that defeats it, then identify the first premise that fails. For a mistaken factual input, reopen the affected judgment. For a defective rule, rerun its dependent arguments. Record who had to bear the mistake and whether the correction reached them in time.
 
 [Lean demonstrations](../../formal/Geometry.lean) · [Boundary cases](../../formal/GeometryCases.lean) · [Finite experiments](../../tests/test_geometry.py) · [The town’s original problem](../../cases/hearing.md) · [Book IV](../IV/README.md) · [Eosphorus](../../README.md)
+
+[Second edition](second/README.md) · Two inquiries and a concluding part on the limits of the commonwealth.
