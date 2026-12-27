@@ -13,7 +13,7 @@ theorem I3 (a b k : Nat) (gap : a + 1 < b) (large : 1 < k) :
   dsimp
   omega
 
-theorem I4 (a b d : Nat) (weak : a ≤ b) (small : a+d ≤ b) (pos : 0 < d) :
+theorem I4 (a b d : Nat) (small : a+d ≤ b) (pos : 0 < d) :
     total (a+d,b) = total (a,b+d) ∧ least (a,b+d) < least (a+d,b) := by
   unfold total least
   dsimp
@@ -201,4 +201,32 @@ theorem X2 (t x y d l r q : Nat) (short : max l r < q) (sum : q ≤ l+r) :
 #print axioms IX4
 #print axioms X1
 #print axioms X2
+-- Only a voluntary report can distinguish these two worlds.
+def notice (r d y : Nat) (w : Bool) : Option Bool :=
+  if d-y < r then some w else none
+
+theorem X3 {r c d m k z : Nat} (g : gain r c d m k z)
+    (fine help t x y due l b q : Nat) :
+    (¬ gain r c d m k (z+fine) ∧ plan (notice r d help) t x y due l b q) ↔
+    m-(k+z) ≤ fine ∧ d-r+1 ≤ help ∧ t+x+y ≤ due ∧ q ≤ max l b := by
+  have channel : notice r d help false ≠ notice r d help true ↔ speaks r (d-help) := by
+    by_cases h : d-help < r
+    · simp [notice, h, speaks, gt_iff_lt]
+    · simp [notice, h, speaks, gt_iff_lt]
+  rw [X1, channel, ← and_assoc, VI4 g fine help, and_assoc]
+
+-- Extra work is taken from the longer interval. The shorter cannot supply q.
+theorem X4 (t x y due l b q : Nat) (short : b < q) :
+    (∃ e, cover t x y (due+e) ∧ blockFits (l-e) b q) ↔
+    (t+x+y-due) + q ≤ l := by
+  constructor
+  · rintro ⟨e,h,u⟩
+    have m := (VIII4 t x y due).2 e h
+    unfold blockFits at u
+    omega
+  · intro h
+    exact ⟨_, (VIII4 t x y due).1, Or.inl (by omega)⟩
+
+#print axioms X3
+#print axioms X4
 end Second
