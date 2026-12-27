@@ -216,3 +216,33 @@ Two local Python 3.12.16 runs produced byte-identical reports after decoding. Th
 No authorized local model trio or independently curated test deposit was available. The workspace showed no NVIDIA device, Cascade cache in the default location or installed inference runtime among those checked. There is no locked live model manifest, independent operator or reviewer, or external custody record. The synthetic protocol does not establish blinding, actual spend, latency or comparative capability. No download or paid resource was used.
 
 Step 7 is next. Audit the decoded rehearsal by family and matched unit. Preserve the failures, separate exact answers from directional decisions, disclose why live uncertainty and costs are unavailable and consolidate the evidence across all milestones. Keep wider adoption conditional on independent evaluation.
+
+## 27 December 2026 · Step 7 · Scheduled evaluation closed
+
+**Closed early with the authorized synthetic fallback. Live pilot pending and unscored.** The [consolidated closeout](CASCADE_CLOSEOUT.md) covers all seven steps, all paired differences, sensitivity to individual examples, the failure review and limits on interpretation. Do not repeat this window or issue another closeout.
+
+### Revisions and checks
+
+- [Eosphorus 0f47d29b4ffa976de4fa02a437f30b03f28c859e](https://github.com/LadyElinor/Eosphorus/commit/0f47d29b4ffa976de4fa02a437f30b03f28c859e) follows 43d1c1991c7fa40e970f3508b58f6085b492e7a4. Only the [audit](cascade_audit.py), [six tests](tests/test_cascade_audit.py) and closeout were added. All three files matched the local versions after commit. The frozen pilot and scoring rules are unchanged.
+- [Commonwealth 3275f94aab5aabed4dfe67e52a4dba493c57be10](https://github.com/LadyElinor/unfinished-commonwealth/commit/3275f94aab5aabed4dfe67e52a4dba493c57be10) remains unchanged. [Verification passed](https://github.com/LadyElinor/unfinished-commonwealth/actions/runs/51799171316).
+- [Answerable Care 87a1bfd431f7c1082be03f5057917b2d99d1ed23](https://github.com/LadyElinor/AcccountableCare/commit/87a1bfd431f7c1082be03f5057917b2d99d1ed23) remains unchanged. [Verification](https://github.com/LadyElinor/AcccountableCare/actions/runs/51799169954) and [portability](https://github.com/LadyElinor/AcccountableCare/actions/runs/51799169073) passed.
+
+Local commands from the focused Python 3.12.16 checkout containing the pairs, transfer, pilot and audit suites follow. Use scratch output paths.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_cascade_*.py'
+python3 cascade_pilot.py --details > run1
+PYTHONHASHSEED=51 python3 cascade_pilot.py --details > run2
+cmp run1 run2
+python3 cascade_audit.py > audit1
+PYTHONHASHSEED=51 python3 cascade_audit.py > audit2
+cmp audit1 audit2
+```
+
+All 26 focused tests passed. Both comparisons were byte-identical and the step 6 digests matched. [Eosphorus CI](https://github.com/LadyElinor/Eosphorus/actions/runs/52121315043) passed 775 tests and Lean verification. [Decision review portability](https://github.com/LadyElinor/Eosphorus/actions/runs/52121315051) passed.
+
+### Failure review and next decision
+
+All 276 scheduled synthetic responses were accounted for. The 67 non-exact responses remain individually reproducible in the audit output. The prior-state control falsely cleared 4/6 blocked reviews and 40/40 withdrawn transfers, held 5/6 clear reviews and twice gave a wrong reason for a valid hold. Injected faults caused a false clearance, a false hold, a timeout and an invalid packet on review. They also dropped eight inquiries and misassigned four payment checks despite correct authority decisions on 80/80 transfers. Evaluate permission, duties and owners separately. No unexpected test failures remain.
+
+Retain the public regression checks. No model was run. Comparative performance, independent uncertainty, latency and cost remain unknown. Reopening requires a separate decision on an approved local model trio, independently held unseen cases, reviewers and a frozen live protocol. Defer wider use. No changes to main, the separate inventory or deployment.
