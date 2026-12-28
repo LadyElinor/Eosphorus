@@ -49,4 +49,30 @@ Have an independent court hear well users and workers. Compare proceeding, delay
 
 A person can abuse an inheritance by exhausting it. A person can also burden it with so many instructions that the heirs never get to choose. The difficulty is to preserve the means of choice while resisting the temptation to choose for them.
 
+## The fourth question
+
+Who are we? Where do we come from? Where are we going? A commonwealth cannot make its members agree upon the answers. Nor can it infer the right to govern them from an account of their origins or their destination.
+
+We begin with our own experience and with attention to the lives that meet ours. We regard other living beings as centers of experience; our understanding of a particular being's experience can be incomplete. That uncertainty calls for humility, not a warrant to dispose of it. We inherit a world of natural conditions, practices and obligations, and sometimes a mistaken account of all three. We may freely hold different beliefs about our ultimate destination. Our fourth question is practical: what do we owe one another along the way?
+
+### An inheritance with a way to amend it
+
+Imagine that the town has endowed a school and a garden. Its founders believed that the study of nature would bring every child to the same understanding of life. Many children are grateful for the school. Years later a pupil asks to study there without affirming the founders' account of the world.
+
+A lesson is one thing, an oath another. The school may teach the account, explain why its founders found it compelling and invite criticism of it. The child's standing to learn and to receive the help already owed to her must not depend on her assent. She may grow to share the founders' convictions. They have gained no authority over her by predicting that she will.
+
+Suppose a later council wishes to sell the garden to pay the teachers. Keeping every arrangement as our predecessors made it would prevent the living from governing themselves. Selling every irreplaceable part of the endowment would prevent future people from governing themselves in ways that matter. We need to compare actual alternatives: the resources left to the school, the teachers' present needs, the loss that cannot be restored, and the capacity available to future councils. We cannot assume that a preferred alternative is feasible. A trustee for the unborn must answer objections and remain subject to the limited petition and expiry described above.
+
+We propose three distinctions in addition to the six independence questions.
+
+- **An account of origins is not a commission.** An inherited role, document, rule or explanation establishes neither the present validity of a restriction nor the authority of its custodian to impose one. Identify the applicable grant, scope, term and route to challenge separately.
+- **An end is not a claim on another person's conscience.** A public purpose can warrant examination of means and outcomes; it cannot on its own establish a right to require assent, gratitude, participation or a particular life. Keep the person's essential entitlement separate from an optional invitation. Restrictions necessary to prevent concrete harm require an independently examinable warrant; freedom of conscience does not excuse an injury to another.
+- **An inheritance is not a script.** Preserve both the means of life and the means of revision: usable records, resources, alternative methods, political standing and a timely way to amend or contest the rules. Compare the foreseeable loss of those means with the cost of preservation to people alive now. Where no reversible alternative exists, document the necessity, affected people, independent review and remaining duties, and revisit what can still be changed.
+
+These are proposed duties, not conclusions deduced from biology, theology or a calculation of future utility. They do not establish that every choice can be preserved. They ask us to name those we would close, the evidence that makes closure necessary, and who can still contest it.
+
+> We may leave the next generation a garden. We must leave them the means to decide what to grow there.
+
+See the Commonwealth's [civic vision and open-future review](https://github.com/LadyElinor/unfinished-commonwealth/blob/main/docs/WHAT_THE_COMMONWEALTH_IS_FOR.md#the-fourth-question-and-the-open-future).
+
 [Next · Questions at the council table](05-council.md)
