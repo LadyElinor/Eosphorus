@@ -27,3 +27,17 @@ An office that can send someone through your door owes you a chance to say what 
 The porter can turn back with an old card. Someone still owes Mrs Vale a visit. Give that person a name and a time to return. Ask her afterward who came, how long she waited and whether they listened.
 
 [Book IV](README.md) · [What the formal argument assumes](../../formal/GOVERNANCE.md)
+
+## The entry in the register
+
+On Monday Mrs Vale pulled the cord. No one came.
+
+The clerk found her name in the register of visits. A porter had taken out a card at nine. He had read yesterday’s date on it and gone downstairs for a new one. At ten the second porter saw the entry and went on to the next house.
+
+The first porter had been right to turn back. The second had been right to check. Mrs Vale had spent an hour waiting for a visit the office believed it had already made.
+
+They gave the register three columns. Who has permission to go in? Who has taken responsibility for the visit? Who can say what happened at the door?
+
+An empty third column left somebody with work to do. Before sending another porter, the clerk had to find out where the first one was. If she could not find him, the duty to check on Mrs Vale passed to a named person on the next shift.
+
+A power can be exercised by taking a place in a queue. It can also be exercised by marking somebody else’s place as taken. Whoever controls that mark owes an account of the permission for it, the person responsible and the evidence of what followed. A second reading of the register must leave the door alone.

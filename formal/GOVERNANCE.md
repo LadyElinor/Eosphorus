@@ -16,3 +16,11 @@
 | replay_preserves_disposition | Version-one records produced by the model yield the same ordered decisions when recomputed. |
 
 The numeric cutoff is a stipulated rule. Test scores use hundredths. Actual evidence, reviewer independence and the justice of a cutoff require further inquiry. The model has no power to make a person answer a letter. The companion Commonwealth experiment compares 1,152 synthetic decisions with the runtime and Lean. Provider delivery, deadlines and the authenticity of the original register remain outside the proof.
+
+## Who took the place?
+
+The second part of the [Lean model](Governance.lean) adds ten results. A typed notice has an ordered version, case, source, stay and list of objections. The decoder rejects a missing field, a duplicate, an unsupported version or an unexpected field order. The acceptance check binds the decoded content to the retained original. An accepted transfer of a stay preserves both the stay and the objections. This is a model of a canonical field sequence after tokenization. The runtime separately tests JSON parsing, including repeated keys. Python does not require a particular order of object members.
+
+A consequential request carries the final policy level, verification, approval, binding and key. Zero represents an absent key. A denied request leaves the registry unchanged. A successful reservation excludes another success for the same key across any finite sequence of intervening requests. This assumes an atomic transition in one registry without reset. The proof says nothing about an executor that drops the registry on restart.
+
+Audit compares the logged outcome to a transition on a historical snapshot and leaves the current registry untouched. In the running implementation the event digest must be retained independently. The runtime checks consistency and reuses the recorded duplicate verdict. It cannot reconstruct a lost registry from a digest. A reserved visit still needs separate evidence of completion, a responsible person and a remedy for non-delivery.
