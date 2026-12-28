@@ -30,3 +30,7 @@ lean -DwarningAsError=true "$build/ForgivenessComparison.lean"
 
 python3 ../risk_verification.py --lean RiskVerification > "$build/RiskVerificationComparison.lean"
 lean -DwarningAsError=true "$build/RiskVerificationComparison.lean"
+
+lean -DwarningAsError=true -o "$build/Inclusion.olean" Inclusion.lean
+python3 ../inclusion.py --lean Inclusion > "$build/InclusionComparison.lean"
+lean -DwarningAsError=true "$build/InclusionComparison.lean"
