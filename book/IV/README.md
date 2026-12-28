@@ -30,6 +30,8 @@
 
 [The window and the keys](the-window-and-the-keys.md) asks whether institutions may cite judgments they helped shape. [Evidence and contrary cases](engineered-consent-evidence.md).
 
+[The work that travels](the-work-that-travels.md) asks what it would cost a learner to carry their work into another room. [Research: CSU renewal and migration](ai-renewal-evidence.md).
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
