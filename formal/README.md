@@ -1,5 +1,7 @@
 # What follows from the premises?
 
+[Authority at the point of decision](GOVERNANCE.md) states the assumptions behind eight safeguards for governance handoffs.
+
 [Book I](Eosphorus.lean) studies evidence, inquiry, authority and competing promises. [Book II · Continuity of responsibility](CONTINUITY.md) studies the transfer of open work and the power to decline contact. [Book III · The Anatomy of Power](POWER.md) examines the first opportunity to act, practical vetoes, custody, coverage, the reach of a correction, the boundary between measurement and assessment, what a replay receipt must retain and what a recovery point cannot say about events after its cut. All three books use Lean's standard library. From the repository root with Lean 4.19.0 and Python 3.11 or later, run the complete suite.
 
 ```sh

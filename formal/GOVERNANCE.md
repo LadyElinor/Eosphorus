@@ -1,0 +1,18 @@
+# Authority at the point of decision
+
+[The short copy](../book/IV/the-short-copy.md) starts from a moral premise. When an institution exercises power over someone, it owes that person a usable opportunity to answer and must carry the answer to anyone who can act on it. The premise can be defended by considering who bears the consequences of a mistake and who controls the handoff. The following implications depend on the policy chosen to implement that duty.
+
+[Governance.lean](Governance.lean) orders responses from proceed through review to halt. Run `bash formal/check.sh` from the root. Each theorem prints its axiom dependencies.
+
+| Theorem | Scope |
+| --- | --- |
+| integration_cannot_weaken_protection | Adding gates by maximum preserves the previous minimum for fixed inputs. Replacing a source or changing a policy is a separate decision. |
+| mock_cannot_confer_real_authority | A declared simulation requires review or a halt. Detecting a false source label remains an external obligation. |
+| suspension_survives_translation | A retained suspension rules out any response below halt. A separate translation check protects the field. |
+| minority_report_survives_handoff | The specified handoff retains the dissent identifier and requires at least review. |
+| failed_validation_precludes_closure | A required failure, empty invariant list or missing binding precludes closure. |
+| receipt_translation_preserves_meaning | An accepted decoded projection equals the trusted original on every modeled field. The parsers and free text remain outside this result. |
+| self_attestation_is_not_corroboration | Adding copies of self-reported information cannot change whether an independent source exists. |
+| replay_preserves_disposition | Version-one records produced by the model yield the same ordered decisions when recomputed. |
+
+The numeric cutoff is a stipulated rule. Test scores use hundredths. Actual evidence, reviewer independence and the justice of a cutoff require further inquiry. The model has no power to make a person answer a letter. The companion Commonwealth experiment compares 1,152 synthetic decisions with the runtime and Lean. Provider delivery, deadlines and the authenticity of the original register remain outside the proof.

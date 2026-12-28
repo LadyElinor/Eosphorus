@@ -32,6 +32,8 @@
 
 [The work that travels](the-work-that-travels.md) asks what it would cost a learner to carry their work into another room. [Research: CSU renewal and migration](ai-renewal-evidence.md).
 
+[The short copy](the-short-copy.md) asks what must survive the trip from the archive to the person at the door.
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
