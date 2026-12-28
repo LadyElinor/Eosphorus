@@ -28,6 +28,8 @@
 
 [The arithmetic of power](the-arithmetic-of-power.md) asks whose loss is hidden in a favorable prediction. [Evidence and actuarial methods](risk-verification-evidence.md).
 
+[The window and the keys](the-window-and-the-keys.md) asks whether institutions may cite judgments they helped shape. [Evidence and contrary cases](engineered-consent-evidence.md).
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

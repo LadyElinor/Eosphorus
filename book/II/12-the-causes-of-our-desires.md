@@ -115,3 +115,5 @@ It is possible to spend a lifetime asking where a wish came from. Sometimes the 
 The formal checks address whether a proposal may rely on specified evidence. They cannot identify a person’s true desire. Their assumptions include honest records of influence, independent assessment, a complete account of affected lives and a real opportunity to refuse.
 
 [The caretaker’s copy](../IV/caretaker.md) returns to the photograph of the empty chair.
+
+[The window and the keys](../IV/the-window-and-the-keys.md) extends this inquiry to information environments and institutional reliance on agreement.
