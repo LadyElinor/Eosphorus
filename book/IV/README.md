@@ -38,6 +38,8 @@
 
 [The obligation to correct](the-obligation-to-correct.md) asks whom a revised finding still needs to reach. [Evidence and contrary cases](scientific-correction-evidence.md).
 
+[NIH award trace](nih-award-trace.md) distinguishes matched fiscal-year awards and the separate training program from unverified losses. [RNG source check](rng-source-verification.md) reproduces one reported numerical match without inferring intent.
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.

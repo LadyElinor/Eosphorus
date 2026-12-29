@@ -1,0 +1,80 @@
+{
+  "api": "https://api.reporter.nih.gov/v2/projects/search",
+  "request_queries": [
+    {
+      "criteria": {
+        "project_nums": [
+          "R00AG031293",
+          "R01AG044342",
+          "T32GM008471"
+        ],
+        "fiscal_years": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "offset": 0,
+      "limit": 100
+    },
+    {
+      "criteria": {
+        "project_nums": [
+          "K99AG031293"
+        ],
+        "fiscal_years": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "offset": 0,
+      "limit": 100
+    }
+  ],
+  "response_sha256": {
+    "result.json": "28f1ffde642b2142cfcf66da0333051606998b93b6efdbb7fcd9a171db5a3041",
+    "k99-result.json": "0b46c2bcb7411c417fb1ba94d4915078c4c7c569e1603f9a26c48b09a247b095"
+  },
+  "record_counts": [
+    20,
+    1
+  ],
+  "distinct_application_ids": 21
+}
