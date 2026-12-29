@@ -36,6 +36,8 @@
 
 [The water that reaches the door](the-water-that-reaches-the-door.md) asks whether equal standing has become reliable service and broadly enlarged opportunity. [South Africa: evidence and limits](inclusion-evidence.md).
 
+[The door that opens](the-door-that-opens.md) asks whether a reform has removed the barrier or merely displaced it, and whether an unanswered inquiry was possible. [Research and proposed tests](reform-evidence.md).
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
