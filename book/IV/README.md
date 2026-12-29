@@ -36,6 +36,8 @@
 
 [The water that reaches the door](the-water-that-reaches-the-door.md) asks whether equal standing has become reliable service and broadly enlarged opportunity. [South Africa: evidence and limits](inclusion-evidence.md).
 
+[The obligation to correct](the-obligation-to-correct.md) asks whom a revised finding still needs to reach. [Evidence and contrary cases](scientific-correction-evidence.md).
+
 ## Research plan
 
 Chapter 3 is available. The other chapters below are proposed. Each begins with a question that might defeat the preceding chapter's remedy.
