@@ -34,3 +34,7 @@ lean -DwarningAsError=true "$build/RiskVerificationComparison.lean"
 lean -DwarningAsError=true -o "$build/Inclusion.olean" Inclusion.lean
 python3 ../inclusion.py --lean Inclusion > "$build/InclusionComparison.lean"
 lean -DwarningAsError=true "$build/InclusionComparison.lean"
+
+lean -DwarningAsError=true -o "$build/ScientificCorrection.olean" ScientificCorrection.lean
+{ printf 'import ScientificCorrection\n'; python3 ../scientific_correction.py --lean; } > "$build/ScientificCorrectionComparison.lean"
+lean -DwarningAsError=true "$build/ScientificCorrectionComparison.lean"

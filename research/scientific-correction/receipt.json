@@ -1,0 +1,16 @@
+{
+  "record": "10.5281/zenodo.17702665",
+  "sha256": "5563e24001141846fafda7b7ae9c8d0ba00911da99d804a9f1c3cf6c24017281",
+  "sheet": "Sheet1",
+  "cells": "B2:B16",
+  "tolerance": 1e-13,
+  "numpy": "2.3.5",
+  "matches": 15,
+  "max_abs_difference": 4.884981308350689e-15,
+  "round12_equal": true,
+  "controls": {
+    "legacy_seed_43": 0,
+    "modern_generator_42": 0,
+    "shifted_sequence": 0
+  }
+}
