@@ -117,3 +117,5 @@ a particular intervention is justified.
 [XXXVI · When the record is right](36-when-the-record-is-right.md)
 
 [XXXVII · Who wrote the caption?](37-the-caption.md)
+
+[XXXVIII · On signs and the things they signify](38-signs-and-the-things-they-signify.md)
