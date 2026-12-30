@@ -34,3 +34,5 @@ lean -DwarningAsError=true "$build/RiskVerificationComparison.lean"
 lean -DwarningAsError=true -o "$build/Inclusion.olean" Inclusion.lean
 python3 ../inclusion.py --lean Inclusion > "$build/InclusionComparison.lean"
 lean -DwarningAsError=true "$build/InclusionComparison.lean"
+
+lean -DwarningAsError=true -o "$build/CorrectionReach.olean" CorrectionReach.lean

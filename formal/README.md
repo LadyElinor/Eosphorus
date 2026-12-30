@@ -575,3 +575,7 @@ claimed to refine one another.
 ## Material changes and continuing refusal
 
 [TermsChange.lean](TermsChange.lean) separates exact-revision notice and consent, feasible continuity, portability, protected challenge, accountable ownership, time-limited emergency eligibility and independently observed remedy. [Scope and limits](TERMS_CHANGE.md).
+
+### Correction reach and functional continuity
+
+[CorrectionReach.lean](CorrectionReach.lean) models transitive **verified material reliance**, revision-bound receipts, independent review, observed disposition and unresolved objection. A separate reform gate requires mapped function, usable replacement, independent follow-up, protected dissent and observed outcome. Unknown inputs cannot certify either gate. The theorems are conditional on the supplied reliance relation and classified receipts; graph completeness, reviewer independence and real-world compliance are not proved. No automatic revocation follows.
