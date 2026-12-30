@@ -571,3 +571,7 @@ claimed to refine one another.
 [Forgiveness and independent responsibility](FORGIVENESS.md) distinguishes voluntary personal statements, independent dispositions, authority and continued assistance.
 
 [Verification and accountability for risk](RISK_VERIFICATION.md) distinguishes corrected credentials, exact receipt coverage, expected-loss accounting and noncompensatory exposure limits.
+
+## Material changes and continuing refusal
+
+[TermsChange.lean](TermsChange.lean) separates exact-revision notice and consent, feasible continuity, portability, protected challenge, accountable ownership, time-limited emergency eligibility and independently observed remedy. [Scope and limits](TERMS_CHANGE.md).
