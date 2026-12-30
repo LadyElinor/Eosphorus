@@ -115,3 +115,5 @@ a particular intervention is justified.
 [XXXV · The key and the register](35-the-key-and-the-register.md)
 
 [XXXVI · When the record is right](36-when-the-record-is-right.md)
+
+[XXXVII · Who wrote the caption?](37-the-caption.md)
