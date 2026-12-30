@@ -112,4 +112,37 @@ theorem expression_observed : Settles report (fun h => h.wants = true) := by
 #print axioms opportunity_limit
 #print axioms score_limit
 #print axioms expression_observed
+
+/-- Article XI. All times are minutes from a common origin. -/
+def onTime (bell arrival : Nat) : Bool := decide (arrival ≤ bell)
+
+theorem punctuality_limit {A : Type} (score : Bool → A) :
+    ¬ Settles (score ∘ onTime 510) (fun t => t ≤ 480) :=
+  recoding score (counterexample 480 490 rfl (by decide) (by decide))
+
+theorem flag_fits_iff (bell deadline : Nat) :
+    Settles (onTime bell) (fun t => t ≤ deadline) ↔ bell = deadline := by
+  constructor
+  · intro h
+    by_cases earlier : bell < deadline
+    · have eq : onTime bell deadline = onTime bell (deadline + 1) := by
+        simp [onTime, Nat.not_le.mpr earlier, show ¬ deadline + 1 ≤ bell by omega]
+      have bad := (h _ _ eq).mp (Nat.le_refl deadline)
+      omega
+    · have eq : onTime bell deadline = onTime bell bell := by
+        simp [onTime, show deadline ≤ bell by omega]
+      have bound := (h _ _ eq).mp (Nat.le_refl deadline)
+      omega
+  · rintro rfl x y eq
+    exact iff_of_eq (by simpa [onTime] using eq)
+
+theorem raw_time_suffices (deadline : Nat) :
+    Settles (fun t : Nat => t) (fun t => t ≤ deadline) := by
+  intro x y eq
+  change x = y at eq
+  rw [eq]
+
+#print axioms punctuality_limit
+#print axioms flag_fits_iff
+#print axioms raw_time_suffices
 end SemioticConstitution

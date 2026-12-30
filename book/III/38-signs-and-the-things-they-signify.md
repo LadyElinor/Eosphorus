@@ -52,3 +52,17 @@ The school now proposes to keep the eight o’clock service as the only route. I
 One September the child wants to play in the orchestra. Rehearsal begins before the eight o’clock bus arrives. Who can arrange an earlier ride, and can she get her old seat back if she changes her mind? It would be a curious education that taught her to love music and then required her to prove she had always loved it before giving her a way to attend.
 
 The [formal examples](../../formal/SemioticConstitution.lean) hold the reported preference and trip count fixed. Vary one fact at a time about formation, need after restoration or the freedom to change course. The report settles what was expressed. Each further inference fails in at least one possible history. The examples leave the actual history for us to investigate.
+
+### XI · Reflective accountability
+
+The bus arrived at 8:10. The school entered “on time.” Both the driver and the child agree about the minute. The child missed the first ten minutes of rehearsal.
+
+The clerk has checked the clock twice. What we need her to check now is the question the clock was asked to answer. The school measured arrival against the first bell at 8:30. It used the answer to decide whether the child could attend an activity that began at eight.
+
+Whoever acts on a representation must answer for the way it was made. Keep the observation, the rule that selected and classified it, and the conclusion drawn from it separately available for review. Name the person responsible, what the rule leaves out and when its use must be reconsidered. Give those affected a safe way to challenge the rule itself. Their account belongs in the record even when the clock was right.
+
+Before the next affected decision, and whenever the purpose, evidence or method changes or someone objects, suspend reliance on the disputed inference. An independent reviewer must test it against the experience at issue. Preserve access while the question is open. Keep the original entry, trace where the conclusion went, correct decisions that relied on it and verify the repair with those affected.
+
+The clerk can leave 8:10 in the register. The transport lead owes the child a way to get to rehearsal.
+
+The [Lean model](../../formal/SemioticConstitution.lean) asks what can be learned from a punctuality flag. It gives two arrivals with the same flag and opposite answers about rehearsal. It also characterizes exactly when a bell can stand in for a deadline over all possible arrival minutes. Even a correct time comparison leaves entry to the room and participation to be checked.
