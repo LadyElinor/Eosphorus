@@ -70,4 +70,46 @@ theorem reprint_limit (xs : List Caption.Entry) (e : Caption.Entry)
 #print axioms width_check
 #print axioms premise_limit
 #print axioms reprint_limit
+
+/-- VIII–X. Hold the report fixed while varying one fact outside it.
+    These are possible histories, not findings about a particular person. -/
+structure History where
+  wants : Bool
+  uses : Nat
+  freeFormation : Bool
+  needSurvivesRestoration : Bool
+  canRevise : Bool
+
+def report (h : History) := (h.wants, h.uses)
+
+theorem expression_limit :
+    ¬ Settles report (fun h => h.freeFormation = true) :=
+  counterexample ⟨true, 1000, true, true, true⟩
+    ⟨true, 1000, false, true, true⟩ rfl rfl (by decide)
+
+theorem dependence_limit :
+    ¬ Settles report (fun h => h.needSurvivesRestoration = true) :=
+  counterexample ⟨true, 1000, true, true, true⟩
+    ⟨true, 1000, true, false, true⟩ rfl rfl (by decide)
+
+theorem opportunity_limit :
+    ¬ Settles report (fun h => h.canRevise = true) :=
+  counterexample ⟨true, 1000, true, true, true⟩
+    ⟨true, 1000, true, true, false⟩ rfl rfl (by decide)
+
+theorem score_limit {A : Type} (score : Bool × Nat → A) :
+    ¬ Settles (score ∘ report) (fun h => h.needSurvivesRestoration = true) :=
+  recoding score dependence_limit
+
+theorem expression_observed : Settles report (fun h => h.wants = true) := by
+  intro x y eq
+  have same : x.wants = y.wants := congrArg Prod.fst eq
+  change x.wants = true ↔ y.wants = true
+  rw [same]
+
+#print axioms expression_limit
+#print axioms dependence_limit
+#print axioms opportunity_limit
+#print axioms score_limit
+#print axioms expression_observed
 end SemioticConstitution

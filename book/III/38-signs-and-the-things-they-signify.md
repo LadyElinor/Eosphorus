@@ -11,6 +11,9 @@ A school atlas marks a crossing in blue. One child took it this morning. Another
 5. The proof does not establish its own premises.
 6. The promise does not fulfill the obligation.
 7. The record does not repair the injury.
+8. **The origin of desire.** The expression of a preference does not establish the freedom of its formation.
+9. **The independence of confirmation.** A system cannot establish its necessity solely through dependencies it has helped create.
+10. **The preservation of becoming.** Every person should retain meaningful opportunities to discover, develop and revise the purposes of their own life.
 
 These commitments govern how much authority we give a sign. They do not prohibit measurement. An accurate width can save a wasted journey.
 
@@ -28,6 +31,24 @@ Keep the observation, its author, the time, the claim it bears on and any seriou
 
 Before the next journey, someone must secure an accessible route. Later, check with each child what the arrangement cost in time and what remains owed. The promise and the corrected map can both be valuable while the child is still waiting.
 
-The first four formal examples disprove particular substitutions. They cannot deduce the worth of a life or decide who bears a moral duty. The Commonwealth tests the final two promises as rules for keeping a duty open. The Commonplace asks whose experience prompted the question.
+The first four formal examples disprove particular substitutions. They cannot deduce the worth of a life or decide who bears a moral duty. The Commonwealth tests promises VI and VII as rules for keeping a duty open. The Commonplace asks whose experience prompted the question.
 
 See also [Who wrote the caption?](37-the-caption.md) and [When the record is right](36-when-the-record-is-right.md).
+
+## Articles VIII–X · Who made the choice possible?
+
+Suppose a school asks a family which bus they prefer. “The eight o’clock bus,” they say. They have taken it a thousand times. The school can print the answer exactly and still owe the family a better question.
+
+### VIII · The origin of desire
+
+Who decided what the family could choose? Perhaps the earlier bus was withdrawn. Perhaps the child simply likes sitting beside a friend at eight. Both things can be true. Respect the answer. Ask separately what the school did to shape the hours, costs and risks of choosing otherwise. To declare the child's affection an illusion would be one more way of speaking for her.
+
+### IX · The independence of confirmation
+
+The school now proposes to keep the eight o’clock service as the only route. Its best evidence is a thousand journeys made since it closed the other route. Restore the earlier service on fair terms. Ask someone independent of the operator to check whether the child can reach school safely and on time by either route. If both work, the family may still have an excellent reason to choose eight. The operator has lost its argument for exclusivity.
+
+### X · The preservation of becoming
+
+One September the child wants to play in the orchestra. Rehearsal begins before the eight o’clock bus arrives. Who can arrange an earlier ride, and can she get her old seat back if she changes her mind? It would be a curious education that taught her to love music and then required her to prove she had always loved it before giving her a way to attend.
+
+The [formal examples](../../formal/SemioticConstitution.lean) hold the reported preference and trip count fixed. Vary one fact at a time about formation, need after restoration or the freedom to change course. The report settles what was expressed. Each further inference fails in at least one possible history. The examples leave the actual history for us to investigate.
