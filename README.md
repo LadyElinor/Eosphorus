@@ -308,3 +308,5 @@ The [Cascade-3 release](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30
 [The woman who came on Thursdays](book/IV/the-woman-who-came-on-thursdays.md) examines the freedom to change providers and the freedom to stay.
 
 [The freedom to begin again](book/IV/the-freedom-to-begin-again.md) preserves the right to forgive or decline forgiveness without surrendering truth, support or independent claims.
+
+[The price of knowing](cases/the-price-of-knowing.md) follows the Swartz prosecution, contested plea leverage and the duty to preserve an effective opportunity to challenge discretionary escalation.
