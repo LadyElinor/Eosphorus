@@ -113,3 +113,5 @@ a particular intervention is justified.
 [XXXIV · The door that must remain open](34-the-door-that-must-remain-open.md)
 
 [XXXV · The key and the register](35-the-key-and-the-register.md)
+
+[XXXVI · When the record is right](36-when-the-record-is-right.md)
