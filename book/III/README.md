@@ -121,3 +121,5 @@ a particular intervention is justified.
 [XXXVIII · On signs and the things they signify](38-signs-and-the-things-they-signify.md)
 
 [XXXIX · When the terms change](39-when-the-terms-change.md)
+
+[XL · The garden we share](40-the-garden-we-share.md)

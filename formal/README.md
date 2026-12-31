@@ -575,3 +575,5 @@ claimed to refine one another.
 ## Material changes and continuing refusal
 
 [TermsChange.lean](TermsChange.lean) separates exact-revision notice and consent, feasible continuity, portability, protected challenge, accountable ownership, time-limited emergency eligibility and independently observed remedy. [Scope and limits](TERMS_CHANGE.md).
+
+[Consultative unity without compulsion](CONSULTATIVE_UNITY.md) separates bounded cooperative eligibility, dissent and conscience from agreement, and independently observed effects from forgiveness.
