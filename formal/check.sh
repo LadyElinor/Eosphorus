@@ -34,3 +34,10 @@ lean -DwarningAsError=true "$build/RiskVerificationComparison.lean"
 lean -DwarningAsError=true -o "$build/Inclusion.olean" Inclusion.lean
 python3 ../inclusion.py --lean Inclusion > "$build/InclusionComparison.lean"
 lean -DwarningAsError=true "$build/InclusionComparison.lean"
+
+# Provision, exercise, and private meaning: shared bounded advisory mirror.
+lean -DwarningAsError=true -o "$build/MeaningOpportunity.olean" MeaningOpportunity.lean | tee "$build/MeaningOpportunity.log"
+if grep -w sorryAx "$build/MeaningOpportunity.log"; then exit 1; fi
+python3 ../meaning_opportunity.py --lean MeaningOpportunity > "$build/MeaningOpportunityComparison.lean"
+lean -DwarningAsError=true "$build/MeaningOpportunityComparison.lean"
+echo "222 meaning/opportunity comparisons passed."
