@@ -57,4 +57,12 @@ The office ought to go back and see whether the door opens, the promised hour is
 
 Our commitments to truth, life, freedom and answerability authorize no claim over the final meaning of another life. The commonwealth can make room for that life; it cannot write the ending.
 
+## Bounded formal and adversarial review
+
+The accompanying Lean module models three-valued evidence (unknown, supported, contradicted), explicit choice, purpose-bound voluntary testimony, matched survey-loss comparison, separately warranted necessary inquiry, and closure of one institutional obligation. Its 18 named propositions include the general record non-identification argument and concrete twins for non-use, attendance and meaning; eleven additional finite Lean examples test positive and negative paths. An independently justified alternate disposition is a stipulated scoped input, not an automatic substitute for delivery. A disputed delivery keeps closure open. Explicit decline is preserved even if safeguards fail; affirmative exercise requires alternatives, safe exit and continuity. Meaning is represented by arbitrary labels for illustrative counterexamples, never a score or a classification of a person.
+
+Eight Python regression tests cover the cases above and exhaustive noncompensation checks. A generator emits 222 finite Python/Lean comparisons: 18 provision, 24 exercise, 16 report, 18 survey-loss, 128 inquiry, and 18 closure cases. These are finite fixtures over explicit inputs; the generic propositions establish their stated model properties, not the truth of inputs or the authenticity of choice. Unknown is neither a favorable nor adverse finding. No rule grants an execution capability, sets a service entitlement or replaces the existing review and protection mechanisms. Both implementations share the same bounded model; independent real-world validation remains open.
+
+Run `bash formal/check.sh` and `python3 -m unittest discover -s tests -p test_meaning_opportunity.py -v`. See [MeaningOpportunity.lean](../../formal/MeaningOpportunity.lean).
+
 [Return to Book II](README.md) · [The question travels with the answer](08-question.md) · [The Causes of Our Desires](12-the-causes-of-our-desires.md)
