@@ -34,6 +34,20 @@ theorem move_requires_both (s : AccountableSuccession.State) (r : Register)
     exact ⟨accepted.1.1.2, accepted.2⟩
   · contradiction
 
+theorem move_preserves_alignment (s : AccountableSuccession.State) (r : Register)
+    (a : AccountableSuccession.Acceptance) (o : Offer) (now : Nat)
+    (h : aligned s r = true) :
+    aligned (move s r a o now).1 (move s r a o now).2 = true := by
+  unfold move
+  split
+  · rename_i accepted
+    simp only [Bool.and_eq_true, beq_iff_eq] at accepted
+    obtain ⟨⟨⟨_, ah⟩, same⟩, q⟩ := accepted
+    simp only [aligned, decide_eq_true_eq] at h
+    simp [AccountableSuccession.handoff, ah, Succession.step, transfer, q, aligned,
+      Eosphorus.Office.pass, same, h]
+  · exact h
+
 def service (s : AccountableSuccession.State) (r : Register)
     (g : AccountableSuccession.Grant) (view now : Nat) (resources : Resources)
     (obs : Observation) (approval : Approval) (absence : Option Observation) (cover : Option Cover)
@@ -73,6 +87,7 @@ example : service next.1 next.2 grant 6 6 ready obs app none none true = next.1 
 example : service next.1 next.2 grant 7 6 (withdrawn 6) obs app none none true = next.1 := by decide
 
 #print axioms move_requires_both
+#print axioms move_preserves_alignment
 #print axioms no_service_without_existing_readiness
 #print axioms no_service_without_final_gate
 end Eosphorus.SuccessionDispatch
