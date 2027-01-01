@@ -123,3 +123,5 @@ a particular intervention is justified.
 [XXXIX · When the terms change](39-when-the-terms-change.md)
 
 [XL · The garden we share](40-the-garden-we-share.md)
+
+[Accountable succession and replay](../../formal/ACCOUNTABLE_SUCCESSION.md) requires exact handoffs, fresh grants and an evidence commitment before audit selection.
