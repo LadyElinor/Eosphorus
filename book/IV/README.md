@@ -53,3 +53,5 @@ Chapter 3 is available. The other chapters below are proposed. Each begins with 
 12. **The Unfinished Commonwealth.** Under what conditions will an institution disclose an error it could profitably conceal?
 
 [Book III](../III/README.md) · [Research sequence](../../CORRECTION_RESEARCH.md)
+
+[The keys that return](the-keys-that-return.md) follows an unfinished visit through circular succession, an incomplete objection manifest and an uncertain delivery.
